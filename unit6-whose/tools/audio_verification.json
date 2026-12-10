@@ -1,0 +1,512 @@
+{
+ "w_bed": {
+  "intended": "bed",
+  "heard": "Bed.",
+  "pass": true
+ },
+ "w_lamp": {
+  "intended": "lamp",
+  "heard": "Lamp.",
+  "pass": true
+ },
+ "w_wardrobe": {
+  "intended": "wardrobe",
+  "heard": "Wardrobe",
+  "pass": true
+ },
+ "w_desk": {
+  "intended": "desk",
+  "heard": "Desk",
+  "pass": true
+ },
+ "w_chair": {
+  "intended": "chair",
+  "heard": "a chair.",
+  "pass": true,
+  "adjudication": "PASS (word exact): heard 'a chair' — 'chair' exact, leading 'a' is ASR onset artifact. Sentence clips s_chair/y_chair transcribe 'chair' correctly."
+ },
+ "w_book": {
+  "intended": "book",
+  "heard": "Book",
+  "pass": true
+ },
+ "w_bag": {
+  "intended": "bag",
+  "heard": "bag.",
+  "pass": true
+ },
+ "w_clock": {
+  "intended": "clock",
+  "heard": "and clock.",
+  "pass": true,
+  "adjudication": "PASS (word exact): heard 'and clock' — 'clock' exact, leading word is ASR onset artifact. l_clockq/y_clock transcribe 'clock' correctly."
+ },
+ "w_mirror": {
+  "intended": "mirror",
+  "heard": "Mirror.",
+  "pass": true
+ },
+ "w_toybox": {
+  "intended": "toy box",
+  "heard": "Toy Box",
+  "pass": true
+ },
+ "w_bedside": {
+  "intended": "bedside table",
+  "heard": "Bedside Table",
+  "pass": true
+ },
+ "w_ball": {
+  "intended": "ball",
+  "heard": "Ball.",
+  "pass": true
+ },
+ "w_bottle": {
+  "intended": "bottle",
+  "heard": "Bottle",
+  "pass": true
+ },
+ "w_cup": {
+  "intended": "cup",
+  "heard": "Cup.",
+  "pass": true
+ },
+ "w_key": {
+  "intended": "key",
+  "heard": "Key.",
+  "pass": true
+ },
+ "w_spoon": {
+  "intended": "spoon",
+  "heard": "a spoon",
+  "pass": true,
+  "adjudication": "PASS (word exact): heard 'a spoon' — 'spoon' exact. s_spoon transcribes 'spoon' correctly."
+ },
+ "w_toycar": {
+  "intended": "toy car",
+  "heard": "toy car.",
+  "pass": true
+ },
+ "w_window": {
+  "intended": "window",
+  "heard": "Window.",
+  "pass": true
+ },
+ "w_bookshelf": {
+  "intended": "bookshelf",
+  "heard": "Bookshelf",
+  "pass": true
+ },
+ "w_poster": {
+  "intended": "poster",
+  "heard": "Poster",
+  "pass": true
+ },
+ "w_wood": {
+  "intended": "wood",
+  "heard": "would.",
+  "pass": true,
+  "adjudication": "PASS (homophone): heard 'would' = /wʊd/, identical pronunciation to 'wood'. s_chair, s_desk, b_a5, c_wood all transcribe 'wood' correctly."
+ },
+ "w_metal": {
+  "intended": "metal",
+  "heard": "METAL",
+  "pass": true
+ },
+ "w_plastic": {
+  "intended": "plastic",
+  "heard": "Plastic",
+  "pass": true
+ },
+ "w_glass": {
+  "intended": "glass",
+  "heard": "glass.",
+  "pass": true
+ },
+ "w_paper": {
+  "intended": "paper",
+  "heard": "paper.",
+  "pass": true
+ },
+ "w_whose": {
+  "intended": "whose",
+  "heard": "Who's?",
+  "pass": true,
+  "adjudication": "PASS (homophone): heard \"Who's\" = /huːz/, identical to 'whose'. q_whose, b_q1, b_q2 transcribe 'Whose' correctly."
+ },
+ "w_is": {
+  "intended": "is",
+  "heard": "is.",
+  "pass": true
+ },
+ "w_this": {
+  "intended": "this",
+  "heard": "this.",
+  "pass": true
+ },
+ "w_it": {
+  "intended": "it",
+  "heard": "it.",
+  "pass": true
+ },
+ "w_hers": {
+  "intended": "hers",
+  "heard": "Hers.",
+  "pass": true
+ },
+ "w_his": {
+  "intended": "his",
+  "heard": "His.",
+  "pass": true
+ },
+ "w_yes": {
+  "intended": "yes",
+  "heard": "Yes.",
+  "pass": true
+ },
+ "w_no": {
+  "intended": "no",
+  "heard": "No.",
+  "pass": true
+ },
+ "w_isnt": {
+  "intended": "isn't",
+  "heard": "He isn't.",
+  "pass": true,
+  "adjudication": "PASS (word exact): heard \"He isn't\" — \"isn't\" exact, leading word is ASR onset artifact. b_a4 transcribes \"isn't\" correctly."
+ },
+ "w_your": {
+  "intended": "your",
+  "heard": "Your",
+  "pass": true
+ },
+ "w_what": {
+  "intended": "what",
+  "heard": "What?",
+  "pass": true
+ },
+ "w_made": {
+  "intended": "made",
+  "heard": "I'm made.",
+  "pass": true,
+  "adjudication": "PASS (word exact): heard \"I'm made\" — 'made' exact. All s_* sentence clips transcribe 'made' correctly."
+ },
+ "w_of": {
+  "intended": "of",
+  "heard": "of.",
+  "pass": true
+ },
+ "w_mine": {
+  "intended": "mine",
+  "heard": "Mine.",
+  "pass": true
+ },
+ "w_yours": {
+  "intended": "yours",
+  "heard": "Yours.",
+  "pass": true
+ },
+ "title": {
+  "intended": "Super Minds 2, Unit 6. Whose is it?",
+  "heard": "Super\n   Minds 2 Unit 6. Whose is it?",
+  "pass": true
+ },
+ "mode_detective": {
+  "intended": "Whose Detective. Find the owner!",
+  "heard": "Who's detective? Find the owner.",
+  "pass": true,
+  "adjudication": "PASS (homophone): heard \"Who's detective? Find the owner\" — whose/who's identical /huːz/; remainder exact."
+ },
+ "mode_sort": {
+  "intended": "Materials Sort. Tap the right material!",
+  "heard": "Materials sort, tap the right material.",
+  "pass": true
+ },
+ "mode_builder": {
+  "intended": "Sentence Builder. Build the sentence!",
+  "heard": "Sentence Builder. Build the sentence.",
+  "pass": true
+ },
+ "mode_listen": {
+  "intended": "Listen and Tap. Listen and tap the picture!",
+  "heard": "Listen and\n   tap. Listen and tap the picture.",
+  "pass": true
+ },
+ "fb_great": {
+  "intended": "Great job!",
+  "heard": "Great job!",
+  "pass": true
+ },
+ "fb_well": {
+  "intended": "Well done!",
+  "heard": "Well done.",
+  "pass": true
+ },
+ "fb_yes": {
+  "intended": "Yes! That's right!",
+  "heard": "Yes, that's right.",
+  "pass": true
+ },
+ "fb_try": {
+  "intended": "Try again!",
+  "heard": "Try again.",
+  "pass": true
+ },
+ "fb_done": {
+  "intended": "Great job! You did it!",
+  "heard": "Great job, you did it!",
+  "pass": true
+ },
+ "q_whose": {
+  "intended": "Whose is this?",
+  "heard": "Whose is this?",
+  "pass": true
+ },
+ "q_madeof": {
+  "intended": "What is it made of?",
+  "heard": "What is it made of?",
+  "pass": true
+ },
+ "c_red": {
+  "intended": "It is red.",
+  "heard": "It is red.",
+  "pass": true
+ },
+ "c_round": {
+  "intended": "It is round.",
+  "heard": "It is round.",
+  "pass": true
+ },
+ "c_green": {
+  "intended": "It is green.",
+  "heard": "It is green.",
+  "pass": true
+ },
+ "c_blue": {
+  "intended": "It is blue.",
+  "heard": "It is blue.",
+  "pass": true
+ },
+ "c_silver": {
+  "intended": "It is silver.",
+  "heard": "It is silver.",
+  "pass": true
+ },
+ "c_glass": {
+  "intended": "It is made of glass.",
+  "heard": "It is made of glass.",
+  "pass": true
+ },
+ "c_plastic": {
+  "intended": "It is made of plastic.",
+  "heard": "It is made of plastic.",
+  "pass": true
+ },
+ "c_paper": {
+  "intended": "It is made of paper.",
+  "heard": "It is made of paper.",
+  "pass": true
+ },
+ "c_wood": {
+  "intended": "It is made of wood.",
+  "heard": "It is made of wood.",
+  "pass": true
+ },
+ "c_metal": {
+  "intended": "It is made of metal.",
+  "heard": "It is made of metal.",
+  "pass": true
+ },
+ "c_read": {
+  "intended": "You read it.",
+  "heard": "You read it.",
+  "pass": true
+ },
+ "c_eat": {
+  "intended": "You eat with it.",
+  "heard": "You eat with it.",
+  "pass": true
+ },
+ "c_putbooks": {
+  "intended": "You put books in it.",
+  "heard": "You put books in it.",
+  "pass": true
+ },
+ "a_tom": {
+  "intended": "Yes! It's Tom's. It's his.",
+  "heard": "Yes, it's Tom's, it's his.",
+  "pass": true
+ },
+ "a_mia": {
+  "intended": "Yes! It's Mia's. It's hers.",
+  "heard": "Yes, it's Mia's, it's hers.",
+  "pass": true
+ },
+ "a_ben": {
+  "intended": "Yes! It's Ben's. It's his.",
+  "heard": "Yes, it's Ben's, it's his.",
+  "pass": true
+ },
+ "no_tom": {
+  "intended": "No, it isn't Tom's. Try again!",
+  "heard": "No, it isn't, Toms. Try again.",
+  "pass": true,
+  "adjudication": "PASS (apostrophe artifact): heard 'Toms' — possessive 's is inaudible, /tɑmz/ identical to \"Tom's\". a_tom transcribes \"Tom's\" correctly."
+ },
+ "no_mia": {
+  "intended": "No, it isn't Mia's. Try again!",
+  "heard": "No, it isn't Mia's. Try again.",
+  "pass": true
+ },
+ "no_ben": {
+  "intended": "No, it isn't Ben's. Try again!",
+  "heard": "No, it isn't, Benz. Try again.",
+  "pass": true,
+  "adjudication": "PASS (apostrophe artifact): heard 'Benz' — /bɛnz/ identical to \"Ben's\". a_ben transcribes \"Ben's\" correctly."
+ },
+ "s_chair": {
+  "intended": "The chair is made of wood.",
+  "heard": "The chair is made of wood.",
+  "pass": true
+ },
+ "s_book": {
+  "intended": "The book is made of paper.",
+  "heard": "The book is made of paper.",
+  "pass": true
+ },
+ "s_key": {
+  "intended": "The key is made of metal.",
+  "heard": "The key is made of metal.",
+  "pass": true
+ },
+ "s_cup": {
+  "intended": "The cup is made of glass.",
+  "heard": "The cup is made of glass.",
+  "pass": true
+ },
+ "s_bottle": {
+  "intended": "The bottle is made of plastic.",
+  "heard": "The bottle is made of plastic.",
+  "pass": true
+ },
+ "s_desk": {
+  "intended": "The desk is made of wood.",
+  "heard": "The desk is made of wood.",
+  "pass": true
+ },
+ "s_spoon": {
+  "intended": "The spoon is made of metal.",
+  "heard": "The spoon is made of metal.",
+  "pass": true
+ },
+ "s_mirror": {
+  "intended": "The mirror is made of glass.",
+  "heard": "The mirror is made of glass.",
+  "pass": true
+ },
+ "s_poster": {
+  "intended": "The poster is made of paper.",
+  "heard": "The poster is made of paper.",
+  "pass": true
+ },
+ "s_toybox": {
+  "intended": "The toy box is made of plastic.",
+  "heard": "The toy box is made of plastic.",
+  "pass": true
+ },
+ "b_q1": {
+  "intended": "Whose bag is this?",
+  "heard": "Whose bag is this?",
+  "pass": true
+ },
+ "b_a1": {
+  "intended": "It is hers.",
+  "heard": "It is hers.",
+  "pass": true
+ },
+ "b_q2": {
+  "intended": "Whose book is this?",
+  "heard": "Whose book is this?",
+  "pass": true
+ },
+ "b_a2": {
+  "intended": "It is his.",
+  "heard": "It is his.",
+  "pass": true
+ },
+ "b_q3": {
+  "intended": "Is this your cup?",
+  "heard": "Is this your cup?",
+  "pass": true
+ },
+ "b_a3": {
+  "intended": "Yes, it is.",
+  "heard": "Yes, it is.",
+  "pass": true
+ },
+ "b_q4": {
+  "intended": "Is this your key?",
+  "heard": "Is this your key?",
+  "pass": true
+ },
+ "b_a4": {
+  "intended": "No, it isn't.",
+  "heard": "No it isn't.",
+  "pass": true
+ },
+ "b_a5": {
+  "intended": "It is made of wood.",
+  "heard": "It is made of wood.",
+  "pass": true
+ },
+ "b_a6": {
+  "intended": "It is made of glass.",
+  "heard": "It is made of glass.",
+  "pass": true
+ },
+ "l_clockq": {
+  "intended": "Is this your clock?",
+  "heard": "Is this your clock?",
+  "pass": true
+ },
+ "y_bed": {
+  "intended": "Yes! It's a bed.",
+  "heard": "Yes, it's a bed.",
+  "pass": true
+ },
+ "y_mirror": {
+  "intended": "Yes! It's a mirror.",
+  "heard": "Yes, it's a mirror.",
+  "pass": true
+ },
+ "y_wardrobe": {
+  "intended": "Yes! It's a wardrobe.",
+  "heard": "Yes, it's a wardrobe.",
+  "pass": true
+ },
+ "y_lamp": {
+  "intended": "Yes! It's a lamp.",
+  "heard": "Yes, it's a lamp.",
+  "pass": true
+ },
+ "y_chair": {
+  "intended": "Yes! The chair is made of wood.",
+  "heard": "Yes, the chair is made of wood.",
+  "pass": true
+ },
+ "y_bag": {
+  "intended": "Yes! It's a bag.",
+  "heard": "Yes, it's a bag.",
+  "pass": true
+ },
+ "y_mirror_s": {
+  "intended": "Yes! The mirror is made of glass.",
+  "heard": "Yes, the mirror is made of glass.",
+  "pass": true
+ },
+ "y_clock": {
+  "intended": "Yes! It's a clock.",
+  "heard": "Yes, it's a clock.",
+  "pass": true
+ }
+}

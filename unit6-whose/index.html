@@ -1,0 +1,810 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<title>Super Minds 2 · Unit 6 — Whose Is It?</title>
+<style>
+:root{
+  --ink:#26324D; --coral:#FF6B6B; --teal:#2EC4B6; --yellow:#FFC93C;
+  --purple:#7B61C9; --blue:#4EA8FF; --green:#5BCB77; --pink:#FF8FAB;
+  --card:#FFFFFF; --soft:#F2F7FF; --radius:22px;
+  --shadow:0 6px 0 rgba(38,50,77,.10), 0 14px 28px rgba(38,50,77,.12);
+}
+*{box-sizing:border-box; -webkit-tap-highlight-color:transparent;}
+html,body{margin:0;padding:0;}
+body{
+  font-family:"Baloo 2","Comic Sans MS","Chalkboard SE","Segoe UI Rounded",system-ui,-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;
+  color:var(--ink);
+  background:linear-gradient(180deg,#DFF3FF 0%,#EAF7FF 40%,#FFF6E3 100%);
+  min-height:100vh;
+}
+#app{max-width:480px;margin:0 auto;padding:14px 14px 34px;position:relative;}
+.screen{display:none;}
+.screen.active{display:block;animation:fadeIn .35s ease;}
+@keyframes fadeIn{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+@keyframes shake{0%,100%{transform:translateX(0)}20%{transform:translateX(-7px)}40%{transform:translateX(7px)}60%{transform:translateX(-5px)}80%{transform:translateX(5px)}}
+@keyframes pop{0%{transform:scale(.4);opacity:0}70%{transform:scale(1.15)}100%{transform:scale(1);opacity:1}}
+@keyframes bounceSoft{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
+@keyframes pulseHint{0%,100%{box-shadow:0 0 0 0 rgba(255,201,60,.0)}50%{box-shadow:0 0 0 8px rgba(255,201,60,.45)}}
+@keyframes starPop{0%{transform:scale(0) rotate(-30deg);opacity:0}70%{transform:scale(1.3) rotate(8deg)}100%{transform:scale(1) rotate(0);opacity:1}}
+@keyframes fallDown{0%{transform:translateY(-10vh) rotate(0)}100%{transform:translateY(105vh) rotate(720deg)}}
+.shake{animation:shake .45s ease;}
+.pop{animation:pop .4s ease both;}
+
+/* ---------- shared bits ---------- */
+.btn{
+  border:none;cursor:pointer;font-family:inherit;font-weight:800;color:#fff;
+  background:var(--coral);border-radius:999px;padding:14px 26px;font-size:19px;
+  box-shadow:0 5px 0 rgba(0,0,0,.15);transition:transform .08s, box-shadow .08s;
+}
+.btn:active{transform:translateY(3px);box-shadow:0 2px 0 rgba(0,0,0,.15);}
+.btn.teal{background:var(--teal);} .btn.purple{background:var(--purple);}
+.btn.ghost{background:#fff;color:var(--ink);box-shadow:0 5px 0 rgba(38,50,77,.12);}
+.spk{
+  flex:0 0 auto;width:46px;height:46px;border-radius:50%;border:none;cursor:pointer;
+  background:var(--yellow);display:inline-flex;align-items:center;justify-content:center;
+  box-shadow:0 4px 0 rgba(0,0,0,.15);transition:transform .08s;
+}
+.spk:active{transform:translateY(2px);}
+.spk svg{width:26px;height:26px;fill:#fff;}
+.spk.small{width:36px;height:36px;} .spk.small svg{width:20px;height:20px;}
+.spk.playing{background:var(--teal);animation:bounceSoft .5s ease infinite;}
+.chip{
+  display:inline-flex;align-items:center;gap:6px;background:#fff;border-radius:999px;
+  padding:7px 14px;font-weight:800;font-size:16px;box-shadow:var(--shadow);
+}
+.chip svg{width:20px;height:20px;}
+
+/* ---------- home ---------- */
+.home-top{text-align:center;padding-top:8px;}
+.owl-wrap{width:168px;height:168px;margin:2px auto 0;cursor:pointer;animation:bounceSoft 3.2s ease-in-out infinite;}
+.owl-wrap svg{width:100%;height:100%;}
+.home-sub{font-size:16px;font-weight:800;letter-spacing:2px;color:var(--purple);margin-top:6px;}
+.home-title{font-size:42px;font-weight:900;margin:2px 0 0;line-height:1.08;}
+.home-title .hl{color:var(--coral);}
+.home-cn{font-size:16px;color:#6B7A99;font-weight:700;margin-top:4px;}
+.stars-row{display:flex;justify-content:center;margin:14px 0 18px;}
+.mode-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;}
+.mode-card{
+  background:var(--card);border-radius:var(--radius);box-shadow:var(--shadow);
+  padding:16px 12px 14px;text-align:center;cursor:pointer;position:relative;
+  border:3px solid transparent;transition:transform .1s;
+}
+.mode-card:active{transform:scale(.97);}
+.mode-card .m-icon{width:74px;height:74px;margin:0 auto 8px;border-radius:20px;display:flex;align-items:center;justify-content:center;}
+.mode-card .m-icon svg{width:52px;height:52px;}
+.mode-card h3{margin:0;font-size:19px;font-weight:900;line-height:1.15;}
+.mode-card .m-cn{font-size:14px;color:#7A88A6;font-weight:700;margin-top:3px;}
+.mode-card .m-stars{margin-top:8px;font-size:14px;font-weight:800;color:#B07D10;display:flex;align-items:center;justify-content:center;gap:4px;}
+.mode-card .m-stars svg{width:16px;height:16px;}
+.mode-card .spk{position:absolute;top:8px;right:8px;}
+.home-foot{text-align:center;color:#93A3C0;font-size:13px;font-weight:700;margin-top:20px;}
+
+/* ---------- game shell ---------- */
+.game-head{display:flex;align-items:center;gap:10px;margin-bottom:10px;}
+.back-btn{
+  border:none;background:#fff;border-radius:999px;padding:9px 16px;font-family:inherit;
+  font-weight:800;font-size:16px;color:var(--ink);box-shadow:var(--shadow);cursor:pointer;
+}
+.game-title{font-size:21px;font-weight:900;flex:1;text-align:center;}
+.progress-wrap{margin:6px 2px 14px;}
+.progress-bar{height:14px;background:#fff;border-radius:999px;box-shadow:inset 0 2px 5px rgba(38,50,77,.12);overflow:hidden;}
+.progress-fill{height:100%;width:0;background:linear-gradient(90deg,var(--teal),var(--green));border-radius:999px;transition:width .45s ease;}
+.progress-meta{display:flex;justify-content:space-between;font-size:14px;font-weight:800;color:#6B7A99;margin-top:5px;}
+.panel{background:var(--card);border-radius:var(--radius);box-shadow:var(--shadow);padding:16px;}
+.q-row{display:flex;align-items:center;gap:10px;}
+.q-text{font-size:24px;font-weight:900;line-height:1.2;}
+.feedback{
+  min-height:34px;text-align:center;font-size:20px;font-weight:900;margin:12px 0 4px;
+}
+.feedback.good{color:#2E9E4F;} .feedback.bad{color:var(--coral);}
+.next-row{display:flex;justify-content:center;margin-top:14px;min-height:54px;}
+
+/* detective */
+.det-stage{display:flex;gap:12px;align-items:stretch;}
+.det-obj{
+  flex:0 0 46%;background:var(--soft);border-radius:18px;position:relative;
+  display:flex;align-items:center;justify-content:center;min-height:170px;padding:10px;
+}
+.det-obj img{width:88%;max-width:170px;transition:filter .5s ease, transform .5s ease;}
+.det-obj img.sil{filter:brightness(0) opacity(.72);}
+.det-obj img.revealed{animation:pop .45s ease;}
+.det-qmark{
+  position:absolute;top:8px;right:10px;width:34px;height:34px;border-radius:50%;
+  background:var(--yellow);color:#fff;font-weight:900;font-size:20px;
+  display:flex;align-items:center;justify-content:center;box-shadow:0 3px 0 rgba(0,0,0,.15);
+}
+.det-clues{flex:1;display:flex;flex-direction:column;gap:8px;justify-content:center;}
+.clue-line{display:flex;align-items:center;gap:8px;background:#FFF6E3;border-radius:14px;padding:8px 10px;font-size:17px;font-weight:800;}
+.owners{display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px;margin-top:14px;}
+.owner-card{
+  background:#fff;border-radius:18px;box-shadow:var(--shadow);padding:10px 4px 10px;min-width:0;
+  text-align:center;cursor:pointer;border:3px solid transparent;transition:transform .1s, opacity .2s;
+}
+.owner-card:active{transform:scale(.96);}
+.owner-card .avatar{width:62px;height:62px;margin:0 auto;}
+.owner-card .avatar svg{width:100%;height:100%;}
+.owner-card .o-name{font-size:18px;font-weight:900;margin-top:2px;}
+.owner-card .o-pron{font-size:13px;font-weight:800;color:var(--purple);background:#F1EBFF;border-radius:999px;display:inline-block;padding:2px 9px;margin-top:2px;}
+.owner-card .shelf{display:flex;justify-content:center;gap:3px;margin-top:8px;background:var(--soft);border-radius:10px;padding:5px 3px;}
+.owner-card .shelf img{width:24px;height:24px;object-fit:contain;}
+.owner-card.wrong{opacity:.38;pointer-events:none;}
+.owner-card.right{border-color:var(--green);background:#EFFBEF;}
+
+/* materials sort */
+.sort-obj{display:flex;flex-direction:column;align-items:center;padding:8px 0 2px;}
+.sort-obj img{width:168px;height:168px;object-fit:contain;transition:transform .4s ease, opacity .4s ease;}
+.sort-obj img.fly{transform:translateY(46px) scale(.45);opacity:.25;}
+.sort-word{display:flex;align-items:center;gap:10px;font-size:26px;font-weight:900;margin-top:6px;}
+.sort-sent{
+  display:none;align-items:center;gap:10px;justify-content:center;margin-top:10px;
+  background:#EFFBEF;border-radius:14px;padding:10px 12px;font-size:19px;font-weight:900;color:#2E7D46;
+}
+.sort-sent.show{display:flex;animation:pop .35s ease;}
+.bins{display:grid;grid-template-columns:repeat(5,1fr);gap:8px;margin-top:14px;}
+.bin{
+  background:#fff;border-radius:16px;box-shadow:var(--shadow);padding:10px 2px 8px;
+  text-align:center;cursor:pointer;position:relative;border:3px solid transparent;transition:transform .1s;
+}
+.bin:active{transform:scale(.95);}
+.bin .b-icon{width:48px;height:48px;margin:0 auto;display:flex;align-items:center;justify-content:center;}
+.bin .b-icon img,.bin .b-icon svg{width:46px;height:46px;object-fit:contain;}
+.bin .b-word{font-size:14px;font-weight:900;margin-top:3px;}
+.bin .spk{position:absolute;top:-9px;right:-5px;width:30px;height:30px;box-shadow:0 3px 0 rgba(0,0,0,.15);}
+.bin .spk svg{width:17px;height:17px;}
+.bin.right{border-color:var(--green);background:#EFFBEF;}
+.bin.hint{animation:pulseHint 1s ease infinite;border-color:var(--yellow);}
+
+/* sentence builder */
+.bld-pic{display:flex;align-items:center;justify-content:center;gap:14px;background:var(--soft);border-radius:18px;padding:12px;min-height:150px;}
+.bld-pic img.main{width:128px;height:128px;object-fit:contain;}
+.bld-pic .avatar{width:104px;height:104px;}
+.bld-pic .avatar svg{width:100%;height:100%;}
+.bld-phase{font-size:15px;font-weight:900;color:var(--purple);letter-spacing:1px;text-align:center;margin:14px 0 8px;}
+.sent-line{
+  min-height:64px;border:3px dashed #C9D8F2;border-radius:16px;padding:9px;
+  display:flex;flex-wrap:wrap;gap:8px;align-items:center;background:#FBFDFF;
+}
+.sent-line .placeholder{color:#A9BAD6;font-weight:800;font-size:16px;margin:auto;}
+.tile{
+  border:none;cursor:pointer;font-family:inherit;font-weight:900;font-size:20px;color:var(--ink);
+  background:#fff;border-radius:14px;padding:11px 16px;box-shadow:0 4px 0 rgba(38,50,77,.14);
+  transition:transform .08s, background .15s;
+}
+.tile:active{transform:translateY(2px);}
+.tile.placed{background:var(--teal);color:#fff;box-shadow:0 4px 0 rgba(0,0,0,.12);animation:pop .3s ease;cursor:default;}
+.tile.used{visibility:hidden;}
+.tile-pool{display:flex;flex-wrap:wrap;gap:9px;justify-content:center;margin-top:14px;min-height:56px;}
+.bld-done{
+  display:none;align-items:center;gap:10px;justify-content:center;margin-top:12px;
+  background:#EFFBEF;border-radius:14px;padding:10px 12px;font-size:19px;font-weight:900;color:#2E7D46;
+}
+.bld-done.show{display:flex;animation:pop .35s ease;}
+
+/* listen & tap */
+.listen-top{display:flex;flex-direction:column;align-items:center;gap:8px;padding:6px 0 4px;}
+.listen-big{
+  width:104px;height:104px;border-radius:50%;border:none;cursor:pointer;background:var(--purple);
+  display:flex;align-items:center;justify-content:center;box-shadow:0 6px 0 rgba(0,0,0,.16);
+  transition:transform .08s;
+}
+.listen-big:active{transform:translateY(3px);}
+.listen-big svg{width:56px;height:56px;fill:#fff;}
+.listen-big.playing{animation:bounceSoft .5s ease infinite;background:var(--teal);}
+.listen-hint{font-size:17px;font-weight:800;color:#6B7A99;}
+.listen-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:14px;}
+.listen-card{
+  background:#fff;border-radius:18px;box-shadow:var(--shadow);padding:14px 8px 10px;
+  text-align:center;cursor:pointer;border:3px solid transparent;transition:transform .1s, opacity .2s;
+}
+.listen-card:active{transform:scale(.96);}
+.listen-card img,.listen-card svg.pic{width:118px;height:118px;object-fit:contain;}
+.listen-card .l-word{font-size:19px;font-weight:900;margin-top:4px;min-height:24px;visibility:hidden;}
+.listen-card.show-word .l-word{visibility:visible;}
+.listen-card.wrong{opacity:.38;pointer-events:none;}
+.listen-card.right{border-color:var(--green);background:#EFFBEF;}
+
+/* results */
+.results{text-align:center;padding-top:26px;}
+.res-stars{display:flex;justify-content:center;gap:6px;flex-wrap:wrap;margin:14px 0 6px;min-height:54px;}
+.res-stars svg{width:40px;height:40px;animation:starPop .5s ease both;}
+.res-title{font-size:34px;font-weight:900;margin:4px 0;}
+.res-score{font-size:21px;font-weight:800;color:#6B7A99;}
+.res-cn{font-size:17px;font-weight:800;color:var(--coral);margin-top:6px;}
+.res-btns{display:flex;gap:12px;justify-content:center;margin-top:26px;flex-wrap:wrap;}
+.confetti{position:fixed;top:0;left:0;width:100%;height:100%;pointer-events:none;overflow:hidden;z-index:50;}
+.confetti i{position:absolute;top:-4vh;display:block;animation:fallDown linear both;}
+</style>
+</head>
+<body>
+<div id="app">
+
+  <!-- ============ HOME ============ -->
+  <section id="screen-home" class="screen active">
+    <div class="home-top">
+      <div class="owl-wrap" id="owlBtn" title="Tap me!"></div>
+      <div class="home-sub">SUPER MINDS 2 · UNIT 6</div>
+      <h1 class="home-title">Whose <span class="hl">Is It?</span></h1>
+      <div class="home-cn">这是谁的？它是什么做的？</div>
+      <div class="stars-row">
+        <span class="chip"><span id="homeStarIcon"></span><span id="homeStars">0</span>&nbsp;stars</span>
+      </div>
+    </div>
+    <div class="mode-grid" id="modeGrid"></div>
+    <div class="home-foot">LumiStone · Super Minds 2 Unit 6 · Whose + Materials</div>
+  </section>
+
+  <!-- ============ GAME SHELL ============ -->
+  <section id="screen-game" class="screen">
+    <div class="game-head">
+      <button class="back-btn" id="backBtn">‹ Home</button>
+      <div class="game-title" id="gameTitle">Game</div>
+      <span class="chip"><span class="runStarIcon"></span><span id="runStars">0</span></span>
+    </div>
+    <div class="progress-wrap">
+      <div class="progress-bar"><div class="progress-fill" id="progFill"></div></div>
+      <div class="progress-meta"><span id="progText">1 / 8</span><span id="progMode"></span></div>
+    </div>
+    <div class="panel" id="gameBody"></div>
+    <div class="feedback" id="feedback"></div>
+    <div class="next-row"><button class="btn teal" id="nextBtn" style="display:none">Next ›</button></div>
+  </section>
+
+  <!-- ============ RESULTS ============ -->
+  <section id="screen-results" class="screen">
+    <div class="results">
+      <div class="res-stars" id="resStars"></div>
+      <div class="res-title" id="resTitle">Great job!</div>
+      <div class="res-score" id="resScore">You got 8 of 8!</div>
+      <div class="res-cn" id="resCn">太棒了！</div>
+      <div class="res-btns">
+        <button class="btn" id="againBtn">Play again</button>
+        <button class="btn ghost" id="homeBtn">Home</button>
+      </div>
+    </div>
+  </section>
+
+</div>
+<div class="confetti" id="confetti"></div>
+<script>
+"use strict";
+/* ================= SVG ART ================= */
+const SVG = {
+  star: '<svg viewBox="0 0 24 24"><path fill="#FFC93C" stroke="#E8A90C" stroke-width="1.4" d="M12 2.2l2.9 6.2 6.8.8-5 4.7 1.3 6.7L12 17.3l-6 3.3 1.3-6.7-5-4.7 6.8-.8z"/></svg>',
+  starGrey: '<svg viewBox="0 0 24 24"><path fill="#DCE5F2" stroke="#B9C7DE" stroke-width="1.4" d="M12 2.2l2.9 6.2 6.8.8-5 4.7 1.3 6.7L12 17.3l-6 3.3 1.3-6.7-5-4.7 6.8-.8z"/></svg>',
+  spk: '<svg viewBox="0 0 24 24"><path d="M3 9v6h4l6 5V4L7 9H3z"/><path d="M16 8.5a5 5 0 010 7M18.5 6a8.5 8.5 0 010 12" stroke="#fff" stroke-width="2" fill="none" stroke-linecap="round"/></svg>',
+  owl: `<svg viewBox="0 0 240 240">
+    <ellipse cx="120" cy="132" rx="82" ry="88" fill="#2EC4B6"/>
+    <ellipse cx="120" cy="158" rx="52" ry="56" fill="#FFF3D6"/>
+    <path d="M44 118 Q20 150 40 178 Q56 158 58 132Z" fill="#25A99B"/>
+    <path d="M196 118 Q220 150 200 178 Q184 158 182 132Z" fill="#25A99B"/>
+    <circle cx="88" cy="102" r="26" fill="#fff"/><circle cx="152" cy="102" r="26" fill="#fff"/>
+    <circle cx="90" cy="104" r="12" fill="#26324D"/><circle cx="150" cy="104" r="12" fill="#26324D"/>
+    <circle cx="94" cy="99" r="4" fill="#fff"/><circle cx="154" cy="99" r="4" fill="#fff"/>
+    <path d="M108 122 L132 122 L120 138Z" fill="#FF9F1C"/>
+    <circle cx="64" cy="130" r="10" fill="#FFB3C1" opacity=".8"/><circle cx="176" cy="130" r="10" fill="#FFB3C1" opacity=".8"/>
+    <path d="M120 30 L196 58 L120 86 L44 58Z" fill="#26324D"/>
+    <rect x="98" y="72" width="44" height="16" rx="6" fill="#26324D"/>
+    <path d="M196 58 L196 92" stroke="#FFC93C" stroke-width="6" stroke-linecap="round"/>
+    <circle cx="196" cy="98" r="8" fill="#FFC93C"/>
+    <path d="M120 168 l6 12 13 2 -9.5 9 2.5 13 -12 -6.5 -12 6.5 2.5 -13 -9.5 -9 13 -2z" fill="#FFC93C" stroke="#E8A90C" stroke-width="2"/>
+    <path d="M96 218 h16 M128 218 h16" stroke="#FF9F1C" stroke-width="7" stroke-linecap="round"/>
+  </svg>`,
+  tom: `<svg viewBox="0 0 200 200">
+    <path d="M40 200 Q40 140 100 140 Q160 140 160 200Z" fill="#4EA8FF"/>
+    <circle cx="100" cy="88" r="56" fill="#FFD9B3"/>
+    <path d="M44 84 Q42 30 100 30 Q158 30 156 84 Q140 52 118 56 Q128 40 100 44 Q64 48 44 84Z" fill="#7A4A21"/>
+    <circle cx="80" cy="92" r="6" fill="#26324D"/><circle cx="120" cy="92" r="6" fill="#26324D"/>
+    <path d="M86 112 Q100 124 114 112" stroke="#26324D" stroke-width="5" fill="none" stroke-linecap="round"/>
+    <circle cx="66" cy="106" r="8" fill="#FFB3C1" opacity=".7"/><circle cx="134" cy="106" r="8" fill="#FFB3C1" opacity=".7"/>
+  </svg>`,
+  mia: `<svg viewBox="0 0 200 200">
+    <path d="M40 200 Q40 140 100 140 Q160 140 160 200Z" fill="#FF8FAB"/>
+    <path d="M150 46 Q186 60 180 116 Q176 148 160 138 Q172 96 150 66Z" fill="#2B2B3A"/>
+    <circle cx="152" cy="48" r="11" fill="#FFC93C"/>
+    <circle cx="100" cy="88" r="56" fill="#FFE3C2"/>
+    <path d="M44 88 Q40 28 100 28 Q160 28 156 88 Q150 54 100 52 Q50 54 44 88Z" fill="#2B2B3A"/>
+    <circle cx="80" cy="94" r="6" fill="#26324D"/><circle cx="120" cy="94" r="6" fill="#26324D"/>
+    <path d="M86 114 Q100 126 114 114" stroke="#26324D" stroke-width="5" fill="none" stroke-linecap="round"/>
+    <circle cx="66" cy="108" r="8" fill="#FFB3C1" opacity=".8"/><circle cx="134" cy="108" r="8" fill="#FFB3C1" opacity=".8"/>
+  </svg>`,
+  ben: `<svg viewBox="0 0 200 200">
+    <path d="M40 200 Q40 140 100 140 Q160 140 160 200Z" fill="#5BCB77"/>
+    <circle cx="100" cy="88" r="56" fill="#F5C08A"/>
+    <path d="M46 74 Q52 34 100 34 Q148 34 154 74 L158 74 Q162 88 148 88 L52 88 Q38 88 42 74Z" fill="#2EC4B6"/>
+    <path d="M100 34 L100 88" stroke="#25A99B" stroke-width="5"/>
+    <circle cx="80" cy="100" r="6" fill="#26324D"/><circle cx="120" cy="100" r="6" fill="#26324D"/>
+    <path d="M86 118 Q100 130 114 118" stroke="#26324D" stroke-width="5" fill="none" stroke-linecap="round"/>
+    <circle cx="66" cy="112" r="8" fill="#FFB3C1" opacity=".6"/><circle cx="134" cy="112" r="8" fill="#FFB3C1" opacity=".6"/>
+  </svg>`,
+  lamp: `<svg viewBox="0 0 200 200" class="pic">
+    <path d="M100 178 L66 178 Q100 162 134 178Z" fill="#8A97AD"/>
+    <rect x="95" y="104" width="10" height="66" rx="5" fill="#8A97AD"/>
+    <path d="M62 106 L80 48 L120 48 L138 106Z" fill="#FFC93C"/>
+    <path d="M62 106 L138 106 L132 88 L68 88Z" fill="#FFB703"/>
+    <circle cx="100" cy="112" r="14" fill="#FFF3B0"/>
+    <path d="M40 60 l-8 -8 M160 60 l8 -8 M100 26 v-10" stroke="#FFD60A" stroke-width="6" stroke-linecap="round"/>
+  </svg>`,
+  wardrobe: `<svg viewBox="0 0 200 200" class="pic">
+    <rect x="38" y="22" width="124" height="156" rx="10" fill="#B07D4F"/>
+    <rect x="30" y="12" width="140" height="18" rx="8" fill="#96683C"/>
+    <rect x="48" y="34" width="48" height="132" rx="6" fill="#C08A57"/>
+    <rect x="104" y="34" width="48" height="132" rx="6" fill="#C08A57"/>
+    <circle cx="90" cy="102" r="6" fill="#5D4023"/><circle cx="110" cy="102" r="6" fill="#5D4023"/>
+    <rect x="46" y="178" width="14" height="12" fill="#96683C"/><rect x="140" y="178" width="14" height="12" fill="#96683C"/>
+  </svg>`,
+  bedside: `<svg viewBox="0 0 200 200" class="pic">
+    <rect x="52" y="58" width="96" height="88" rx="8" fill="#C08A57"/>
+    <rect x="44" y="48" width="112" height="16" rx="7" fill="#96683C"/>
+    <rect x="64" y="72" width="72" height="34" rx="6" fill="#B07D4F"/>
+    <circle cx="100" cy="89" r="6" fill="#5D4023"/>
+    <rect x="64" y="116" width="72" height="8" rx="4" fill="#96683C"/>
+    <rect x="58" y="146" width="12" height="30" fill="#96683C"/><rect x="130" y="146" width="12" height="30" fill="#96683C"/>
+    <rect x="74" y="32" width="34" height="16" rx="3" fill="#FF6B6B"/>
+    <rect x="78" y="36" width="26" height="3" fill="#fff" opacity=".7"/>
+  </svg>`,
+  glassBin: `<svg viewBox="0 0 200 200">
+    <path d="M58 30 L142 30 L134 170 L66 170Z" fill="#D8F2FF" stroke="#7FC8E8" stroke-width="6"/>
+    <path d="M62 84 L138 84 L134 170 L66 170Z" fill="#A8E0FF"/>
+    <path d="M76 48 L84 150" stroke="#fff" stroke-width="9" stroke-linecap="round" opacity=".85"/>
+  </svg>`,
+  plasticBin: `<svg viewBox="0 0 200 200">
+    <rect x="82" y="16" width="36" height="20" rx="5" fill="#FF6B6B"/>
+    <path d="M84 36 L116 36 L124 62 Q138 78 138 104 L138 168 Q138 182 124 182 L76 182 Q62 182 62 168 L62 104 Q62 78 76 62Z" fill="#BFE9FF" stroke="#7FC8E8" stroke-width="6"/>
+    <path d="M70 104 h60 M70 128 h60 M70 152 h60" stroke="#7FC8E8" stroke-width="6" stroke-linecap="round"/>
+  </svg>`,
+  iconDetective: '<svg viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5" fill="#BFE9FF" stroke="#26324D" stroke-width="2"/><path d="M15.5 15.5 L21 21" stroke="#FF6B6B" stroke-width="3.4" stroke-linecap="round"/><path d="M8 10.5h5M10.5 8v5" stroke="#26324D" stroke-width="1.8" stroke-linecap="round"/></svg>',
+  iconSort: '<svg viewBox="0 0 24 24"><path d="M4 9h6l-1 11H5L4 9z" fill="#FFC93C"/><path d="M14 9h6l-1 11h-4L14 9z" fill="#2EC4B6"/><path d="M9 9h6l-1 11h-4L9 9z" fill="#FF6B6B" opacity=".92"/><path d="M3 6h18" stroke="#26324D" stroke-width="2" stroke-linecap="round"/></svg>',
+  iconBuilder: '<svg viewBox="0 0 24 24"><rect x="3" y="13" width="8" height="8" rx="2" fill="#FF6B6B"/><rect x="13" y="13" width="8" height="8" rx="2" fill="#2EC4B6"/><rect x="8" y="4" width="8" height="8" rx="2" fill="#FFC93C"/><text x="7" y="19.5" font-size="6" font-weight="bold" fill="#fff" text-anchor="middle">A</text><text x="17" y="19.5" font-size="6" font-weight="bold" fill="#fff" text-anchor="middle">B</text><text x="12" y="10.5" font-size="6" font-weight="bold" fill="#fff" text-anchor="middle">C</text></svg>',
+  iconListen: '<svg viewBox="0 0 24 24"><path d="M4 13a8 8 0 0116 0" stroke="#26324D" stroke-width="2.4" fill="none" stroke-linecap="round"/><rect x="2.5" y="12" width="5" height="8" rx="2.4" fill="#7B61C9"/><rect x="16.5" y="12" width="5" height="8" rx="2.4" fill="#7B61C9"/><path d="M9.5 17.5a3 3 0 005 0" stroke="#FF6B6B" stroke-width="2" fill="none" stroke-linecap="round"/></svg>'
+};
+
+/* ================= DATA ================= */
+const IMG = id => "assets/img/" + id + ".png";
+const OBJECTS = {
+  bed:{word:"bed", mat:"wood"}, lamp:{word:"lamp", mat:"metal", svg:"lamp"},
+  wardrobe:{word:"wardrobe", mat:"wood", svg:"wardrobe"}, desk:{word:"desk", mat:"wood"},
+  chair:{word:"chair", mat:"wood"}, book:{word:"book", mat:"paper"},
+  bag:{word:"bag", mat:"fabric"}, clock:{word:"clock", mat:"plastic"},
+  mirror:{word:"mirror", mat:"glass"}, toybox:{word:"toy box", mat:"plastic"},
+  bedside:{word:"bedside table", mat:"wood", svg:"bedside"},
+  ball:{word:"ball", mat:"rubber"}, bottle:{word:"bottle", mat:"plastic"},
+  cup:{word:"cup", mat:"glass"}, cup_green:{word:"cup", mat:"glass"},
+  key:{word:"key", mat:"metal"}, key_silver:{word:"key", mat:"metal"},
+  spoon:{word:"spoon", mat:"metal"}, toycar:{word:"toy car", mat:"wood"},
+  window:{word:"window", mat:"glass"}, bookshelf:{word:"bookshelf", mat:"wood"},
+  poster:{word:"poster", mat:"paper"}
+};
+const MATERIALS = [
+  {id:"wood", word:"wood", icon:IMG("wood")},
+  {id:"metal", word:"metal", icon:IMG("metal")},
+  {id:"plastic", word:"plastic", svg:"plasticBin"},
+  {id:"glass", word:"glass", svg:"glassBin"},
+  {id:"paper", word:"paper", icon:IMG("paper")}
+];
+const OWNERS = [
+  {id:"tom", name:"Tom", pron:"his", svg:"tom", shelf:["ball","toycar","key_silver"]},
+  {id:"mia", name:"Mia", pron:"hers", svg:"mia", shelf:["cup_green","book","bag"]},
+  {id:"ben", name:"Ben", pron:"his", svg:"ben", shelf:["bottle","spoon","clock"]}
+];
+const DETECTIVE_ROUNDS = [
+  {obj:"ball", clues:["c_red","c_round"], clueText:["It is red.","It is round."], owner:"tom"},
+  {obj:"cup_green", clues:["c_green","c_glass"], clueText:["It is green.","It is made of glass."], owner:"mia"},
+  {obj:"bottle", clues:["c_blue","c_plastic"], clueText:["It is blue.","It is made of plastic."], owner:"ben"},
+  {obj:"book", clues:["c_paper","c_read"], clueText:["It is made of paper.","You read it."], owner:"mia"},
+  {obj:"toycar", clues:["c_red","c_wood"], clueText:["It is red.","It is made of wood."], owner:"tom"},
+  {obj:"spoon", clues:["c_metal","c_eat"], clueText:["It is made of metal.","You eat with it."], owner:"ben"},
+  {obj:"bag", clues:["c_red","c_putbooks"], clueText:["It is red.","You put books in it."], owner:"mia"},
+  {obj:"key_silver", clues:["c_silver","c_metal"], clueText:["It is silver.","It is made of metal."], owner:"tom"}
+];
+const SORT_ROUNDS = [
+  {obj:"book", sent:"s_book"}, {obj:"chair", sent:"s_chair"}, {obj:"key", sent:"s_key"},
+  {obj:"cup", sent:"s_cup"}, {obj:"bottle", sent:"s_bottle"},
+  {obj:"desk", sent:"s_desk"}, {obj:"spoon", sent:"s_spoon"}, {obj:"mirror", sent:"s_mirror"},
+  {obj:"poster", sent:"s_poster"}, {obj:"toybox", sent:"s_toybox"}
+];
+const BUILDER_ITEMS = [
+  {pic:"bag", avatar:"mia", q:{tiles:["Whose","bag","is","this","?"], audio:"b_q1", wordAudio:["w_whose","w_bag","w_is","w_this",null]},
+   a:{tiles:["It","is","hers","."], audio:"b_a1", wordAudio:["w_it","w_is","w_hers",null]}},
+  {pic:"book", avatar:"tom", q:{tiles:["Whose","book","is","this","?"], audio:"b_q2", wordAudio:["w_whose","w_book","w_is","w_this",null]},
+   a:{tiles:["It","is","his","."], audio:"b_a2", wordAudio:["w_it","w_is","w_his",null]}},
+  {pic:"cup", avatar:"mia", q:{tiles:["Is","this","your","cup","?"], audio:"b_q3", wordAudio:["w_is","w_this","w_your","w_cup",null]},
+   a:{tiles:["Yes,","it","is","."], audio:"b_a3", wordAudio:["w_yes","w_it","w_is",null], distractor:{tile:"No,", audio:"w_no"}}},
+  {pic:"key", avatar:"ben", q:{tiles:["Is","this","your","key","?"], audio:"b_q4", wordAudio:["w_is","w_this","w_your","w_key",null]},
+   a:{tiles:["No,","it","isn't","."], audio:"b_a4", wordAudio:["w_no","w_it","w_isnt",null], distractor:{tile:"Yes,", audio:"w_yes"}}},
+  {pic:"chair", avatar:null, q:{tiles:["What","is","it","made","of","?"], audio:"q_madeof", wordAudio:["w_what","w_is","w_it","w_made","w_of",null]},
+   a:{tiles:["It","is","made","of","wood","."], audio:"b_a5", wordAudio:["w_it","w_is","w_made","w_of","w_wood",null], distractor:{tile:"glass", audio:"w_glass"}}},
+  {pic:"mirror", avatar:null, q:{tiles:["What","is","it","made","of","?"], audio:"q_madeof", wordAudio:["w_what","w_is","w_it","w_made","w_of",null]},
+   a:{tiles:["It","is","made","of","glass","."], audio:"b_a6", wordAudio:["w_it","w_is","w_made","w_of","w_glass",null], distractor:{tile:"metal", audio:"w_metal"}}}
+];
+const LISTEN_ROUNDS = [
+  {audio:"w_bed", target:"bed", options:["bed","lamp","desk","chair"], confirm:"y_bed"},
+  {audio:"w_mirror", target:"mirror", options:["mirror","window","clock","book"], confirm:"y_mirror"},
+  {audio:"w_wardrobe", target:"wardrobe", options:["wardrobe","bed","desk","toybox"], confirm:"y_wardrobe"},
+  {audio:"w_lamp", target:"lamp", options:["lamp","chair","bag","clock"], confirm:"y_lamp"},
+  {audio:"s_chair", target:"chair", options:["chair","desk","bed","bookshelf"], confirm:"y_chair"},
+  {audio:"b_q1", target:"bag", options:["bag","book","key","ball"], confirm:"y_bag"},
+  {audio:"s_mirror", target:"mirror", options:["mirror","cup","window","bottle"], confirm:"y_mirror_s"},
+  {audio:"l_clockq", target:"clock", options:["clock","lamp","mirror","desk"], confirm:"y_clock"}
+];
+const MODES = [
+  {id:"detective", name:"Whose Detective", cn:"找主人", icon:"iconDetective", color:"#FFE3E3", audio:"mode_detective", max:8},
+  {id:"sort", name:"Materials Sort", cn:"分材料", icon:"iconSort", color:"#FFF3D6", audio:"mode_sort", max:10},
+  {id:"builder", name:"Sentence Builder", cn:"拼句子", icon:"iconBuilder", color:"#E3F6F3", audio:"mode_builder", max:6},
+  {id:"listen", name:"Listen & Tap", cn:"听一听，点图片", icon:"iconListen", color:"#EFE9FF", audio:"mode_listen", max:8}
+];
+
+/* ================= HELPERS ================= */
+const $ = s => document.querySelector(s);
+function shuffle(a){ a=a.slice(); for(let i=a.length-1;i>0;i--){ const j=Math.floor(Math.random()*(i+1)); [a[i],a[j]]=[a[j],a[i]]; } return a; }
+function bandShuffle(rounds, bandSize){
+  const out=[]; for(let i=0;i<rounds.length;i+=bandSize){ out.push(...shuffle(rounds.slice(i,i+bandSize))); } return out;
+}
+function objImg(id, cls){
+  const o=OBJECTS[id];
+  if(o.svg) return SVG[o.svg];
+  return `<img src="${IMG(id)}" alt="${o.word}" class="${cls||""}">`;
+}
+function spkBtn(audioId, small){
+  return `<button class="spk${small?" small":""}" data-audio="${audioId}" aria-label="Listen">${SVG.spk}</button>`;
+}
+let curAudio=null, curBtn=null;
+function stopAudio(){ if(curAudio){ try{curAudio.pause();}catch(e){} curAudio=null; } if(curBtn){curBtn.classList.remove("playing"); curBtn=null;} }
+function play(id, btn, done){
+  stopAudio();
+  const a=new Audio("assets/audio/"+id+".mp3"); curAudio=a;
+  if(btn){ curBtn=btn; btn.classList.add("playing"); }
+  let finished=false;
+  const fin=()=>{ if(finished) return; finished=true; if(curBtn){curBtn.classList.remove("playing"); curBtn=null;} if(done) done(); };
+  a.onended=fin; a.onerror=fin;
+  a.play().catch(fin);
+  setTimeout(fin, 9000);
+  return a;
+}
+function playSeq(ids, done){
+  if(!ids.length){ if(done) done(); return; }
+  play(ids[0], null, ()=>playSeq(ids.slice(1), done));
+}
+document.addEventListener("click", e=>{
+  const b=e.target.closest("[data-audio]");
+  if(b){ e.stopPropagation(); play(b.dataset.audio, b); }
+});
+
+/* ================= STATE / STORAGE ================= */
+const LS_KEY="sm2u6_progress_v1";
+let progress={best:{detective:0,sort:0,builder:0,listen:0}};
+try{ const saved=JSON.parse(localStorage.getItem(LS_KEY)); if(saved&&saved.best) progress=saved; }catch(e){}
+function saveProgress(){ try{ localStorage.setItem(LS_KEY, JSON.stringify(progress)); }catch(e){} }
+function totalStars(){ return Object.values(progress.best).reduce((a,b)=>a+b,0); }
+
+/* ================= SCREENS ================= */
+function showScreen(name){
+  document.querySelectorAll(".screen").forEach(s=>s.classList.remove("active"));
+  $("#screen-"+name).classList.add("active");
+  window.scrollTo(0,0);
+}
+function renderHome(){
+  $("#homeStarIcon").innerHTML=SVG.star;
+  document.querySelectorAll(".runStarIcon").forEach(el=>el.innerHTML=SVG.star);
+  $("#homeStars").textContent=totalStars();
+  $("#owlBtn").innerHTML=SVG.owl;
+  const grid=$("#modeGrid"); grid.innerHTML="";
+  MODES.forEach(m=>{
+    const card=document.createElement("div");
+    card.className="mode-card"; card.dataset.mode=m.id;
+    card.innerHTML=`
+      ${spkBtn(m.audio,true)}
+      <div class="m-icon" style="background:${m.color}">${SVG[m.icon]}</div>
+      <h3>${m.name}</h3>
+      <div class="m-cn">${m.cn}</div>
+      <div class="m-stars">${SVG.star} ${progress.best[m.id]} / ${m.max}</div>`;
+    card.addEventListener("click", ()=>startMode(m.id));
+    grid.appendChild(card);
+  });
+}
+$("#owlBtn").addEventListener("click", ()=>play("title", null));
+$("#backBtn").addEventListener("click", ()=>{ stopAudio(); renderHome(); showScreen("home"); });
+$("#homeBtn").addEventListener("click", ()=>{ renderHome(); showScreen("home"); });
+$("#againBtn").addEventListener("click", ()=>startMode(run.mode));
+
+/* ================= RUN ENGINE ================= */
+let run=null;
+function startMode(modeId){
+  const mode=MODES.find(m=>m.id===modeId);
+  run={mode:modeId, modeDef:mode, idx:0, stars:0, rounds:null, state:{}};
+  if(modeId==="detective") run.rounds=bandShuffle(DETECTIVE_ROUNDS,4);
+  if(modeId==="sort") run.rounds=bandShuffle(SORT_ROUNDS,5);
+  if(modeId==="builder") run.rounds=BUILDER_ITEMS.slice();
+  if(modeId==="listen") run.rounds=LISTEN_ROUNDS.slice();
+  $("#gameTitle").textContent=mode.name;
+  $("#progMode").textContent=mode.cn;
+  showScreen("game");
+  renderRound();
+}
+function setProgress(){
+  const total=run.rounds.length;
+  $("#progText").textContent=(run.idx+1)+" / "+total;
+  $("#progFill").style.width=((run.idx)/total*100)+"%";
+  $("#runStars").textContent=run.stars;
+}
+function setFeedback(text, kind){
+  const f=$("#feedback"); f.textContent=text||""; f.className="feedback "+(kind||"");
+}
+function showNext(cb){
+  const b=$("#nextBtn"); b.style.display="inline-block";
+  b.textContent = run.idx>=run.rounds.length-1 ? "Finish ★" : "Next ›";
+  b.onclick=()=>{ b.style.display="none"; cb(); };
+}
+function hideNext(){ $("#nextBtn").style.display="none"; }
+function nextRound(){
+  run.idx++;
+  if(run.idx>=run.rounds.length){ finishRun(); return; }
+  renderRound();
+}
+function renderRound(){
+  setProgress(); setFeedback(""); hideNext();
+  if(run.mode==="detective") renderDetective();
+  if(run.mode==="sort") renderSort();
+  if(run.mode==="builder") renderBuilder();
+  if(run.mode==="listen") renderListen();
+}
+function awardStar(){
+  run.stars++; $("#runStars").textContent=run.stars;
+  const chip=$("#runStars").closest(".chip"); chip.classList.remove("pop"); void chip.offsetWidth; chip.classList.add("pop");
+}
+function finishRun(){
+  const total=run.rounds.length;
+  if(run.stars>progress.best[run.mode]) progress.best[run.mode]=run.stars;
+  saveProgress();
+  const starsEl=$("#resStars"); starsEl.innerHTML="";
+  for(let i=0;i<total;i++){
+    const s=document.createElement("span");
+    s.innerHTML = i<run.stars ? SVG.star : SVG.starGrey;
+    s.firstChild.style.animationDelay=(i*0.09)+"s";
+    starsEl.appendChild(s.firstChild);
+  }
+  $("#resTitle").textContent = run.stars===total ? "Perfect!" : (run.stars>=total*0.6 ? "Great job!" : "Good try!");
+  $("#resScore").textContent=`You got ${run.stars} of ${total} stars!`;
+  $("#resCn").textContent = run.stars===total ? "全部答对，太厉害了！" : "太棒了！";
+  showScreen("results");
+  confettiBurst();
+  play("fb_done");
+}
+function confettiBurst(){
+  const box=$("#confetti"); box.innerHTML="";
+  const colors=["#FF6B6B","#FFC93C","#2EC4B6","#4EA8FF","#7B61C9","#FF8FAB"];
+  for(let i=0;i<46;i++){
+    const p=document.createElement("i");
+    const sz=6+Math.random()*8;
+    p.style.cssText=`left:${Math.random()*100}%;width:${sz}px;height:${sz*0.5}px;background:${colors[i%colors.length]};border-radius:${Math.random()>.5?"50%":"2px"};animation-duration:${1.8+Math.random()*1.6}s;animation-delay:${Math.random()*0.5}s;`;
+    box.appendChild(p);
+  }
+  setTimeout(()=>box.innerHTML="", 4200);
+}
+
+/* ================= MODE 1: WHOSE DETECTIVE ================= */
+function renderDetective(){
+  const r=run.rounds[run.idx];
+  const st=run.state={tried:false, done:false};
+  const owners=shuffle(OWNERS);
+  $("#gameBody").innerHTML=`
+    <div class="q-row">
+      <div class="q-text">Whose is this?</div>
+      ${spkBtn("q_whose")}
+      <button class="btn teal" id="detListenAll" style="margin-left:auto;padding:10px 18px;font-size:16px">Listen to clues</button>
+    </div>
+    <div class="det-stage" style="margin-top:12px">
+      <div class="det-obj">
+        <img id="detImg" class="sil" src="${IMG(r.obj)}" alt="mystery object">
+        <div class="det-qmark" id="detQ">?</div>
+      </div>
+      <div class="det-clues">
+        ${r.clueText.map((t,i)=>`<div class="clue-line"><span style="flex:1">${t}</span>${spkBtn(r.clues[i],true)}</div>`).join("")}
+      </div>
+    </div>
+    <div class="owners" id="owners">
+      ${owners.map(o=>`
+        <div class="owner-card" data-owner="${o.id}" ${o.id===r.owner?'data-correct="1"':""}>
+          <div class="avatar">${SVG[o.svg]}</div>
+          <div class="o-name">${o.name}</div>
+          <span class="o-pron">It's ${o.pron}</span>
+          <div class="shelf">${o.shelf.map(s=>`<img src="${IMG(s)}" alt="">`).join("")}</div>
+        </div>`).join("")}
+    </div>`;
+  $("#detListenAll").addEventListener("click", ()=>playSeq(["q_whose", ...r.clues]));
+  setTimeout(()=>playSeq(["q_whose", ...r.clues]), 450);
+  document.querySelectorAll(".owner-card").forEach(card=>{
+    card.addEventListener("click", ()=>{
+      if(st.done) return;
+      const oid=card.dataset.owner;
+      if(oid===r.owner){
+        st.done=true;
+        card.classList.add("right");
+        const img=$("#detImg"); img.classList.remove("sil"); img.classList.add("revealed");
+        $("#detQ").style.display="none";
+        if(!st.tried) awardStar();
+        setFeedback(st.tried ? "Yes! You found it!" : "Yes! First try!", "good");
+        play("a_"+oid);
+        showNext(nextRound);
+      }else{
+        st.tried=true;
+        card.classList.add("wrong","shake");
+        setTimeout(()=>card.classList.remove("shake"),500);
+        setFeedback("No... try again!", "bad");
+        play("no_"+oid);
+      }
+    });
+  });
+}
+
+/* ================= MODE 2: MATERIALS SORT ================= */
+function renderSort(){
+  const r=run.rounds[run.idx];
+  const o=OBJECTS[r.obj];
+  const st=run.state={wrongs:0, done:false};
+  const sentText=`The ${o.word} is made of ${o.mat}.`;
+  $("#gameBody").innerHTML=`
+    <div class="q-row">
+      <div class="q-text">What is it made of?</div>
+      ${spkBtn("q_madeof")}
+    </div>
+    <div class="sort-obj">
+      <img id="sortImg" src="${IMG(r.obj)}" alt="${o.word}">
+      <div class="sort-word"><span>${o.word}</span>${spkBtn("w_"+r.obj,true)}</div>
+    </div>
+    <div class="sort-sent" id="sortSent"><span>${sentText}</span>${spkBtn(r.sent,true)}</div>
+    <div class="bins" id="bins">
+      ${MATERIALS.map(m=>`
+        <div class="bin" data-mat="${m.id}" ${m.id===o.mat?'data-correct="1"':""}>
+          <button class="spk" data-audio="w_${m.id}" aria-label="Listen">${SVG.spk}</button>
+          <div class="b-icon">${m.svg?SVG[m.svg]:`<img src="${m.icon}" alt="${m.word}">`}</div>
+          <div class="b-word">${m.word}</div>
+        </div>`).join("")}
+    </div>`;
+  setTimeout(()=>playSeq(["w_"+r.obj, "q_madeof"]), 450);
+  document.querySelectorAll(".bin").forEach(bin=>{
+    bin.addEventListener("click", ()=>{
+      if(st.done) return;
+      if(bin.dataset.mat===o.mat){
+        st.done=true;
+        bin.classList.add("right");
+        $("#sortImg").classList.add("fly");
+        $("#sortSent").classList.add("show");
+        if(st.wrongs===0) awardStar();
+        setFeedback(st.wrongs===0 ? "Yes! That's right!" : "Yes! You got it!", "good");
+        play(r.sent);
+        showNext(nextRound);
+      }else{
+        st.wrongs++;
+        bin.classList.add("shake");
+        setTimeout(()=>bin.classList.remove("shake"),500);
+        setFeedback("Try again!", "bad");
+        if(st.wrongs===1) play("fb_try");
+        if(st.wrongs>=2){
+          const good=document.querySelector(`.bin[data-mat="${o.mat}"]`);
+          if(good) good.classList.add("hint");
+        }
+      }
+    });
+  });
+}
+
+/* ================= MODE 3: SENTENCE BUILDER ================= */
+function renderBuilder(){
+  const item=run.rounds[run.idx];
+  const st=run.state={phase:"q", pos:0, mistakes:0};
+  $("#gameBody").innerHTML=`
+    <div class="bld-pic">
+      ${item.avatar?`<div class="avatar">${SVG[OWNERS.find(o=>o.id===item.avatar).svg]}</div>`:""}
+      ${objImg(item.pic,"main")}
+    </div>
+    <div class="bld-phase" id="bldPhase">QUESTION · 问题</div>
+    <div class="sent-line" id="sentLine"><span class="placeholder">Tap the words in order!</span></div>
+    <div class="tile-pool" id="tilePool"></div>
+    <div class="bld-done" id="bldDone"><span id="bldDoneText"></span><span id="bldDoneSpk"></span></div>`;
+  buildPhase(item, st);
+}
+function buildPhase(item, st){
+  const part = st.phase==="q" ? item.q : item.a;
+  st.pos=0;
+  $("#bldPhase").textContent = st.phase==="q" ? "QUESTION · 问题" : "ANSWER · 回答";
+  const line=$("#sentLine");
+  line.innerHTML='<span class="placeholder">Tap the words in order!</span>';
+  $("#bldDone").classList.remove("show");
+  const pool=$("#tilePool"); pool.innerHTML="";
+  let tiles=part.tiles.map((t,i)=>({text:t, idx:i, audio:part.wordAudio[i], correct:true}));
+  if(part.distractor) tiles.push({text:part.distractor.tile, idx:-1, audio:part.distractor.audio, correct:false});
+  tiles=shuffle(tiles);
+  tiles.forEach(t=>{
+    const b=document.createElement("button");
+    b.className="tile"; b.textContent=t.text;
+    if(t.correct && t.idx===0) b.dataset.next="1";
+    b.addEventListener("click", ()=>{
+      if(t.correct && t.idx===st.pos){
+        b.classList.add("used");
+        if(st.pos===0) line.innerHTML="";
+        const chip=document.createElement("span");
+        chip.className="tile placed"; chip.textContent=t.text;
+        line.appendChild(chip);
+        if(t.audio) play(t.audio);
+        st.pos++;
+        pool.querySelectorAll(".tile").forEach(x=>x.removeAttribute("data-next"));
+        const nxt=[...pool.children].find(x=>x._tile && x._tile.correct && x._tile.idx===st.pos);
+        if(nxt) nxt.dataset.next="1";
+        if(st.pos>=part.tiles.length){
+          const doneText=part.tiles.join(" ").replace(/ ([?.])/g,"$1").replace(/ ,/g,",");
+          $("#bldDoneText").textContent=doneText;
+          $("#bldDoneSpk").innerHTML=spkBtn(part.audio,true);
+          $("#bldDone").classList.add("show");
+          pool.innerHTML="";
+          setTimeout(()=>play(part.audio, null, ()=>{
+            if(st.phase==="q"){
+              st.phase="a";
+              setFeedback("Now build the answer!", "good");
+              buildPhase(item, st);
+            }else{
+              if(st.mistakes<=1) awardStar();
+              setFeedback("Great job!", "good");
+              showNext(nextRound);
+            }
+          }), 350);
+        }
+      }else{
+        st.mistakes++;
+        b.classList.add("shake");
+        setTimeout(()=>b.classList.remove("shake"),500);
+        setFeedback("Try again!", "bad");
+      }
+    });
+    b._tile=t;
+    pool.appendChild(b);
+  });
+}
+
+/* ================= MODE 4: LISTEN & TAP ================= */
+function renderListen(){
+  const r=run.rounds[run.idx];
+  const st=run.state={tried:false, done:false};
+  const opts=shuffle(r.options);
+  $("#gameBody").innerHTML=`
+    <div class="listen-top">
+      <button class="listen-big" id="listenBtn" aria-label="Listen">${SVG.spk}</button>
+      <div class="listen-hint">Listen! Tap the picture. <span style="color:#93A3C0">听一听，点图片</span></div>
+    </div>
+    <div class="listen-grid" id="listenGrid">
+      ${opts.map(id=>`
+        <div class="listen-card" data-obj="${id}" ${id===r.target?'data-correct="1"':""}>
+          ${objImg(id)}
+          <div class="l-word">${OBJECTS[id].word}</div>
+        </div>`).join("")}
+    </div>`;
+  const btn=$("#listenBtn");
+  btn.addEventListener("click", ()=>play(r.audio, btn));
+  setTimeout(()=>play(r.audio, btn), 450);
+  document.querySelectorAll(".listen-card").forEach(card=>{
+    card.addEventListener("click", ()=>{
+      if(st.done) return;
+      if(card.dataset.obj===r.target){
+        st.done=true;
+        card.classList.add("right","show-word");
+        if(!st.tried) awardStar();
+        setFeedback(st.tried ? "Yes! You found it!" : "Yes! First try!", "good");
+        play(r.confirm);
+        showNext(nextRound);
+      }else{
+        st.tried=true;
+        card.classList.add("wrong","shake");
+        setTimeout(()=>card.classList.remove("shake"),500);
+        setFeedback("Try again!", "bad");
+        play("fb_try");
+      }
+    });
+  });
+}
+
+/* ================= INIT ================= */
+renderHome();
+</script>
+</body>
+</html>
