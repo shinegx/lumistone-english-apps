@@ -1,0 +1,413 @@
+{
+ "scanning_evidence": [
+  {
+   "where": "vocmeaning-0",
+   "evidence": "one of the culprits",
+   "found": true
+  },
+  {
+   "where": "vocmeaning-1",
+   "evidence": "very efficient in storing sugar as fat",
+   "found": true
+  },
+  {
+   "where": "vocmeaning-2",
+   "evidence": "It's obvious that we need to eat less sugar",
+   "found": true
+  },
+  {
+   "where": "vocmeaning-3",
+   "evidence": "extremely difficult to avoid",
+   "found": true
+  },
+  {
+   "where": "vocmeaning-4",
+   "evidence": "use sugar to replace taste",
+   "found": true
+  },
+  {
+   "where": "vocmeaning-5",
+   "evidence": "trying to encourage exercise",
+   "found": true
+  },
+  {
+   "where": "vocmeaning-6",
+   "evidence": "a particularly strong effect",
+   "found": true
+  },
+  {
+   "where": "vocmeaning-7",
+   "evidence": "we had energy stored",
+   "found": true
+  },
+  {
+   "where": "readq-1",
+   "evidence": "the good feeling goes away, leaving us wanting more",
+   "found": true
+  },
+  {
+   "where": "readq-2",
+   "evidence": "use sugar to replace taste in foods that are advertised as low in fat",
+   "found": true
+  },
+  {
+   "where": "readq-3",
+   "evidence": "designed to survive on very little sugar",
+   "found": true
+  },
+  {
+   "where": "readq-4",
+   "evidence": "one of the culprits, if not the major culprit",
+   "found": true
+  },
+  {
+   "where": "readq-5",
+   "evidence": "efficient in storing sugar as fat",
+   "found": true
+  },
+  {
+   "where": "readq-6",
+   "evidence": "up to 347 million have diabetes",
+   "found": true
+  },
+  {
+   "where": "readq-7",
+   "evidence": "replacing sugary desserts with healthier options, like fruit",
+   "found": true
+  },
+  {
+   "where": "readq-8",
+   "evidence": "building facilities like walking tracks",
+   "found": true
+  },
+  {
+   "where": "readq-9",
+   "evidence": "the sugar enters our blood and affects the parts of our brain",
+   "found": true
+  },
+  {
+   "where": "selfq-0",
+   "evidence": "may actually be an addiction",
+   "found": true
+  },
+  {
+   "where": "selfq-1",
+   "evidence": "One-third of adults worldwide have high blood pressure",
+   "found": true
+  },
+  {
+   "where": "selfq-2",
+   "evidence": "storing sugar as fat",
+   "found": true
+  },
+  {
+   "where": "selfq-3",
+   "evidence": "may now be killing us",
+   "found": true
+  },
+  {
+   "where": "selfq-4",
+   "evidence": "our foods are increasingly filled with it",
+   "found": true
+  },
+  {
+   "where": "selfq-5",
+   "evidence": "large amounts of sugar are often added",
+   "found": true
+  },
+  {
+   "where": "selfq-6",
+   "evidence": "replacing sugary desserts with healthier options",
+   "found": true
+  },
+  {
+   "where": "selfq-7",
+   "evidence": "cut down on",
+   "found": true
+  },
+  {
+   "where": "selfq-8",
+   "evidence": "one of the culprits",
+   "found": true
+  },
+  {
+   "where": "selfq-9",
+   "evidence": "it's extremely difficult to avoid",
+   "found": true
+  }
+ ],
+ "answer_words": [
+  {
+   "where": "mainidea-A",
+   "answer": "Sugar can be addictive.",
+   "in_options": true
+  },
+  {
+   "where": "mainidea-B",
+   "answer": "Sugar may cause serious illnesses.",
+   "in_options": true
+  },
+  {
+   "where": "mainidea-C",
+   "answer": "Our bodies need little sugar, but today we eat too much.",
+   "in_options": true
+  },
+  {
+   "where": "mainidea-D",
+   "answer": "Sugar is hard to avoid today.",
+   "in_options": true
+  },
+  {
+   "where": "mainidea-E",
+   "answer": "People are fighting back against sugar.",
+   "in_options": true
+  },
+  {
+   "where": "vocmeaning-0",
+   "answer": "culprits",
+   "in_options": true
+  },
+  {
+   "where": "vocmeaning-1",
+   "answer": "efficient",
+   "in_options": true
+  },
+  {
+   "where": "vocmeaning-2",
+   "answer": "obvious",
+   "in_options": true
+  },
+  {
+   "where": "vocmeaning-3",
+   "answer": "avoid",
+   "in_options": true
+  },
+  {
+   "where": "vocmeaning-4",
+   "answer": "replace",
+   "in_options": true
+  },
+  {
+   "where": "vocmeaning-5",
+   "answer": "encourage",
+   "in_options": true
+  },
+  {
+   "where": "vocmeaning-6",
+   "answer": "particularly",
+   "in_options": true
+  },
+  {
+   "where": "vocmeaning-7",
+   "answer": "stored",
+   "in_options": true
+  },
+  {
+   "where": "vocfill-0",
+   "answer": "addiction",
+   "in_options": true
+  },
+  {
+   "where": "vocfill-1",
+   "answer": "affects",
+   "in_options": true
+  },
+  {
+   "where": "vocfill-2",
+   "answer": "recommend",
+   "in_options": true
+  },
+  {
+   "where": "vocfill-3",
+   "answer": "cut down on",
+   "in_options": true
+  },
+  {
+   "where": "vocfill-4",
+   "answer": "illness",
+   "in_options": true
+  },
+  {
+   "where": "vocfill-5",
+   "answer": "survive",
+   "in_options": true
+  },
+  {
+   "where": "vocfill-6",
+   "answer": "advertised",
+   "in_options": true
+  },
+  {
+   "where": "vocfill-7",
+   "answer": "battle",
+   "in_options": true
+  },
+  {
+   "where": "readq-0",
+   "answer": "Sugar is addictive and harmful, but people are fighting back.",
+   "in_options": true
+  },
+  {
+   "where": "readq-1",
+   "answer": "Because the good feeling goes away.",
+   "in_options": true
+  },
+  {
+   "where": "readq-2",
+   "answer": "To replace taste.",
+   "in_options": true
+  },
+  {
+   "where": "readq-3",
+   "answer": "Our bodies need very little sugar to survive.",
+   "in_options": true
+  },
+  {
+   "where": "readq-4",
+   "answer": "cause of the problem",
+   "in_options": true
+  },
+  {
+   "where": "readq-5",
+   "answer": "our ability to store sugar as fat",
+   "in_options": true
+  },
+  {
+   "where": "readq-6",
+   "answer": "Up to 347 million.",
+   "in_options": true
+  },
+  {
+   "where": "readq-7",
+   "answer": "Healthier options, like fruit.",
+   "in_options": true
+  },
+  {
+   "where": "readq-8",
+   "answer": "Walking tracks.",
+   "in_options": true
+  },
+  {
+   "where": "readq-9",
+   "answer": "Sugar enters our blood and affects our brain.",
+   "in_options": true
+  },
+  {
+   "where": "selfq-0",
+   "answer": "an addiction",
+   "in_options": true
+  },
+  {
+   "where": "selfq-1",
+   "answer": "high blood pressure",
+   "in_options": true
+  },
+  {
+   "where": "selfq-2",
+   "answer": "fat",
+   "in_options": true
+  },
+  {
+   "where": "selfq-3",
+   "answer": "killing us",
+   "in_options": true
+  },
+  {
+   "where": "selfq-4",
+   "answer": "it is in so many foods",
+   "in_options": true
+  },
+  {
+   "where": "selfq-5",
+   "answer": "large amounts of sugar",
+   "in_options": true
+  },
+  {
+   "where": "selfq-6",
+   "answer": "healthier options",
+   "in_options": true
+  },
+  {
+   "where": "selfq-7",
+   "answer": "eat or drink less of something",
+   "in_options": true
+  },
+  {
+   "where": "selfq-8",
+   "answer": "culprit",
+   "in_options": true
+  },
+  {
+   "where": "selfq-9",
+   "answer": "Sugar is hard to avoid today.",
+   "in_options": true
+  },
+  {
+   "where": "selfq-10",
+   "answer": "15",
+   "in_options": true
+  },
+  {
+   "where": "selfq-11",
+   "answer": "1 cupcake with frosting",
+   "in_options": true
+  },
+  {
+   "where": "chunks-a2",
+   "answer": "When we eat or drink sugary foods, the s",
+   "in_options": true
+  },
+  {
+   "where": "chunks-a5",
+   "answer": "In this way, it is in fact an addictive ",
+   "in_options": true
+  },
+  {
+   "where": "chunks-c2",
+   "answer": "Early humans often had very little food,",
+   "in_options": true
+  },
+  {
+   "where": "chunks-c5",
+   "answer": "So the very thing that once saved us may",
+   "in_options": true
+  },
+  {
+   "where": "chunks-d5",
+   "answer": "Some manufacturers even use sugar to rep",
+   "in_options": true
+  },
+  {
+   "where": "chunks-d6",
+   "answer": "So while the foods appear to be healthie",
+   "in_options": true
+  },
+  {
+   "where": "chunks-e3",
+   "answer": "Other schools are trying to encourage ex",
+   "in_options": true
+  }
+ ],
+ "sugar": [
+  {
+   "food": "100 g of low-fat fruit yogurt",
+   "grams": 11
+  },
+  {
+   "food": "2 small chocolate cookies",
+   "grams": 7
+  },
+  {
+   "food": "100 g of tomato ketchup",
+   "grams": 15
+  },
+  {
+   "food": "1 cupcake with frosting",
+   "grams": 25
+  },
+  {
+   "food": "2 slices of wheat bread",
+   "grams": 3
+  }
+ ]
+}
