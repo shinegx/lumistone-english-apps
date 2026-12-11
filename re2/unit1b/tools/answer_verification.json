@@ -1,0 +1,449 @@
+{
+ "scanning_evidence": [
+  {
+   "where": "vocmeaning-0",
+   "evidence": "caused a terrible famine",
+   "found": true
+  },
+  {
+   "where": "vocmeaning-1",
+   "evidence": "on a much wider scale",
+   "found": true
+  },
+  {
+   "where": "vocmeaning-2",
+   "evidence": "Each species has special qualities",
+   "found": true
+  },
+  {
+   "where": "vocmeaning-3",
+   "evidence": "easy to produce in large numbers",
+   "found": true
+  },
+  {
+   "where": "vocmeaning-4",
+   "evidence": "was first suggested by Russian scientist Nikolay Vavilov",
+   "found": true
+  },
+  {
+   "where": "vocmeaning-5",
+   "evidence": "from five continents",
+   "found": true
+  },
+  {
+   "where": "vocmeaning-6",
+   "evidence": "preserve historic plant varieties",
+   "found": true
+  },
+  {
+   "where": "vocmeaning-7",
+   "evidence": "in terms of appearance or flavor",
+   "found": true
+  },
+  {
+   "where": "readq-1",
+   "evidence": "people depended almost solely on the potato for food",
+   "found": true
+  },
+  {
+   "where": "readq-2",
+   "evidence": "easy to produce in large numbers",
+   "found": true
+  },
+  {
+   "where": "readq-3",
+   "evidence": "fewer than 100 are grown there",
+   "found": true
+  },
+  {
+   "where": "readq-4",
+   "evidence": "collected around 400,000 seeds",
+   "found": true
+  },
+  {
+   "where": "readq-5",
+   "evidence": "around 1,700 seed banks",
+   "found": true
+  },
+  {
+   "where": "readq-6",
+   "evidence": "don't just store the seeds; they plant them",
+   "found": true
+  },
+  {
+   "where": "readq-7",
+   "evidence": "are becoming extinct",
+   "found": true
+  },
+  {
+   "where": "readq-8",
+   "evidence": "they plant them",
+   "found": true
+  },
+  {
+   "where": "readq-9",
+   "evidence": "offer farmers food solutions for the future",
+   "found": true
+  },
+  {
+   "where": "selfq-0",
+   "evidence": "killing all the Lumper potato plants",
+   "found": true
+  },
+  {
+   "where": "selfq-1",
+   "evidence": "depended almost solely on the potato for food",
+   "found": true
+  },
+  {
+   "where": "selfq-2",
+   "evidence": "easy to produce in large numbers",
+   "found": true
+  },
+  {
+   "where": "selfq-3",
+   "evidence": "are becoming extinct",
+   "found": true
+  },
+  {
+   "where": "selfq-4",
+   "evidence": "90 percent of the wheat varieties",
+   "found": true
+  },
+  {
+   "where": "selfq-5",
+   "evidence": "more than half of the world's food varieties",
+   "found": true
+  },
+  {
+   "where": "selfq-6",
+   "evidence": "from five continents",
+   "found": true
+  },
+  {
+   "where": "selfq-7",
+   "evidence": "almost one million seed samples",
+   "found": true
+  },
+  {
+   "where": "selfq-8",
+   "evidence": "In the U.S. state of Iowa",
+   "found": true
+  },
+  {
+   "where": "selfq-9",
+   "evidence": "they plant them",
+   "found": true
+  },
+  {
+   "where": "selfq-10",
+   "evidence": "around 1,700 seed banks",
+   "found": true
+  },
+  {
+   "where": "selfq-11",
+   "evidence": "seven billion people",
+   "found": true
+  }
+ ],
+ "answer_words": [
+  {
+   "where": "mainidea-A",
+   "answer": "A potato disease caused a famine in Ireland, and scientists fear a bigger one.",
+   "in_options": true
+  },
+  {
+   "where": "mainidea-B",
+   "answer": "Farmers grow only a few crop species, while many others are dying out.",
+   "in_options": true
+  },
+  {
+   "where": "mainidea-C",
+   "answer": "Many food varieties have already disappeared.",
+   "in_options": true
+  },
+  {
+   "where": "mainidea-D",
+   "answer": "Seed banks collect and preserve seeds to save varieties.",
+   "in_options": true
+  },
+  {
+   "where": "mainidea-E",
+   "answer": "Heritage Farm stores seeds and plants them to bring old foods back.",
+   "in_options": true
+  },
+  {
+   "where": "purpose-A",
+   "answer": "to give historical background",
+   "in_options": true
+  },
+  {
+   "where": "purpose-B",
+   "answer": "to describe a problem",
+   "in_options": true
+  },
+  {
+   "where": "purpose-C",
+   "answer": "to report data as evidence",
+   "in_options": true
+  },
+  {
+   "where": "purpose-D",
+   "answer": "to describe a solution",
+   "in_options": true
+  },
+  {
+   "where": "purpose-E",
+   "answer": "to give an additional example",
+   "in_options": true
+  },
+  {
+   "where": "vocmeaning-0",
+   "answer": "famine",
+   "in_options": true
+  },
+  {
+   "where": "vocmeaning-1",
+   "answer": "scale",
+   "in_options": true
+  },
+  {
+   "where": "vocmeaning-2",
+   "answer": "qualities",
+   "in_options": true
+  },
+  {
+   "where": "vocmeaning-3",
+   "answer": "produce",
+   "in_options": true
+  },
+  {
+   "where": "vocmeaning-4",
+   "answer": "suggested",
+   "in_options": true
+  },
+  {
+   "where": "vocmeaning-5",
+   "answer": "continents",
+   "in_options": true
+  },
+  {
+   "where": "vocmeaning-6",
+   "answer": "historic",
+   "in_options": true
+  },
+  {
+   "where": "vocmeaning-7",
+   "answer": "flavor",
+   "in_options": true
+  },
+  {
+   "where": "vocfill-0",
+   "answer": "crop",
+   "in_options": true
+  },
+  {
+   "where": "vocfill-1",
+   "answer": "depended",
+   "in_options": true
+  },
+  {
+   "where": "vocfill-2",
+   "answer": "extinct",
+   "in_options": true
+  },
+  {
+   "where": "vocfill-3",
+   "answer": "varieties",
+   "in_options": true
+  },
+  {
+   "where": "vocfill-4",
+   "answer": "preserve",
+   "in_options": true
+  },
+  {
+   "where": "vocfill-5",
+   "answer": "disappear",
+   "in_options": true
+  },
+  {
+   "where": "vocfill-6",
+   "answer": "solution",
+   "in_options": true
+  },
+  {
+   "where": "vocfill-7",
+   "answer": "seed",
+   "in_options": true
+  },
+  {
+   "where": "readq-0",
+   "answer": "People are working to save food varieties before they disappear.",
+   "in_options": true
+  },
+  {
+   "where": "readq-1",
+   "answer": "People depended almost solely on the potato for food.",
+   "in_options": true
+  },
+  {
+   "where": "readq-2",
+   "answer": "They are easy to produce in large numbers.",
+   "in_options": true
+  },
+  {
+   "where": "readq-3",
+   "answer": "Fewer than 100.",
+   "in_options": true
+  },
+  {
+   "where": "readq-4",
+   "answer": "Around 400,000.",
+   "in_options": true
+  },
+  {
+   "where": "readq-5",
+   "answer": "Around 1,700.",
+   "in_options": true
+  },
+  {
+   "where": "readq-6",
+   "answer": "It stores them and plants them.",
+   "in_options": true
+  },
+  {
+   "where": "readq-7",
+   "answer": "no longer existing",
+   "in_options": true
+  },
+  {
+   "where": "readq-8",
+   "answer": "planting the seeds",
+   "in_options": true
+  },
+  {
+   "where": "readq-9",
+   "answer": "They may offer food solutions for the future.",
+   "in_options": true
+  },
+  {
+   "where": "selfq-0",
+   "answer": "Lumper",
+   "in_options": true
+  },
+  {
+   "where": "selfq-1",
+   "answer": "the potato",
+   "in_options": true
+  },
+  {
+   "where": "selfq-2",
+   "answer": "produce in large numbers",
+   "in_options": true
+  },
+  {
+   "where": "selfq-3",
+   "answer": "extinct",
+   "in_options": true
+  },
+  {
+   "where": "selfq-4",
+   "answer": "90 percent",
+   "in_options": true
+  },
+  {
+   "where": "selfq-5",
+   "answer": "half",
+   "in_options": true
+  },
+  {
+   "where": "selfq-6",
+   "answer": "five",
+   "in_options": true
+  },
+  {
+   "where": "selfq-7",
+   "answer": "one million",
+   "in_options": true
+  },
+  {
+   "where": "selfq-8",
+   "answer": "Iowa",
+   "in_options": true
+  },
+  {
+   "where": "selfq-9",
+   "answer": "plants",
+   "in_options": true
+  },
+  {
+   "where": "selfq-10",
+   "answer": "Around 1,700.",
+   "in_options": true
+  },
+  {
+   "where": "selfq-11",
+   "answer": "7 billion people",
+   "in_options": true
+  },
+  {
+   "where": "chunks-a1",
+   "answer": "In 1845, a deadly disease struck the far",
+   "in_options": true
+  },
+  {
+   "where": "chunks-a5",
+   "answer": "Now, some scientists are worried that su",
+   "in_options": true
+  },
+  {
+   "where": "chunks-b6",
+   "answer": "To feed the seven billion people on Eart",
+   "in_options": true
+  },
+  {
+   "where": "chunks-c1",
+   "answer": "For example, in the Philippines, there w",
+   "in_options": true
+  },
+  {
+   "where": "chunks-d1",
+   "answer": "One solution to this problem is to colle",
+   "in_options": true
+  },
+  {
+   "where": "chunks-d6",
+   "answer": "The Svalbard Global Seed Vault—which pre",
+   "in_options": true
+  },
+  {
+   "where": "chunks-e4",
+   "answer": "By doing this, they are reintroducing fo",
+   "in_options": true
+  }
+ ],
+ "numbers": [
+  {
+   "label": "Rice varieties grown in the Philippines today (fewer than ___)",
+   "value": 100
+  },
+  {
+   "label": "Seed banks around the world today (around ___)",
+   "value": 1700
+  },
+  {
+   "label": "Seeds Vavilov collected (around ___)",
+   "value": 400000
+  },
+  {
+   "label": "Seed samples in the Svalbard vault (almost ___)",
+   "value": 1000000
+  },
+  {
+   "label": "People on Earth to feed (___ billion)",
+   "value": 7000000000
+  }
+ ],
+ "fingerprint": "27/27 sentences match source_notes.md fingerprint"
+}
