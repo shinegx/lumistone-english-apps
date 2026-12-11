@@ -1,0 +1,1062 @@
+{
+ "total": 211,
+ "pass": 211,
+ "fail": 0,
+ "results": [
+  {
+   "check": "spelling swim -> swimming",
+   "pass": true,
+   "detail": "rule says swimming"
+  },
+  {
+   "check": "spelling swim answer in options once",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "spelling swim distractors differ",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "spelling swim rule text mentions answer",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "spelling make -> making",
+   "pass": true,
+   "detail": "rule says making"
+  },
+  {
+   "check": "spelling make answer in options once",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "spelling make distractors differ",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "spelling make rule text mentions answer",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "spelling run -> running",
+   "pass": true,
+   "detail": "rule says running"
+  },
+  {
+   "check": "spelling run answer in options once",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "spelling run distractors differ",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "spelling run rule text mentions answer",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "spelling write -> writing",
+   "pass": true,
+   "detail": "rule says writing"
+  },
+  {
+   "check": "spelling write answer in options once",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "spelling write distractors differ",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "spelling write rule text mentions answer",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "spelling play -> playing",
+   "pass": true,
+   "detail": "rule says playing"
+  },
+  {
+   "check": "spelling play answer in options once",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "spelling play distractors differ",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "spelling play rule text mentions answer",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "spelling sing -> singing",
+   "pass": true,
+   "detail": "rule says singing"
+  },
+  {
+   "check": "spelling sing answer in options once",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "spelling sing distractors differ",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "spelling sing rule text mentions answer",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "spelling dance -> dancing",
+   "pass": true,
+   "detail": "rule says dancing"
+  },
+  {
+   "check": "spelling dance answer in options once",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "spelling dance distractors differ",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "spelling dance rule text mentions answer",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "spelling stop -> stopping",
+   "pass": true,
+   "detail": "rule says stopping"
+  },
+  {
+   "check": "spelling stop answer in options once",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "spelling stop distractors differ",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "spelling stop rule text mentions answer",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "spelling read -> reading",
+   "pass": true,
+   "detail": "rule says reading"
+  },
+  {
+   "check": "spelling read answer in options once",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "spelling read distractors differ",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "spelling read rule text mentions answer",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "spelling draw -> drawing",
+   "pass": true,
+   "detail": "rule says drawing"
+  },
+  {
+   "check": "spelling draw answer in options once",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "spelling draw distractors differ",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "spelling draw rule text mentions answer",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "builder like: 'I like drawing pictures.'",
+   "pass": true,
+   "detail": "I like drawing pictures."
+  },
+  {
+   "check": "builder like has -ing word: 'I like drawing pictures.'",
+   "pass": true,
+   "detail": "['drawing']"
+  },
+  {
+   "check": "builder like agreement: 'I like drawing pictures.'",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "builder like: 'She loves singing songs.'",
+   "pass": true,
+   "detail": "She loves singing songs."
+  },
+  {
+   "check": "builder like has -ing word: 'She loves singing songs.'",
+   "pass": true,
+   "detail": "['singing']"
+  },
+  {
+   "check": "builder like 3rd-person: 'She loves singing songs.'",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "builder like: 'He doesn't like doing number puzzles.'",
+   "pass": true,
+   "detail": "He doesn't like doing number puzzles."
+  },
+  {
+   "check": "builder like has -ing word: 'He doesn't like doing number puzzles.'",
+   "pass": true,
+   "detail": "['doing']"
+  },
+  {
+   "check": "builder like 3rd-person: 'He doesn't like doing number puzzles.'",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "builder like: 'They love playing football.'",
+   "pass": true,
+   "detail": "They love playing football."
+  },
+  {
+   "check": "builder like has -ing word: 'They love playing football.'",
+   "pass": true,
+   "detail": "['playing']"
+  },
+  {
+   "check": "builder like agreement: 'They love playing football.'",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "builder like: 'We like reading books.'",
+   "pass": true,
+   "detail": "We like reading books."
+  },
+  {
+   "check": "builder like has -ing word: 'We like reading books.'",
+   "pass": true,
+   "detail": "['reading']"
+  },
+  {
+   "check": "builder like agreement: 'We like reading books.'",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "builder like: 'Lucy loves learning about animals.'",
+   "pass": true,
+   "detail": "Lucy loves learning about animals."
+  },
+  {
+   "check": "builder like has -ing word: 'Lucy loves learning about animals.'",
+   "pass": true,
+   "detail": "['learning']"
+  },
+  {
+   "check": "builder like 3rd-person: 'Lucy loves learning about animals.'",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "builder haveto: 'You have to wear a school uniform.'",
+   "pass": true,
+   "detail": "You have to wear a school uniform."
+  },
+  {
+   "check": "builder haveto has 'have to': 'You have to wear a school uniform.'",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "builder haveto verb after to: 'You have to wear a school uniform.'",
+   "pass": true,
+   "detail": "wear"
+  },
+  {
+   "check": "builder haveto: 'We have to wash our hands before lunch.'",
+   "pass": true,
+   "detail": "We have to wash our hands before lunch."
+  },
+  {
+   "check": "builder haveto has 'have to': 'We have to wash our hands before lunch.'",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "builder haveto verb after to: 'We have to wash our hands before lunch.'",
+   "pass": true,
+   "detail": "wash"
+  },
+  {
+   "check": "builder haveto: 'I have to do my homework after dinner.'",
+   "pass": true,
+   "detail": "I have to do my homework after dinner."
+  },
+  {
+   "check": "builder haveto has 'have to': 'I have to do my homework after dinner.'",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "builder haveto verb after to: 'I have to do my homework after dinner.'",
+   "pass": true,
+   "detail": "do"
+  },
+  {
+   "check": "builder haveto: 'We have to be quiet in the library.'",
+   "pass": true,
+   "detail": "We have to be quiet in the library."
+  },
+  {
+   "check": "builder haveto has 'have to': 'We have to be quiet in the library.'",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "builder haveto verb after to: 'We have to be quiet in the library.'",
+   "pass": true,
+   "detail": "be"
+  },
+  {
+   "check": "before/after answer in sentence: 'Brush your teeth before you go to bed.'",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "before/after blank reconstructs: 'Brush your teeth before you go to bed.'",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "before/after answer in sentence: 'Put your homework book on the teacher's desk before the lesson.'",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "before/after blank reconstructs: 'Put your homework book on the teacher's desk before the lesson.'",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "before/after answer in sentence: 'We play football after school.'",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "before/after blank reconstructs: 'We play football after school.'",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "before/after answer in sentence: 'I do my homework after dinner.'",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "before/after blank reconstructs: 'I do my homework after dinner.'",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "story p1 answer in options once",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "story p1 answer_word in answer",
+   "pass": true,
+   "detail": "secret code"
+  },
+  {
+   "check": "story p1 answer supported by page text",
+   "pass": true,
+   "detail": "key=secret code"
+  },
+  {
+   "check": "story p2 answer in options once",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "story p2 answer_word in answer",
+   "pass": true,
+   "detail": "Mr Williams"
+  },
+  {
+   "check": "story p2 answer supported by page text",
+   "pass": true,
+   "detail": "key=mr williams"
+  },
+  {
+   "check": "story p3 answer in options once",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "story p3 answer_word in answer",
+   "pass": true,
+   "detail": "Keep the book tonight"
+  },
+  {
+   "check": "story p3 answer supported by page text",
+   "pass": true,
+   "detail": "key=keep book tonight"
+  },
+  {
+   "check": "story p4 answer in options once",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "story p4 answer_word in answer",
+   "pass": true,
+   "detail": "Horax and Zelda"
+  },
+  {
+   "check": "story p4 answer supported by page text",
+   "pass": true,
+   "detail": "key=horax and zelda"
+  },
+  {
+   "check": "story p5 answer in options once",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "story p5 answer_word in answer",
+   "pass": true,
+   "detail": "small paper"
+  },
+  {
+   "check": "story p5 answer supported by page text",
+   "pass": true,
+   "detail": "key=small paper"
+  },
+  {
+   "check": "story p6 answer in options once",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "story p6 answer_word in answer",
+   "pass": true,
+   "detail": "Read the clues"
+  },
+  {
+   "check": "story p6 answer supported by page text",
+   "pass": true,
+   "detail": "key=read clues"
+  },
+  {
+   "check": "vocabcheck target in options: science",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "vocabcheck audio matches target: science",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "vocabcheck options are real vocab: science",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "vocabcheck target in options: geography",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "vocabcheck audio matches target: geography",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "vocabcheck options are real vocab: geography",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "vocabcheck target in options: history",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "vocabcheck audio matches target: history",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "vocabcheck options are real vocab: history",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "vocabcheck target in options: pe",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "vocabcheck audio matches target: pe",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "vocabcheck options are real vocab: pe",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "vocabcheck target in options: library",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "vocabcheck audio matches target: library",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "vocabcheck options are real vocab: library",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "vocabcheck target in options: timetable",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "vocabcheck audio matches target: timetable",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "vocabcheck options are real vocab: timetable",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "scramble english word spellable",
+   "pass": true,
+   "detail": "English"
+  },
+  {
+   "check": "scramble maths word spellable",
+   "pass": true,
+   "detail": "Maths"
+  },
+  {
+   "check": "scramble science word spellable",
+   "pass": true,
+   "detail": "Science"
+  },
+  {
+   "check": "scramble history word spellable",
+   "pass": true,
+   "detail": "History"
+  },
+  {
+   "check": "scramble music word spellable",
+   "pass": true,
+   "detail": "Music"
+  },
+  {
+   "check": "scramble geography word spellable",
+   "pass": true,
+   "detail": "Geography"
+  },
+  {
+   "check": "memory subjects distinct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "memory subjects real",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "listen target in options: K",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "listen letter audio matches: K",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "listen target in options: art",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "listen subject audio matches: art",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "listen target in options: B",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "listen letter audio matches: B",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "listen target in options: music",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "listen subject audio matches: music",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "listen target in options: G",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "listen letter audio matches: G",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "listen target in options: maths",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "listen subject audio matches: maths",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "listen target in options: S",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "listen letter audio matches: S",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "listen target in options: english",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "listen subject audio matches: english",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "quiz q1 answer in options once",
+   "pass": true,
+   "detail": "Maths"
+  },
+  {
+   "check": "quiz q1 answer_word in answer",
+   "pass": true,
+   "detail": "Maths"
+  },
+  {
+   "check": "quiz q1 options distinct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "quiz q2 answer in options once",
+   "pass": true,
+   "detail": "Geography"
+  },
+  {
+   "check": "quiz q2 answer_word in answer",
+   "pass": true,
+   "detail": "Geography"
+  },
+  {
+   "check": "quiz q2 options distinct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "quiz q3 answer in options once",
+   "pass": true,
+   "detail": "loves"
+  },
+  {
+   "check": "quiz q3 answer_word in answer",
+   "pass": true,
+   "detail": "loves"
+  },
+  {
+   "check": "quiz q3 options distinct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "quiz q4 answer in options once",
+   "pass": true,
+   "detail": "drawing pictures"
+  },
+  {
+   "check": "quiz q4 answer_word in answer",
+   "pass": true,
+   "detail": "drawing pictures"
+  },
+  {
+   "check": "quiz q4 options distinct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "quiz q5 answer in options once",
+   "pass": true,
+   "detail": "swimming"
+  },
+  {
+   "check": "quiz q5 answer_word in answer",
+   "pass": true,
+   "detail": "swimming"
+  },
+  {
+   "check": "quiz q5 options distinct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "quiz q6 answer in options once",
+   "pass": true,
+   "detail": "wear"
+  },
+  {
+   "check": "quiz q6 answer_word in answer",
+   "pass": true,
+   "detail": "wear"
+  },
+  {
+   "check": "quiz q6 options distinct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "quiz q7 answer in options once",
+   "pass": true,
+   "detail": "before"
+  },
+  {
+   "check": "quiz q7 answer_word in answer",
+   "pass": true,
+   "detail": "before"
+  },
+  {
+   "check": "quiz q7 options distinct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "quiz q8 answer in options once",
+   "pass": true,
+   "detail": "It is in a secret code."
+  },
+  {
+   "check": "quiz q8 answer_word in answer",
+   "pass": true,
+   "detail": "secret code"
+  },
+  {
+   "check": "quiz q8 options distinct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "quiz q9 answer in options once",
+   "pass": true,
+   "detail": "The librarian."
+  },
+  {
+   "check": "quiz q9 answer_word in answer",
+   "pass": true,
+   "detail": "librarian"
+  },
+  {
+   "check": "quiz q9 options distinct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "quiz q10 answer in options once",
+   "pass": true,
+   "detail": "A small paper."
+  },
+  {
+   "check": "quiz q10 answer_word in answer",
+   "pass": true,
+   "detail": "small paper"
+  },
+  {
+   "check": "quiz q10 options distinct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "quiz q11 answer in options once",
+   "pass": true,
+   "detail": "K"
+  },
+  {
+   "check": "quiz q11 answer_word in answer",
+   "pass": true,
+   "detail": "K"
+  },
+  {
+   "check": "quiz q11 options distinct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "quiz q12 answer in options once",
+   "pass": true,
+   "detail": "Science"
+  },
+  {
+   "check": "quiz q12 answer_word in answer",
+   "pass": true,
+   "detail": "Science"
+  },
+  {
+   "check": "quiz q12 options distinct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "quiz q3 loves is 3rd person",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "quiz q4 like+ing",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "quiz q5 swimming rule",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "quiz q6 have to + base verb",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "quiz q7 before lesson",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "quiz q12 experiments -> Science",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "9 subjects",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "subject words unique",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "example contains word-ish: English",
+   "pass": true,
+   "detail": "We learn new words in English."
+  },
+  {
+   "check": "example contains word-ish: Maths",
+   "pass": true,
+   "detail": "I like doing number puzzles in Maths."
+  },
+  {
+   "check": "example contains word-ish: Geography",
+   "pass": true,
+   "detail": "We learn about mountains and rivers in Geography."
+  },
+  {
+   "check": "example contains word-ish: Science",
+   "pass": true,
+   "detail": "We do experiments in Science."
+  },
+  {
+   "check": "example contains word-ish: I.T.",
+   "pass": true,
+   "detail": "We use computers in I.T."
+  },
+  {
+   "check": "example contains word-ish: Music",
+   "pass": true,
+   "detail": "We sing songs in Music."
+  },
+  {
+   "check": "example contains word-ish: Art",
+   "pass": true,
+   "detail": "I love drawing pictures in Art."
+  },
+  {
+   "check": "example contains word-ish: P.E.",
+   "pass": true,
+   "detail": "We play football in P.E."
+  },
+  {
+   "check": "example contains word-ish: History",
+   "pass": true,
+   "detail": "We learn about old castles in History."
+  },
+  {
+   "check": "example contains word-ish: school uniform",
+   "pass": true,
+   "detail": "You have to wear a school uniform."
+  },
+  {
+   "check": "example contains word-ish: homework book",
+   "pass": true,
+   "detail": "Put your homework book on the teacher's desk."
+  },
+  {
+   "check": "example contains word-ish: teacher's desk",
+   "pass": true,
+   "detail": "The teacher's desk is at the front of the classroom."
+  },
+  {
+   "check": "example contains word-ish: favourite subject",
+   "pass": true,
+   "detail": "Science is my favourite subject."
+  },
+  {
+   "check": "example contains word-ish: timetable",
+   "pass": true,
+   "detail": "Look at the timetable. Maths is at nine o'clock."
+  },
+  {
+   "check": "example contains word-ish: library",
+   "pass": true,
+   "detail": "We read books in the library."
+  },
+  {
+   "check": "example contains word-ish: break time",
+   "pass": true,
+   "detail": "We play with friends at break time."
+  },
+  {
+   "check": "example contains word-ish: classroom",
+   "pass": true,
+   "detail": "Our classroom has a big board."
+  },
+  {
+   "check": "activity example contains phrase: listening to music",
+   "pass": true,
+   "detail": "I like listening to music."
+  },
+  {
+   "check": "activity example contains phrase: drawing pictures",
+   "pass": true,
+   "detail": "She loves drawing pictures."
+  },
+  {
+   "check": "activity example contains phrase: doing number puzzles",
+   "pass": true,
+   "detail": "He likes doing number puzzles."
+  },
+  {
+   "check": "activity example contains phrase: writing stories",
+   "pass": true,
+   "detail": "I love writing stories."
+  },
+  {
+   "check": "activity example contains phrase: playing football",
+   "pass": true,
+   "detail": "They love playing football."
+  },
+  {
+   "check": "activity example contains phrase: reading books",
+   "pass": true,
+   "detail": "We like reading books."
+  },
+  {
+   "check": "activity example contains phrase: singing songs",
+   "pass": true,
+   "detail": "She likes singing songs."
+  },
+  {
+   "check": "activity example contains phrase: doing experiments",
+   "pass": true,
+   "detail": "I love doing experiments."
+  },
+  {
+   "check": "activity example contains phrase: learning about animals",
+   "pass": true,
+   "detail": "He likes learning about animals."
+  },
+  {
+   "check": "activity example contains phrase: climbing trees",
+   "pass": true,
+   "detail": "They don't like climbing trees."
+  },
+  {
+   "check": "activity example contains phrase: playing computer games",
+   "pass": true,
+   "detail": "I like playing computer games."
+  },
+  {
+   "check": "activity example contains phrase: doing projects",
+   "pass": true,
+   "detail": "We love doing projects."
+  }
+ ]
+}

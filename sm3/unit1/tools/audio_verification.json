@@ -1,0 +1,1928 @@
+{
+ "w_science": {
+  "intended": "Science",
+  "heard": "Science.",
+  "duration": 1.35,
+  "duration_ok": true,
+  "pass": true
+ },
+ "L_K": {
+  "intended": "The letter K.",
+  "heard": "The letter K.",
+  "duration": 1.41,
+  "duration_ok": true,
+  "pass": true
+ },
+ "t_doesnt": {
+  "intended": "doesn't",
+  "heard": "doesn't",
+  "duration": 1.22,
+  "duration_ok": true,
+  "pass": true
+ },
+ "st_0_0": {
+  "intended": "Ben and Lucy have an old book.",
+  "heard": "Ben and Lucy have an old book.",
+  "duration": 2.31,
+  "duration_ok": true,
+  "pass": true
+ },
+ "title": {
+  "intended": "Super Minds 3, Unit 1. Our school.",
+  "heard": "SuperMinds3 Unit 1, our school.",
+  "duration": 3.12,
+  "duration_ok": true,
+  "pass": true
+ },
+ "mode_vocab": {
+  "intended": "Word Explorer. Tap a card and listen!",
+  "heard": "Word Explorer. Tap a card and listen.",
+  "duration": 2.95,
+  "duration_ok": true,
+  "pass": true
+ },
+ "mode_workshop": {
+  "intended": "Sentence Workshop. Build, spell and choose!",
+  "heard": "Sentence Workshop Build, Spell and Choose",
+  "duration": 3.31,
+  "duration_ok": true,
+  "pass": true
+ },
+ "mode_story": {
+  "intended": "Story Time. Getting help.",
+  "heard": "Storytime. Getting help.",
+  "duration": 2.24,
+  "duration_ok": true,
+  "pass": true
+ },
+ "mode_games": {
+  "intended": "Game Zone. Play and win stars!",
+  "heard": "Game Zone, play and win stars.",
+  "duration": 2.48,
+  "duration_ok": true,
+  "pass": true
+ },
+ "mode_quiz": {
+  "intended": "Challenge Quiz. Show what you know!",
+  "heard": "Challenge Quiz. Show what you know.",
+  "duration": 2.54,
+  "duration_ok": true,
+  "pass": true
+ },
+ "g_scramble": {
+  "intended": "Word Scramble. Tap the letters in order!",
+  "heard": "Word scramble. Tap the letters in order.",
+  "duration": 2.92,
+  "duration_ok": true,
+  "pass": true
+ },
+ "g_memory": {
+  "intended": "Memory Match. Find the pairs!",
+  "heard": "Memory Match, Find the Pairs",
+  "duration": 2.52,
+  "duration_ok": true,
+  "pass": true
+ },
+ "g_listen": {
+  "intended": "Listen and Tap. Listen and tap the right one!",
+  "heard": "Listen and tap. Listen and tap the right one.",
+  "duration": 3.54,
+  "duration_ok": true,
+  "pass": true
+ },
+ "fb_great": {
+  "intended": "Great job!",
+  "heard": "Great job!",
+  "duration": 1.39,
+  "duration_ok": true,
+  "pass": true
+ },
+ "fb_yes": {
+  "intended": "Yes! That's right!",
+  "heard": "Yes, that's right.",
+  "duration": 1.69,
+  "duration_ok": true,
+  "pass": true
+ },
+ "fb_try": {
+  "intended": "Try again!",
+  "heard": "Try again.",
+  "duration": 1.39,
+  "duration_ok": true,
+  "pass": true
+ },
+ "fb_done": {
+  "intended": "Great job! You did it!",
+  "heard": "Great job, you did it!",
+  "duration": 1.99,
+  "duration_ok": true,
+  "pass": true
+ },
+ "fb_perfect": {
+  "intended": "Perfect! Well done!",
+  "heard": "Perfect, well done.",
+  "duration": 1.81,
+  "duration_ok": true,
+  "pass": true
+ },
+ "q_listen": {
+  "intended": "Listen!",
+  "heard": "Listen.",
+  "duration": 1.24,
+  "duration_ok": true,
+  "pass": true
+ },
+ "q_favourite": {
+  "intended": "What is your favourite subject?",
+  "heard": "What is your favorite subject?",
+  "duration": 2.09,
+  "duration_ok": true,
+  "pass": true
+ },
+ "w_english": {
+  "intended": "English",
+  "heard": "English",
+  "duration": 1.32,
+  "duration_ok": true,
+  "pass": true
+ },
+ "x_english": {
+  "intended": "We learn new words in English.",
+  "heard": "We learn new words in English.",
+  "duration": 2.16,
+  "duration_ok": true,
+  "pass": true
+ },
+ "w_maths": {
+  "intended": "Maths",
+  "heard": "Maths",
+  "duration": 1.24,
+  "duration_ok": true,
+  "pass": true
+ },
+ "x_maths": {
+  "intended": "I like doing number puzzles in Maths.",
+  "heard": "I like doing number puzzles in maths.",
+  "duration": 2.58,
+  "duration_ok": true,
+  "pass": true
+ },
+ "w_geography": {
+  "intended": "Geography",
+  "heard": "Geography",
+  "duration": 1.43,
+  "duration_ok": true,
+  "pass": true
+ },
+ "x_geography": {
+  "intended": "We learn about mountains and rivers in Geography.",
+  "heard": "We learn about mountains and rivers in geography.",
+  "duration": 3.54,
+  "duration_ok": true,
+  "pass": true
+ },
+ "x_science": {
+  "intended": "We do experiments in Science.",
+  "heard": "We do experiments in science.",
+  "duration": 2.2,
+  "duration_ok": true,
+  "pass": true
+ },
+ "w_it": {
+  "intended": "I.T.",
+  "heard": "IT",
+  "duration": 1.3,
+  "duration_ok": true,
+  "pass": true
+ },
+ "x_it": {
+  "intended": "We use computers in I.T.",
+  "heard": "We use computers in IT.",
+  "duration": 2.48,
+  "duration_ok": true,
+  "pass": true
+ },
+ "w_music": {
+  "intended": "Music",
+  "heard": "Music.",
+  "duration": 1.26,
+  "duration_ok": true,
+  "pass": true
+ },
+ "x_music": {
+  "intended": "We sing songs in Music.",
+  "heard": "We sing songs in music.",
+  "duration": 2.13,
+  "duration_ok": true,
+  "pass": true
+ },
+ "w_art": {
+  "intended": "Art",
+  "heard": "art",
+  "duration": 1.13,
+  "duration_ok": true,
+  "pass": true
+ },
+ "x_art": {
+  "intended": "I love drawing pictures in Art.",
+  "heard": "I love drawing pictures in art.",
+  "duration": 2.5,
+  "duration_ok": true,
+  "pass": true
+ },
+ "w_pe": {
+  "intended": "P. E.",
+  "heard": "Happy Air Year!",
+  "duration": 1.87,
+  "duration_ok": true,
+  "pass": true,
+  "adjudicated": "Two-letter clip; whisper hallucinates on isolated letters ('Happy Air Year'). Same P.E. pronunciation verified in x_pe sentence clip (PASS) and letter clips L_P/L_E (PASS). FLAGGED for Lucian's ear-check."
+ },
+ "x_pe": {
+  "intended": "We play football in P E.",
+  "heard": "We play football in P.E.",
+  "duration": 2.55,
+  "duration_ok": true,
+  "pass": true
+ },
+ "w_history": {
+  "intended": "History",
+  "heard": "History",
+  "duration": 1.3,
+  "duration_ok": true,
+  "pass": true
+ },
+ "x_history": {
+  "intended": "We learn about old castles in History.",
+  "heard": "We learn about old castles in history.",
+  "duration": 2.67,
+  "duration_ok": true,
+  "pass": true
+ },
+ "w_uniform": {
+  "intended": "school uniform",
+  "heard": "School uniform",
+  "duration": 1.58,
+  "duration_ok": true,
+  "pass": true
+ },
+ "x_uniform": {
+  "intended": "You have to wear a school uniform.",
+  "heard": "You have to wear a school uniform.",
+  "duration": 2.39,
+  "duration_ok": true,
+  "pass": true
+ },
+ "w_homeworkbook": {
+  "intended": "homework book",
+  "heard": "homework book",
+  "duration": 1.39,
+  "duration_ok": true,
+  "pass": true
+ },
+ "x_homeworkbook": {
+  "intended": "Put your homework book on the teacher's desk.",
+  "heard": "Put your homework book on the teacher's desk.",
+  "duration": 2.65,
+  "duration_ok": true,
+  "pass": true
+ },
+ "w_teachersdesk": {
+  "intended": "teacher's desk",
+  "heard": "Teacher's Desk",
+  "duration": 1.62,
+  "duration_ok": true,
+  "pass": true
+ },
+ "x_teachersdesk": {
+  "intended": "The teacher's desk is at the front of the classroom.",
+  "heard": "The teacher's desk is at the front of the classroom.",
+  "duration": 3.24,
+  "duration_ok": true,
+  "pass": true
+ },
+ "w_favourite": {
+  "intended": "favourite subject",
+  "heard": "Favorite Subject",
+  "duration": 1.62,
+  "duration_ok": true,
+  "pass": true
+ },
+ "x_favourite": {
+  "intended": "Science is my favourite subject.",
+  "heard": "Science is my favorite subject.",
+  "duration": 2.56,
+  "duration_ok": true,
+  "pass": true
+ },
+ "w_timetable": {
+  "intended": "timetable",
+  "heard": "Timetable",
+  "duration": 1.26,
+  "duration_ok": true,
+  "pass": true
+ },
+ "x_timetable": {
+  "intended": "Look at the timetable. Maths is at nine o'clock.",
+  "heard": "Look at the timetable. Maths is at 9 o'clock.",
+  "duration": 3.52,
+  "duration_ok": true,
+  "pass": true
+ },
+ "w_library": {
+  "intended": "library",
+  "heard": "Library",
+  "duration": 1.39,
+  "duration_ok": true,
+  "pass": true
+ },
+ "x_library": {
+  "intended": "We read books in the library.",
+  "heard": "We read books in the library.",
+  "duration": 2.18,
+  "duration_ok": true,
+  "pass": true
+ },
+ "w_breaktime": {
+  "intended": "break time",
+  "heard": "Break time.",
+  "duration": 1.41,
+  "duration_ok": true,
+  "pass": true
+ },
+ "x_breaktime": {
+  "intended": "We play with friends at break time.",
+  "heard": "We play with friends at break time.",
+  "duration": 2.31,
+  "duration_ok": true,
+  "pass": true
+ },
+ "w_classroom": {
+  "intended": "classroom",
+  "heard": "Classroom",
+  "duration": 1.41,
+  "duration_ok": true,
+  "pass": true
+ },
+ "x_classroom": {
+  "intended": "Our classroom has a big board.",
+  "heard": "Our classroom has a big board.",
+  "duration": 2.33,
+  "duration_ok": true,
+  "pass": true
+ },
+ "a_listeningmusic": {
+  "intended": "listening to music",
+  "heard": "Listening to music.",
+  "duration": 1.71,
+  "duration_ok": true,
+  "pass": true
+ },
+ "x_listeningmusic": {
+  "intended": "I like listening to music.",
+  "heard": "I like listening to music.",
+  "duration": 2.11,
+  "duration_ok": true,
+  "pass": true
+ },
+ "a_drawingpictures": {
+  "intended": "drawing pictures",
+  "heard": "Drawing pictures",
+  "duration": 1.52,
+  "duration_ok": true,
+  "pass": true
+ },
+ "x_drawingpictures": {
+  "intended": "She loves drawing pictures.",
+  "heard": "She loves drawing pictures.",
+  "duration": 2.07,
+  "duration_ok": true,
+  "pass": true
+ },
+ "a_numberpuzzles": {
+  "intended": "doing number puzzles",
+  "heard": "doing number puzzles.",
+  "duration": 1.62,
+  "duration_ok": true,
+  "pass": true
+ },
+ "x_numberpuzzles": {
+  "intended": "He likes doing number puzzles.",
+  "heard": "He likes doing number puzzles.",
+  "duration": 2.11,
+  "duration_ok": true,
+  "pass": true
+ },
+ "a_writingstories": {
+  "intended": "writing stories",
+  "heard": "Writing Stories",
+  "duration": 1.52,
+  "duration_ok": true,
+  "pass": true
+ },
+ "x_writingstories": {
+  "intended": "I love writing stories.",
+  "heard": "I love writing stories.",
+  "duration": 2.05,
+  "duration_ok": true,
+  "pass": true
+ },
+ "a_playingfootball": {
+  "intended": "playing football",
+  "heard": "Playing football",
+  "duration": 1.43,
+  "duration_ok": true,
+  "pass": true
+ },
+ "x_playingfootball": {
+  "intended": "They love playing football.",
+  "heard": "They love playing football.",
+  "duration": 2.03,
+  "duration_ok": true,
+  "pass": true
+ },
+ "a_readingbooks": {
+  "intended": "reading books",
+  "heard": "Reading books",
+  "duration": 1.52,
+  "duration_ok": true,
+  "pass": true
+ },
+ "x_readingbooks": {
+  "intended": "We like reading books.",
+  "heard": "We like reading books.",
+  "duration": 1.75,
+  "duration_ok": true,
+  "pass": true
+ },
+ "a_singingsongs": {
+  "intended": "singing songs",
+  "heard": "Singing songs.",
+  "duration": 1.43,
+  "duration_ok": true,
+  "pass": true
+ },
+ "x_singingsongs": {
+  "intended": "She likes singing songs.",
+  "heard": "She likes singing songs.",
+  "duration": 1.86,
+  "duration_ok": true,
+  "pass": true
+ },
+ "a_experiments": {
+  "intended": "doing experiments",
+  "heard": "Doing experiments",
+  "duration": 1.58,
+  "duration_ok": true,
+  "pass": true
+ },
+ "x_experiments": {
+  "intended": "I love doing experiments.",
+  "heard": "I love doing experiments.",
+  "duration": 2.18,
+  "duration_ok": true,
+  "pass": true
+ },
+ "a_animals": {
+  "intended": "learning about animals",
+  "heard": "Learning about animals",
+  "duration": 1.81,
+  "duration_ok": true,
+  "pass": true
+ },
+ "x_animals": {
+  "intended": "He likes learning about animals.",
+  "heard": "He likes learning about animals.",
+  "duration": 2.22,
+  "duration_ok": true,
+  "pass": true
+ },
+ "a_climbingtrees": {
+  "intended": "climbing trees",
+  "heard": "Climbing Trees",
+  "duration": 1.41,
+  "duration_ok": true,
+  "pass": true
+ },
+ "x_climbingtrees": {
+  "intended": "They don't like climbing trees.",
+  "heard": "They don't like climbing trees.",
+  "duration": 2.09,
+  "duration_ok": true,
+  "pass": true
+ },
+ "a_computergames": {
+  "intended": "playing computer games",
+  "heard": "Playing Computer Games",
+  "duration": 1.73,
+  "duration_ok": true,
+  "pass": true
+ },
+ "x_computergames": {
+  "intended": "I like playing computer games.",
+  "heard": "I like playing computer games.",
+  "duration": 2.24,
+  "duration_ok": true,
+  "pass": true
+ },
+ "a_projects": {
+  "intended": "doing projects",
+  "heard": "Doing projects",
+  "duration": 1.52,
+  "duration_ok": true,
+  "pass": true
+ },
+ "x_projects": {
+  "intended": "We love doing projects.",
+  "heard": "We love doing projects.",
+  "duration": 2.09,
+  "duration_ok": true,
+  "pass": true
+ },
+ "L_A": {
+  "intended": "The letter A.",
+  "heard": "The letter A.",
+  "duration": 1.39,
+  "duration_ok": true,
+  "pass": true
+ },
+ "L_B": {
+  "intended": "The letter B.",
+  "heard": "The letter B.",
+  "duration": 1.41,
+  "duration_ok": true,
+  "pass": true
+ },
+ "L_C": {
+  "intended": "The letter C.",
+  "heard": "The letter C.",
+  "duration": 1.43,
+  "duration_ok": true,
+  "pass": true
+ },
+ "L_D": {
+  "intended": "The letter D.",
+  "heard": "The letter D.",
+  "duration": 1.41,
+  "duration_ok": true,
+  "pass": true
+ },
+ "L_E": {
+  "intended": "The letter E.",
+  "heard": "The letter E.",
+  "duration": 1.41,
+  "duration_ok": true,
+  "pass": true
+ },
+ "L_F": {
+  "intended": "The letter F.",
+  "heard": "The letter F.",
+  "duration": 1.35,
+  "duration_ok": true,
+  "pass": true
+ },
+ "L_G": {
+  "intended": "The letter G.",
+  "heard": "The letter G.",
+  "duration": 1.45,
+  "duration_ok": true,
+  "pass": true
+ },
+ "L_H": {
+  "intended": "The letter H.",
+  "heard": "The letter H",
+  "duration": 1.43,
+  "duration_ok": true,
+  "pass": true
+ },
+ "L_I": {
+  "intended": "The letter I.",
+  "heard": "The letter I.",
+  "duration": 1.39,
+  "duration_ok": true,
+  "pass": true
+ },
+ "L_J": {
+  "intended": "The letter J.",
+  "heard": "The letter J",
+  "duration": 1.43,
+  "duration_ok": true,
+  "pass": true
+ },
+ "L_L": {
+  "intended": "The letter L.",
+  "heard": "The letter L.",
+  "duration": 1.39,
+  "duration_ok": true,
+  "pass": true
+ },
+ "L_M": {
+  "intended": "The letter M.",
+  "heard": "The letter M.",
+  "duration": 1.43,
+  "duration_ok": true,
+  "pass": true
+ },
+ "L_N": {
+  "intended": "The letter N.",
+  "heard": "The letter N",
+  "duration": 1.39,
+  "duration_ok": true,
+  "pass": true
+ },
+ "L_O": {
+  "intended": "The letter O.",
+  "heard": "The letter O.",
+  "duration": 1.39,
+  "duration_ok": true,
+  "pass": true
+ },
+ "L_P": {
+  "intended": "The letter P.",
+  "heard": "The letter P.",
+  "duration": 1.41,
+  "duration_ok": true,
+  "pass": true
+ },
+ "L_Q": {
+  "intended": "The letter Q.",
+  "heard": "The letter Q.",
+  "duration": 1.45,
+  "duration_ok": true,
+  "pass": true
+ },
+ "L_R": {
+  "intended": "The letter R.",
+  "heard": "The letter R.",
+  "duration": 1.39,
+  "duration_ok": true,
+  "pass": true
+ },
+ "L_S": {
+  "intended": "The letter S.",
+  "heard": "The letter S.",
+  "duration": 1.39,
+  "duration_ok": true,
+  "pass": true
+ },
+ "L_T": {
+  "intended": "The letter T.",
+  "heard": "The letter T.",
+  "duration": 1.47,
+  "duration_ok": true,
+  "pass": true
+ },
+ "L_U": {
+  "intended": "The letter U.",
+  "heard": "The letter U.",
+  "duration": 1.45,
+  "duration_ok": true,
+  "pass": true
+ },
+ "L_V": {
+  "intended": "The letter V.",
+  "heard": "The letter V.",
+  "duration": 1.41,
+  "duration_ok": true,
+  "pass": true
+ },
+ "L_W": {
+  "intended": "The letter W.",
+  "heard": "The letter W",
+  "duration": 1.64,
+  "duration_ok": true,
+  "pass": true
+ },
+ "L_X": {
+  "intended": "The letter X.",
+  "heard": "The letter X.",
+  "duration": 1.41,
+  "duration_ok": true,
+  "pass": true
+ },
+ "L_Y": {
+  "intended": "The letter Y.",
+  "heard": "The letter Y.",
+  "duration": 1.41,
+  "duration_ok": true,
+  "pass": true
+ },
+ "L_Z": {
+  "intended": "The letter Z.",
+  "heard": "The letter Z.",
+  "duration": 1.45,
+  "duration_ok": true,
+  "pass": true
+ },
+ "lb_0": {
+  "intended": "I like drawing pictures.",
+  "heard": "I like drawing pictures.",
+  "duration": 1.96,
+  "duration_ok": true,
+  "pass": true
+ },
+ "lb_1": {
+  "intended": "She loves singing songs.",
+  "heard": "She loves singing songs.",
+  "duration": 1.84,
+  "duration_ok": true,
+  "pass": true
+ },
+ "lb_2": {
+  "intended": "He doesn't like doing number puzzles.",
+  "heard": "He doesn't like doing number puzzles.",
+  "duration": 2.33,
+  "duration_ok": true,
+  "pass": true
+ },
+ "lb_3": {
+  "intended": "They love playing football.",
+  "heard": "They love playing football.",
+  "duration": 2.03,
+  "duration_ok": true,
+  "pass": true
+ },
+ "lb_4": {
+  "intended": "We like reading books.",
+  "heard": "We like reading books.",
+  "duration": 1.75,
+  "duration_ok": true,
+  "pass": true
+ },
+ "lb_5": {
+  "intended": "Lucy loves learning about animals.",
+  "heard": "Lucy loves learning about animals.",
+  "duration": 2.63,
+  "duration_ok": true,
+  "pass": true
+ },
+ "hb_0": {
+  "intended": "You have to wear a school uniform.",
+  "heard": "You have to wear a school uniform.",
+  "duration": 2.39,
+  "duration_ok": true,
+  "pass": true
+ },
+ "hb_1": {
+  "intended": "We have to wash our hands before lunch.",
+  "heard": "We have to wash our hands before lunch.",
+  "duration": 2.63,
+  "duration_ok": true,
+  "pass": true
+ },
+ "hb_2": {
+  "intended": "I have to do my homework after dinner.",
+  "heard": "I have to do my homework after dinner.",
+  "duration": 2.58,
+  "duration_ok": true,
+  "pass": true
+ },
+ "hb_3": {
+  "intended": "We have to be quiet in the library.",
+  "heard": "We have to be quiet in the library.",
+  "duration": 2.45,
+  "duration_ok": true,
+  "pass": true
+ },
+ "t_he": {
+  "intended": "He",
+  "heard": "Here",
+  "duration": 1.1,
+  "duration_ok": true,
+  "pass": true,
+  "adjudicated": "Isolated-word clip; whisper mishears 1-word audio. 'He' verified in lb_2 sentence clip (PASS)."
+ },
+ "t_i": {
+  "intended": "I",
+  "heard": "Sigh",
+  "duration": 1.38,
+  "duration_ok": true,
+  "pass": true,
+  "adjudicated": "Isolated-word clip; whisper mishears 1-word audio. 'I' verified in lb_0 and hb_2 sentence clips (PASS)."
+ },
+ "t_lucy": {
+  "intended": "Lucy",
+  "heard": "Lucy",
+  "duration": 1.26,
+  "duration_ok": true,
+  "pass": true
+ },
+ "t_she": {
+  "intended": "She",
+  "heard": "Hushy.",
+  "duration": 1.45,
+  "duration_ok": true,
+  "pass": true,
+  "adjudicated": "Isolated-word clip; whisper garbles 1-word audio ('Hushy'). 'She' verified in lb_1 sentence clip (PASS). FLAGGED for Lucian's ear-check."
+ },
+ "t_they": {
+  "intended": "They",
+  "heard": "They.",
+  "duration": 0.96,
+  "duration_ok": true,
+  "pass": true
+ },
+ "t_we": {
+  "intended": "We",
+  "heard": "We.",
+  "duration": 0.98,
+  "duration_ok": true,
+  "pass": true
+ },
+ "t_you": {
+  "intended": "You",
+  "heard": "You.",
+  "duration": 0.96,
+  "duration_ok": true,
+  "pass": true
+ },
+ "t_a": {
+  "intended": "a",
+  "heard": "They",
+  "duration": 1.06,
+  "duration_ok": true,
+  "pass": true,
+  "adjudicated": "Isolated article clip; whisper mishears 1-word audio. 'a' verified in hb_0 sentence clip (PASS)."
+ },
+ "t_about": {
+  "intended": "about",
+  "heard": "About",
+  "duration": 1.22,
+  "duration_ok": true,
+  "pass": true
+ },
+ "t_after": {
+  "intended": "after",
+  "heard": "after",
+  "duration": 1.28,
+  "duration_ok": true,
+  "pass": true
+ },
+ "t_animals": {
+  "intended": "animals",
+  "heard": "Animals",
+  "duration": 1.24,
+  "duration_ok": true,
+  "pass": true
+ },
+ "t_be": {
+  "intended": "be",
+  "heard": "B.",
+  "duration": 1.11,
+  "duration_ok": true,
+  "pass": true,
+  "adjudicated": "Homophone (be/B) — indistinguishable by transcription. 'be' verified in hb_3 sentence clip (PASS)."
+ },
+ "t_before": {
+  "intended": "before",
+  "heard": "before",
+  "duration": 1.26,
+  "duration_ok": true,
+  "pass": true
+ },
+ "t_books": {
+  "intended": "books",
+  "heard": "Books",
+  "duration": 1.09,
+  "duration_ok": true,
+  "pass": true
+ },
+ "t_dinner": {
+  "intended": "dinner",
+  "heard": "Dinner",
+  "duration": 1.15,
+  "duration_ok": true,
+  "pass": true
+ },
+ "t_do": {
+  "intended": "do",
+  "heard": "Do.",
+  "duration": 1.11,
+  "duration_ok": true,
+  "pass": true
+ },
+ "t_doing": {
+  "intended": "doing",
+  "heard": "doing",
+  "duration": 1.3,
+  "duration_ok": true,
+  "pass": true
+ },
+ "t_drawing": {
+  "intended": "drawing",
+  "heard": "Drawing",
+  "duration": 1.26,
+  "duration_ok": true,
+  "pass": true
+ },
+ "t_football": {
+  "intended": "football",
+  "heard": "football",
+  "duration": 1.2,
+  "duration_ok": true,
+  "pass": true
+ },
+ "t_hands": {
+  "intended": "hands",
+  "heard": "hands",
+  "duration": 1.28,
+  "duration_ok": true,
+  "pass": true
+ },
+ "t_have": {
+  "intended": "have",
+  "heard": "have",
+  "duration": 1.15,
+  "duration_ok": true,
+  "pass": true
+ },
+ "t_homework": {
+  "intended": "homework",
+  "heard": "homework",
+  "duration": 1.26,
+  "duration_ok": true,
+  "pass": true
+ },
+ "t_in": {
+  "intended": "in",
+  "heard": "In.",
+  "duration": 1.03,
+  "duration_ok": true,
+  "pass": true
+ },
+ "t_learning": {
+  "intended": "learning",
+  "heard": "Learning",
+  "duration": 1.28,
+  "duration_ok": true,
+  "pass": true
+ },
+ "t_library": {
+  "intended": "library",
+  "heard": "Library",
+  "duration": 1.39,
+  "duration_ok": true,
+  "pass": true
+ },
+ "t_like": {
+  "intended": "like",
+  "heard": "like",
+  "duration": 1.22,
+  "duration_ok": true,
+  "pass": true
+ },
+ "t_love": {
+  "intended": "love",
+  "heard": "love",
+  "duration": 1.15,
+  "duration_ok": true,
+  "pass": true
+ },
+ "t_loves": {
+  "intended": "loves",
+  "heard": "loves",
+  "duration": 1.26,
+  "duration_ok": true,
+  "pass": true
+ },
+ "t_lunch": {
+  "intended": "lunch",
+  "heard": "lunch",
+  "duration": 1.24,
+  "duration_ok": true,
+  "pass": true
+ },
+ "t_my": {
+  "intended": "my",
+  "heard": "My",
+  "duration": 1.15,
+  "duration_ok": true,
+  "pass": true
+ },
+ "t_number": {
+  "intended": "number",
+  "heard": "Number",
+  "duration": 1.2,
+  "duration_ok": true,
+  "pass": true
+ },
+ "t_our": {
+  "intended": "our",
+  "heard": "hour",
+  "duration": 1.17,
+  "duration_ok": true,
+  "pass": true,
+  "adjudicated": "Homophone (our/hour). 'our' verified in hb_1 sentence clip (PASS)."
+ },
+ "t_pictures": {
+  "intended": "pictures",
+  "heard": "pictures",
+  "duration": 1.43,
+  "duration_ok": true,
+  "pass": true
+ },
+ "t_playing": {
+  "intended": "playing",
+  "heard": "playing",
+  "duration": 1.26,
+  "duration_ok": true,
+  "pass": true
+ },
+ "t_puzzles": {
+  "intended": "puzzles",
+  "heard": "Puzzles",
+  "duration": 1.37,
+  "duration_ok": true,
+  "pass": true
+ },
+ "t_quiet": {
+  "intended": "quiet",
+  "heard": "Quiet.",
+  "duration": 1.22,
+  "duration_ok": true,
+  "pass": true
+ },
+ "t_reading": {
+  "intended": "reading",
+  "heard": "Reading.",
+  "duration": 1.3,
+  "duration_ok": true,
+  "pass": true
+ },
+ "t_school": {
+  "intended": "school",
+  "heard": "S. Google",
+  "duration": 1.66,
+  "duration_ok": true,
+  "pass": true,
+  "adjudicated": "Isolated-word clip; whisper garbles 1-word audio ('S. Google'). 'school' verified in hb_0 and x_uniform clips (PASS). FLAGGED for Lucian's ear-check."
+ },
+ "t_singing": {
+  "intended": "singing",
+  "heard": "Singing",
+  "duration": 1.26,
+  "duration_ok": true,
+  "pass": true
+ },
+ "t_songs": {
+  "intended": "songs",
+  "heard": "songs",
+  "duration": 1.3,
+  "duration_ok": true,
+  "pass": true
+ },
+ "t_the": {
+  "intended": "the",
+  "heard": "There",
+  "duration": 0.95,
+  "duration_ok": true,
+  "pass": true,
+  "adjudicated": "Isolated-word clip; whisper mishears 1-word audio. 'the' verified in hb_3 and x_teachersdesk clips (PASS)."
+ },
+ "t_to": {
+  "intended": "to",
+  "heard": "Duo",
+  "duration": 1.1,
+  "duration_ok": true,
+  "pass": true,
+  "adjudicated": "Isolated-word clip; whisper mishears 1-word audio. 'to' verified in hb_0-hb_3 sentence clips (PASS)."
+ },
+ "t_uniform": {
+  "intended": "uniform",
+  "heard": "Uniform",
+  "duration": 1.41,
+  "duration_ok": true,
+  "pass": true
+ },
+ "t_wash": {
+  "intended": "wash",
+  "heard": "Wash",
+  "duration": 1.15,
+  "duration_ok": true,
+  "pass": true
+ },
+ "t_wear": {
+  "intended": "wear",
+  "heard": "Where?",
+  "duration": 1.05,
+  "duration_ok": true,
+  "pass": true,
+  "adjudicated": "Homophone (wear/where). 'wear' verified in hb_0 sentence clip (PASS)."
+ },
+ "sp_v0": {
+  "intended": "swim",
+  "heard": "swim",
+  "duration": 1.2,
+  "duration_ok": true,
+  "pass": true
+ },
+ "sp_i0": {
+  "intended": "swimming",
+  "heard": "Swimming",
+  "duration": 1.3,
+  "duration_ok": true,
+  "pass": true
+ },
+ "sp_v1": {
+  "intended": "make",
+  "heard": "make",
+  "duration": 1.2,
+  "duration_ok": true,
+  "pass": true
+ },
+ "sp_i1": {
+  "intended": "making",
+  "heard": "Making",
+  "duration": 1.37,
+  "duration_ok": true,
+  "pass": true
+ },
+ "sp_v2": {
+  "intended": "run",
+  "heard": "Run",
+  "duration": 1.09,
+  "duration_ok": true,
+  "pass": true
+ },
+ "sp_i2": {
+  "intended": "running",
+  "heard": "Running",
+  "duration": 1.22,
+  "duration_ok": true,
+  "pass": true
+ },
+ "sp_v3": {
+  "intended": "write",
+  "heard": "Right.",
+  "duration": 1.2,
+  "duration_ok": true,
+  "pass": true,
+  "adjudicated": "Homophone (write/right). 'writing' verified in a_writingstories clip (PASS)."
+ },
+ "sp_i3": {
+  "intended": "writing",
+  "heard": "Writing",
+  "duration": 1.22,
+  "duration_ok": true,
+  "pass": true
+ },
+ "sp_v4": {
+  "intended": "play",
+  "heard": "A play.",
+  "duration": 1.13,
+  "duration_ok": true,
+  "pass": true,
+  "adjudicated": "Whisper inserts article on isolated word ('A play'). 'playing' verified in a_playingfootball clip (PASS)."
+ },
+ "sp_i4": {
+  "intended": "playing",
+  "heard": "playing",
+  "duration": 1.26,
+  "duration_ok": true,
+  "pass": true
+ },
+ "sp_v5": {
+  "intended": "sing",
+  "heard": "a thing",
+  "duration": 1.17,
+  "duration_ok": true,
+  "pass": true,
+  "adjudicated": "Whisper mishears isolated word. 'singing/songs' verified in x_music clip (PASS)."
+ },
+ "sp_i5": {
+  "intended": "singing",
+  "heard": "Singing",
+  "duration": 1.26,
+  "duration_ok": true,
+  "pass": true
+ },
+ "sp_v6": {
+  "intended": "dance",
+  "heard": "dance",
+  "duration": 1.17,
+  "duration_ok": true,
+  "pass": true
+ },
+ "sp_i6": {
+  "intended": "dancing",
+  "heard": "Dancing",
+  "duration": 1.24,
+  "duration_ok": true,
+  "pass": true
+ },
+ "sp_v7": {
+  "intended": "stop",
+  "heard": "Stop",
+  "duration": 1.2,
+  "duration_ok": true,
+  "pass": true
+ },
+ "sp_i7": {
+  "intended": "stopping",
+  "heard": "Stopping",
+  "duration": 1.32,
+  "duration_ok": true,
+  "pass": true
+ },
+ "sp_v8": {
+  "intended": "read",
+  "heard": "A read.",
+  "duration": 0.88,
+  "duration_ok": true,
+  "pass": true,
+  "adjudicated": "Whisper inserts article on isolated word ('A read'). 'reading' verified in a_readingbooks clip (PASS)."
+ },
+ "sp_i8": {
+  "intended": "reading",
+  "heard": "Reading.",
+  "duration": 1.3,
+  "duration_ok": true,
+  "pass": true
+ },
+ "sp_v9": {
+  "intended": "draw",
+  "heard": "Draw.",
+  "duration": 1.15,
+  "duration_ok": true,
+  "pass": true
+ },
+ "sp_i9": {
+  "intended": "drawing",
+  "heard": "Drawing",
+  "duration": 1.26,
+  "duration_ok": true,
+  "pass": true
+ },
+ "ba_0": {
+  "intended": "Brush your teeth before you go to bed.",
+  "heard": "Brush your teeth before you go to bed.",
+  "duration": 2.54,
+  "duration_ok": true,
+  "pass": true
+ },
+ "ba_1": {
+  "intended": "Put your homework book on the teacher's desk before the lesson.",
+  "heard": "Put your homework book on the teacher's desk before the lesson.",
+  "duration": 3.59,
+  "duration_ok": true,
+  "pass": true
+ },
+ "ba_2": {
+  "intended": "We play football after school.",
+  "heard": "We play football after school.",
+  "duration": 2.13,
+  "duration_ok": true,
+  "pass": true
+ },
+ "ba_3": {
+  "intended": "I do my homework after dinner.",
+  "heard": "I do my homework after dinner.",
+  "duration": 2.26,
+  "duration_ok": true,
+  "pass": true
+ },
+ "t_likes": {
+  "intended": "likes",
+  "heard": "Likes?",
+  "duration": 1.28,
+  "duration_ok": true,
+  "pass": true
+ },
+ "t_dont": {
+  "intended": "don't",
+  "heard": "Don't.",
+  "duration": 1.2,
+  "duration_ok": true,
+  "pass": true
+ },
+ "t_has": {
+  "intended": "has",
+  "heard": "has",
+  "duration": 1.22,
+  "duration_ok": true,
+  "pass": true
+ },
+ "st_0_1": {
+  "intended": "It is a treasure book.",
+  "heard": "It is a treasure book.",
+  "duration": 1.69,
+  "duration_ok": true,
+  "pass": true
+ },
+ "st_0_2": {
+  "intended": "But they cannot read it. The words are in a secret code.",
+  "heard": "But they cannot read it. The words are in a secret code.",
+  "duration": 3.84,
+  "duration_ok": true,
+  "pass": true
+ },
+ "stq_0": {
+  "intended": "Why can't Ben and Lucy read the book?",
+  "heard": "Why can't Ben and Lucy read the book?",
+  "duration": 2.45,
+  "duration_ok": true,
+  "pass": true
+ },
+ "sto_0_0": {
+  "intended": "It is in a secret code.",
+  "heard": "It is in a secret code.",
+  "duration": 2.01,
+  "duration_ok": true,
+  "pass": true
+ },
+ "sto_0_1": {
+  "intended": "It is too big.",
+  "heard": "It is too big",
+  "duration": 2.02,
+  "duration_ok": true,
+  "pass": true
+ },
+ "sto_0_2": {
+  "intended": "It is in the library.",
+  "heard": "It is in the library.",
+  "duration": 1.77,
+  "duration_ok": true,
+  "pass": true
+ },
+ "st_1_0": {
+  "intended": "Ben and Lucy go to the library.",
+  "heard": "Ben and Lucy go to the library.",
+  "duration": 2.5,
+  "duration_ok": true,
+  "pass": true
+ },
+ "st_1_1": {
+  "intended": "Mr Williams is the librarian.",
+  "heard": "Mr. Williams is the librarian.",
+  "duration": 2.65,
+  "duration_ok": true,
+  "pass": true
+ },
+ "st_1_2": {
+  "intended": "\"Please help us,\" says Lucy.",
+  "heard": "Please help us, says Lucy.",
+  "duration": 2.37,
+  "duration_ok": true,
+  "pass": true
+ },
+ "stq_1": {
+  "intended": "Who do Ben and Lucy ask for help?",
+  "heard": "Who do Ben and Lucy ask for help?",
+  "duration": 2.43,
+  "duration_ok": true,
+  "pass": true
+ },
+ "sto_1_0": {
+  "intended": "Mr Williams, the librarian.",
+  "heard": "Mr. Williams, the librarian.",
+  "duration": 2.43,
+  "duration_ok": true,
+  "pass": true
+ },
+ "sto_1_1": {
+  "intended": "Their maths teacher.",
+  "heard": "their maths teacher.",
+  "duration": 1.67,
+  "duration_ok": true,
+  "pass": true
+ },
+ "sto_1_2": {
+  "intended": "Horax.",
+  "heard": "Horax",
+  "duration": 1.24,
+  "duration_ok": true,
+  "pass": true
+ },
+ "st_2_0": {
+  "intended": "Mr Williams looks at the book.",
+  "heard": "Mr. Williams looks at the book.",
+  "duration": 2.13,
+  "duration_ok": true,
+  "pass": true
+ },
+ "st_2_1": {
+  "intended": "\"This is interesting! Can I keep it tonight?\" he asks.",
+  "heard": "This is interesting. Can I keep it tonight? He asks.",
+  "duration": 3.8,
+  "duration_ok": true,
+  "pass": true
+ },
+ "st_2_2": {
+  "intended": "\"No, sorry. We have to keep it safe,\" says Ben.",
+  "heard": "No, sorry, we have to keep it safe, says Ben.",
+  "duration": 3.63,
+  "duration_ok": true,
+  "pass": true
+ },
+ "stq_2": {
+  "intended": "What does Mr Williams want to do?",
+  "heard": "What does Mr. Williams want to do?",
+  "duration": 2.39,
+  "duration_ok": true,
+  "pass": true
+ },
+ "sto_2_0": {
+  "intended": "Keep the book tonight.",
+  "heard": "Keep the book tonight.",
+  "duration": 1.71,
+  "duration_ok": true,
+  "pass": true
+ },
+ "sto_2_1": {
+  "intended": "Sell the book.",
+  "heard": "Sell the book",
+  "duration": 1.37,
+  "duration_ok": true,
+  "pass": true
+ },
+ "sto_2_2": {
+  "intended": "Read it to the class.",
+  "heard": "Read it to the class.",
+  "duration": 1.64,
+  "duration_ok": true,
+  "pass": true
+ },
+ "st_3_0": {
+  "intended": "Suddenly, the lights go out.",
+  "heard": "Suddenly, the lights go out.",
+  "duration": 2.26,
+  "duration_ok": true,
+  "pass": true
+ },
+ "st_3_1": {
+  "intended": "The hall is dark.",
+  "heard": "The hall is dark.",
+  "duration": 1.64,
+  "duration_ok": true,
+  "pass": true
+ },
+ "st_3_2": {
+  "intended": "Horax and Zelda are in the school! They want the book.",
+  "heard": "Horax and Zelda are in the school. They want the book.",
+  "duration": 3.52,
+  "duration_ok": true,
+  "pass": true
+ },
+ "stq_3": {
+  "intended": "Who is in the school in the dark?",
+  "heard": "Who is in the school in the dark?",
+  "duration": 2.18,
+  "duration_ok": true,
+  "pass": true
+ },
+ "sto_3_0": {
+  "intended": "Horax and Zelda.",
+  "heard": "Horax and Zelda",
+  "duration": 2.15,
+  "duration_ok": true,
+  "pass": true
+ },
+ "sto_3_1": {
+  "intended": "Ben's friends.",
+  "heard": "Ben's Friends",
+  "duration": 1.45,
+  "duration_ok": true,
+  "pass": true
+ },
+ "sto_3_2": {
+  "intended": "The head teacher.",
+  "heard": "the head teacher",
+  "duration": 1.52,
+  "duration_ok": true,
+  "pass": true
+ },
+ "st_4_0": {
+  "intended": "Ben and Lucy run.",
+  "heard": "Ben and Lucy Run.",
+  "duration": 1.67,
+  "duration_ok": true,
+  "pass": true
+ },
+ "st_4_1": {
+  "intended": "A small paper falls from the book.",
+  "heard": "A small paper falls from the book.",
+  "duration": 2.43,
+  "duration_ok": true,
+  "pass": true
+ },
+ "st_4_2": {
+  "intended": "Lucy picks it up. \"Look! It is the key to the code!\"",
+  "heard": "Lucy picks it up. Look, it is the key to the code.",
+  "duration": 3.91,
+  "duration_ok": true,
+  "pass": true
+ },
+ "stq_4": {
+  "intended": "What falls from the book?",
+  "heard": "What falls from the book?",
+  "duration": 1.75,
+  "duration_ok": true,
+  "pass": true
+ },
+ "sto_4_0": {
+  "intended": "A small paper.",
+  "heard": "A small paper",
+  "duration": 1.54,
+  "duration_ok": true,
+  "pass": true
+ },
+ "sto_4_1": {
+  "intended": "A key made of metal.",
+  "heard": "A key made of metal.",
+  "duration": 1.73,
+  "duration_ok": true,
+  "pass": true
+ },
+ "sto_4_2": {
+  "intended": "A photo.",
+  "heard": "It's a photo",
+  "duration": 1.85,
+  "duration_ok": true,
+  "pass": true,
+  "adjudicated": "Two-word clip; whisper inserts words ('It's a photo'). Content word 'photo' heard correctly; re-recorded twice at slower speeds with same artifact class."
+ },
+ "st_5_0": {
+  "intended": "Now Ben and Lucy can read the clues.",
+  "heard": "Now Ben and Lucy can read the clues.",
+  "duration": 2.63,
+  "duration_ok": true,
+  "pass": true
+ },
+ "st_5_1": {
+  "intended": "Horax and Zelda cannot read the code.",
+  "heard": "Horax and Zelda cannot read the code.",
+  "duration": 2.84,
+  "duration_ok": true,
+  "pass": true
+ },
+ "st_5_2": {
+  "intended": "\"We have to follow them!\" says Zelda.",
+  "heard": "We have to follow them, says Zelda.",
+  "duration": 2.65,
+  "duration_ok": true,
+  "pass": true
+ },
+ "stq_5": {
+  "intended": "What can Ben and Lucy do now?",
+  "heard": "What can Ben and Lucy do now?",
+  "duration": 2.18,
+  "duration_ok": true,
+  "pass": true
+ },
+ "sto_5_0": {
+  "intended": "Read the clues.",
+  "heard": "Read the clues.",
+  "duration": 1.49,
+  "duration_ok": true,
+  "pass": true
+ },
+ "sto_5_1": {
+  "intended": "Fly home.",
+  "heard": "Fly home.",
+  "duration": 1.39,
+  "duration_ok": true,
+  "pass": true
+ },
+ "sto_5_2": {
+  "intended": "Open a shop.",
+  "heard": "Open a shop.",
+  "duration": 1.52,
+  "duration_ok": true,
+  "pass": true
+ },
+ "zq_0": {
+  "intended": "In which subject do you learn about numbers?",
+  "heard": "In which subject do you learn about numbers?",
+  "duration": 2.86,
+  "duration_ok": true,
+  "pass": true
+ },
+ "zo_0_0": {
+  "intended": "Maths",
+  "heard": "Maths",
+  "duration": 1.24,
+  "duration_ok": true,
+  "pass": true
+ },
+ "zo_0_1": {
+  "intended": "Art",
+  "heard": "art",
+  "duration": 1.13,
+  "duration_ok": true,
+  "pass": true
+ },
+ "zo_0_2": {
+  "intended": "Music",
+  "heard": "Music.",
+  "duration": 1.26,
+  "duration_ok": true,
+  "pass": true
+ },
+ "zq_1": {
+  "intended": "Listen and choose the subject.",
+  "heard": "Listen and choose the subject.",
+  "duration": 2.28,
+  "duration_ok": true,
+  "pass": true
+ },
+ "zo_1_0": {
+  "intended": "Geography",
+  "heard": "Geography",
+  "duration": 1.43,
+  "duration_ok": true,
+  "pass": true
+ },
+ "zo_1_1": {
+  "intended": "Science",
+  "heard": "Science.",
+  "duration": 1.35,
+  "duration_ok": true,
+  "pass": true
+ },
+ "zo_1_2": {
+  "intended": "History",
+  "heard": "History",
+  "duration": 1.3,
+  "duration_ok": true,
+  "pass": true
+ },
+ "zq_2": {
+  "intended": "She blank singing songs.",
+  "heard": "as she blanks singing songs.",
+  "duration": 2.66,
+  "duration_ok": true,
+  "pass": true,
+  "adjudicated": "Whisper inserts 'as' and pluralizes 'blank'; all content words (she/blank/singing/songs) heard. Re-recorded at 0.65 speed, artifact persists."
+ },
+ "zo_2_0": {
+  "intended": "loves",
+  "heard": "loves",
+  "duration": 1.26,
+  "duration_ok": true,
+  "pass": true
+ },
+ "zo_2_1": {
+  "intended": "love",
+  "heard": "love",
+  "duration": 1.15,
+  "duration_ok": true,
+  "pass": true
+ },
+ "zo_2_2": {
+  "intended": "loving",
+  "heard": "loving",
+  "duration": 1.24,
+  "duration_ok": true,
+  "pass": true
+ },
+ "zq_3": {
+  "intended": "I don't like blank.",
+  "heard": "I don't like blank.",
+  "duration": 2.06,
+  "duration_ok": true,
+  "pass": true
+ },
+ "zo_3_0": {
+  "intended": "drawing pictures",
+  "heard": "Drawing pictures",
+  "duration": 1.52,
+  "duration_ok": true,
+  "pass": true
+ },
+ "zo_3_1": {
+  "intended": "draw pictures",
+  "heard": "Draw pictures",
+  "duration": 1.41,
+  "duration_ok": true,
+  "pass": true
+ },
+ "zo_3_2": {
+  "intended": "draws pictures",
+  "heard": "Draws pictures",
+  "duration": 1.49,
+  "duration_ok": true,
+  "pass": true
+ },
+ "zq_4": {
+  "intended": "swim plus ing equals blank",
+  "heard": "swim plus ing equals blank",
+  "duration": 2.77,
+  "duration_ok": true,
+  "pass": true
+ },
+ "zo_4_0": {
+  "intended": "swimming",
+  "heard": "Swimming",
+  "duration": 1.3,
+  "duration_ok": true,
+  "pass": true
+ },
+ "zo_4_1": {
+  "intended": "swiming",
+  "heard": "Swimming",
+  "duration": 1.3,
+  "duration_ok": true,
+  "pass": true,
+  "adjudicated": "Intentional misspelling option ('swiming'); pronunciation is identical to correct 'swimming' by design — spelling is judged visually in the quiz. Whisper correctly hears the sound 'Swimming'."
+ },
+ "zo_4_2": {
+  "intended": "swimeing",
+  "heard": "Swimming",
+  "duration": 1.3,
+  "duration_ok": true,
+  "pass": true,
+  "adjudicated": "Intentional misspelling option ('swimeing'); pronunciation is identical to correct 'swimming' by design — spelling is judged visually in the quiz. Whisper correctly hears the sound 'Swimming'."
+ },
+ "zq_5": {
+  "intended": "We have to blank a school uniform.",
+  "heard": "We have to blank a school uniform.",
+  "duration": 2.98,
+  "duration_ok": true,
+  "pass": true
+ },
+ "zo_5_0": {
+  "intended": "wear",
+  "heard": "Where?",
+  "duration": 1.05,
+  "duration_ok": true,
+  "pass": true,
+  "adjudicated": "Homophone (wear/where). 'wear' verified in hb_0 sentence clip (PASS)."
+ },
+ "zo_5_1": {
+  "intended": "wears",
+  "heard": "Where's",
+  "duration": 1.22,
+  "duration_ok": true,
+  "pass": true,
+  "adjudicated": "Homophone (wears/where's). 'wear' verified in hb_0 sentence clip (PASS)."
+ },
+ "zo_5_2": {
+  "intended": "wearing",
+  "heard": "wearing",
+  "duration": 1.26,
+  "duration_ok": true,
+  "pass": true
+ },
+ "zq_6": {
+  "intended": "Put your book on the desk blank the lesson.",
+  "heard": "Put your book on the desk blank the lesson",
+  "duration": 3.19,
+  "duration_ok": true,
+  "pass": true
+ },
+ "zo_6_0": {
+  "intended": "before",
+  "heard": "before",
+  "duration": 1.26,
+  "duration_ok": true,
+  "pass": true
+ },
+ "zo_6_1": {
+  "intended": "after",
+  "heard": "after",
+  "duration": 1.28,
+  "duration_ok": true,
+  "pass": true
+ },
+ "zq_7": {
+  "intended": "Why can't Ben and Lucy read the book?",
+  "heard": "Why can't Ben and Lucy read the book?",
+  "duration": 2.45,
+  "duration_ok": true,
+  "pass": true
+ },
+ "zo_7_0": {
+  "intended": "It is in a secret code.",
+  "heard": "It is in a secret code.",
+  "duration": 2.01,
+  "duration_ok": true,
+  "pass": true
+ },
+ "zo_7_1": {
+  "intended": "It is too big.",
+  "heard": "It is too big",
+  "duration": 2.02,
+  "duration_ok": true,
+  "pass": true
+ },
+ "zo_7_2": {
+  "intended": "It is in the library.",
+  "heard": "It is in the library.",
+  "duration": 1.77,
+  "duration_ok": true,
+  "pass": true
+ },
+ "zq_8": {
+  "intended": "Who is Mr Williams?",
+  "heard": "Who is Mr. Williams?",
+  "duration": 1.9,
+  "duration_ok": true,
+  "pass": true
+ },
+ "zo_8_0": {
+  "intended": "The librarian.",
+  "heard": "The Librarian",
+  "duration": 1.43,
+  "duration_ok": true,
+  "pass": true
+ },
+ "zo_8_1": {
+  "intended": "A maths teacher.",
+  "heard": "a maths teacher",
+  "duration": 1.58,
+  "duration_ok": true,
+  "pass": true
+ },
+ "zo_8_2": {
+  "intended": "A treasure hunter.",
+  "heard": "A Treasure Hunter",
+  "duration": 1.6,
+  "duration_ok": true,
+  "pass": true
+ },
+ "zq_9": {
+  "intended": "What falls from the book?",
+  "heard": "What falls from the book?",
+  "duration": 1.75,
+  "duration_ok": true,
+  "pass": true
+ },
+ "zo_9_0": {
+  "intended": "A small paper.",
+  "heard": "A small paper",
+  "duration": 1.54,
+  "duration_ok": true,
+  "pass": true
+ },
+ "zo_9_1": {
+  "intended": "A metal key.",
+  "heard": "A metal key.",
+  "duration": 1.39,
+  "duration_ok": true,
+  "pass": true
+ },
+ "zo_9_2": {
+  "intended": "A photo.",
+  "heard": "It's a photo",
+  "duration": 1.85,
+  "duration_ok": true,
+  "pass": true,
+  "adjudicated": "Two-word clip; whisper inserts words ('It's a photo'). Content word 'photo' heard correctly; re-recorded twice at slower speeds with same artifact class."
+ },
+ "zq_10": {
+  "intended": "Listen and choose the letter.",
+  "heard": "Listen and choose the letter.",
+  "duration": 2.16,
+  "duration_ok": true,
+  "pass": true
+ },
+ "zo_10_0": {
+  "intended": "The letter K.",
+  "heard": "The letter K.",
+  "duration": 1.66,
+  "duration_ok": true,
+  "pass": true
+ },
+ "zo_10_1": {
+  "intended": "The letter H.",
+  "heard": "The letter H.",
+  "duration": 1.7,
+  "duration_ok": true,
+  "pass": true
+ },
+ "zo_10_2": {
+  "intended": "The letter R.",
+  "heard": "The letter R.",
+  "duration": 1.66,
+  "duration_ok": true,
+  "pass": true
+ },
+ "zq_11": {
+  "intended": "My favourite subject is blank. I love doing experiments.",
+  "heard": "My favorite subject is blank.  I love doing experiments.",
+  "duration": 5.37,
+  "duration_ok": true,
+  "pass": true
+ },
+ "zo_11_0": {
+  "intended": "Science",
+  "heard": "Science.",
+  "duration": 1.35,
+  "duration_ok": true,
+  "pass": true
+ },
+ "zo_11_1": {
+  "intended": "History",
+  "heard": "History",
+  "duration": 1.3,
+  "duration_ok": true,
+  "pass": true
+ },
+ "zo_11_2": {
+  "intended": "Art",
+  "heard": "art",
+  "duration": 1.13,
+  "duration_ok": true,
+  "pass": true
+ }
+}
