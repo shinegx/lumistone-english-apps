@@ -1,0 +1,85 @@
+{
+ "defect": "correct options stored first / fixed order, rendered unshuffled",
+ "before_distribution": {
+  "static_paragraph_checks": {
+   "1": 5
+  },
+  "vocMeaning": {
+   "1": 8
+  },
+  "readQ": {
+   "1": 10
+  },
+  "selfQ": {
+   "1": 12
+  },
+  "purposes": {
+   "1": 5
+  },
+  "skim_purposes": {
+   "1": 3
+  },
+  "vocFill": "bank fixed order = answer sequence (diagonal)",
+  "numbers": "fixed ascending"
+ },
+ "fix": "runtime Fisher-Yates shuffle on every render; answer checked by option value/identity",
+ "verification_390px_playwright": {
+  "loads": 30,
+  "distribution": {
+   "static": {
+    "1": 56,
+    "2": 53,
+    "3": 41
+   },
+   "vm": {
+    "1": 81,
+    "2": 72,
+    "3": 87
+   },
+   "rq": {
+    "1": 98,
+    "2": 101,
+    "3": 101
+   },
+   "sq": {
+    "1": 114,
+    "2": 135,
+    "3": 111
+   },
+   "vf": {
+    "1": 26,
+    "2": 31,
+    "3": 23,
+    "4": 33,
+    "5": 31,
+    "6": 29,
+    "7": 34,
+    "8": 33
+   },
+   "pp": {
+    "1": 37,
+    "2": 53,
+    "3": 60
+   },
+   "sk": {
+    "1": 24,
+    "2": 40,
+    "3": 26
+   },
+   "det": {
+    "1": 31,
+    "2": 31,
+    "3": 32,
+    "4": 32,
+    "5": 24
+   }
+  },
+  "functional": {
+   "wrong_feedback": true,
+   "right_feedback": true,
+   "selfq_score_text": "自查得分：12 / 12 🎉 学精学透！",
+   "stars_after": "12"
+  },
+  "console_errors": []
+ }
+}

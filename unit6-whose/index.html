@@ -655,7 +655,7 @@ function renderSort(){
     </div>
     <div class="sort-sent" id="sortSent"><span>${sentText}</span>${spkBtn(r.sent,true)}</div>
     <div class="bins" id="bins">
-      ${MATERIALS.map(m=>`
+      ${shuffle(MATERIALS).map(m=>`
         <div class="bin" data-mat="${m.id}" ${m.id===o.mat?'data-correct="1"':""}>
           <button class="spk" data-audio="w_${m.id}" aria-label="Listen">${SVG.spk}</button>
           <div class="b-icon">${m.svg?SVG[m.svg]:`<img src="${m.icon}" alt="${m.word}">`}</div>

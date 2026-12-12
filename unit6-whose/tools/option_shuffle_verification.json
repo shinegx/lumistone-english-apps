@@ -1,0 +1,41 @@
+{
+ "defect": "correct options stored first / fixed order, rendered unshuffled",
+ "before_distribution": {
+  "sort_bins": "MATERIALS fixed order every round (correct position varied by material but layout memorizable); detective/listen/builder already shuffled"
+ },
+ "fix": "runtime Fisher-Yates shuffle on every render; answer checked by option value/identity",
+ "verification_390px_playwright": {
+  "loads": 30,
+  "distinct_bin_orders": 27,
+  "orders": {
+   "plastic,paper,wood,metal,glass": 1,
+   "metal,glass,paper,wood,plastic": 1,
+   "plastic,wood,glass,paper,metal": 1,
+   "paper,wood,glass,plastic,metal": 1,
+   "glass,paper,metal,wood,plastic": 1,
+   "metal,wood,glass,paper,plastic": 2,
+   "wood,paper,plastic,glass,metal": 1,
+   "glass,metal,plastic,wood,paper": 1,
+   "wood,metal,glass,paper,plastic": 2,
+   "paper,metal,wood,plastic,glass": 1,
+   "plastic,wood,paper,metal,glass": 1,
+   "paper,glass,wood,plastic,metal": 1,
+   "paper,metal,glass,plastic,wood": 1,
+   "wood,paper,plastic,metal,glass": 1,
+   "glass,wood,paper,plastic,metal": 2,
+   "wood,paper,glass,plastic,metal": 1,
+   "plastic,glass,wood,paper,metal": 1,
+   "metal,glass,paper,plastic,wood": 1,
+   "plastic,metal,paper,wood,glass": 1,
+   "glass,plastic,metal,wood,paper": 1,
+   "metal,plastic,glass,wood,paper": 1,
+   "metal,plastic,glass,paper,wood": 1,
+   "glass,paper,metal,plastic,wood": 1,
+   "wood,metal,plastic,glass,paper": 1,
+   "glass,plastic,paper,wood,metal": 1,
+   "plastic,glass,metal,paper,wood": 1,
+   "glass,wood,metal,plastic,paper": 1
+  },
+  "console_errors": []
+ }
+}
