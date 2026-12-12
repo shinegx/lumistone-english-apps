@@ -8,7 +8,7 @@ must be uniform. Saves tools/option_position_verification.json."""
 import json, os, sys
 from playwright.sync_api import sync_playwright
 
-APP = os.path.expanduser("~/workspace/lumistone-apps/sm2-unit6-people")
+APP = os.path.expanduser("~/workspace/lumistone-apps/sm2/unit6-people")
 URL = "file://" + os.path.join(APP, "index.html")
 LOADS = 20
 

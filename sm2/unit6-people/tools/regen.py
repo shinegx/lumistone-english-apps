@@ -7,7 +7,7 @@ from kokoro_onnx import Kokoro
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from content import build_clips
 
-APP = os.path.expanduser("~/workspace/lumistone-apps/sm2-unit6-people")
+APP = os.path.expanduser("~/workspace/lumistone-apps/sm2/unit6-people")
 OUT = os.path.join(APP, "assets/audio")
 MODELS = os.path.expanduser("~/workspace/sm2_demo/models")
 kokoro = Kokoro(os.path.join(MODELS, "kokoro-v1.0.onnx"),

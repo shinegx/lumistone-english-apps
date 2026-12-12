@@ -5,7 +5,7 @@ icon contact sheet, scripts-off fallback."""
 import asyncio, json, os, sys
 from playwright.async_api import async_playwright
 
-APP = os.path.expanduser("~/workspace/lumistone-apps/sm2-unit6-people")
+APP = os.path.expanduser("~/workspace/lumistone-apps/sm2/unit6-people")
 URL = "file://" + APP + "/index.html"
 EXE = os.path.expanduser("~/workspace/sm2_demo/browser/chrome-linux64/chrome")
 SHOTS = os.path.join(APP, "tools/screenshots")

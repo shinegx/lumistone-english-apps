@@ -5,7 +5,7 @@ Uses faster-whisper (model loaded once). Records to tools/audio_verification.jso
 Adjudicated artifacts can be added to ADJUDICATED with reasons after listening review."""
 import json, os, re, subprocess, sys
 
-APP = os.path.expanduser("~/workspace/lumistone-apps/sm2-unit6-people")
+APP = os.path.expanduser("~/workspace/lumistone-apps/sm2/unit6-people")
 AUDIO = os.path.join(APP, "assets/audio")
 CLIPS = json.load(open(os.path.join(AUDIO, "manifest.json")))
 

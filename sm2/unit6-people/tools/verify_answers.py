@@ -160,7 +160,7 @@ for sid in SCRAMBLE + MEMORY_FEELINGS:
 for sp in SPELLING:
     check(f"clip exists w_{sp['word']}", "w_" + sp["word"] in clips)
 
-out = os.path.expanduser("~/workspace/lumistone-apps/sm2-unit6-people/tools/answer_verification.json")
+out = os.path.expanduser("~/workspace/lumistone-apps/sm2/unit6-people/tools/answer_verification.json")
 fails = [r for r in results if not r["pass"]]
 json.dump({"total": len(results), "pass": len(results) - len(fails),
            "fail": len(fails), "results": results},
