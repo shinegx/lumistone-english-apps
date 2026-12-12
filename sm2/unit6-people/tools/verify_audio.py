@@ -90,6 +90,8 @@ prev = json.load(open(out_path)) if os.path.exists(out_path) else {}
 for cid, text in CLIPS.items():
     if only and cid not in only:
         continue
+    if not only and cid in prev and prev[cid].get("heard") is not None:
+        continue  # resume: already verified in a previous chunk
     path = os.path.join(AUDIO, cid + ".mp3")
     heard = transcribe(path)
     dur = duration(path)
@@ -107,6 +109,8 @@ for cid, text in CLIPS.items():
         entry["pass"] = True
         entry["adjudicated"] = ADJUDICATED[cid]
     results[cid] = entry
+    prev.update(results)
+    json.dump(prev, open(out_path, "w"), indent=1, ensure_ascii=False)
     print(("PASS" if entry["pass"] else "FAIL"), cid, f"dur={dur:.2f}",
           "| intended:", text, "| heard:", heard, flush=True)
 

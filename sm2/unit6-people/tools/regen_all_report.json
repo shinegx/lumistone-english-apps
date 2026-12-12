@@ -1,0 +1,1217 @@
+{
+ "title": {
+  "text": "Super Minds 2, Unit 6. People.",
+  "speed": 0.85,
+  "gain_db": 0.44
+ },
+ "mode_vocab": {
+  "text": "Word Explorer. Tap a card and listen!",
+  "speed": 0.85,
+  "gain_db": 0.78
+ },
+ "mode_workshop": {
+  "text": "Sentence Workshop. Build and spell!",
+  "speed": 0.85,
+  "gain_db": 0.78
+ },
+ "mode_story": {
+  "text": "Story Time. Thunder's birthday.",
+  "speed": 0.85,
+  "gain_db": 0.33
+ },
+ "mode_games": {
+  "text": "Game Zone. Play and win stars!",
+  "speed": 0.85,
+  "gain_db": 0.71
+ },
+ "mode_quiz": {
+  "text": "Challenge Quiz. Show what you know!",
+  "speed": 0.85,
+  "gain_db": 0.76
+ },
+ "g_scramble": {
+  "text": "Word Scramble. Tap the letters in order!",
+  "speed": 0.85,
+  "gain_db": 0.75
+ },
+ "g_memory": {
+  "text": "Memory Match. Find the pairs!",
+  "speed": 0.85,
+  "gain_db": 0.25
+ },
+ "g_listen": {
+  "text": "Listen and Tap. Listen and tap the right one!",
+  "speed": 0.85,
+  "gain_db": 0.74
+ },
+ "fb_great": {
+  "text": "Great job!",
+  "speed": 0.85,
+  "gain_db": -0.31
+ },
+ "fb_yes": {
+  "text": "Yes! That's right!",
+  "speed": 0.85,
+  "gain_db": 0.26
+ },
+ "fb_try": {
+  "text": "Try again!",
+  "speed": 0.85,
+  "gain_db": -0.03
+ },
+ "fb_done": {
+  "text": "Great job! You did it!",
+  "speed": 0.85,
+  "gain_db": 0.48
+ },
+ "fb_perfect": {
+  "text": "Perfect! Well done!",
+  "speed": 0.85,
+  "gain_db": 0.47
+ },
+ "q_listen": {
+  "text": "Listen!",
+  "speed": 0.85,
+  "gain_db": -0.47
+ },
+ "q_feel": {
+  "text": "How do you feel?",
+  "speed": 0.85,
+  "gain_db": 0.16
+ },
+ "w_eyes": {
+  "text": "eyes",
+  "speed": 0.85,
+  "gain_db": -0.6
+ },
+ "x_eyes": {
+  "text": "I have two eyes.",
+  "speed": 0.85,
+  "gain_db": 0.42
+ },
+ "w_hair": {
+  "text": "hair",
+  "speed": 0.85,
+  "gain_db": -0.79
+ },
+ "x_hair": {
+  "text": "Her hair is long.",
+  "speed": 0.85,
+  "gain_db": 0.41
+ },
+ "w_ears": {
+  "text": "ears",
+  "speed": 0.85,
+  "gain_db": -0.72
+ },
+ "x_ears": {
+  "text": "We hear with our ears.",
+  "speed": 0.85,
+  "gain_db": 0.99
+ },
+ "w_glasses": {
+  "text": "glasses",
+  "speed": 0.85,
+  "gain_db": -0.02
+ },
+ "x_glasses": {
+  "text": "Dad wears glasses.",
+  "speed": 0.85,
+  "gain_db": 1.23
+ },
+ "w_nose": {
+  "text": "nose",
+  "speed": 0.85,
+  "gain_db": -1.08
+ },
+ "x_nose": {
+  "text": "Touch your nose.",
+  "speed": 0.85,
+  "gain_db": 0.17
+ },
+ "w_mouth": {
+  "text": "mouth",
+  "speed": 0.76,
+  "gain_db": -0.31
+ },
+ "x_mouth": {
+  "text": "Open your mouth.",
+  "speed": 0.85,
+  "gain_db": 0.02
+ },
+ "w_cheeks": {
+  "text": "cheeks",
+  "speed": 0.76,
+  "gain_db": 0.16
+ },
+ "x_cheeks": {
+  "text": "Her cheeks are pink.",
+  "speed": 0.85,
+  "gain_db": 0.64
+ },
+ "w_chin": {
+  "text": "chin",
+  "speed": 0.76,
+  "gain_db": -0.42
+ },
+ "x_chin": {
+  "text": "This is my chin.",
+  "speed": 0.85,
+  "gain_db": 0.02
+ },
+ "w_face": {
+  "text": "face",
+  "speed": 0.76,
+  "gain_db": 0.07
+ },
+ "x_face": {
+  "text": "Wash your face.",
+  "speed": 0.85,
+  "gain_db": -0.31
+ },
+ "w_happy": {
+  "text": "happy",
+  "speed": 0.85,
+  "gain_db": -0.59
+ },
+ "x_happy": {
+  "text": "I am happy today.",
+  "speed": 0.85,
+  "gain_db": 0.21
+ },
+ "w_sad": {
+  "text": "sad",
+  "speed": 0.76,
+  "gain_db": 0.56
+ },
+ "x_sad": {
+  "text": "She is sad.",
+  "speed": 0.85,
+  "gain_db": -0.01
+ },
+ "w_angry": {
+  "text": "angry",
+  "speed": 0.85,
+  "gain_db": -1.01
+ },
+ "x_angry": {
+  "text": "He is angry.",
+  "speed": 0.85,
+  "gain_db": -0.72
+ },
+ "w_scared": {
+  "text": "scared",
+  "speed": 0.85,
+  "gain_db": -0.25
+ },
+ "x_scared": {
+  "text": "Mia is scared.",
+  "speed": 0.85,
+  "gain_db": -0.62
+ },
+ "w_tired": {
+  "text": "tired",
+  "speed": 0.85,
+  "gain_db": -0.4
+ },
+ "x_tired": {
+  "text": "Dad is tired.",
+  "speed": 0.85,
+  "gain_db": 0.26
+ },
+ "w_excited": {
+  "text": "excited",
+  "speed": 0.85,
+  "gain_db": -0.18
+ },
+ "x_excited": {
+  "text": "We are excited.",
+  "speed": 0.85,
+  "gain_db": -0.15
+ },
+ "w_january": {
+  "text": "January",
+  "speed": 0.85,
+  "gain_db": -0.74
+ },
+ "x_january": {
+  "text": "New Year is in January.",
+  "speed": 0.85,
+  "gain_db": 0.75
+ },
+ "w_february": {
+  "text": "February",
+  "speed": 0.85,
+  "gain_db": -0.48
+ },
+ "x_february": {
+  "text": "Her birthday is in February.",
+  "speed": 0.85,
+  "gain_db": 0.85
+ },
+ "w_march": {
+  "text": "March",
+  "speed": 0.85,
+  "gain_db": -2.28
+ },
+ "x_march": {
+  "text": "My birthday is in March.",
+  "speed": 0.85,
+  "gain_db": 0.92
+ },
+ "w_april": {
+  "text": "April",
+  "speed": 0.85,
+  "gain_db": -0.5
+ },
+ "x_april": {
+  "text": "It rains in April.",
+  "speed": 0.85,
+  "gain_db": 0.54
+ },
+ "w_may": {
+  "text": "May",
+  "speed": 0.85,
+  "gain_db": -1.34
+ },
+ "x_may": {
+  "text": "Our birthdays are in May.",
+  "speed": 0.85,
+  "gain_db": 0.93
+ },
+ "w_june": {
+  "text": "June",
+  "speed": 0.85,
+  "gain_db": -0.38
+ },
+ "x_june": {
+  "text": "Their birthdays are in June.",
+  "speed": 0.85,
+  "gain_db": 0.93
+ },
+ "w_july": {
+  "text": "July",
+  "speed": 0.85,
+  "gain_db": -0.63
+ },
+ "x_july": {
+  "text": "We swim in July.",
+  "speed": 0.85,
+  "gain_db": 0.65
+ },
+ "w_august": {
+  "text": "August",
+  "speed": 0.85,
+  "gain_db": -0.97
+ },
+ "x_august": {
+  "text": "It is hot in August.",
+  "speed": 0.85,
+  "gain_db": 0.87
+ },
+ "w_september": {
+  "text": "September",
+  "speed": 0.85,
+  "gain_db": -1.0
+ },
+ "x_september": {
+  "text": "School starts in September.",
+  "speed": 0.85,
+  "gain_db": 0.72
+ },
+ "w_october": {
+  "text": "October",
+  "speed": 0.85,
+  "gain_db": -0.62
+ },
+ "x_october": {
+  "text": "His birthday is in October.",
+  "speed": 0.85,
+  "gain_db": 1.12
+ },
+ "w_november": {
+  "text": "November",
+  "speed": 0.85,
+  "gain_db": -1.0
+ },
+ "x_november": {
+  "text": "It is cold in November.",
+  "speed": 0.85,
+  "gain_db": 1.13
+ },
+ "w_december": {
+  "text": "December",
+  "speed": 0.85,
+  "gain_db": -0.94
+ },
+ "x_december": {
+  "text": "Their birthdays are in December.",
+  "speed": 0.85,
+  "gain_db": 1.05
+ },
+ "w_cake": {
+  "text": "cake",
+  "speed": 0.85,
+  "gain_db": -1.21
+ },
+ "x_cake": {
+  "text": "I like cake.",
+  "speed": 0.85,
+  "gain_db": -0.73
+ },
+ "w_plane": {
+  "text": "plane",
+  "speed": 0.85,
+  "gain_db": -0.69
+ },
+ "x_plane": {
+  "text": "The plane is big.",
+  "speed": 0.85,
+  "gain_db": 0.14
+ },
+ "w_train": {
+  "text": "train",
+  "speed": 0.85,
+  "gain_db": -0.66
+ },
+ "x_train": {
+  "text": "The train is fast.",
+  "speed": 0.85,
+  "gain_db": 0.14
+ },
+ "w_snail": {
+  "text": "snail",
+  "speed": 0.76,
+  "gain_db": 0.19
+ },
+ "x_snail": {
+  "text": "The snail is slow.",
+  "speed": 0.85,
+  "gain_db": 0.81
+ },
+ "w_mail": {
+  "text": "mail",
+  "speed": 0.85,
+  "gain_db": -1.47
+ },
+ "x_mail": {
+  "text": "Mum reads her mail.",
+  "speed": 0.85,
+  "gain_db": 0.14
+ },
+ "w_day": {
+  "text": "day",
+  "speed": 0.85,
+  "gain_db": -1.01
+ },
+ "x_day": {
+  "text": "Today is a sunny day.",
+  "speed": 0.85,
+  "gain_db": 1.25
+ },
+ "w_play": {
+  "text": "play",
+  "speed": 0.76,
+  "gain_db": -0.74
+ },
+ "x_play": {
+  "text": "We play football.",
+  "speed": 0.85,
+  "gain_db": 0.11
+ },
+ "L_A": {
+  "text": "The letter A.",
+  "speed": 0.85,
+  "gain_db": 0.08
+ },
+ "L_B": {
+  "text": "The letter B.",
+  "speed": 0.85,
+  "gain_db": -0.2
+ },
+ "L_C": {
+  "text": "The letter C.",
+  "speed": 0.85,
+  "gain_db": -0.54
+ },
+ "L_D": {
+  "text": "The letter D.",
+  "speed": 0.85,
+  "gain_db": -0.17
+ },
+ "L_E": {
+  "text": "The letter E.",
+  "speed": 0.85,
+  "gain_db": -0.28
+ },
+ "L_F": {
+  "text": "The letter F.",
+  "speed": 0.85,
+  "gain_db": 0.02
+ },
+ "L_G": {
+  "text": "The letter G.",
+  "speed": 0.85,
+  "gain_db": -0.29
+ },
+ "L_H": {
+  "text": "The letter H.",
+  "speed": 0.85,
+  "gain_db": -0.2
+ },
+ "L_I": {
+  "text": "The letter I.",
+  "speed": 0.85,
+  "gain_db": 0.21
+ },
+ "L_J": {
+  "text": "The letter J.",
+  "speed": 0.85,
+  "gain_db": -0.2
+ },
+ "L_K": {
+  "text": "The letter K.",
+  "speed": 0.85,
+  "gain_db": -0.4
+ },
+ "L_L": {
+  "text": "The letter L.",
+  "speed": 0.85,
+  "gain_db": 0.05
+ },
+ "L_M": {
+  "text": "The letter M.",
+  "speed": 0.85,
+  "gain_db": 0.03
+ },
+ "L_N": {
+  "text": "The letter N.",
+  "speed": 0.85,
+  "gain_db": 0.2
+ },
+ "L_O": {
+  "text": "The letter O.",
+  "speed": 0.85,
+  "gain_db": 0.41
+ },
+ "L_P": {
+  "text": "The letter P.",
+  "speed": 0.85,
+  "gain_db": -0.59
+ },
+ "L_Q": {
+  "text": "The letter Q.",
+  "speed": 0.85,
+  "gain_db": -0.26
+ },
+ "L_R": {
+  "text": "The letter R.",
+  "speed": 0.85,
+  "gain_db": 0.33
+ },
+ "L_S": {
+  "text": "The letter S.",
+  "speed": 0.85,
+  "gain_db": -0.16
+ },
+ "L_T": {
+  "text": "The letter T.",
+  "speed": 0.85,
+  "gain_db": -0.65
+ },
+ "L_U": {
+  "text": "The letter U.",
+  "speed": 0.85,
+  "gain_db": 0.42
+ },
+ "L_V": {
+  "text": "The letter V.",
+  "speed": 0.85,
+  "gain_db": -0.11
+ },
+ "L_W": {
+  "text": "The letter W.",
+  "speed": 0.85,
+  "gain_db": 0.82
+ },
+ "L_X": {
+  "text": "The letter X.",
+  "speed": 0.85,
+  "gain_db": -0.28
+ },
+ "L_Y": {
+  "text": "The letter Y.",
+  "speed": 0.85,
+  "gain_db": 0.4
+ },
+ "L_Z": {
+  "text": "The letter Z.",
+  "speed": 0.85,
+  "gain_db": -0.28
+ },
+ "fb_0": {
+  "text": "I am happy.",
+  "speed": 0.85,
+  "gain_db": -0.04
+ },
+ "fb_1": {
+  "text": "She is tired.",
+  "speed": 0.85,
+  "gain_db": 0.2
+ },
+ "fb_2": {
+  "text": "Are you angry?",
+  "speed": 0.85,
+  "gain_db": -0.38
+ },
+ "fb_3": {
+  "text": "No, I'm not sad.",
+  "speed": 0.85,
+  "gain_db": -0.14
+ },
+ "fb_4": {
+  "text": "They are excited.",
+  "speed": 0.85,
+  "gain_db": 0.02
+ },
+ "fb_5": {
+  "text": "Is he scared?",
+  "speed": 0.85,
+  "gain_db": -0.17
+ },
+ "bb_0": {
+  "text": "Our birthdays are in May.",
+  "speed": 0.85,
+  "copied_from": "x_may.mp3"
+ },
+ "clue_0": {
+  "text": "Mia and I",
+  "speed": 0.85,
+  "gain_db": -0.35
+ },
+ "bb_1": {
+  "text": "Their birthdays are in June.",
+  "speed": 0.85,
+  "copied_from": "x_june.mp3"
+ },
+ "clue_1": {
+  "text": "Mia and Tom",
+  "speed": 0.85,
+  "gain_db": -0.07
+ },
+ "bb_2": {
+  "text": "Our birthdays are in September.",
+  "speed": 0.85,
+  "gain_db": 0.9
+ },
+ "clue_2": {
+  "text": "Tom and I",
+  "speed": 0.85,
+  "gain_db": -0.19
+ },
+ "bb_3": {
+  "text": "Their birthdays are in December.",
+  "speed": 0.85,
+  "copied_from": "x_december.mp3"
+ },
+ "clue_3": {
+  "text": "Mia and Ben",
+  "speed": 0.85,
+  "gain_db": -0.11
+ },
+ "bb_4": {
+  "text": "Our birthdays are in March.",
+  "speed": 0.85,
+  "gain_db": 0.79
+ },
+ "clue_4": {
+  "text": "Ben and I",
+  "speed": 0.85,
+  "gain_db": -0.32
+ },
+ "t_are": {
+  "text": "are",
+  "speed": 0.76,
+  "gain_db": -0.49
+ },
+ "t_december": {
+  "text": "December",
+  "speed": 0.85,
+  "copied_from": "w_december.mp3"
+ },
+ "t_i": {
+  "text": "I",
+  "speed": 0.76,
+  "gain_db": 0.58
+ },
+ "t_im": {
+  "text": "I'm",
+  "speed": 0.85,
+  "gain_db": -0.53
+ },
+ "t_is": {
+  "text": "is",
+  "speed": 0.85,
+  "gain_db": 0.06
+ },
+ "t_june": {
+  "text": "June",
+  "speed": 0.85,
+  "copied_from": "w_june.mp3"
+ },
+ "t_march": {
+  "text": "March",
+  "speed": 0.85,
+  "copied_from": "w_march.mp3"
+ },
+ "t_may": {
+  "text": "May",
+  "speed": 0.85,
+  "copied_from": "w_may.mp3"
+ },
+ "t_no": {
+  "text": "No",
+  "speed": 0.85,
+  "gain_db": -0.58
+ },
+ "t_our": {
+  "text": "Our",
+  "speed": 0.76,
+  "gain_db": -0.27
+ },
+ "t_september": {
+  "text": "September",
+  "speed": 0.85,
+  "copied_from": "w_september.mp3"
+ },
+ "t_she": {
+  "text": "She",
+  "speed": 0.76,
+  "gain_db": 0.05
+ },
+ "t_their": {
+  "text": "Their",
+  "speed": 0.76,
+  "gain_db": -0.64
+ },
+ "t_they": {
+  "text": "They",
+  "speed": 0.85,
+  "gain_db": -1.11
+ },
+ "t_am": {
+  "text": "am",
+  "speed": 0.76,
+  "gain_db": 0.08
+ },
+ "t_angry": {
+  "text": "angry",
+  "speed": 0.85,
+  "copied_from": "w_angry.mp3"
+ },
+ "t_birthdays": {
+  "text": "birthdays",
+  "speed": 0.85,
+  "gain_db": -0.46
+ },
+ "t_excited": {
+  "text": "excited",
+  "speed": 0.85,
+  "copied_from": "w_excited.mp3"
+ },
+ "t_happy": {
+  "text": "happy",
+  "speed": 0.85,
+  "copied_from": "w_happy.mp3"
+ },
+ "t_he": {
+  "text": "he",
+  "speed": 0.76,
+  "gain_db": 0.15
+ },
+ "t_in": {
+  "text": "in",
+  "speed": 0.85,
+  "gain_db": -0.9
+ },
+ "t_isnt": {
+  "text": "isn't",
+  "speed": 0.85,
+  "gain_db": -0.95
+ },
+ "t_not": {
+  "text": "not",
+  "speed": 0.85,
+  "gain_db": -1.86
+ },
+ "t_sad": {
+  "text": "sad",
+  "speed": 0.76,
+  "copied_from": "w_sad.mp3"
+ },
+ "t_scared": {
+  "text": "scared",
+  "speed": 0.85,
+  "copied_from": "w_scared.mp3"
+ },
+ "t_tired": {
+  "text": "tired",
+  "speed": 0.85,
+  "copied_from": "w_tired.mp3"
+ },
+ "t_you": {
+  "text": "you",
+  "speed": 0.85,
+  "gain_db": -0.61
+ },
+ "st_0_0": {
+  "text": "Today is Thunder's birthday.",
+  "speed": 0.85,
+  "gain_db": 0.73
+ },
+ "st_0_1": {
+  "text": "He is excited.",
+  "speed": 0.85,
+  "gain_db": -0.38
+ },
+ "st_0_2": {
+  "text": "Flash, Misty and Whisper come to his party.",
+  "speed": 0.85,
+  "gain_db": 0.83
+ },
+ "stq_0": {
+  "text": "How does Thunder feel?",
+  "speed": 0.85,
+  "gain_db": 0.73
+ },
+ "sto_0_0": {
+  "text": "Excited.",
+  "speed": 0.85,
+  "gain_db": -0.18
+ },
+ "sto_0_1": {
+  "text": "Tired.",
+  "speed": 0.85,
+  "gain_db": -0.49
+ },
+ "sto_0_2": {
+  "text": "Angry.",
+  "speed": 0.85,
+  "gain_db": -1.07
+ },
+ "st_1_0": {
+  "text": "First, they play tug of war.",
+  "speed": 0.85,
+  "gain_db": 0.73
+ },
+ "st_1_1": {
+  "text": "Thunder is strong. He pulls and pulls.",
+  "speed": 0.85,
+  "gain_db": 0.48
+ },
+ "st_1_2": {
+  "text": "His team wins!",
+  "speed": 0.85,
+  "gain_db": 0.44
+ },
+ "stq_1": {
+  "text": "Who wins the tug of war?",
+  "speed": 0.85,
+  "gain_db": 0.55
+ },
+ "sto_1_0": {
+  "text": "Thunder's team.",
+  "speed": 0.85,
+  "gain_db": -0.85
+ },
+ "sto_1_1": {
+  "text": "Misty's team.",
+  "speed": 0.85,
+  "gain_db": -0.43
+ },
+ "sto_1_2": {
+  "text": "Nobody.",
+  "speed": 0.85,
+  "gain_db": -1.11
+ },
+ "st_2_0": {
+  "text": "Next, the three-legged race.",
+  "speed": 0.85,
+  "gain_db": 0.23
+ },
+ "st_2_1": {
+  "text": "Thunder and Flash run fast. Oh no! They fall down.",
+  "speed": 0.85,
+  "gain_db": 0.77
+ },
+ "st_2_2": {
+  "text": "Misty and Whisper win.",
+  "speed": 0.85,
+  "gain_db": 0.95
+ },
+ "stq_2": {
+  "text": "Who wins the three-legged race?",
+  "speed": 0.85,
+  "gain_db": 0.52
+ },
+ "sto_2_0": {
+  "text": "Misty and Whisper.",
+  "speed": 0.85,
+  "gain_db": 0.07
+ },
+ "sto_2_1": {
+  "text": "Thunder and Flash.",
+  "speed": 0.85,
+  "gain_db": -0.06
+ },
+ "sto_2_2": {
+  "text": "Thunder and Misty.",
+  "speed": 0.85,
+  "gain_db": -0.69
+ },
+ "st_3_0": {
+  "text": "Then, pin the tail on the donkey.",
+  "speed": 0.85,
+  "gain_db": 0.76
+ },
+ "st_3_1": {
+  "text": "Thunder wears a blindfold.",
+  "speed": 0.85,
+  "gain_db": 0.81
+ },
+ "st_3_2": {
+  "text": "He pins the tail on the donkey's nose! Everyone laughs.",
+  "speed": 0.85,
+  "gain_db": 0.97
+ },
+ "stq_3": {
+  "text": "Where does Thunder pin the tail?",
+  "speed": 0.85,
+  "gain_db": 0.45
+ },
+ "sto_3_0": {
+  "text": "On the donkey's nose.",
+  "speed": 0.85,
+  "gain_db": 0.33
+ },
+ "sto_3_1": {
+  "text": "On the donkey's tail.",
+  "speed": 0.85,
+  "gain_db": -0.07
+ },
+ "sto_3_2": {
+  "text": "On the wall.",
+  "speed": 0.76,
+  "gain_db": 0.13
+ },
+ "st_4_0": {
+  "text": "Thunder does not win.",
+  "speed": 0.85,
+  "gain_db": 0.34
+ },
+ "st_4_1": {
+  "text": "He feels angry.",
+  "speed": 0.85,
+  "gain_db": 0.0
+ },
+ "st_4_2": {
+  "text": "\"It is my birthday!\" he says.",
+  "speed": 0.85,
+  "gain_db": 0.57
+ },
+ "stq_4": {
+  "text": "How does Thunder feel now?",
+  "speed": 0.85,
+  "gain_db": 0.8
+ },
+ "sto_4_0": {
+  "text": "Angry.",
+  "speed": 0.85,
+  "copied_from": "sto_0_2.mp3"
+ },
+ "sto_4_1": {
+  "text": "Happy.",
+  "speed": 0.85,
+  "gain_db": -0.05
+ },
+ "sto_4_2": {
+  "text": "Excited.",
+  "speed": 0.85,
+  "copied_from": "sto_0_0.mp3"
+ },
+ "st_5_0": {
+  "text": "Misty says, \"Good game, Thunder!\"",
+  "speed": 0.85,
+  "gain_db": 0.26
+ },
+ "st_5_1": {
+  "text": "Thunder smiles. \"Well done!\" he says.",
+  "speed": 0.85,
+  "gain_db": 0.51
+ },
+ "st_5_2": {
+  "text": "He is a good loser. Happy birthday, Thunder!",
+  "speed": 0.85,
+  "gain_db": 0.37
+ },
+ "stq_5": {
+  "text": "What does Thunder say?",
+  "speed": 0.85,
+  "gain_db": 0.25
+ },
+ "sto_5_0": {
+  "text": "Well done!",
+  "speed": 0.85,
+  "gain_db": -0.84
+ },
+ "sto_5_1": {
+  "text": "Go away!",
+  "speed": 0.85,
+  "gain_db": -0.43
+ },
+ "sto_5_2": {
+  "text": "I am tired.",
+  "speed": 0.85,
+  "gain_db": 0.01
+ },
+ "zq_0": {
+  "text": "Touch your blank.",
+  "speed": 0.85,
+  "gain_db": 0.06
+ },
+ "zo_0_0": {
+  "text": "nose",
+  "speed": 0.85,
+  "copied_from": "w_nose.mp3"
+ },
+ "zo_0_1": {
+  "text": "ears",
+  "speed": 0.76,
+  "gain_db": 0.09
+ },
+ "zo_0_2": {
+  "text": "chin",
+  "speed": 0.76,
+  "copied_from": "w_chin.mp3"
+ },
+ "zq_1": {
+  "text": "Listen and choose the word.",
+  "speed": 0.85,
+  "gain_db": 0.73
+ },
+ "zo_1_0": {
+  "text": "glasses",
+  "speed": 0.85,
+  "copied_from": "w_glasses.mp3"
+ },
+ "zo_1_1": {
+  "text": "hair",
+  "speed": 0.85,
+  "copied_from": "w_hair.mp3"
+ },
+ "zo_1_2": {
+  "text": "face",
+  "speed": 0.76,
+  "copied_from": "w_face.mp3"
+ },
+ "zq_2": {
+  "text": "No, I blank not angry.",
+  "speed": 0.85,
+  "gain_db": 0.72
+ },
+ "zo_2_0": {
+  "text": "am",
+  "speed": 0.76,
+  "copied_from": "t_am.mp3"
+ },
+ "zo_2_1": {
+  "text": "is",
+  "speed": 0.85,
+  "copied_from": "t_is.mp3"
+ },
+ "zo_2_2": {
+  "text": "are",
+  "speed": 0.76,
+  "copied_from": "t_are.mp3"
+ },
+ "zq_3": {
+  "text": "She blank tired.",
+  "speed": 0.85,
+  "gain_db": 0.22
+ },
+ "zo_3_0": {
+  "text": "is",
+  "speed": 0.85,
+  "copied_from": "t_is.mp3"
+ },
+ "zo_3_1": {
+  "text": "are",
+  "speed": 0.76,
+  "copied_from": "t_are.mp3"
+ },
+ "zo_3_2": {
+  "text": "am",
+  "speed": 0.76,
+  "copied_from": "t_am.mp3"
+ },
+ "zq_4": {
+  "text": "They blank excited.",
+  "speed": 0.85,
+  "gain_db": 0.41
+ },
+ "zo_4_0": {
+  "text": "are",
+  "speed": 0.76,
+  "copied_from": "t_are.mp3"
+ },
+ "zo_4_1": {
+  "text": "is",
+  "speed": 0.85,
+  "copied_from": "t_is.mp3"
+ },
+ "zo_4_2": {
+  "text": "am",
+  "speed": 0.76,
+  "copied_from": "t_am.mp3"
+ },
+ "zq_5": {
+  "text": "How does she feel?",
+  "speed": 0.85,
+  "gain_db": 0.46
+ },
+ "zo_5_0": {
+  "text": "happy",
+  "speed": 0.85,
+  "copied_from": "w_happy.mp3"
+ },
+ "zo_5_1": {
+  "text": "sad",
+  "speed": 0.76,
+  "copied_from": "w_sad.mp3"
+ },
+ "zo_5_2": {
+  "text": "scared",
+  "speed": 0.85,
+  "copied_from": "w_scared.mp3"
+ },
+ "zq_6": {
+  "text": "Our birthdays are in blank.",
+  "speed": 0.85,
+  "gain_db": 0.94
+ },
+ "zo_6_0": {
+  "text": "May",
+  "speed": 0.85,
+  "copied_from": "w_may.mp3"
+ },
+ "zo_6_1": {
+  "text": "June",
+  "speed": 0.85,
+  "copied_from": "w_june.mp3"
+ },
+ "zo_6_2": {
+  "text": "July",
+  "speed": 0.85,
+  "copied_from": "w_july.mp3"
+ },
+ "zq_7": {
+  "text": "Mia and Tom: blank birthdays are in June.",
+  "speed": 0.85,
+  "gain_db": 0.54
+ },
+ "zo_7_0": {
+  "text": "Their",
+  "speed": 0.76,
+  "copied_from": "t_their.mp3"
+ },
+ "zo_7_1": {
+  "text": "Our",
+  "speed": 0.76,
+  "copied_from": "t_our.mp3"
+ },
+ "zo_7_2": {
+  "text": "My",
+  "speed": 0.85,
+  "gain_db": -0.99
+ },
+ "zq_8": {
+  "text": "Which word has ai?",
+  "speed": 0.85,
+  "gain_db": 1.14
+ },
+ "zo_8_0": {
+  "text": "train",
+  "speed": 0.85,
+  "copied_from": "w_train.mp3"
+ },
+ "zo_8_1": {
+  "text": "cake",
+  "speed": 0.85,
+  "copied_from": "w_cake.mp3"
+ },
+ "zo_8_2": {
+  "text": "day",
+  "speed": 0.85,
+  "copied_from": "w_day.mp3"
+ },
+ "zq_9": {
+  "text": "Listen and choose the month.",
+  "speed": 0.85,
+  "gain_db": 0.23
+ },
+ "zo_9_0": {
+  "text": "October",
+  "speed": 0.85,
+  "copied_from": "w_october.mp3"
+ },
+ "zo_9_1": {
+  "text": "August",
+  "speed": 0.85,
+  "copied_from": "w_august.mp3"
+ },
+ "zo_9_2": {
+  "text": "December",
+  "speed": 0.85,
+  "copied_from": "w_december.mp3"
+ },
+ "zq_10": {
+  "text": "What game do they play first?",
+  "speed": 0.85,
+  "gain_db": 0.3
+ },
+ "zo_10_0": {
+  "text": "Tug of war.",
+  "speed": 0.85,
+  "gain_db": -0.29
+ },
+ "zo_10_1": {
+  "text": "Three-legged race.",
+  "speed": 0.85,
+  "gain_db": 0.49
+ },
+ "zo_10_2": {
+  "text": "Pin the tail on the donkey.",
+  "speed": 0.85,
+  "gain_db": 0.72
+ },
+ "zq_11": {
+  "text": "Thunder is a good blank.",
+  "speed": 0.85,
+  "gain_db": 0.31
+ },
+ "zo_11_0": {
+  "text": "loser",
+  "speed": 0.85,
+  "gain_db": -0.61
+ },
+ "zo_11_1": {
+  "text": "angry",
+  "speed": 0.85,
+  "copied_from": "w_angry.mp3"
+ },
+ "zo_11_2": {
+  "text": "cake",
+  "speed": 0.85,
+  "copied_from": "w_cake.mp3"
+ }
+}

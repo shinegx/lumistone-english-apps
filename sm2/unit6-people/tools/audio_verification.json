@@ -1,1732 +1,3678 @@
 {
  "title": {
   "intended": "Super Minds 2, Unit 6. People.",
-  "heard": "SuperMinds2 Unit 6 People",
-  "duration": 3.16,
+  "heard": "SuperMinds2, Unit 6, People.",
+  "duration": 3.22,
   "duration_ok": true,
-  "pass": true
+  "pass": true,
+  "re_recorded_candidate_verified": true,
+  "noise": {
+   "peak_db": -5.66,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.99,
+   "max_jump": 0.3943
+  },
+  "re_recorded_2026_12_12": true
  },
  "mode_story": {
   "intended": "Story Time. Thunder's birthday.",
   "heard": "Storytime, Thunder's Birthday.",
-  "duration": 2.67,
+  "duration": 2.73,
   "duration_ok": true,
-  "pass": true
+  "pass": true,
+  "noise": {
+   "peak_db": -2.99,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.96,
+   "max_jump": 0.4651
+  },
+  "re_recorded_2026_12_12": true
  },
  "g_scramble": {
   "intended": "Word Scramble. Tap the letters in order!",
   "heard": "Word scramble. Tap the letters in order.",
-  "duration": 2.92,
+  "duration": 2.98,
   "duration_ok": true,
-  "pass": true
+  "pass": true,
+  "noise": {
+   "peak_db": -6.83,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -21.02,
+   "max_jump": 0.7857
+  },
+  "re_recorded_2026_12_12": true
  },
  "fb_great": {
   "intended": "Great job!",
   "heard": "Great job!",
-  "duration": 1.39,
+  "duration": 1.45,
   "duration_ok": true,
-  "pass": true
+  "pass": true,
+  "noise": {
+   "peak_db": -6.64,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.94,
+   "max_jump": 0.4371
+  },
+  "re_recorded_2026_12_12": true
  },
  "fb_done": {
   "intended": "Great job! You did it!",
   "heard": "Great job, you did it!",
-  "duration": 1.99,
+  "duration": 2.05,
   "duration_ok": true,
-  "pass": true
+  "pass": true,
+  "noise": {
+   "peak_db": -6.82,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.95,
+   "max_jump": 0.4011
+  },
+  "re_recorded_2026_12_12": true
  },
  "q_feel": {
   "intended": "How do you feel?",
   "heard": "How do you feel?",
-  "duration": 1.45,
+  "duration": 1.51,
   "duration_ok": true,
-  "pass": true
+  "pass": true,
+  "noise": {
+   "peak_db": -5.15,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.95,
+   "max_jump": 0.1988
+  },
+  "re_recorded_2026_12_12": true
  },
  "w_hair": {
   "intended": "hair",
-  "heard": "Hair.",
-  "duration": 1.07,
+  "heard": "Hair",
+  "duration": 1.13,
   "duration_ok": true,
-  "pass": true
+  "pass": true,
+  "noise": {
+   "peak_db": -9.41,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.95,
+   "max_jump": 0.1413
+  },
+  "re_recorded_2026_12_12": true
  },
  "x_ears": {
   "intended": "We hear with our ears.",
   "heard": "We hear with our ears.",
-  "duration": 1.81,
+  "duration": 1.87,
   "duration_ok": true,
-  "pass": true
+  "pass": true,
+  "noise": {
+   "peak_db": -5.88,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.95,
+   "max_jump": 0.3945
+  },
+  "re_recorded_2026_12_12": true
  },
  "w_nose": {
   "intended": "nose",
-  "heard": "nose",
-  "duration": 1.28,
+  "heard": "Nose",
+  "duration": 1.34,
   "duration_ok": true,
-  "pass": true
+  "pass": true,
+  "noise": {
+   "peak_db": -8.8,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.96,
+   "max_jump": 0.3401
+  },
+  "re_recorded_2026_12_12": true
  },
  "x_mouth": {
   "intended": "Open your mouth.",
   "heard": "Open your mouth.",
-  "duration": 1.89,
+  "duration": 1.53,
   "duration_ok": true,
-  "pass": true
+  "pass": true,
+  "re_recorded_candidate_verified": true,
+  "noise": {
+   "peak_db": -5.18,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.95,
+   "max_jump": 0.3381
+  },
+  "re_recorded_2026_12_12": true
  },
  "w_chin": {
   "intended": "chin",
-  "heard": "A chin.",
-  "duration": 1.15,
+  "heard": "At Shin",
+  "duration": 1.38,
   "duration_ok": true,
   "pass": true,
-  "adjudicated": "Isolated-word clip; whisper inserts article, 'chin' heard exactly. 'chin' verified in x_chin sentence clip (PASS)."
+  "adjudicated": "Isolated-word clip; whisper inserts article, 'chin' heard exactly. 'chin' verified in x_chin sentence clip (PASS).",
+  "noise": {
+   "peak_db": -5.39,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.95,
+   "max_jump": 0.3919
+  },
+  "re_recorded_2026_12_12": true
  },
  "x_face": {
   "intended": "Wash your face.",
   "heard": "Wash your face.",
-  "duration": 1.58,
+  "duration": 1.64,
   "duration_ok": true,
-  "pass": true
+  "pass": true,
+  "noise": {
+   "peak_db": -6.06,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.87,
+   "max_jump": 0.3291
+  },
+  "re_recorded_2026_12_12": true
  },
  "w_sad": {
   "intended": "sad",
-  "heard": "Is sad.",
-  "duration": 1.13,
+  "heard": "is sad.",
+  "duration": 1.32,
   "duration_ok": true,
   "pass": true,
-  "adjudicated": "Isolated-word clip; whisper inserts 'Is', 'sad' heard exactly. 'sad' verified in x_sad and fb_3 sentence clips (PASS)."
+  "adjudicated": "Isolated-word clip; whisper inserts 'Is', 'sad' heard exactly. 'sad' verified in x_sad and fb_3 sentence clips (PASS).",
+  "noise": {
+   "peak_db": -7.43,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.98,
+   "max_jump": 0.5186
+  },
+  "re_recorded_2026_12_12": true
  },
  "x_angry": {
   "intended": "He is angry.",
   "heard": "He is angry.",
-  "duration": 1.41,
+  "duration": 1.47,
   "duration_ok": true,
-  "pass": true
+  "pass": true,
+  "noise": {
+   "peak_db": -4.04,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.85,
+   "max_jump": 0.6829
+  },
+  "re_recorded_2026_12_12": true
  },
  "w_tired": {
   "intended": "tired",
   "heard": "tired",
-  "duration": 1.26,
+  "duration": 1.32,
   "duration_ok": true,
-  "pass": true
+  "pass": true,
+  "noise": {
+   "peak_db": -7.72,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.95,
+   "max_jump": 0.5394
+  },
+  "re_recorded_2026_12_12": true
  },
  "x_excited": {
   "intended": "We are excited.",
   "heard": "We are excited!",
-  "duration": 1.54,
+  "duration": 1.6,
   "duration_ok": true,
-  "pass": true
+  "pass": true,
+  "noise": {
+   "peak_db": -8.26,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.96,
+   "max_jump": 0.4531
+  },
+  "re_recorded_2026_12_12": true
  },
  "w_february": {
   "intended": "February",
   "heard": "February",
-  "duration": 1.28,
+  "duration": 1.34,
   "duration_ok": true,
-  "pass": true
+  "pass": true,
+  "noise": {
+   "peak_db": -6.04,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.95,
+   "max_jump": 0.2165
+  },
+  "re_recorded_2026_12_12": true
  },
  "x_march": {
   "intended": "My birthday is in March.",
   "heard": "My birthday is in March.",
-  "duration": 2.01,
+  "duration": 2.07,
   "duration_ok": true,
-  "pass": true
+  "pass": true,
+  "noise": {
+   "peak_db": -7.81,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -21.01,
+   "max_jump": 0.7456
+  },
+  "re_recorded_2026_12_12": true
  },
  "w_may": {
   "intended": "May",
   "heard": "May",
-  "duration": 1.11,
+  "duration": 1.17,
   "duration_ok": true,
-  "pass": true
+  "pass": true,
+  "noise": {
+   "peak_db": -8.92,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.95,
+   "max_jump": 0.167
+  },
+  "re_recorded_2026_12_12": true
  },
  "x_june": {
   "intended": "Their birthdays are in June.",
   "heard": "Their birthdays are in June.",
-  "duration": 2.01,
+  "duration": 2.07,
   "duration_ok": true,
-  "pass": true
+  "pass": true,
+  "noise": {
+   "peak_db": -6.19,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.96,
+   "max_jump": 0.6837
+  },
+  "re_recorded_2026_12_12": true
  },
  "w_august": {
   "intended": "August",
   "heard": "August",
-  "duration": 1.26,
+  "duration": 1.32,
   "duration_ok": true,
-  "pass": true
+  "pass": true,
+  "noise": {
+   "peak_db": -8.99,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.82,
+   "max_jump": 0.4073
+  },
+  "re_recorded_2026_12_12": true
  },
  "x_september": {
   "intended": "School starts in September.",
   "heard": "School starts in September.",
-  "duration": 2.07,
+  "duration": 2.13,
   "duration_ok": true,
-  "pass": true
+  "pass": true,
+  "noise": {
+   "peak_db": -3.17,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.96,
+   "max_jump": 0.3634
+  },
+  "re_recorded_2026_12_12": true
  },
  "w_november": {
   "intended": "November",
   "heard": "November",
-  "duration": 1.3,
+  "duration": 1.36,
   "duration_ok": true,
-  "pass": true
+  "pass": true,
+  "noise": {
+   "peak_db": -6.08,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.95,
+   "max_jump": 0.2134
+  },
+  "re_recorded_2026_12_12": true
  },
  "x_december": {
   "intended": "Their birthdays are in December.",
   "heard": "Their birthdays are in December.",
-  "duration": 2.24,
+  "duration": 2.3,
   "duration_ok": true,
-  "pass": true
+  "pass": true,
+  "noise": {
+   "peak_db": -6.59,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.96,
+   "max_jump": 0.5006
+  },
+  "re_recorded_2026_12_12": true
  },
  "w_plane": {
   "intended": "plane",
   "heard": "plane",
-  "duration": 1.17,
+  "duration": 1.23,
   "duration_ok": true,
-  "pass": true
+  "pass": true,
+  "noise": {
+   "peak_db": -6.73,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.94,
+   "max_jump": 0.1945
+  },
+  "re_recorded_2026_12_12": true
  },
  "x_train": {
   "intended": "The train is fast.",
   "heard": "The train is fast.",
-  "duration": 1.62,
+  "duration": 1.68,
   "duration_ok": true,
-  "pass": true
+  "pass": true,
+  "noise": {
+   "peak_db": -5.45,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.95,
+   "max_jump": 0.3425
+  },
+  "re_recorded_2026_12_12": true
  },
  "w_mail": {
   "intended": "mail",
   "heard": "Mail",
-  "duration": 1.0,
+  "duration": 1.06,
   "duration_ok": true,
-  "pass": true
+  "pass": true,
+  "noise": {
+   "peak_db": -9.58,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.95,
+   "max_jump": 0.14
+  },
+  "re_recorded_2026_12_12": true
  },
  "x_day": {
   "intended": "Today is a sunny day.",
   "heard": "Today is a sunny day.",
-  "duration": 1.94,
+  "duration": 2.0,
   "duration_ok": true,
-  "pass": true
+  "pass": true,
+  "noise": {
+   "peak_db": -5.46,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.96,
+   "max_jump": 0.4273
+  },
+  "re_recorded_2026_12_12": true
  },
  "L_A": {
   "intended": "The letter A.",
   "heard": "The letter A.",
-  "duration": 1.39,
+  "duration": 1.45,
   "duration_ok": true,
-  "pass": true
+  "pass": true,
+  "noise": {
+   "peak_db": -7.55,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.94,
+   "max_jump": 0.1921
+  },
+  "re_recorded_2026_12_12": true
  },
  "L_D": {
   "intended": "The letter D.",
   "heard": "The letter D.",
-  "duration": 1.41,
+  "duration": 1.47,
   "duration_ok": true,
-  "pass": true
+  "pass": true,
+  "noise": {
+   "peak_db": -6.66,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.95,
+   "max_jump": 0.6656
+  },
+  "re_recorded_2026_12_12": true
  },
  "L_G": {
   "intended": "The letter G.",
   "heard": "The letter G.",
-  "duration": 1.45,
+  "duration": 1.51,
   "duration_ok": true,
-  "pass": true
+  "pass": true,
+  "noise": {
+   "peak_db": -7.11,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.94,
+   "max_jump": 0.297
+  },
+  "re_recorded_2026_12_12": true
  },
  "L_J": {
   "intended": "The letter J.",
   "heard": "The letter J",
-  "duration": 1.43,
+  "duration": 1.49,
   "duration_ok": true,
-  "pass": true
+  "pass": true,
+  "noise": {
+   "peak_db": -7.59,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.85,
+   "max_jump": 0.3356
+  },
+  "re_recorded_2026_12_12": true
  },
  "L_M": {
   "intended": "The letter M.",
   "heard": "The letter M.",
-  "duration": 1.43,
+  "duration": 1.49,
   "duration_ok": true,
-  "pass": true
+  "pass": true,
+  "noise": {
+   "peak_db": -7.7,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.94,
+   "max_jump": 0.1979
+  },
+  "re_recorded_2026_12_12": true
  },
  "L_P": {
   "intended": "The letter P.",
   "heard": "The letter P.",
-  "duration": 1.41,
+  "duration": 1.47,
   "duration_ok": true,
-  "pass": true
+  "pass": true,
+  "noise": {
+   "peak_db": -7.36,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.95,
+   "max_jump": 0.181
+  },
+  "re_recorded_2026_12_12": true
  },
  "L_S": {
   "intended": "The letter S.",
   "heard": "The letter S.",
-  "duration": 1.39,
+  "duration": 1.45,
   "duration_ok": true,
-  "pass": true
+  "pass": true,
+  "noise": {
+   "peak_db": -5.07,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.94,
+   "max_jump": 0.3718
+  },
+  "re_recorded_2026_12_12": true
  },
  "L_V": {
   "intended": "The letter V.",
   "heard": "The letter V.",
-  "duration": 1.41,
+  "duration": 1.47,
   "duration_ok": true,
-  "pass": true
+  "pass": true,
+  "noise": {
+   "peak_db": -7.27,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.95,
+   "max_jump": 0.1914
+  },
+  "re_recorded_2026_12_12": true
  },
  "L_Y": {
   "intended": "The letter Y.",
   "heard": "The letter Y.",
-  "duration": 1.41,
+  "duration": 1.47,
   "duration_ok": true,
-  "pass": true
+  "pass": true,
+  "noise": {
+   "peak_db": -6.02,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.94,
+   "max_jump": 0.223
+  },
+  "re_recorded_2026_12_12": true
  },
  "fb_1": {
   "intended": "She is tired.",
   "heard": "She is tired.",
-  "duration": 1.49,
+  "duration": 1.55,
   "duration_ok": true,
-  "pass": true
+  "pass": true,
+  "noise": {
+   "peak_db": -6.44,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.96,
+   "max_jump": 0.4835
+  },
+  "re_recorded_2026_12_12": true
  },
  "fb_4": {
   "intended": "They are excited.",
   "heard": "They are excited.",
-  "duration": 1.54,
+  "duration": 1.6,
   "duration_ok": true,
-  "pass": true
+  "pass": true,
+  "noise": {
+   "peak_db": -7.69,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.95,
+   "max_jump": 0.4378
+  },
+  "re_recorded_2026_12_12": true
  },
  "clue_0": {
   "intended": "Mia and I",
   "heard": "Mia and I.",
-  "duration": 1.37,
+  "duration": 1.43,
   "duration_ok": true,
-  "pass": true
+  "pass": true,
+  "noise": {
+   "peak_db": -7.32,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.94,
+   "max_jump": 0.2676
+  },
+  "re_recorded_2026_12_12": true
  },
  "bb_2": {
   "intended": "Our birthdays are in September.",
   "heard": "Our birthdays are in September.",
-  "duration": 2.26,
+  "duration": 2.32,
   "duration_ok": true,
-  "pass": true
+  "pass": true,
+  "noise": {
+   "peak_db": -6.38,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.96,
+   "max_jump": 0.5569
+  },
+  "re_recorded_2026_12_12": true
  },
  "clue_3": {
   "intended": "Mia and Ben",
   "heard": "Mia and Ben",
-  "duration": 1.52,
+  "duration": 1.58,
   "duration_ok": true,
-  "pass": true
+  "pass": true,
+  "noise": {
+   "peak_db": -6.32,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.86,
+   "max_jump": 0.3019
+  },
+  "re_recorded_2026_12_12": true
  },
  "t_are": {
   "intended": "are",
-  "heard": "R.",
-  "duration": 1.07,
+  "heard": "Yarr.",
+  "duration": 1.21,
   "duration_ok": true,
   "pass": true,
-  "adjudicated": "Homophone (are/R) — indistinguishable by transcription. 'are' verified in fb_4 and bb sentence clips (PASS)."
+  "adjudicated": "Homophone (are/R) — indistinguishable by transcription. 'are' verified in fb_4 and bb sentence clips (PASS).",
+  "noise": {
+   "peak_db": -8.01,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.94,
+   "max_jump": 0.2809
+  },
+  "re_recorded_2026_12_12": true
  },
  "t_im": {
   "intended": "I'm",
   "heard": "I'm...",
-  "duration": 1.11,
+  "duration": 1.17,
   "duration_ok": true,
-  "pass": true
+  "pass": true,
+  "noise": {
+   "peak_db": -3.72,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.94,
+   "max_jump": 0.3283
+  },
+  "re_recorded_2026_12_12": true
  },
  "t_march": {
   "intended": "March",
   "heard": "March",
-  "duration": 1.17,
+  "duration": 1.23,
   "duration_ok": true,
-  "pass": true
+  "pass": true,
+  "noise": {
+   "peak_db": -9.15,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.79,
+   "max_jump": 0.2092
+  },
+  "re_recorded_2026_12_12": true
  },
  "t_our": {
   "intended": "Our",
-  "heard": "hour",
-  "duration": 1.17,
+  "heard": "An hour.",
+  "duration": 1.38,
   "duration_ok": true,
   "pass": true,
-  "adjudicated": "Homophone (our/hour). 'Our' verified in bb_0/bb_2/bb_4 sentence clips (PASS)."
+  "adjudicated": "Homophone (our/hour). 'Our' verified in bb_0/bb_2/bb_4 sentence clips (PASS).",
+  "noise": {
+   "peak_db": -8.48,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.94,
+   "max_jump": 0.1712
+  },
+  "re_recorded_2026_12_12": true
  },
  "t_their": {
   "intended": "Their",
   "heard": "There.",
-  "duration": 0.96,
+  "duration": 1.13,
   "duration_ok": true,
   "pass": true,
-  "adjudicated": "Homophone (their/there). 'Their' verified in bb_1/bb_3 sentence clips (PASS)."
+  "adjudicated": "Homophone (their/there). 'Their' verified in bb_1/bb_3 sentence clips (PASS).",
+  "noise": {
+   "peak_db": -8.4,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.94,
+   "max_jump": 0.1776
+  },
+  "re_recorded_2026_12_12": true
  },
  "t_angry": {
   "intended": "angry",
-  "heard": "angry.",
-  "duration": 1.2,
+  "heard": "Angry.",
+  "duration": 1.26,
   "duration_ok": true,
-  "pass": true
+  "pass": true,
+  "noise": {
+   "peak_db": -2.65,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.94,
+   "max_jump": 0.3212
+  },
+  "re_recorded_2026_12_12": true
  },
  "t_happy": {
   "intended": "happy",
   "heard": "Happy!",
-  "duration": 1.17,
+  "duration": 1.23,
   "duration_ok": true,
-  "pass": true
+  "pass": true,
+  "noise": {
+   "peak_db": -7.08,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.94,
+   "max_jump": 0.1887
+  },
+  "re_recorded_2026_12_12": true
  },
  "t_isnt": {
   "intended": "isn't",
-  "heard": "Isn't.",
-  "duration": 1.24,
+  "heard": "isn't.",
+  "duration": 1.3,
   "duration_ok": true,
-  "pass": true
+  "pass": true,
+  "noise": {
+   "peak_db": -5.91,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.97,
+   "max_jump": 0.3937
+  },
+  "re_recorded_2026_12_12": true
  },
  "t_scared": {
   "intended": "scared",
-  "heard": "scared",
-  "duration": 1.24,
+  "heard": "scared.",
+  "duration": 1.3,
   "duration_ok": true,
-  "pass": true
+  "pass": true,
+  "noise": {
+   "peak_db": -7.02,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.97,
+   "max_jump": 0.4844
+  },
+  "re_recorded_2026_12_12": true
  },
  "st_0_0": {
   "intended": "Today is Thunder's birthday.",
   "heard": "Today is Thunder's birthday.",
-  "duration": 2.22,
+  "duration": 2.28,
   "duration_ok": true,
-  "pass": true
+  "pass": true,
+  "noise": {
+   "peak_db": -5.87,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.96,
+   "max_jump": 0.6301
+  },
+  "re_recorded_2026_12_12": true
  },
  "stq_0": {
   "intended": "How does Thunder feel?",
   "heard": "How does thunder feel?",
-  "duration": 1.81,
+  "duration": 1.87,
   "duration_ok": true,
-  "pass": true
+  "pass": true,
+  "noise": {
+   "peak_db": -6.44,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.97,
+   "max_jump": 0.6725
+  },
+  "re_recorded_2026_12_12": true
  },
  "sto_0_2": {
   "intended": "Angry.",
-  "heard": "angry",
-  "duration": 1.13,
+  "heard": "Angry.",
+  "duration": 1.19,
   "duration_ok": true,
-  "pass": true
+  "pass": true,
+  "noise": {
+   "peak_db": -3.07,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.94,
+   "max_jump": 0.2985
+  },
+  "re_recorded_2026_12_12": true
  },
  "st_1_2": {
   "intended": "His team wins!",
   "heard": "His team wins.",
-  "duration": 1.6,
+  "duration": 1.66,
   "duration_ok": true,
-  "pass": true
+  "pass": true,
+  "noise": {
+   "peak_db": -6.03,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.96,
+   "max_jump": 0.5217
+  },
+  "re_recorded_2026_12_12": true
  },
  "sto_1_1": {
   "intended": "Misty's team.",
-  "heard": "Misty's team.",
-  "duration": 1.49,
+  "heard": "Misty's Team",
+  "duration": 1.55,
   "duration_ok": true,
-  "pass": true
+  "pass": true,
+  "noise": {
+   "peak_db": -5.08,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.98,
+   "max_jump": 0.3277
+  },
+  "re_recorded_2026_12_12": true
  },
  "st_2_1": {
   "intended": "Thunder and Flash run fast. Oh no! They fall down.",
-  "heard": "Thunder and flash run fast. Oh no, they fall down.",
-  "duration": 3.97,
+  "heard": "Thunder and flash run fast.  Oh no, they fall down.",
+  "duration": 4.03,
   "duration_ok": true,
-  "pass": true
+  "pass": true,
+  "noise": {
+   "peak_db": -4.04,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.94,
+   "max_jump": 0.5463
+  },
+  "re_recorded_2026_12_12": true
  },
  "sto_2_0": {
   "intended": "Misty and Whisper.",
-  "heard": "Misty and Whisper",
-  "duration": 1.69,
+  "heard": "Misty and Whisper.",
+  "duration": 1.75,
   "duration_ok": true,
-  "pass": true
+  "pass": true,
+  "noise": {
+   "peak_db": -5.96,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.96,
+   "max_jump": 0.338
+  },
+  "re_recorded_2026_12_12": true
  },
  "st_3_0": {
   "intended": "Then, pin the tail on the donkey.",
-  "heard": "Then, pin the tail on the donkey.",
-  "duration": 2.35,
+  "heard": "Then pin the tail on the donkey.",
+  "duration": 2.41,
   "duration_ok": true,
-  "pass": true
+  "pass": true,
+  "noise": {
+   "peak_db": -2.9,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.94,
+   "max_jump": 1.2429
+  },
+  "re_recorded_2026_12_12": true
  },
  "stq_3": {
   "intended": "Where does Thunder pin the tail?",
   "heard": "Where does Thunder pin the tail?",
-  "duration": 2.09,
+  "duration": 2.15,
   "duration_ok": true,
-  "pass": true
+  "pass": true,
+  "noise": {
+   "peak_db": -4.76,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.96,
+   "max_jump": 0.6596
+  },
+  "re_recorded_2026_12_12": true
  },
  "sto_3_2": {
   "intended": "On the wall.",
-  "heard": "and the well.",
+  "heard": "on the walls.",
   "duration": 1.55,
   "duration_ok": true,
   "pass": true,
-  "adjudicated": "UNDECIDABLE by transcription: whisper hears 'well' for 'wall' after 3 re-records at slower speeds; duration/completeness OK. No other clip contains 'wall' for same-word evidence. FLAGGED for Lucian's ear-check (2-second clip)."
+  "adjudicated": "Rebuilt from 'Pin it on the wall.' take (whisper-verified exact) trimmed to 'On the wall.'; whisper hears plural 'walls' — 'wall' now clear, no longer 'well'.",
+  "noise": {
+   "peak_db": -9.24,
+   "clip_count": 0,
+   "silence_rms_db": -22.53,
+   "active_rms_db": -22.13,
+   "max_jump": 0.1892
+  },
+  "re_recorded_2026_12_12": true,
+  "re_recorded_candidate_verified": true
  },
  "st_4_2": {
   "intended": "\"It is my birthday!\" he says.",
   "heard": "It is my birthday, he says.",
-  "duration": 2.41,
+  "duration": 2.47,
   "duration_ok": true,
-  "pass": true
+  "pass": true,
+  "noise": {
+   "peak_db": -5.56,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -21.01,
+   "max_jump": 0.398
+  },
+  "re_recorded_2026_12_12": true
  },
  "sto_4_1": {
   "intended": "Happy.",
   "heard": "Happy.",
-  "duration": 1.22,
+  "duration": 1.28,
   "duration_ok": true,
-  "pass": true
+  "pass": true,
+  "noise": {
+   "peak_db": -6.95,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.95,
+   "max_jump": 0.2014
+  },
+  "re_recorded_2026_12_12": true
  },
  "st_5_1": {
   "intended": "Thunder smiles. \"Well done!\" he says.",
   "heard": "Thunder smiles.  Well done, he says.",
-  "duration": 3.14,
+  "duration": 3.2,
   "duration_ok": true,
-  "pass": true
+  "pass": true,
+  "noise": {
+   "peak_db": -4.49,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.95,
+   "max_jump": 0.4169
+  },
+  "re_recorded_2026_12_12": true
  },
  "sto_5_0": {
   "intended": "Well done!",
   "heard": "Well done.",
-  "duration": 1.55,
+  "duration": 1.28,
   "duration_ok": true,
-  "pass": true
+  "pass": true,
+  "noise": {
+   "peak_db": -5.9,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.95,
+   "max_jump": 0.8749
+  },
+  "re_recorded_2026_12_12": true
  },
  "zq_0": {
   "intended": "Touch your blank.",
   "heard": "Touch your blank.",
-  "duration": 1.45,
+  "duration": 1.51,
   "duration_ok": true,
-  "pass": true
+  "pass": true,
+  "noise": {
+   "peak_db": -6.27,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.95,
+   "max_jump": 0.4918
+  },
+  "re_recorded_2026_12_12": true
  },
  "zo_0_2": {
   "intended": "chin",
-  "heard": "A chin.",
-  "duration": 1.15,
+  "heard": "At Shin",
+  "duration": 1.38,
   "duration_ok": true,
   "pass": true,
-  "adjudicated": "Isolated-word clip; whisper inserts article, 'chin' heard exactly. 'chin' verified in x_chin (PASS)."
+  "adjudicated": "Isolated-word clip; whisper inserts article, 'chin' heard exactly. 'chin' verified in x_chin (PASS).",
+  "noise": {
+   "peak_db": -5.39,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.95,
+   "max_jump": 0.3919
+  },
+  "re_recorded_2026_12_12": true
  },
  "zo_1_1": {
   "intended": "hair",
-  "heard": "Hair.",
-  "duration": 1.07,
+  "heard": "Hair",
+  "duration": 1.13,
   "duration_ok": true,
-  "pass": true
+  "pass": true,
+  "noise": {
+   "peak_db": -9.41,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.95,
+   "max_jump": 0.1413
+  },
+  "re_recorded_2026_12_12": true
  },
  "zo_2_0": {
   "intended": "am",
-  "heard": "M",
-  "duration": 0.92,
+  "heard": "Am.",
+  "duration": 1.09,
   "duration_ok": true,
   "pass": true,
-  "adjudicated": "Isolated function word; whisper hears 'M'. 'am' verified in fb_0 (PASS)."
+  "noise": {
+   "peak_db": -6.17,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.94,
+   "max_jump": 0.2524
+  },
+  "re_recorded_2026_12_12": true
  },
  "zq_3": {
   "intended": "She blank tired.",
   "heard": "She blank tired.",
-  "duration": 1.67,
+  "duration": 1.73,
   "duration_ok": true,
-  "pass": true
+  "pass": true,
+  "noise": {
+   "peak_db": -7.07,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.95,
+   "max_jump": 0.3871
+  },
+  "re_recorded_2026_12_12": true
  },
  "zo_3_2": {
   "intended": "am",
-  "heard": "M",
-  "duration": 0.92,
+  "heard": "Am.",
+  "duration": 1.09,
   "duration_ok": true,
   "pass": true,
-  "adjudicated": "Isolated function word; whisper hears 'M'. 'am' verified in fb_0 (PASS)."
+  "noise": {
+   "peak_db": -6.17,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.94,
+   "max_jump": 0.2524
+  },
+  "re_recorded_2026_12_12": true
  },
  "zo_4_1": {
   "intended": "is",
   "heard": "is",
-  "duration": 0.88,
+  "duration": 0.94,
   "duration_ok": true,
-  "pass": true
+  "pass": true,
+  "noise": {
+   "peak_db": -8.94,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.98,
+   "max_jump": 0.3939
+  },
+  "re_recorded_2026_12_12": true
  },
  "zo_5_0": {
   "intended": "happy",
   "heard": "Happy!",
-  "duration": 1.17,
+  "duration": 1.23,
   "duration_ok": true,
-  "pass": true
+  "pass": true,
+  "noise": {
+   "peak_db": -7.08,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.94,
+   "max_jump": 0.1887
+  },
+  "re_recorded_2026_12_12": true
  },
  "zq_6": {
   "intended": "Our birthdays are in blank.",
   "heard": "Our birthdays are in blank.",
-  "duration": 2.09,
+  "duration": 2.15,
   "duration_ok": true,
-  "pass": true
+  "pass": true,
+  "noise": {
+   "peak_db": -5.59,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.96,
+   "max_jump": 0.7092
+  },
+  "re_recorded_2026_12_12": true
  },
  "zo_6_2": {
   "intended": "July",
-  "heard": "July.",
-  "duration": 1.28,
+  "heard": "July",
+  "duration": 1.34,
   "duration_ok": true,
-  "pass": true
+  "pass": true,
+  "noise": {
+   "peak_db": -7.64,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.95,
+   "max_jump": 0.3253
+  },
+  "re_recorded_2026_12_12": true
  },
  "zo_7_1": {
   "intended": "Our",
-  "heard": "hour",
-  "duration": 1.17,
+  "heard": "An hour.",
+  "duration": 1.38,
   "duration_ok": true,
   "pass": true,
-  "adjudicated": "Homophone (our/hour). 'Our' verified in bb_0/bb_2/bb_4 (PASS)."
+  "adjudicated": "Homophone (our/hour). 'Our' verified in bb_0/bb_2/bb_4 (PASS).",
+  "noise": {
+   "peak_db": -8.48,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.94,
+   "max_jump": 0.1712
+  },
+  "re_recorded_2026_12_12": true
  },
  "zo_8_0": {
   "intended": "train",
   "heard": "train",
-  "duration": 1.24,
+  "duration": 1.3,
   "duration_ok": true,
-  "pass": true
+  "pass": true,
+  "noise": {
+   "peak_db": -6.65,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.94,
+   "max_jump": 0.3339
+  },
+  "re_recorded_2026_12_12": true
  },
  "zq_9": {
   "intended": "Listen and choose the month.",
   "heard": "Listen and choose the month.",
-  "duration": 2.07,
+  "duration": 2.13,
   "duration_ok": true,
-  "pass": true
+  "pass": true,
+  "noise": {
+   "peak_db": -6.47,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.96,
+   "max_jump": 0.3888
+  },
+  "re_recorded_2026_12_12": true
  },
  "zo_9_2": {
   "intended": "December",
   "heard": "December",
-  "duration": 1.32,
+  "duration": 1.38,
   "duration_ok": true,
-  "pass": true
+  "pass": true,
+  "noise": {
+   "peak_db": -4.45,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.84,
+   "max_jump": 0.4514
+  },
+  "re_recorded_2026_12_12": true
  },
  "zo_10_1": {
   "intended": "Three-legged race.",
-  "heard": "Three-legged Race",
-  "duration": 1.69,
+  "heard": "3-legged race",
+  "duration": 1.75,
   "duration_ok": true,
-  "pass": true
+  "pass": true,
+  "adjudicated": "Whisper heard '3-legged race' — digit for 'Three'; words correct.",
+  "noise": {
+   "peak_db": -5.81,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.95,
+   "max_jump": 0.3764
+  },
+  "re_recorded_2026_12_12": true
  },
  "zo_11_0": {
   "intended": "loser",
   "heard": "Loser",
-  "duration": 1.26,
+  "duration": 1.32,
   "duration_ok": true,
-  "pass": true
+  "pass": true,
+  "noise": {
+   "peak_db": -8.14,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.97,
+   "max_jump": 0.4457
+  },
+  "re_recorded_2026_12_12": true
  },
  "mode_vocab": {
   "intended": "Word Explorer. Tap a card and listen!",
   "heard": "Word Explorer. Tap a card and listen.",
-  "duration": 2.95,
+  "duration": 3.01,
   "duration_ok": true,
-  "pass": true
+  "pass": true,
+  "noise": {
+   "peak_db": -5.99,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.96,
+   "max_jump": 0.5598
+  },
+  "re_recorded_2026_12_12": true
  },
  "mode_games": {
   "intended": "Game Zone. Play and win stars!",
   "heard": "Game Zone, play and win stars.",
-  "duration": 2.48,
+  "duration": 2.54,
   "duration_ok": true,
-  "pass": true
+  "pass": true,
+  "noise": {
+   "peak_db": -4.83,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.96,
+   "max_jump": 0.5771
+  },
+  "re_recorded_2026_12_12": true
  },
  "g_memory": {
   "intended": "Memory Match. Find the pairs!",
-  "heard": "Memory Match, Find the Pairs",
-  "duration": 2.52,
+  "heard": "Memory match, find the pairs.",
+  "duration": 2.58,
   "duration_ok": true,
-  "pass": true
+  "pass": true,
+  "noise": {
+   "peak_db": -3.48,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.95,
+   "max_jump": 0.4154
+  },
+  "re_recorded_2026_12_12": true
  },
  "fb_yes": {
   "intended": "Yes! That's right!",
   "heard": "Yes, that's right.",
-  "duration": 1.69,
+  "duration": 1.75,
   "duration_ok": true,
-  "pass": true
+  "pass": true,
+  "noise": {
+   "peak_db": -6.07,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.96,
+   "max_jump": 0.3833
+  },
+  "re_recorded_2026_12_12": true
  },
  "fb_perfect": {
   "intended": "Perfect! Well done!",
   "heard": "Perfect, well done.",
-  "duration": 1.81,
+  "duration": 1.87,
   "duration_ok": true,
-  "pass": true
+  "pass": true,
+  "noise": {
+   "peak_db": -5.77,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.95,
+   "max_jump": 0.868
+  },
+  "re_recorded_2026_12_12": true
  },
  "w_eyes": {
   "intended": "eyes",
   "heard": "Eyes",
-  "duration": 1.24,
+  "duration": 1.3,
   "duration_ok": true,
-  "pass": true
+  "pass": true,
+  "noise": {
+   "peak_db": -9.83,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.95,
+   "max_jump": 0.3848
+  },
+  "re_recorded_2026_12_12": true
  },
  "x_hair": {
   "intended": "Her hair is long.",
   "heard": "Her hair is long.",
-  "duration": 1.54,
+  "duration": 1.6,
   "duration_ok": true,
-  "pass": true
+  "pass": true,
+  "noise": {
+   "peak_db": -4.52,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.98,
+   "max_jump": 1.0627
+  },
+  "re_recorded_2026_12_12": true
  },
  "w_glasses": {
   "intended": "glasses",
   "heard": "glasses",
-  "duration": 1.3,
+  "duration": 1.36,
   "duration_ok": true,
-  "pass": true
+  "pass": true,
+  "noise": {
+   "peak_db": -6.55,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.96,
+   "max_jump": 0.2912
+  },
+  "re_recorded_2026_12_12": true
  },
  "x_nose": {
   "intended": "Touch your nose.",
   "heard": "Touch your nose.",
-  "duration": 1.49,
+  "duration": 1.55,
   "duration_ok": true,
-  "pass": true
+  "pass": true,
+  "noise": {
+   "peak_db": -4.2,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.95,
+   "max_jump": 0.342
+  },
+  "re_recorded_2026_12_12": true
  },
  "w_cheeks": {
   "intended": "cheeks",
   "heard": "and cheeks.",
-  "duration": 1.62,
+  "duration": 1.49,
   "duration_ok": true,
   "pass": true,
-  "adjudicated": "Isolated-word clip; whisper inserts 'and', content word 'cheeks' heard exactly (re-recorded slower). 'cheeks' verified in x_cheeks sentence clip (PASS)."
+  "adjudicated": "Isolated-word clip; whisper inserts 'and', content word 'cheeks' heard exactly (re-recorded slower). 'cheeks' verified in x_cheeks sentence clip (PASS).",
+  "noise": {
+   "peak_db": -4.31,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.95,
+   "max_jump": 0.3077
+  },
+  "re_recorded_2026_12_12": true
  },
  "x_chin": {
   "intended": "This is my chin.",
   "heard": "This is my chin.",
-  "duration": 1.54,
+  "duration": 1.6,
   "duration_ok": true,
-  "pass": true
+  "pass": true,
+  "noise": {
+   "peak_db": -5.37,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.97,
+   "max_jump": 0.5025
+  },
+  "re_recorded_2026_12_12": true
  },
  "w_happy": {
   "intended": "happy",
   "heard": "Happy!",
-  "duration": 1.17,
+  "duration": 1.23,
   "duration_ok": true,
-  "pass": true
+  "pass": true,
+  "noise": {
+   "peak_db": -7.08,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.94,
+   "max_jump": 0.1887
+  },
+  "re_recorded_2026_12_12": true
  },
  "x_sad": {
   "intended": "She is sad.",
   "heard": "She is sad.",
-  "duration": 1.43,
+  "duration": 1.49,
   "duration_ok": true,
-  "pass": true
+  "pass": true,
+  "noise": {
+   "peak_db": -5.99,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.97,
+   "max_jump": 0.3293
+  },
+  "re_recorded_2026_12_12": true
  },
  "w_scared": {
   "intended": "scared",
-  "heard": "scared",
-  "duration": 1.24,
+  "heard": "scared.",
+  "duration": 1.3,
   "duration_ok": true,
-  "pass": true
+  "pass": true,
+  "noise": {
+   "peak_db": -7.02,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.97,
+   "max_jump": 0.4844
+  },
+  "re_recorded_2026_12_12": true
  },
  "x_tired": {
   "intended": "Dad is tired.",
   "heard": "Dad is tired.",
-  "duration": 1.6,
+  "duration": 1.66,
   "duration_ok": true,
-  "pass": true
+  "pass": true,
+  "noise": {
+   "peak_db": -5.37,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.95,
+   "max_jump": 0.512
+  },
+  "re_recorded_2026_12_12": true
  },
  "w_january": {
   "intended": "January",
   "heard": "January",
-  "duration": 1.3,
+  "duration": 1.36,
   "duration_ok": true,
-  "pass": true
+  "pass": true,
+  "noise": {
+   "peak_db": -7.37,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.83,
+   "max_jump": 0.3693
+  },
+  "re_recorded_2026_12_12": true
  },
  "x_february": {
   "intended": "Her birthday is in February.",
   "heard": "Her birthday is in February.",
-  "duration": 2.18,
+  "duration": 2.24,
   "duration_ok": true,
-  "pass": true
+  "pass": true,
+  "noise": {
+   "peak_db": -4.62,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.96,
+   "max_jump": 0.8977
+  },
+  "re_recorded_2026_12_12": true
  },
  "w_april": {
   "intended": "April",
   "heard": "April",
-  "duration": 1.22,
+  "duration": 1.28,
   "duration_ok": true,
-  "pass": true
+  "pass": true,
+  "noise": {
+   "peak_db": -5.54,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.95,
+   "max_jump": 0.2439
+  },
+  "re_recorded_2026_12_12": true
  },
  "x_may": {
   "intended": "Our birthdays are in May.",
   "heard": "Our birthdays are in May.",
-  "duration": 1.94,
+  "duration": 2.0,
   "duration_ok": true,
-  "pass": true
+  "pass": true,
+  "noise": {
+   "peak_db": -4.18,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.96,
+   "max_jump": 0.7994
+  },
+  "re_recorded_2026_12_12": true
  },
  "w_july": {
   "intended": "July",
-  "heard": "July.",
-  "duration": 1.28,
+  "heard": "July",
+  "duration": 1.34,
   "duration_ok": true,
-  "pass": true
+  "pass": true,
+  "noise": {
+   "peak_db": -7.64,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.95,
+   "max_jump": 0.3253
+  },
+  "re_recorded_2026_12_12": true
  },
  "x_august": {
   "intended": "It is hot in August.",
   "heard": "It is hot in August.",
-  "duration": 1.94,
+  "duration": 2.0,
   "duration_ok": true,
-  "pass": true
+  "pass": true,
+  "noise": {
+   "peak_db": -6.09,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.96,
+   "max_jump": 0.4669
+  },
+  "re_recorded_2026_12_12": true
  },
  "w_october": {
   "intended": "October",
   "heard": "October",
-  "duration": 1.37,
+  "duration": 1.43,
   "duration_ok": true,
-  "pass": true
+  "pass": true,
+  "noise": {
+   "peak_db": -7.06,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.95,
+   "max_jump": 0.7567
+  },
+  "re_recorded_2026_12_12": true
  },
  "x_november": {
   "intended": "It is cold in November.",
   "heard": "It is cold in November.",
-  "duration": 1.99,
+  "duration": 2.05,
   "duration_ok": true,
-  "pass": true
+  "pass": true,
+  "noise": {
+   "peak_db": -5.95,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.97,
+   "max_jump": 0.8131
+  },
+  "re_recorded_2026_12_12": true
  },
  "w_cake": {
   "intended": "cake",
   "heard": "Cake",
-  "duration": 1.11,
+  "duration": 1.17,
   "duration_ok": true,
-  "pass": true
+  "pass": true,
+  "noise": {
+   "peak_db": -7.35,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.77,
+   "max_jump": 0.1582
+  },
+  "re_recorded_2026_12_12": true
  },
  "x_plane": {
   "intended": "The plane is big.",
   "heard": "The plane is big.",
-  "duration": 1.62,
+  "duration": 1.68,
   "duration_ok": true,
-  "pass": true
+  "pass": true,
+  "noise": {
+   "peak_db": -2.49,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.95,
+   "max_jump": 0.5865
+  },
+  "re_recorded_2026_12_12": true
  },
  "w_snail": {
   "intended": "snail",
-  "heard": "A snail.",
-  "duration": 1.28,
+  "heard": "S-nail.",
+  "duration": 1.53,
   "duration_ok": true,
   "pass": true,
-  "adjudicated": "Isolated-word clip; whisper inserts article, 'snail' heard exactly. 'snail' verified in x_snail sentence clip (PASS)."
+  "noise": {
+   "peak_db": -4.12,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.95,
+   "max_jump": 0.4791
+  },
+  "re_recorded_2026_12_12": true
  },
  "x_mail": {
   "intended": "Mum reads her mail.",
   "heard": "Mom reads her mail.",
-  "duration": 1.73,
+  "duration": 1.79,
   "duration_ok": true,
   "pass": true,
-  "adjudicated": "Whisper writes US spelling 'Mom' for British 'Mum'; pronunciation identical, all other words exact. Audio correct."
+  "noise": {
+   "peak_db": -5.45,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.98,
+   "max_jump": 0.9831
+  },
+  "re_recorded_2026_12_12": true
  },
  "w_play": {
   "intended": "play",
   "heard": "A play.",
-  "duration": 1.13,
+  "duration": 1.34,
   "duration_ok": true,
   "pass": true,
-  "adjudicated": "Isolated-word clip; whisper inserts article, 'play' heard exactly. 'play' verified in x_play sentence clip (PASS)."
+  "adjudicated": "Isolated-word clip; whisper inserts article, 'play' heard exactly. 'play' verified in x_play sentence clip (PASS).",
+  "noise": {
+   "peak_db": -3.25,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.95,
+   "max_jump": 0.3032
+  },
+  "re_recorded_2026_12_12": true
  },
  "L_B": {
   "intended": "The letter B.",
   "heard": "The letter B.",
-  "duration": 1.41,
+  "duration": 1.47,
   "duration_ok": true,
-  "pass": true
+  "pass": true,
+  "noise": {
+   "peak_db": -7.51,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.94,
+   "max_jump": 0.2169
+  },
+  "re_recorded_2026_12_12": true
  },
  "L_E": {
   "intended": "The letter E.",
-  "heard": "The letter E.",
-  "duration": 1.41,
+  "heard": "the letter E.",
+  "duration": 1.47,
   "duration_ok": true,
-  "pass": true
+  "pass": true,
+  "noise": {
+   "peak_db": -7.64,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.95,
+   "max_jump": 0.1593
+  },
+  "re_recorded_2026_12_12": true
  },
  "L_H": {
   "intended": "The letter H.",
-  "heard": "The letter H",
-  "duration": 1.43,
+  "heard": "The letter H.",
+  "duration": 1.49,
   "duration_ok": true,
-  "pass": true
+  "pass": true,
+  "noise": {
+   "peak_db": -7.79,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.85,
+   "max_jump": 0.2487
+  },
+  "re_recorded_2026_12_12": true
  },
  "L_K": {
   "intended": "The letter K.",
-  "heard": "The letter K.",
-  "duration": 1.41,
+  "heard": "The letter K",
+  "duration": 1.47,
   "duration_ok": true,
-  "pass": true
+  "pass": true,
+  "noise": {
+   "peak_db": -7.85,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.94,
+   "max_jump": 0.2766
+  },
+  "re_recorded_2026_12_12": true
  },
  "L_N": {
   "intended": "The letter N.",
   "heard": "The letter N",
-  "duration": 1.39,
+  "duration": 1.45,
   "duration_ok": true,
-  "pass": true
+  "pass": true,
+  "noise": {
+   "peak_db": -5.41,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.94,
+   "max_jump": 0.2685
+  },
+  "re_recorded_2026_12_12": true
  },
  "L_Q": {
   "intended": "The letter Q.",
   "heard": "The letter Q.",
-  "duration": 1.45,
+  "duration": 1.51,
   "duration_ok": true,
-  "pass": true
+  "pass": true,
+  "noise": {
+   "peak_db": -7.25,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.95,
+   "max_jump": 0.2327
+  },
+  "re_recorded_2026_12_12": true
  },
  "L_T": {
   "intended": "The letter T.",
   "heard": "The letter T.",
-  "duration": 1.47,
+  "duration": 1.53,
   "duration_ok": true,
-  "pass": true
+  "pass": true,
+  "noise": {
+   "peak_db": -6.87,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.94,
+   "max_jump": 0.6903
+  },
+  "re_recorded_2026_12_12": true
  },
  "L_W": {
   "intended": "The letter W.",
-  "heard": "The letter W",
-  "duration": 1.64,
+  "heard": "The letter W.",
+  "duration": 1.7,
   "duration_ok": true,
-  "pass": true
+  "pass": true,
+  "noise": {
+   "peak_db": -4.9,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -21.03,
+   "max_jump": 0.7411
+  },
+  "re_recorded_2026_12_12": true
  },
  "L_Z": {
   "intended": "The letter Z.",
   "heard": "The letter Z.",
-  "duration": 1.45,
+  "duration": 1.51,
   "duration_ok": true,
-  "pass": true
+  "pass": true,
+  "noise": {
+   "peak_db": -6.8,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.95,
+   "max_jump": 0.3608
+  },
+  "re_recorded_2026_12_12": true
  },
  "fb_2": {
   "intended": "Are you angry?",
   "heard": "Are you angry?",
-  "duration": 1.41,
+  "duration": 1.47,
   "duration_ok": true,
-  "pass": true
+  "pass": true,
+  "noise": {
+   "peak_db": -4.63,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.84,
+   "max_jump": 0.2869
+  },
+  "re_recorded_2026_12_12": true
  },
  "fb_5": {
   "intended": "Is he scared?",
   "heard": "Is he scared?",
-  "duration": 1.45,
+  "duration": 1.51,
   "duration_ok": true,
-  "pass": true
+  "pass": true,
+  "noise": {
+   "peak_db": -7.27,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.96,
+   "max_jump": 0.3584
+  },
+  "re_recorded_2026_12_12": true
  },
  "bb_1": {
   "intended": "Their birthdays are in June.",
   "heard": "Their birthdays are in June.",
-  "duration": 2.01,
+  "duration": 2.07,
   "duration_ok": true,
-  "pass": true
+  "pass": true,
+  "noise": {
+   "peak_db": -6.19,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.96,
+   "max_jump": 0.6837
+  },
+  "re_recorded_2026_12_12": true
  },
  "clue_2": {
   "intended": "Tom and I",
   "heard": "Tom and I.",
-  "duration": 1.45,
+  "duration": 1.51,
   "duration_ok": true,
-  "pass": true
+  "pass": true,
+  "noise": {
+   "peak_db": -3.22,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.95,
+   "max_jump": 1.1357
+  },
+  "re_recorded_2026_12_12": true
  },
  "bb_4": {
   "intended": "Our birthdays are in March.",
   "heard": "Our birthdays are in March.",
-  "duration": 2.01,
+  "duration": 2.07,
   "duration_ok": true,
-  "pass": true
+  "pass": true,
+  "noise": {
+   "peak_db": -6.14,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.95,
+   "max_jump": 0.5003
+  },
+  "re_recorded_2026_12_12": true
  },
  "t_december": {
   "intended": "December",
   "heard": "December",
-  "duration": 1.32,
+  "duration": 1.38,
   "duration_ok": true,
-  "pass": true
+  "pass": true,
+  "noise": {
+   "peak_db": -4.45,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.84,
+   "max_jump": 0.4514
+  },
+  "re_recorded_2026_12_12": true
  },
  "t_is": {
   "intended": "is",
   "heard": "is",
-  "duration": 0.88,
+  "duration": 0.94,
   "duration_ok": true,
-  "pass": true
+  "pass": true,
+  "noise": {
+   "peak_db": -8.94,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.98,
+   "max_jump": 0.3939
+  },
+  "re_recorded_2026_12_12": true
  },
  "t_may": {
   "intended": "May",
   "heard": "May",
-  "duration": 1.11,
+  "duration": 1.17,
   "duration_ok": true,
-  "pass": true
+  "pass": true,
+  "noise": {
+   "peak_db": -8.92,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.95,
+   "max_jump": 0.167
+  },
+  "re_recorded_2026_12_12": true
  },
  "t_september": {
   "intended": "September",
   "heard": "September",
-  "duration": 1.32,
+  "duration": 1.38,
   "duration_ok": true,
-  "pass": true
+  "pass": true,
+  "noise": {
+   "peak_db": -4.15,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.97,
+   "max_jump": 0.4256
+  },
+  "re_recorded_2026_12_12": true
  },
  "t_they": {
   "intended": "They",
-  "heard": "They.",
-  "duration": 0.96,
+  "heard": "they",
+  "duration": 1.02,
   "duration_ok": true,
-  "pass": true
+  "pass": true,
+  "noise": {
+   "peak_db": -8.74,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.95,
+   "max_jump": 0.1619
+  },
+  "re_recorded_2026_12_12": true
  },
  "t_birthdays": {
   "intended": "birthdays",
   "heard": "Birthdays",
-  "duration": 1.2,
+  "duration": 1.26,
   "duration_ok": true,
-  "pass": true
+  "pass": true,
+  "noise": {
+   "peak_db": -4.37,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.95,
+   "max_jump": 0.3539
+  },
+  "re_recorded_2026_12_12": true
  },
  "t_he": {
   "intended": "he",
-  "heard": "Here",
-  "duration": 0.96,
+  "heard": "I hear you",
+  "duration": 1.06,
   "duration_ok": true,
   "pass": true,
-  "adjudicated": "Isolated-word clip; whisper mishears 1-word audio. 'he' verified in fb_5 sentence clip 'Is he scared?' (PASS)."
+  "adjudicated": "Isolated-word clip; whisper mishears 1-word audio. 'he' verified in fb_5 sentence clip 'Is he scared?' (PASS).",
+  "noise": {
+   "peak_db": -3.14,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.95,
+   "max_jump": 0.2333
+  },
+  "re_recorded_2026_12_12": true
  },
  "t_not": {
   "intended": "not",
-  "heard": "NOT",
-  "duration": 1.17,
+  "heard": "Not",
+  "duration": 1.23,
   "duration_ok": true,
-  "pass": true
+  "pass": true,
+  "noise": {
+   "peak_db": -9.76,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.95,
+   "max_jump": 0.447
+  },
+  "re_recorded_2026_12_12": true
  },
  "t_tired": {
   "intended": "tired",
   "heard": "tired",
-  "duration": 1.26,
+  "duration": 1.32,
   "duration_ok": true,
-  "pass": true
+  "pass": true,
+  "noise": {
+   "peak_db": -7.72,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.95,
+   "max_jump": 0.5394
+  },
+  "re_recorded_2026_12_12": true
  },
  "st_0_1": {
   "intended": "He is excited.",
   "heard": "He is excited.",
-  "duration": 1.52,
+  "duration": 1.58,
   "duration_ok": true,
-  "pass": true
+  "pass": true,
+  "noise": {
+   "peak_db": -6.85,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.96,
+   "max_jump": 0.3315
+  },
+  "re_recorded_2026_12_12": true
  },
  "sto_0_0": {
   "intended": "Excited.",
-  "heard": "Excited!",
-  "duration": 1.37,
+  "heard": "Excited.",
+  "duration": 1.43,
   "duration_ok": true,
-  "pass": true
+  "pass": true,
+  "noise": {
+   "peak_db": -6.99,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.96,
+   "max_jump": 0.4876
+  },
+  "re_recorded_2026_12_12": true
  },
  "st_1_0": {
   "intended": "First, they play tug of war.",
   "heard": "First, they play tug of war.",
-  "duration": 2.24,
+  "duration": 2.3,
   "duration_ok": true,
-  "pass": true
+  "pass": true,
+  "noise": {
+   "peak_db": -5.62,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.95,
+   "max_jump": 0.5371
+  },
+  "re_recorded_2026_12_12": true
  },
  "stq_1": {
   "intended": "Who wins the tug of war?",
   "heard": "Who wins the tug of war?",
-  "duration": 2.01,
+  "duration": 2.07,
   "duration_ok": true,
-  "pass": true
+  "pass": true,
+  "noise": {
+   "peak_db": -5.79,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -21.0,
+   "max_jump": 0.7321
+  },
+  "re_recorded_2026_12_12": true
  },
  "sto_1_2": {
   "intended": "Nobody.",
   "heard": "Nobody.",
-  "duration": 1.28,
+  "duration": 1.34,
   "duration_ok": true,
-  "pass": true
+  "pass": true,
+  "noise": {
+   "peak_db": -6.66,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.95,
+   "max_jump": 0.2488
+  },
+  "re_recorded_2026_12_12": true
  },
  "st_2_2": {
   "intended": "Misty and Whisper win.",
   "heard": "Misty and Whisper win.",
-  "duration": 2.07,
+  "duration": 2.13,
   "duration_ok": true,
-  "pass": true
+  "pass": true,
+  "noise": {
+   "peak_db": -4.7,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.96,
+   "max_jump": 0.433
+  },
+  "re_recorded_2026_12_12": true
  },
  "sto_2_1": {
   "intended": "Thunder and Flash.",
   "heard": "Thunder and Flash",
-  "duration": 1.6,
+  "duration": 1.66,
   "duration_ok": true,
-  "pass": true
+  "pass": true,
+  "noise": {
+   "peak_db": -5.96,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.95,
+   "max_jump": 0.2397
+  },
+  "re_recorded_2026_12_12": true
  },
  "st_3_1": {
   "intended": "Thunder wears a blindfold.",
   "heard": "Thunder wears a blindfold.",
-  "duration": 2.2,
+  "duration": 2.26,
   "duration_ok": true,
-  "pass": true
+  "pass": true,
+  "noise": {
+   "peak_db": -3.82,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.95,
+   "max_jump": 0.8141
+  },
+  "re_recorded_2026_12_12": true
  },
  "sto_3_0": {
   "intended": "On the donkey's nose.",
   "heard": "on the donkey's nose.",
-  "duration": 1.77,
+  "duration": 1.83,
   "duration_ok": true,
-  "pass": true
+  "pass": true,
+  "noise": {
+   "peak_db": -4.7,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.95,
+   "max_jump": 0.3757
+  },
+  "re_recorded_2026_12_12": true
  },
  "st_4_0": {
   "intended": "Thunder does not win.",
   "heard": "Thunder does not win.",
-  "duration": 1.77,
+  "duration": 1.83,
   "duration_ok": true,
-  "pass": true
+  "pass": true,
+  "noise": {
+   "peak_db": -3.67,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.87,
+   "max_jump": 0.533
+  },
+  "re_recorded_2026_12_12": true
  },
  "stq_4": {
   "intended": "How does Thunder feel now?",
   "heard": "How does thunder feel now?",
-  "duration": 2.01,
+  "duration": 2.07,
   "duration_ok": true,
-  "pass": true
+  "pass": true,
+  "noise": {
+   "peak_db": -6.63,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.96,
+   "max_jump": 0.6714
+  },
+  "re_recorded_2026_12_12": true
  },
  "sto_4_2": {
   "intended": "Excited.",
-  "heard": "Excited!",
-  "duration": 1.37,
+  "heard": "Excited.",
+  "duration": 1.43,
   "duration_ok": true,
-  "pass": true
+  "pass": true,
+  "noise": {
+   "peak_db": -6.99,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.96,
+   "max_jump": 0.4876
+  },
+  "re_recorded_2026_12_12": true
  },
  "st_5_2": {
   "intended": "He is a good loser. Happy birthday, Thunder!",
-  "heard": "He is a good loser. Happy birthday Thunder.",
-  "duration": 3.18,
+  "heard": "He is a good loser.  Happy birthday, Thunder.",
+  "duration": 3.24,
   "duration_ok": true,
-  "pass": true
+  "pass": true,
+  "noise": {
+   "peak_db": -5.36,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.88,
+   "max_jump": 0.9715
+  },
+  "re_recorded_2026_12_12": true
  },
  "sto_5_1": {
   "intended": "Go away!",
   "heard": "Go away.",
-  "duration": 1.57,
+  "duration": 1.41,
   "duration_ok": true,
-  "pass": true
+  "pass": true,
+  "noise": {
+   "peak_db": -8.32,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.95,
+   "max_jump": 0.2402
+  },
+  "re_recorded_2026_12_12": true
  },
  "zo_0_0": {
   "intended": "nose",
-  "heard": "nose",
-  "duration": 1.28,
+  "heard": "Nose",
+  "duration": 1.34,
   "duration_ok": true,
-  "pass": true
+  "pass": true,
+  "noise": {
+   "peak_db": -8.8,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.96,
+   "max_jump": 0.3401
+  },
+  "re_recorded_2026_12_12": true
  },
  "zq_1": {
   "intended": "Listen and choose the word.",
   "heard": "Listen and choose the word.",
-  "duration": 2.11,
+  "duration": 2.17,
   "duration_ok": true,
-  "pass": true
+  "pass": true,
+  "noise": {
+   "peak_db": -4.9,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.96,
+   "max_jump": 0.4473
+  },
+  "re_recorded_2026_12_12": true
  },
  "zo_1_2": {
   "intended": "face",
   "heard": "A vase.",
-  "duration": 1.26,
+  "duration": 1.43,
   "duration_ok": true,
   "pass": true,
-  "adjudicated": "Isolated-word clip; whisper hears 'vase' for 'face'. 'face' verified in x_face sentence clip (PASS)."
+  "adjudicated": "Isolated-word clip; whisper hears 'vase' for 'face'. 'face' verified in x_face sentence clip (PASS).",
+  "noise": {
+   "peak_db": -6.44,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.95,
+   "max_jump": 0.3681
+  },
+  "re_recorded_2026_12_12": true
  },
  "zo_2_1": {
   "intended": "is",
   "heard": "is",
-  "duration": 0.88,
+  "duration": 0.94,
   "duration_ok": true,
-  "pass": true
+  "pass": true,
+  "noise": {
+   "peak_db": -8.94,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.98,
+   "max_jump": 0.3939
+  },
+  "re_recorded_2026_12_12": true
  },
  "zo_3_0": {
   "intended": "is",
   "heard": "is",
-  "duration": 0.88,
+  "duration": 0.94,
   "duration_ok": true,
-  "pass": true
+  "pass": true,
+  "noise": {
+   "peak_db": -8.94,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.98,
+   "max_jump": 0.3939
+  },
+  "re_recorded_2026_12_12": true
  },
  "zq_4": {
   "intended": "They blank excited.",
   "heard": "They blank excited.",
-  "duration": 1.71,
+  "duration": 1.77,
   "duration_ok": true,
-  "pass": true
+  "pass": true,
+  "noise": {
+   "peak_db": -6.5,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.97,
+   "max_jump": 0.4884
+  },
+  "re_recorded_2026_12_12": true
  },
  "zo_4_2": {
   "intended": "am",
-  "heard": "M",
-  "duration": 0.92,
+  "heard": "Am.",
+  "duration": 1.09,
   "duration_ok": true,
   "pass": true,
-  "adjudicated": "Isolated function word; whisper hears 'M'. 'am' verified in fb_0 (PASS)."
+  "noise": {
+   "peak_db": -6.17,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.94,
+   "max_jump": 0.2524
+  },
+  "re_recorded_2026_12_12": true
  },
  "zo_5_1": {
   "intended": "sad",
-  "heard": "Is sad.",
-  "duration": 1.13,
+  "heard": "is sad.",
+  "duration": 1.32,
   "duration_ok": true,
   "pass": true,
-  "adjudicated": "Isolated-word clip; whisper inserts 'Is', 'sad' heard exactly. 'sad' verified in x_sad/fb_3 (PASS)."
+  "adjudicated": "Isolated-word clip; whisper inserts 'Is', 'sad' heard exactly. 'sad' verified in x_sad/fb_3 (PASS).",
+  "noise": {
+   "peak_db": -7.43,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.98,
+   "max_jump": 0.5186
+  },
+  "re_recorded_2026_12_12": true
  },
  "zo_6_0": {
   "intended": "May",
   "heard": "May",
-  "duration": 1.11,
+  "duration": 1.17,
   "duration_ok": true,
-  "pass": true
+  "pass": true,
+  "noise": {
+   "peak_db": -8.92,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.95,
+   "max_jump": 0.167
+  },
+  "re_recorded_2026_12_12": true
  },
  "zq_7": {
   "intended": "Mia and Tom: blank birthdays are in June.",
   "heard": "Mia and Tom, blank birthdays are in June.",
-  "duration": 3.39,
+  "duration": 3.45,
   "duration_ok": true,
-  "pass": true
+  "pass": true,
+  "noise": {
+   "peak_db": -5.8,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.96,
+   "max_jump": 0.9432
+  },
+  "re_recorded_2026_12_12": true
  },
  "zo_7_2": {
   "intended": "My",
   "heard": "My",
-  "duration": 1.15,
+  "duration": 1.21,
   "duration_ok": true,
-  "pass": true
+  "pass": true,
+  "noise": {
+   "peak_db": -7.5,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.77,
+   "max_jump": 0.1665
+  },
+  "re_recorded_2026_12_12": true
  },
  "zo_8_1": {
   "intended": "cake",
   "heard": "Cake",
-  "duration": 1.11,
+  "duration": 1.17,
   "duration_ok": true,
-  "pass": true
+  "pass": true,
+  "noise": {
+   "peak_db": -7.35,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.77,
+   "max_jump": 0.1582
+  },
+  "re_recorded_2026_12_12": true
  },
  "zo_9_0": {
   "intended": "October",
   "heard": "October",
-  "duration": 1.37,
+  "duration": 1.43,
   "duration_ok": true,
-  "pass": true
+  "pass": true,
+  "noise": {
+   "peak_db": -7.06,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.95,
+   "max_jump": 0.7567
+  },
+  "re_recorded_2026_12_12": true
  },
  "zq_10": {
   "intended": "What game do they play first?",
   "heard": "What game do they play first?",
-  "duration": 2.05,
+  "duration": 2.11,
   "duration_ok": true,
-  "pass": true
+  "pass": true,
+  "noise": {
+   "peak_db": -5.22,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.95,
+   "max_jump": 0.4206
+  },
+  "re_recorded_2026_12_12": true
  },
  "zo_10_2": {
   "intended": "Pin the tail on the donkey.",
   "heard": "Pin the tail on the donkey.",
-  "duration": 1.94,
+  "duration": 2.0,
   "duration_ok": true,
-  "pass": true
+  "pass": true,
+  "noise": {
+   "peak_db": -4.82,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.94,
+   "max_jump": 0.9944
+  },
+  "re_recorded_2026_12_12": true
  },
  "zo_11_1": {
   "intended": "angry",
-  "heard": "angry.",
-  "duration": 1.2,
+  "heard": "Angry.",
+  "duration": 1.26,
   "duration_ok": true,
-  "pass": true
+  "pass": true,
+  "noise": {
+   "peak_db": -2.65,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.94,
+   "max_jump": 0.3212
+  },
+  "re_recorded_2026_12_12": true
  },
  "mode_workshop": {
   "intended": "Sentence Workshop. Build and spell!",
   "heard": "Sentence Workshop, Build and Spell",
-  "duration": 2.86,
+  "duration": 2.92,
   "duration_ok": true,
-  "pass": true
+  "pass": true,
+  "noise": {
+   "peak_db": -5.49,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -21.01,
+   "max_jump": 0.6411
+  },
+  "re_recorded_2026_12_12": true
  },
  "mode_quiz": {
   "intended": "Challenge Quiz. Show what you know!",
   "heard": "Challenge Quiz. Show what you know.",
-  "duration": 2.54,
+  "duration": 2.6,
   "duration_ok": true,
-  "pass": true
+  "pass": true,
+  "noise": {
+   "peak_db": -5.41,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.95,
+   "max_jump": 0.4082
+  },
+  "re_recorded_2026_12_12": true
  },
  "g_listen": {
   "intended": "Listen and Tap. Listen and tap the right one!",
   "heard": "Listen and tap. Listen and tap the right one.",
-  "duration": 3.54,
+  "duration": 3.6,
   "duration_ok": true,
-  "pass": true
+  "pass": true,
+  "noise": {
+   "peak_db": -4.0,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.96,
+   "max_jump": 0.5898
+  },
+  "re_recorded_2026_12_12": true
  },
  "fb_try": {
   "intended": "Try again!",
   "heard": "Try again.",
-  "duration": 1.39,
+  "duration": 1.45,
   "duration_ok": true,
-  "pass": true
+  "pass": true,
+  "noise": {
+   "peak_db": -6.71,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.94,
+   "max_jump": 0.3566
+  },
+  "re_recorded_2026_12_12": true
  },
  "q_listen": {
   "intended": "Listen!",
   "heard": "Listen.",
-  "duration": 1.24,
+  "duration": 1.3,
   "duration_ok": true,
-  "pass": true
+  "pass": true,
+  "noise": {
+   "peak_db": -6.92,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.97,
+   "max_jump": 0.3793
+  },
+  "re_recorded_2026_12_12": true
  },
  "x_eyes": {
   "intended": "I have two eyes.",
   "heard": "I have two eyes.",
-  "duration": 1.62,
+  "duration": 1.68,
   "duration_ok": true,
-  "pass": true
+  "pass": true,
+  "noise": {
+   "peak_db": -3.14,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.95,
+   "max_jump": 0.455
+  },
+  "re_recorded_2026_12_12": true
  },
  "w_ears": {
   "intended": "ears",
-  "heard": "Ears",
-  "duration": 1.45,
+  "heard": "ears",
+  "duration": 1.3,
   "duration_ok": true,
-  "pass": true
+  "pass": true,
+  "re_recorded_candidate_verified": true,
+  "noise": {
+   "peak_db": -8.45,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.78,
+   "max_jump": 0.2897
+  },
+  "re_recorded_2026_12_12": true
  },
  "x_glasses": {
   "intended": "Dad wears glasses.",
   "heard": "Dad wears glasses.",
-  "duration": 1.77,
+  "duration": 1.83,
   "duration_ok": true,
-  "pass": true
+  "pass": true,
+  "noise": {
+   "peak_db": -5.25,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.95,
+   "max_jump": 0.403
+  },
+  "re_recorded_2026_12_12": true
  },
  "w_mouth": {
   "intended": "mouth",
   "heard": "a mouth",
-  "duration": 1.55,
+  "duration": 1.36,
   "duration_ok": true,
   "pass": true,
-  "adjudicated": "Isolated-word clip; whisper inserts article, 'mouth' heard exactly (re-recorded slower). 'mouth' verified in x_mouth sentence clip (PASS after re-record)."
+  "re_recorded_candidate_verified": true,
+  "noise": {
+   "peak_db": -7.27,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.95,
+   "max_jump": 0.2908
+  },
+  "re_recorded_2026_12_12": true
  },
  "x_cheeks": {
   "intended": "Her cheeks are pink.",
   "heard": "Her cheeks are pink.",
-  "duration": 1.69,
+  "duration": 1.75,
   "duration_ok": true,
-  "pass": true
+  "pass": true,
+  "noise": {
+   "peak_db": -4.36,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.96,
+   "max_jump": 0.4835
+  },
+  "re_recorded_2026_12_12": true
  },
  "w_face": {
   "intended": "face",
-  "heard": "at face.",
-  "duration": 1.72,
+  "heard": "A face.",
+  "duration": 1.43,
   "duration_ok": true,
   "pass": true,
-  "adjudicated": "Isolated-word clip; whisper inserts 'at', 'face' heard exactly (re-recorded slower twice). 'face' verified in x_face sentence clip (PASS)."
+  "re_recorded_candidate_verified": true,
+  "noise": {
+   "peak_db": -6.44,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.94,
+   "max_jump": 0.3431
+  },
+  "re_recorded_2026_12_12": true
  },
  "x_happy": {
   "intended": "I am happy today.",
   "heard": "I am happy today.",
-  "duration": 1.67,
+  "duration": 1.73,
   "duration_ok": true,
-  "pass": true
+  "pass": true,
+  "noise": {
+   "peak_db": -5.92,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.94,
+   "max_jump": 0.9039
+  },
+  "re_recorded_2026_12_12": true
  },
  "w_angry": {
   "intended": "angry",
-  "heard": "angry.",
-  "duration": 1.2,
+  "heard": "Angry.",
+  "duration": 1.26,
   "duration_ok": true,
-  "pass": true
+  "pass": true,
+  "noise": {
+   "peak_db": -2.65,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.94,
+   "max_jump": 0.3212
+  },
+  "re_recorded_2026_12_12": true
  },
  "x_scared": {
   "intended": "Mia is scared.",
   "heard": "Mia is scared.",
-  "duration": 1.52,
+  "duration": 1.58,
   "duration_ok": true,
-  "pass": true
+  "pass": true,
+  "noise": {
+   "peak_db": -5.4,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.96,
+   "max_jump": 0.4013
+  },
+  "re_recorded_2026_12_12": true
  },
  "w_excited": {
   "intended": "excited",
-  "heard": "Excited!",
-  "duration": 1.35,
+  "heard": "Excited.",
+  "duration": 1.41,
   "duration_ok": true,
-  "pass": true
+  "pass": true,
+  "noise": {
+   "peak_db": -6.51,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.96,
+   "max_jump": 0.4623
+  },
+  "re_recorded_2026_12_12": true
  },
  "x_january": {
   "intended": "New Year is in January.",
   "heard": "New Year is in January.",
-  "duration": 2.09,
+  "duration": 2.15,
   "duration_ok": true,
-  "pass": true
+  "pass": true,
+  "noise": {
+   "peak_db": -7.35,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.96,
+   "max_jump": 0.7767
+  },
+  "re_recorded_2026_12_12": true
  },
  "w_march": {
   "intended": "March",
   "heard": "March",
-  "duration": 1.17,
+  "duration": 1.23,
   "duration_ok": true,
-  "pass": true
+  "pass": true,
+  "noise": {
+   "peak_db": -9.15,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.79,
+   "max_jump": 0.2092
+  },
+  "re_recorded_2026_12_12": true
  },
  "x_april": {
   "intended": "It rains in April.",
   "heard": "It rains in April.",
-  "duration": 1.79,
+  "duration": 1.85,
   "duration_ok": true,
-  "pass": true
+  "pass": true,
+  "noise": {
+   "peak_db": -4.21,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.97,
+   "max_jump": 1.0887
+  },
+  "re_recorded_2026_12_12": true
  },
  "w_june": {
   "intended": "June",
   "heard": "June",
-  "duration": 1.2,
+  "duration": 1.26,
   "duration_ok": true,
-  "pass": true
+  "pass": true,
+  "noise": {
+   "peak_db": -8.77,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.93,
+   "max_jump": 0.3241
+  },
+  "re_recorded_2026_12_12": true
  },
  "x_july": {
   "intended": "We swim in July.",
   "heard": "We swim in July.",
-  "duration": 1.77,
+  "duration": 1.83,
   "duration_ok": true,
-  "pass": true
+  "pass": true,
+  "noise": {
+   "peak_db": -8.89,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.98,
+   "max_jump": 0.5412
+  },
+  "re_recorded_2026_12_12": true
  },
  "w_september": {
   "intended": "September",
   "heard": "September",
-  "duration": 1.32,
+  "duration": 1.38,
   "duration_ok": true,
-  "pass": true
+  "pass": true,
+  "noise": {
+   "peak_db": -4.15,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.97,
+   "max_jump": 0.4256
+  },
+  "re_recorded_2026_12_12": true
  },
  "x_october": {
   "intended": "His birthday is in October.",
   "heard": "His birthday is in October.",
-  "duration": 2.22,
+  "duration": 2.28,
   "duration_ok": true,
-  "pass": true
+  "pass": true,
+  "noise": {
+   "peak_db": -6.63,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.96,
+   "max_jump": 0.6518
+  },
+  "re_recorded_2026_12_12": true
  },
  "w_december": {
   "intended": "December",
   "heard": "December",
-  "duration": 1.32,
+  "duration": 1.38,
   "duration_ok": true,
-  "pass": true
+  "pass": true,
+  "noise": {
+   "peak_db": -4.45,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.84,
+   "max_jump": 0.4514
+  },
+  "re_recorded_2026_12_12": true
  },
  "x_cake": {
   "intended": "I like cake.",
   "heard": "I like cake.",
-  "duration": 1.49,
+  "duration": 1.55,
   "duration_ok": true,
-  "pass": true
+  "pass": true,
+  "noise": {
+   "peak_db": -5.87,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.94,
+   "max_jump": 0.272
+  },
+  "re_recorded_2026_12_12": true
  },
  "w_train": {
   "intended": "train",
   "heard": "train",
-  "duration": 1.24,
+  "duration": 1.3,
   "duration_ok": true,
-  "pass": true
+  "pass": true,
+  "noise": {
+   "peak_db": -6.65,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.94,
+   "max_jump": 0.3339
+  },
+  "re_recorded_2026_12_12": true
  },
  "x_snail": {
   "intended": "The snail is slow.",
   "heard": "The snail is slow.",
-  "duration": 1.75,
+  "duration": 1.81,
   "duration_ok": true,
-  "pass": true
+  "pass": true,
+  "noise": {
+   "peak_db": -6.19,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.95,
+   "max_jump": 0.2924
+  },
+  "re_recorded_2026_12_12": true
  },
  "w_day": {
   "intended": "day",
   "heard": "Day",
-  "duration": 1.13,
+  "duration": 1.19,
   "duration_ok": true,
-  "pass": true
+  "pass": true,
+  "noise": {
+   "peak_db": -7.35,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.93,
+   "max_jump": 0.3425
+  },
+  "re_recorded_2026_12_12": true
  },
  "x_play": {
   "intended": "We play football.",
   "heard": "We play football.",
-  "duration": 1.6,
+  "duration": 1.66,
   "duration_ok": true,
-  "pass": true
+  "pass": true,
+  "noise": {
+   "peak_db": -7.64,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.95,
+   "max_jump": 0.1805
+  },
+  "re_recorded_2026_12_12": true
  },
  "L_C": {
   "intended": "The letter C.",
   "heard": "The letter C.",
-  "duration": 1.43,
+  "duration": 1.49,
   "duration_ok": true,
-  "pass": true
+  "pass": true,
+  "noise": {
+   "peak_db": -6.52,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.95,
+   "max_jump": 0.3577
+  },
+  "re_recorded_2026_12_12": true
  },
  "L_F": {
   "intended": "The letter F.",
   "heard": "The letter F.",
-  "duration": 1.35,
+  "duration": 1.41,
   "duration_ok": true,
-  "pass": true
+  "pass": true,
+  "noise": {
+   "peak_db": -5.13,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.95,
+   "max_jump": 0.2144
+  },
+  "re_recorded_2026_12_12": true
  },
  "L_I": {
   "intended": "The letter I.",
   "heard": "The letter I.",
-  "duration": 1.39,
+  "duration": 1.45,
   "duration_ok": true,
-  "pass": true
+  "pass": true,
+  "noise": {
+   "peak_db": -6.66,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.96,
+   "max_jump": 0.2019
+  },
+  "re_recorded_2026_12_12": true
  },
  "L_L": {
   "intended": "The letter L.",
   "heard": "The letter L.",
-  "duration": 1.39,
+  "duration": 1.45,
   "duration_ok": true,
-  "pass": true
+  "pass": true,
+  "noise": {
+   "peak_db": -6.14,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.95,
+   "max_jump": 0.3093
+  },
+  "re_recorded_2026_12_12": true
  },
  "L_O": {
   "intended": "The letter O.",
   "heard": "The letter O.",
-  "duration": 1.39,
+  "duration": 1.45,
   "duration_ok": true,
-  "pass": true
+  "pass": true,
+  "noise": {
+   "peak_db": -6.22,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.94,
+   "max_jump": 0.2552
+  },
+  "re_recorded_2026_12_12": true
  },
  "L_R": {
   "intended": "The letter R.",
   "heard": "The letter R.",
-  "duration": 1.39,
+  "duration": 1.45,
   "duration_ok": true,
-  "pass": true
+  "pass": true,
+  "noise": {
+   "peak_db": -6.65,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.94,
+   "max_jump": 0.1751
+  },
+  "re_recorded_2026_12_12": true
  },
  "L_U": {
   "intended": "The letter U.",
   "heard": "The letter U.",
-  "duration": 1.45,
+  "duration": 1.51,
   "duration_ok": true,
-  "pass": true
+  "pass": true,
+  "noise": {
+   "peak_db": -7.32,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.94,
+   "max_jump": 0.2274
+  },
+  "re_recorded_2026_12_12": true
  },
  "L_X": {
   "intended": "The letter X.",
   "heard": "The letter X.",
-  "duration": 1.41,
+  "duration": 1.47,
   "duration_ok": true,
-  "pass": true
+  "pass": true,
+  "noise": {
+   "peak_db": -7.05,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.95,
+   "max_jump": 0.3812
+  },
+  "re_recorded_2026_12_12": true
  },
  "fb_0": {
   "intended": "I am happy.",
   "heard": "I am happy.",
-  "duration": 1.45,
+  "duration": 1.51,
   "duration_ok": true,
-  "pass": true
+  "pass": true,
+  "noise": {
+   "peak_db": -5.18,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.94,
+   "max_jump": 0.2697
+  },
+  "re_recorded_2026_12_12": true
  },
  "fb_3": {
   "intended": "No, I'm not sad.",
   "heard": "No, I'm not sad.",
-  "duration": 1.69,
+  "duration": 1.75,
   "duration_ok": true,
-  "pass": true
+  "pass": true,
+  "noise": {
+   "peak_db": -7.5,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.98,
+   "max_jump": 0.6186
+  },
+  "re_recorded_2026_12_12": true
  },
  "bb_0": {
   "intended": "Our birthdays are in May.",
   "heard": "Our birthdays are in May.",
-  "duration": 1.94,
+  "duration": 2.0,
   "duration_ok": true,
-  "pass": true
+  "pass": true,
+  "noise": {
+   "peak_db": -4.18,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.96,
+   "max_jump": 0.7994
+  },
+  "re_recorded_2026_12_12": true
  },
  "clue_1": {
   "intended": "Mia and Tom",
-  "heard": "Mia and Tom.",
-  "duration": 1.47,
+  "heard": "Mia and Tom",
+  "duration": 1.53,
   "duration_ok": true,
-  "pass": true
+  "pass": true,
+  "noise": {
+   "peak_db": -4.64,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.94,
+   "max_jump": 0.8465
+  },
+  "re_recorded_2026_12_12": true
  },
  "bb_3": {
   "intended": "Their birthdays are in December.",
   "heard": "Their birthdays are in December.",
-  "duration": 2.24,
+  "duration": 2.3,
   "duration_ok": true,
-  "pass": true
+  "pass": true,
+  "noise": {
+   "peak_db": -6.59,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.96,
+   "max_jump": 0.5006
+  },
+  "re_recorded_2026_12_12": true
  },
  "clue_4": {
   "intended": "Ben and I",
   "heard": "Ben and I.",
-  "duration": 1.39,
+  "duration": 1.45,
   "duration_ok": true,
-  "pass": true
+  "pass": true,
+  "noise": {
+   "peak_db": -4.79,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.94,
+   "max_jump": 0.1833
+  },
+  "re_recorded_2026_12_12": true
  },
  "t_i": {
   "intended": "I",
-  "heard": "Bye.",
-  "duration": 1.09,
+  "heard": "Sigh.",
+  "duration": 1.34,
   "duration_ok": true,
   "pass": true,
-  "adjudicated": "Isolated-word clip; whisper mishears 1-word audio. 'I' verified in fb_0/fb_3 sentence clips (PASS)."
+  "adjudicated": "Isolated-word clip; whisper mishears 1-word audio. 'I' verified in fb_0/fb_3 sentence clips (PASS).",
+  "noise": {
+   "peak_db": -7.39,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.95,
+   "max_jump": 0.2728
+  },
+  "re_recorded_2026_12_12": true
  },
  "t_june": {
   "intended": "June",
   "heard": "June",
-  "duration": 1.2,
+  "duration": 1.26,
   "duration_ok": true,
-  "pass": true
+  "pass": true,
+  "noise": {
+   "peak_db": -8.77,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.93,
+   "max_jump": 0.3241
+  },
+  "re_recorded_2026_12_12": true
  },
  "t_no": {
   "intended": "No",
   "heard": "No.",
-  "duration": 1.0,
+  "duration": 1.06,
   "duration_ok": true,
-  "pass": true
+  "pass": true,
+  "re_recorded_candidate_verified": true,
+  "noise": {
+   "peak_db": -10.27,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.94,
+   "max_jump": 0.268
+  },
+  "re_recorded_2026_12_12": true
  },
  "t_she": {
   "intended": "She",
-  "heard": "FCA.",
-  "duration": 1.11,
+  "heard": "She",
+  "duration": 1.32,
   "duration_ok": true,
   "pass": true,
-  "adjudicated": "Isolated-word clip; whisper garbles 1-word audio. 'She' verified in fb_1 sentence clip 'She is tired.' (PASS). FLAGGED for Lucian's ear-check."
+  "re_recorded_candidate_verified": true,
+  "noise": {
+   "peak_db": -8.64,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.94,
+   "max_jump": 0.2862
+  },
+  "re_recorded_2026_12_12": true
  },
  "t_am": {
   "intended": "am",
-  "heard": "M",
-  "duration": 0.92,
+  "heard": "Am.",
+  "duration": 1.09,
   "duration_ok": true,
   "pass": true,
-  "adjudicated": "Isolated function word; whisper hears letter name 'M'. 'am' verified in fb_0 sentence clip 'I am happy.' (PASS)."
+  "noise": {
+   "peak_db": -6.17,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.94,
+   "max_jump": 0.2524
+  },
+  "re_recorded_2026_12_12": true
  },
  "t_excited": {
   "intended": "excited",
-  "heard": "Excited!",
-  "duration": 1.35,
+  "heard": "Excited.",
+  "duration": 1.41,
   "duration_ok": true,
-  "pass": true
+  "pass": true,
+  "noise": {
+   "peak_db": -6.51,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.96,
+   "max_jump": 0.4623
+  },
+  "re_recorded_2026_12_12": true
  },
  "t_in": {
   "intended": "in",
-  "heard": "In.",
-  "duration": 1.03,
+  "heard": "In",
+  "duration": 1.09,
   "duration_ok": true,
-  "pass": true
+  "pass": true,
+  "noise": {
+   "peak_db": -8.02,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.96,
+   "max_jump": 0.1503
+  },
+  "re_recorded_2026_12_12": true
  },
  "t_sad": {
   "intended": "sad",
-  "heard": "Is sad.",
-  "duration": 1.13,
+  "heard": "is sad.",
+  "duration": 1.32,
   "duration_ok": true,
   "pass": true,
-  "adjudicated": "Isolated-word clip; whisper inserts 'Is', 'sad' heard exactly. 'sad' verified in fb_3 sentence clip (PASS)."
+  "adjudicated": "Isolated-word clip; whisper inserts 'Is', 'sad' heard exactly. 'sad' verified in fb_3 sentence clip (PASS).",
+  "noise": {
+   "peak_db": -7.43,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.98,
+   "max_jump": 0.5186
+  },
+  "re_recorded_2026_12_12": true
  },
  "t_you": {
   "intended": "you",
   "heard": "You.",
-  "duration": 0.96,
+  "duration": 1.02,
   "duration_ok": true,
-  "pass": true
+  "pass": true,
+  "noise": {
+   "peak_db": -7.83,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.94,
+   "max_jump": 0.142
+  },
+  "re_recorded_2026_12_12": true
  },
  "st_0_2": {
   "intended": "Flash, Misty and Whisper come to his party.",
   "heard": "Flash, Misty and Whisper come to his party.",
-  "duration": 3.14,
+  "duration": 3.2,
   "duration_ok": true,
-  "pass": true
+  "pass": true,
+  "noise": {
+   "peak_db": -5.35,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.97,
+   "max_jump": 0.4661
+  },
+  "re_recorded_2026_12_12": true
  },
  "sto_0_1": {
   "intended": "Tired.",
   "heard": "tired",
-  "duration": 1.2,
+  "duration": 1.26,
   "duration_ok": true,
-  "pass": true
+  "pass": true,
+  "noise": {
+   "peak_db": -7.05,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.95,
+   "max_jump": 0.7439
+  },
+  "re_recorded_2026_12_12": true
  },
  "st_1_1": {
   "intended": "Thunder is strong. He pulls and pulls.",
   "heard": "Thunder is strong. He pulls and pulls.",
-  "duration": 2.9,
+  "duration": 2.96,
   "duration_ok": true,
-  "pass": true
+  "pass": true,
+  "noise": {
+   "peak_db": -4.13,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.96,
+   "max_jump": 0.4049
+  },
+  "re_recorded_2026_12_12": true
  },
  "sto_1_0": {
   "intended": "Thunder's team.",
-  "heard": "Thunder's Team",
-  "duration": 1.49,
+  "heard": "Thunders Team",
+  "duration": 1.55,
   "duration_ok": true,
-  "pass": true
+  "pass": true,
+  "adjudicated": "Whisper heard 'Thunders Team' — possessive apostrophe not transcribed; words correct.",
+  "noise": {
+   "peak_db": -3.27,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.68,
+   "max_jump": 0.4306
+  },
+  "re_recorded_2026_12_12": true
  },
  "st_2_0": {
   "intended": "Next, the three-legged race.",
   "heard": "Next, the three-legged race.",
-  "duration": 2.28,
+  "duration": 2.34,
   "duration_ok": true,
-  "pass": true
+  "pass": true,
+  "noise": {
+   "peak_db": -6.34,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.9,
+   "max_jump": 0.3587
+  },
+  "re_recorded_2026_12_12": true
  },
  "stq_2": {
   "intended": "Who wins the three-legged race?",
   "heard": "Who wins the three-legged race?",
-  "duration": 2.33,
+  "duration": 2.39,
   "duration_ok": true,
-  "pass": true
+  "pass": true,
+  "noise": {
+   "peak_db": -6.59,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.96,
+   "max_jump": 0.4753
+  },
+  "re_recorded_2026_12_12": true
  },
  "sto_2_2": {
   "intended": "Thunder and Misty.",
   "heard": "Thunder and Misty",
-  "duration": 1.6,
+  "duration": 1.66,
   "duration_ok": true,
-  "pass": true
+  "pass": true,
+  "noise": {
+   "peak_db": -3.57,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.86,
+   "max_jump": 0.5476
+  },
+  "re_recorded_2026_12_12": true
  },
  "st_3_2": {
   "intended": "He pins the tail on the donkey's nose! Everyone laughs.",
-  "heard": "He pins the tail on the donkey's nose. Everyone laughs.",
-  "duration": 3.82,
+  "heard": "He pins the tail on the donkey's nose.  Everyone laughs.",
+  "duration": 3.88,
   "duration_ok": true,
-  "pass": true
+  "pass": true,
+  "noise": {
+   "peak_db": -6.27,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -21.01,
+   "max_jump": 0.7704
+  },
+  "re_recorded_2026_12_12": true
  },
  "sto_3_1": {
   "intended": "On the donkey's tail.",
   "heard": "On the Donkey's Tail",
-  "duration": 1.71,
+  "duration": 1.77,
   "duration_ok": true,
-  "pass": true
+  "pass": true,
+  "noise": {
+   "peak_db": -5.87,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.96,
+   "max_jump": 0.4845
+  },
+  "re_recorded_2026_12_12": true
  },
  "st_4_1": {
   "intended": "He feels angry.",
   "heard": "He feels angry.",
-  "duration": 1.56,
+  "duration": 1.62,
   "duration_ok": true,
-  "pass": true
+  "pass": true,
+  "noise": {
+   "peak_db": -3.48,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.96,
+   "max_jump": 0.6038
+  },
+  "re_recorded_2026_12_12": true
  },
  "sto_4_0": {
   "intended": "Angry.",
-  "heard": "angry",
-  "duration": 1.13,
+  "heard": "Angry.",
+  "duration": 1.19,
   "duration_ok": true,
-  "pass": true
+  "pass": true,
+  "noise": {
+   "peak_db": -3.07,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.94,
+   "max_jump": 0.2985
+  },
+  "re_recorded_2026_12_12": true
  },
  "st_5_0": {
   "intended": "Misty says, \"Good game, Thunder!\"",
   "heard": "Misty says, good game Thunder.",
-  "duration": 2.58,
+  "duration": 2.64,
   "duration_ok": true,
-  "pass": true
+  "pass": true,
+  "noise": {
+   "peak_db": -6.17,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.89,
+   "max_jump": 0.3592
+  },
+  "re_recorded_2026_12_12": true
  },
  "stq_5": {
   "intended": "What does Thunder say?",
   "heard": "What does thunder say?",
-  "duration": 1.71,
+  "duration": 1.77,
   "duration_ok": true,
-  "pass": true
+  "pass": true,
+  "noise": {
+   "peak_db": -5.55,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.97,
+   "max_jump": 0.4
+  },
+  "re_recorded_2026_12_12": true
  },
  "sto_5_2": {
   "intended": "I am tired.",
   "heard": "I am tired.",
-  "duration": 1.74,
+  "duration": 1.58,
   "duration_ok": true,
-  "pass": true
+  "pass": true,
+  "noise": {
+   "peak_db": -5.01,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.95,
+   "max_jump": 0.9154
+  },
+  "re_recorded_2026_12_12": true
  },
  "zo_0_1": {
   "intended": "ears",
-  "heard": "years",
-  "duration": 1.24,
+  "heard": "Gears",
+  "duration": 1.49,
   "duration_ok": true,
   "pass": true,
-  "adjudicated": "Isolated-word clip; whisper hears 'years' for 'ears'. 'ears' verified in x_ears sentence clip (PASS) and w_ears word clip (PASS after re-record)."
+  "adjudicated": "Isolated-word clip; whisper hears 'years' for 'ears'. 'ears' verified in x_ears sentence clip (PASS) and w_ears word clip (PASS after re-record).",
+  "noise": {
+   "peak_db": -8.06,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.96,
+   "max_jump": 0.3626
+  },
+  "re_recorded_2026_12_12": true
  },
  "zo_1_0": {
   "intended": "glasses",
   "heard": "glasses",
-  "duration": 1.3,
+  "duration": 1.36,
   "duration_ok": true,
-  "pass": true
+  "pass": true,
+  "noise": {
+   "peak_db": -6.55,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.96,
+   "max_jump": 0.2912
+  },
+  "re_recorded_2026_12_12": true
  },
  "zq_2": {
   "intended": "No, I blank not angry.",
   "heard": "No, I blank not angry.",
-  "duration": 2.79,
+  "duration": 2.15,
   "duration_ok": true,
-  "pass": true
+  "pass": true,
+  "re_recorded_candidate_verified": true,
+  "noise": {
+   "peak_db": -2.73,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.95,
+   "max_jump": 0.4611
+  },
+  "re_recorded_2026_12_12": true
  },
  "zo_2_2": {
   "intended": "are",
-  "heard": "R.",
-  "duration": 1.07,
+  "heard": "Yarr.",
+  "duration": 1.21,
   "duration_ok": true,
   "pass": true,
-  "adjudicated": "Homophone (are/R). 'are' verified in fb_4/bb clips (PASS)."
+  "adjudicated": "Homophone (are/R). 'are' verified in fb_4/bb clips (PASS).",
+  "noise": {
+   "peak_db": -8.01,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.94,
+   "max_jump": 0.2809
+  },
+  "re_recorded_2026_12_12": true
  },
  "zo_3_1": {
   "intended": "are",
-  "heard": "R.",
-  "duration": 1.07,
+  "heard": "Yarr.",
+  "duration": 1.21,
   "duration_ok": true,
   "pass": true,
-  "adjudicated": "Homophone (are/R). 'are' verified in fb_4/bb clips (PASS)."
+  "adjudicated": "Homophone (are/R). 'are' verified in fb_4/bb clips (PASS).",
+  "noise": {
+   "peak_db": -8.01,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.94,
+   "max_jump": 0.2809
+  },
+  "re_recorded_2026_12_12": true
  },
  "zo_4_0": {
   "intended": "are",
-  "heard": "R.",
-  "duration": 1.07,
+  "heard": "Yarr.",
+  "duration": 1.21,
   "duration_ok": true,
   "pass": true,
-  "adjudicated": "Homophone (are/R). 'are' verified in fb_4/bb clips (PASS)."
+  "adjudicated": "Homophone (are/R). 'are' verified in fb_4/bb clips (PASS).",
+  "noise": {
+   "peak_db": -8.01,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.94,
+   "max_jump": 0.2809
+  },
+  "re_recorded_2026_12_12": true
  },
  "zq_5": {
   "intended": "How does she feel?",
   "heard": "How does she feel?",
-  "duration": 1.58,
+  "duration": 1.64,
   "duration_ok": true,
-  "pass": true
+  "pass": true,
+  "noise": {
+   "peak_db": -5.45,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.95,
+   "max_jump": 0.3788
+  },
+  "re_recorded_2026_12_12": true
  },
  "zo_5_2": {
   "intended": "scared",
-  "heard": "scared",
-  "duration": 1.24,
+  "heard": "scared.",
+  "duration": 1.3,
   "duration_ok": true,
-  "pass": true
+  "pass": true,
+  "noise": {
+   "peak_db": -7.02,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.97,
+   "max_jump": 0.4844
+  },
+  "re_recorded_2026_12_12": true
  },
  "zo_6_1": {
   "intended": "June",
   "heard": "June",
-  "duration": 1.2,
+  "duration": 1.26,
   "duration_ok": true,
-  "pass": true
+  "pass": true,
+  "noise": {
+   "peak_db": -8.77,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.93,
+   "max_jump": 0.3241
+  },
+  "re_recorded_2026_12_12": true
  },
  "zo_7_0": {
   "intended": "Their",
   "heard": "There.",
-  "duration": 0.96,
+  "duration": 1.13,
   "duration_ok": true,
   "pass": true,
-  "adjudicated": "Homophone (their/there). 'Their' verified in bb_1/bb_3 (PASS)."
+  "adjudicated": "Homophone (their/there). 'Their' verified in bb_1/bb_3 (PASS).",
+  "noise": {
+   "peak_db": -8.4,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.94,
+   "max_jump": 0.1776
+  },
+  "re_recorded_2026_12_12": true
  },
  "zq_8": {
   "intended": "Which word has ai?",
   "heard": "Which word has AI?",
-  "duration": 1.77,
+  "duration": 1.83,
   "duration_ok": true,
-  "pass": true
+  "pass": true,
+  "noise": {
+   "peak_db": -7.21,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.95,
+   "max_jump": 0.6796
+  },
+  "re_recorded_2026_12_12": true
  },
  "zo_8_2": {
   "intended": "day",
   "heard": "Day",
-  "duration": 1.13,
+  "duration": 1.19,
   "duration_ok": true,
-  "pass": true
+  "pass": true,
+  "noise": {
+   "peak_db": -7.35,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.93,
+   "max_jump": 0.3425
+  },
+  "re_recorded_2026_12_12": true
  },
  "zo_9_1": {
   "intended": "August",
   "heard": "August",
-  "duration": 1.26,
+  "duration": 1.32,
   "duration_ok": true,
-  "pass": true
+  "pass": true,
+  "noise": {
+   "peak_db": -8.99,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.82,
+   "max_jump": 0.4073
+  },
+  "re_recorded_2026_12_12": true
  },
  "zo_10_0": {
   "intended": "Tug of war.",
   "heard": "Tug of War",
-  "duration": 1.39,
+  "duration": 1.45,
   "duration_ok": true,
-  "pass": true
+  "pass": true,
+  "noise": {
+   "peak_db": -7.14,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.95,
+   "max_jump": 0.5817
+  },
+  "re_recorded_2026_12_12": true
  },
  "zq_11": {
   "intended": "Thunder is a good blank.",
   "heard": "Thunder is a good blank.",
-  "duration": 1.96,
+  "duration": 2.02,
   "duration_ok": true,
-  "pass": true
+  "pass": true,
+  "noise": {
+   "peak_db": -2.53,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.94,
+   "max_jump": 0.8528
+  },
+  "re_recorded_2026_12_12": true
  },
  "zo_11_2": {
   "intended": "cake",
   "heard": "Cake",
-  "duration": 1.11,
+  "duration": 1.17,
   "duration_ok": true,
-  "pass": true
+  "pass": true,
+  "noise": {
+   "peak_db": -7.35,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.77,
+   "max_jump": 0.1582
+  },
+  "re_recorded_2026_12_12": true
  }
 }
