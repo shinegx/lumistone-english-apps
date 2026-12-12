@@ -1,0 +1,459 @@
+{
+ "scanning_evidence": [
+  {
+   "where": "vocmeaning-0",
+   "evidence": "promised to find a solution",
+   "found": true
+  },
+  {
+   "where": "vocmeaning-1",
+   "evidence": "needed to be wider than any dome ever built",
+   "found": true
+  },
+  {
+   "where": "vocmeaning-2",
+   "evidence": "made of light bricks",
+   "found": true
+  },
+  {
+   "where": "vocmeaning-3",
+   "evidence": "remained unfinished for many years",
+   "found": true
+  },
+  {
+   "where": "vocmeaning-4",
+   "evidence": "to lift the materials high into the air",
+   "found": true
+  },
+  {
+   "where": "vocmeaning-5",
+   "evidence": "He invented a new machine",
+   "found": true
+  },
+  {
+   "where": "vocmeaning-6",
+   "evidence": "left no pictures of his design",
+   "found": true
+  },
+  {
+   "where": "vocmeaning-7",
+   "evidence": "this incredible structure was built",
+   "found": true
+  },
+  {
+   "where": "readq-1",
+   "evidence": "a clockmaker named Filippo Brunelleschi",
+   "found": true
+  },
+  {
+   "where": "readq-2",
+   "evidence": "began in 1296",
+   "found": true
+  },
+  {
+   "where": "readq-3",
+   "evidence": "For 1,500 years",
+   "found": true
+  },
+  {
+   "where": "readq-4",
+   "evidence": "would be too heavy and would easily fall",
+   "found": true
+  },
+  {
+   "where": "readq-5",
+   "evidence": "use lighter materials as he worked upwards",
+   "found": true
+  },
+  {
+   "where": "readq-6",
+   "evidence": "rings made of stone, wood, and iron",
+   "found": true
+  },
+  {
+   "where": "readq-7",
+   "evidence": "made of light bricks",
+   "found": true
+  },
+  {
+   "where": "readq-8",
+   "evidence": "an outer one made of light bricks",
+   "found": true
+  },
+  {
+   "where": "readq-9",
+   "evidence": "left no pictures of his design",
+   "found": true
+  },
+  {
+   "where": "selfq-0",
+   "evidence": "In 1419, a clockmaker",
+   "found": true
+  },
+  {
+   "where": "selfq-1",
+   "evidence": "belonged to the Pantheon in Rome",
+   "found": true
+  },
+  {
+   "where": "selfq-2",
+   "evidence": "much of it was complete",
+   "found": true
+  },
+  {
+   "where": "selfq-3",
+   "evidence": "needed to be wider than any dome ever built",
+   "found": true
+  },
+  {
+   "where": "selfq-4",
+   "evidence": "promised to find a solution",
+   "found": true
+  },
+  {
+   "where": "selfq-5",
+   "evidence": "an inner dome made of stone",
+   "found": true
+  },
+  {
+   "where": "selfq-6",
+   "evidence": "an outer one made of light bricks",
+   "found": true
+  },
+  {
+   "where": "selfq-7",
+   "evidence": "hold everything together",
+   "found": true
+  },
+  {
+   "where": "selfq-8",
+   "evidence": "to lift the materials high into the air",
+   "found": true
+  },
+  {
+   "where": "selfq-9",
+   "evidence": "Building the dome took 16 years",
+   "found": true
+  },
+  {
+   "where": "selfq-10",
+   "evidence": "left no pictures of his design",
+   "found": true
+  }
+ ],
+ "answer_words": [
+  {
+   "where": "mainidea-A",
+   "answer": "A clockmaker took on the job of building a dome even larger than Rome's.",
+   "in_options": true
+  },
+  {
+   "where": "mainidea-B",
+   "answer": "The cathedral waited for years because no one knew how to build its wide dome.",
+   "in_options": true
+  },
+  {
+   "where": "mainidea-C",
+   "answer": "Brunelleschi's plan was two domes with lighter materials and strong rings.",
+   "in_options": true
+  },
+  {
+   "where": "mainidea-D",
+   "answer": "He invented a machine to lift materials high into the air.",
+   "in_options": true
+  },
+  {
+   "where": "mainidea-E",
+   "answer": "The dome was built in 16 years, but how he did it is still a mystery.",
+   "in_options": true
+  },
+  {
+   "where": "infoq-0",
+   "answer": "Santa Maria del Fiore",
+   "in_options": true
+  },
+  {
+   "where": "infoq-1",
+   "answer": "Three",
+   "in_options": true
+  },
+  {
+   "where": "infoq-2",
+   "answer": "Agra",
+   "in_options": true
+  },
+  {
+   "where": "infoq-3",
+   "answer": "Stone",
+   "in_options": true
+  },
+  {
+   "where": "infoq-4",
+   "answer": "Strong rings",
+   "in_options": true
+  },
+  {
+   "where": "infoch-0",
+   "answer": "U.S. Capitol",
+   "in_options": true
+  },
+  {
+   "where": "infoch-1",
+   "answer": "About 1,300 years",
+   "in_options": true
+  },
+  {
+   "where": "infoch-2",
+   "answer": "light bricks",
+   "in_options": true
+  },
+  {
+   "where": "vocmeaning-0",
+   "answer": "solution",
+   "in_options": true
+  },
+  {
+   "where": "vocmeaning-1",
+   "answer": "wider",
+   "in_options": true
+  },
+  {
+   "where": "vocmeaning-2",
+   "answer": "light",
+   "in_options": true
+  },
+  {
+   "where": "vocmeaning-3",
+   "answer": "remained",
+   "in_options": true
+  },
+  {
+   "where": "vocmeaning-4",
+   "answer": "lift",
+   "in_options": true
+  },
+  {
+   "where": "vocmeaning-5",
+   "answer": "invented",
+   "in_options": true
+  },
+  {
+   "where": "vocmeaning-6",
+   "answer": "design",
+   "in_options": true
+  },
+  {
+   "where": "vocmeaning-7",
+   "answer": "incredible",
+   "in_options": true
+  },
+  {
+   "where": "vocfill-0",
+   "answer": "cathedral",
+   "in_options": true
+  },
+  {
+   "where": "vocfill-1",
+   "answer": "concrete",
+   "in_options": true
+  },
+  {
+   "where": "vocfill-2",
+   "answer": "bricks",
+   "in_options": true
+  },
+  {
+   "where": "vocfill-3",
+   "answer": "rings",
+   "in_options": true
+  },
+  {
+   "where": "vocfill-4",
+   "answer": "materials",
+   "in_options": true
+  },
+  {
+   "where": "vocfill-5",
+   "answer": "heavy",
+   "in_options": true
+  },
+  {
+   "where": "vocfill-6",
+   "answer": "complete",
+   "in_options": true
+  },
+  {
+   "where": "vocfill-7",
+   "answer": "experts",
+   "in_options": true
+  },
+  {
+   "where": "readq-0",
+   "answer": "How a clockmaker solved the problem of building a great dome.",
+   "in_options": true
+  },
+  {
+   "where": "readq-1",
+   "answer": "He was a clockmaker.",
+   "in_options": true
+  },
+  {
+   "where": "readq-2",
+   "answer": "In 1296.",
+   "in_options": true
+  },
+  {
+   "where": "readq-3",
+   "answer": "For 1,500 years.",
+   "in_options": true
+  },
+  {
+   "where": "readq-4",
+   "answer": "A concrete dome would be too heavy and would easily fall.",
+   "in_options": true
+  },
+  {
+   "where": "readq-5",
+   "answer": "Lighter materials.",
+   "in_options": true
+  },
+  {
+   "where": "readq-6",
+   "answer": "Stone, wood, and iron.",
+   "in_options": true
+  },
+  {
+   "where": "readq-7",
+   "answer": "not heavy",
+   "in_options": true
+  },
+  {
+   "where": "readq-8",
+   "answer": "a dome",
+   "in_options": true
+  },
+  {
+   "where": "readq-9",
+   "answer": "Brunelleschi left no pictures of his design.",
+   "in_options": true
+  },
+  {
+   "where": "selfq-0",
+   "answer": "1419",
+   "in_options": true
+  },
+  {
+   "where": "selfq-1",
+   "answer": "Pantheon",
+   "in_options": true
+  },
+  {
+   "where": "selfq-2",
+   "answer": "complete",
+   "in_options": true
+  },
+  {
+   "where": "selfq-3",
+   "answer": "wider",
+   "in_options": true
+  },
+  {
+   "where": "selfq-4",
+   "answer": "solution",
+   "in_options": true
+  },
+  {
+   "where": "selfq-5",
+   "answer": "stone",
+   "in_options": true
+  },
+  {
+   "where": "selfq-6",
+   "answer": "light bricks",
+   "in_options": true
+  },
+  {
+   "where": "selfq-7",
+   "answer": "together",
+   "in_options": true
+  },
+  {
+   "where": "selfq-8",
+   "answer": "lift",
+   "in_options": true
+  },
+  {
+   "where": "selfq-9",
+   "answer": "16",
+   "in_options": true
+  },
+  {
+   "where": "selfq-10",
+   "answer": "design",
+   "in_options": true
+  },
+  {
+   "where": "selfq-11",
+   "answer": "St. Peter's",
+   "in_options": true
+  },
+  {
+   "where": "chunks-a3",
+   "answer": "For 1,500 years, the world's largest dom",
+   "in_options": true
+  },
+  {
+   "where": "chunks-b2",
+   "answer": "By 1359, much of it was complete, but no",
+   "in_options": true
+  },
+  {
+   "where": "chunks-b4",
+   "answer": "However, the dome in Florence needed to ",
+   "in_options": true
+  },
+  {
+   "where": "chunks-b6",
+   "answer": "The cathedral, therefore, remained unfin",
+   "in_options": true
+  },
+  {
+   "where": "chunks-c2",
+   "answer": "He said he would build two domes, an inn",
+   "in_options": true
+  },
+  {
+   "where": "chunks-d1",
+   "answer": "Brunelleschi also had to find a way to l",
+   "in_options": true
+  },
+  {
+   "where": "chunks-e4",
+   "answer": "So—even today—experts don't fully unders",
+   "in_options": true
+  }
+ ],
+ "numbers": [
+  {
+   "label": "Years to build the dome (took ___ years)",
+   "value": 16
+  },
+  {
+   "label": "Width of Florence's dome (___ meters)",
+   "value": 55
+  },
+  {
+   "label": "Height of the cathedral building (___ meters)",
+   "value": 115
+  },
+  {
+   "label": "Years from cathedral start to dome finished (___ years later)",
+   "value": 140
+  },
+  {
+   "label": "Years the Pantheon held the record (___ years)",
+   "value": 1500
+  }
+ ],
+ "fingerprint": "21/21 sentences match source_notes.md fingerprint"
+}

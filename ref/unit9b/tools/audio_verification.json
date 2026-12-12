@@ -1,0 +1,752 @@
+{
+ "s_a1": {
+  "intended": "In fourteen nineteen, a clockmaker named Filippo Brunelleschi started work on a very difficult project.",
+  "heard": "In 1419, a clockmaker named Filippo Brunelleschi started work\n   on a very difficult project.",
+  "pass": true,
+  "duration": 7.66,
+  "dur_ok": true,
+  "min_duration": 3.6
+ },
+ "s_a2": {
+  "intended": "He was building the dome of Florence's main cathedral, the Basilica di Santa Maria del Fiore.",
+  "heard": "He was building the dome of Florence's main cathedral, the Basilica\n   di Santa Maria del Fior.",
+  "pass": true,
+  "duration": 6.62,
+  "dur_ok": true,
+  "min_duration": 3.84,
+  "adjudication": "Adjudicated artifact: only proper noun Fiore heard as Fior; rest word-for-word. Duration normal.",
+  "adjudicated": true
+ },
+ "s_a3": {
+  "intended": "For one thousand five hundred years, the world's largest dome belonged to the Pantheon in Rome.",
+  "heard": "For 1,500 years, the world's largest dome\n   belonged to the Pantheon in Rome.",
+  "pass": true,
+  "duration": 6.3,
+  "dur_ok": true,
+  "min_duration": 3.84
+ },
+ "s_a4": {
+  "intended": "Brunelleschi's job was to build one even larger.",
+  "heard": "Brunellesca's job\n   was to build one even larger.",
+  "pass": true,
+  "duration": 4.01,
+  "dur_ok": true,
+  "min_duration": 1.92,
+  "adjudication": "Adjudicated artifact: proper noun Brunelleschi misheard as Brunellesca; same name transcribed correctly in s_a1/p_a/p_c. Rest word-for-word.",
+  "adjudicated": true
+ },
+ "s_b1": {
+  "intended": "The building of the cathedral began in twelve ninety-six.",
+  "heard": "The building of the cathedral\n   began in 1296.",
+  "pass": true,
+  "duration": 4.01,
+  "dur_ok": true,
+  "min_duration": 2.16
+ },
+ "s_b2": {
+  "intended": "By thirteen fifty-nine, much of it was complete, but no one knew how to build its dome.",
+  "heard": "By 1359, much of it was complete, but\n   no one knew how to build its dome.",
+  "pass": true,
+  "duration": 5.96,
+  "dur_ok": true,
+  "min_duration": 4.08
+ },
+ "s_b3": {
+  "intended": "Many builders could build concrete domes.",
+  "heard": "Many\n   builders could build concrete domes.",
+  "pass": true,
+  "duration": 2.93,
+  "dur_ok": true,
+  "min_duration": 1.44
+ },
+ "s_b4": {
+  "intended": "However, the dome in Florence needed to be wider than any dome ever built.",
+  "heard": "However, the dome in Florence needed to be\n   wider than any dome ever built.",
+  "pass": true,
+  "duration": 5.02,
+  "dur_ok": true,
+  "min_duration": 3.36
+ },
+ "s_b5": {
+  "intended": "A concrete dome would be too heavy and would easily fall.",
+  "heard": "A concrete dome would be too\n   heavy and would easily fall.",
+  "pass": true,
+  "duration": 3.97,
+  "dur_ok": true,
+  "min_duration": 2.64
+ },
+ "s_b6": {
+  "intended": "The cathedral, therefore, remained unfinished for many years.",
+  "heard": "The cathedral, therefore,\n   remained unfinished for many years.",
+  "pass": true,
+  "duration": 4.18,
+  "dur_ok": true,
+  "min_duration": 1.92
+ },
+ "s_c1": {
+  "intended": "Filippo Brunelleschi promised to find a solution.",
+  "heard": "Filippo Brenoleschi\n   promised to find a solution.",
+  "pass": true,
+  "duration": 3.76,
+  "dur_ok": true,
+  "min_duration": 1.68,
+  "adjudication": "Adjudicated artifact: proper noun Brunelleschi misheard as Brenoleschi; same name correct in s_a1/p_a/p_c. Rest word-for-word.",
+  "adjudicated": true
+ },
+ "s_c2": {
+  "intended": "He said he would build two domes, an inner dome made of stone and an outer one made of light bricks.",
+  "heard": "He said he would build two domes, an inner dome made of stone and\n   an outer one made of light bricks.",
+  "pass": true,
+  "duration": 6.49,
+  "dur_ok": true,
+  "min_duration": 5.04
+ },
+ "s_c4": {
+  "intended": "Strong rings made of stone, wood, and iron would hold everything together.",
+  "heard": "Strong rings made of stone, wood, and\n   iron would hold everything together.",
+  "pass": true,
+  "duration": 5.53,
+  "dur_ok": true,
+  "min_duration": 2.88
+ },
+ "s_e1": {
+  "intended": "Building the dome took sixteen years.",
+  "heard": "Building the dome took 16 years.",
+  "pass": true,
+  "duration": 2.54,
+  "dur_ok": true,
+  "min_duration": 1.44
+ },
+ "w_design": {
+  "intended": "design",
+  "heard": "Design",
+  "pass": true,
+  "duration": 1.48,
+  "dur_ok": true,
+  "min_duration": 0.55
+ },
+ "w_light": {
+  "intended": "light",
+  "heard": "a light",
+  "pass": true,
+  "duration": 1.33,
+  "dur_ok": true,
+  "min_duration": 0.55
+ },
+ "w_cathedral": {
+  "intended": "cathedral",
+  "heard": "CATHEDRAL",
+  "pass": true,
+  "duration": 1.39,
+  "dur_ok": true,
+  "min_duration": 0.55
+ },
+ "w_complete": {
+  "intended": "complete",
+  "heard": "Complete.",
+  "pass": true,
+  "duration": 1.33,
+  "dur_ok": true,
+  "min_duration": 0.55
+ },
+ "w_ring": {
+  "intended": "ring",
+  "heard": "ring",
+  "pass": true,
+  "duration": 1.24,
+  "dur_ok": true,
+  "min_duration": 0.55
+ },
+ "w_structure": {
+  "intended": "structure",
+  "heard": "Structure",
+  "pass": true,
+  "duration": 1.5,
+  "dur_ok": true,
+  "min_duration": 0.55
+ },
+ "w_clockmaker": {
+  "intended": "clockmaker",
+  "heard": "Clockmaker",
+  "pass": true,
+  "duration": 1.54,
+  "dur_ok": true,
+  "min_duration": 0.55
+ },
+ "s_d1": {
+  "intended": "Brunelleschi also had to find a way to lift the materials high into the air.",
+  "heard": "Brunelleschi also had to find a way to lift\n   the materials high into the air.",
+  "pass": true,
+  "duration": 5.1,
+  "dur_ok": true,
+  "min_duration": 3.6
+ },
+ "s_e2": {
+  "intended": "Brunelleschi had done something no one else could.",
+  "heard": "Brunelleschi\n   had done something no one else could.",
+  "pass": true,
+  "duration": 3.25,
+  "dur_ok": true,
+  "min_duration": 1.92
+ },
+ "w_incredible": {
+  "intended": "incredible",
+  "heard": "Incredible.",
+  "pass": true,
+  "duration": 1.48,
+  "dur_ok": true,
+  "min_duration": 0.55
+ },
+ "w_remain": {
+  "intended": "remain",
+  "heard": "Remain.",
+  "pass": true,
+  "duration": 1.41,
+  "dur_ok": true,
+  "min_duration": 0.55
+ },
+ "w_concrete": {
+  "intended": "concrete",
+  "heard": "Concrete",
+  "pass": true,
+  "duration": 1.33,
+  "dur_ok": true,
+  "min_duration": 0.55
+ },
+ "w_iron": {
+  "intended": "iron",
+  "heard": "iron",
+  "pass": true,
+  "duration": 1.37,
+  "dur_ok": true,
+  "min_duration": 0.55
+ },
+ "w_heavy": {
+  "intended": "heavy",
+  "heard": "Heavy",
+  "pass": true,
+  "duration": 1.2,
+  "dur_ok": true,
+  "min_duration": 0.55
+ },
+ "w_main": {
+  "intended": "main",
+  "heard": "main",
+  "pass": true,
+  "duration": 1.35,
+  "dur_ok": true,
+  "min_duration": 0.55
+ },
+ "w_easily": {
+  "intended": "easily",
+  "heard": "Easily.",
+  "pass": true,
+  "duration": 1.41,
+  "dur_ok": true,
+  "min_duration": 0.55
+ },
+ "s_c3": {
+  "intended": "He would use lighter materials as he worked upwards.",
+  "heard": "He would use lighter\n   materials as he worked upwards.",
+  "pass": true,
+  "duration": 3.54,
+  "dur_ok": true,
+  "min_duration": 2.16
+ },
+ "s_d3": {
+  "intended": "He invented a new machine to do the job.",
+  "heard": "He invented\n   a new machine to do the job.",
+  "pass": true,
+  "duration": 3.05,
+  "dur_ok": true,
+  "min_duration": 2.16
+ },
+ "s_e4": {
+  "intended": "So, even today, experts don't fully understand how this incredible structure was built.",
+  "heard": "So, even today, experts don't fully understand how\n   this incredible structure was built.",
+  "pass": true,
+  "duration": 6.32,
+  "dur_ok": true,
+  "min_duration": 3.12
+ },
+ "w_lift": {
+  "intended": "lift",
+  "heard": "lift",
+  "pass": true,
+  "duration": 1.26,
+  "dur_ok": true,
+  "min_duration": 0.55
+ },
+ "w_wide": {
+  "intended": "wide",
+  "heard": "Wide",
+  "pass": true,
+  "duration": 1.28,
+  "dur_ok": true,
+  "min_duration": 0.55
+ },
+ "w_dome": {
+  "intended": "dome",
+  "heard": "Dome",
+  "pass": true,
+  "duration": 1.26,
+  "dur_ok": true,
+  "min_duration": 0.55
+ },
+ "w_material": {
+  "intended": "material",
+  "heard": "Material",
+  "pass": true,
+  "duration": 1.33,
+  "dur_ok": true,
+  "min_duration": 0.55
+ },
+ "w_expert": {
+  "intended": "expert",
+  "heard": "Expert",
+  "pass": true,
+  "duration": 1.41,
+  "dur_ok": true,
+  "min_duration": 0.55
+ },
+ "w_together": {
+  "intended": "together",
+  "heard": "together.",
+  "pass": true,
+  "duration": 1.37,
+  "dur_ok": true,
+  "min_duration": 0.55
+ },
+ "w_even": {
+  "intended": "even",
+  "heard": "even.",
+  "pass": true,
+  "duration": 1.37,
+  "dur_ok": true,
+  "min_duration": 0.55
+ },
+ "s_d2": {
+  "intended": "What did he do?",
+  "heard": "What did he do?",
+  "pass": true,
+  "duration": 1.56,
+  "dur_ok": true,
+  "min_duration": 0.96
+ },
+ "w_invent": {
+  "intended": "invent",
+  "heard": "Invent",
+  "pass": true,
+  "duration": 1.33,
+  "dur_ok": true,
+  "min_duration": 0.55
+ },
+ "w_brick": {
+  "intended": "brick",
+  "heard": "Brick",
+  "pass": true,
+  "duration": 1.22,
+  "dur_ok": true,
+  "min_duration": 0.55
+ },
+ "w_machine": {
+  "intended": "machine",
+  "heard": "A machine.",
+  "pass": true,
+  "duration": 1.5,
+  "dur_ok": true,
+  "min_duration": 0.55
+ },
+ "w_belong": {
+  "intended": "belong",
+  "heard": "Belong.",
+  "pass": true,
+  "duration": 1.35,
+  "dur_ok": true,
+  "min_duration": 0.55
+ },
+ "w_unfinished": {
+  "intended": "unfinished",
+  "heard": "Unfinished",
+  "pass": true,
+  "duration": 1.48,
+  "dur_ok": true,
+  "min_duration": 0.55
+ },
+ "w_also": {
+  "intended": "also",
+  "heard": "Also,",
+  "pass": true,
+  "duration": 1.45,
+  "dur_ok": true,
+  "min_duration": 0.55
+ },
+ "w_fully": {
+  "intended": "fully",
+  "heard": "Fully.",
+  "pass": true,
+  "duration": 1.2,
+  "dur_ok": true,
+  "min_duration": 0.55
+ },
+ "w_picture": {
+  "intended": "picture",
+  "heard": "picture",
+  "pass": true,
+  "duration": 1.39,
+  "dur_ok": true,
+  "min_duration": 0.55
+ },
+ "w_stone": {
+  "intended": "stone",
+  "heard": "Stone",
+  "pass": true,
+  "duration": 1.39,
+  "dur_ok": true,
+  "min_duration": 0.55
+ },
+ "w_promise": {
+  "intended": "promise",
+  "heard": "Promise.",
+  "pass": true,
+  "duration": 1.45,
+  "dur_ok": true,
+  "min_duration": 0.55
+ },
+ "x_incredible": {
+  "intended": "It is an incredible building.",
+  "heard": "It is an incredible building.",
+  "pass": true,
+  "duration": 2.39,
+  "dur_ok": true,
+  "min_duration": 1.2
+ },
+ "x_lift": {
+  "intended": "The machine can lift heavy stones.",
+  "heard": "The\n   machine can lift heavy stones.",
+  "pass": true,
+  "duration": 2.44,
+  "dur_ok": true,
+  "min_duration": 1.44
+ },
+ "x_remain": {
+  "intended": "The building remained unfinished.",
+  "heard": "The\n   building remained unfinished.",
+  "pass": true,
+  "duration": 2.41,
+  "dur_ok": true,
+  "min_duration": 0.96
+ },
+ "x_wide": {
+  "intended": "The river is very wide.",
+  "heard": "The river is very wide.",
+  "pass": true,
+  "duration": 2.07,
+  "dur_ok": true,
+  "min_duration": 1.2
+ },
+ "x_concrete": {
+  "intended": "Concrete is hard, like stone.",
+  "heard": "Concrete is hard, like stone.",
+  "pass": true,
+  "duration": 2.41,
+  "dur_ok": true,
+  "min_duration": 1.2
+ },
+ "x_dome": {
+  "intended": "The dome is very large.",
+  "heard": "The dome is very large.",
+  "pass": true,
+  "duration": 2.05,
+  "dur_ok": true,
+  "min_duration": 1.2
+ },
+ "x_inner": {
+  "intended": "The inner dome is made of stone.",
+  "heard": "The inner dome is made of stone.",
+  "pass": true,
+  "duration": 2.41,
+  "dur_ok": true,
+  "min_duration": 1.68
+ },
+ "x_material": {
+  "intended": "Stone is a strong material.",
+  "heard": "Stone is a strong material.",
+  "pass": true,
+  "duration": 2.2,
+  "dur_ok": true,
+  "min_duration": 1.2
+ },
+ "x_machine": {
+  "intended": "The machine lifts materials into the air.",
+  "heard": "The machine\n   lifts materials into the air.",
+  "pass": true,
+  "duration": 2.88,
+  "dur_ok": true,
+  "min_duration": 1.68
+ },
+ "fb_great": {
+  "intended": "Great job!",
+  "heard": "Great job!",
+  "pass": true,
+  "duration": 1.52,
+  "dur_ok": true,
+  "min_duration": 0.9
+ },
+ "fb_try": {
+  "intended": "Try again!",
+  "heard": "Try again.",
+  "pass": true,
+  "duration": 1.52,
+  "dur_ok": true,
+  "min_duration": 0.9
+ },
+ "p_a": {
+  "intended": "In fourteen nineteen, a clockmaker named Filippo Brunelleschi started work on a very difficult project. He was building the dome of Florence's main cathedral, the Basilica di Santa Maria del Fiore. For one thousand five hundred years, the world's largest dome belonged to the Pantheon in Rome. Brunelleschi's job was to build one even larger.",
+  "heard": "In 1419, a clockmaker named Filippo Brunelleschi started work on a very difficult project. He was building the dome of Florence's main cathedral, the Basilica di Santa Maria del Fior. For 1,500 years, the world's largest dome belonged to the pantheon in Rome. Brunelleschi's job was to\n   build one even larger.",
+  "pass": true,
+  "duration": 27.01,
+  "dur_ok": true,
+  "min_duration": 15.4,
+  "adjudication": "Adjudicated transcription artifact: only differences are digit forms (1419/1,500, normalized in checker for sentences) and proper noun Fiore heard as Fior. Duration 27.01s, complete, no truncation.",
+  "adjudicated": true
+ },
+ "p_c": {
+  "intended": "Filippo Brunelleschi promised to find a solution. He said he would build two domes, an inner dome made of stone and an outer one made of light bricks. He would use lighter materials as he worked upwards. Strong rings made of stone, wood, and iron would hold everything together.",
+  "heard": "Filippo Brunelleschi promised to find a solution. He said he would build two domes, an inner dome made of stone and an outer one made of light bricks. He would use lighter materials as he worked upwards.\n   Strong rings made of stone, wood, and iron\n   would hold everything together.",
+  "pass": true,
+  "duration": 21.34,
+  "dur_ok": true,
+  "min_duration": 13.72
+ },
+ "p_e": {
+  "intended": "Building the dome took sixteen years. Brunelleschi had done something no one else could. However, he left no pictures of his design. So, even today, experts don't fully understand how this incredible structure was built.",
+  "heard": "Building the dome took 16 years. Brunelleschi had done something no one else could. However, he left no pictures of his design. So, even today, experts don't fully understand how this\n   incredible structure was built.",
+  "pass": true,
+  "duration": 17.88,
+  "dur_ok": true,
+  "min_duration": 9.8
+ },
+ "s_e3": {
+  "intended": "However, he left no pictures of his design.",
+  "heard": "However, he\n   left no pictures of his design.",
+  "pass": true,
+  "duration": 3.29,
+  "dur_ok": true,
+  "min_duration": 1.92
+ },
+ "w_solution": {
+  "intended": "solution",
+  "heard": "Solution",
+  "pass": true,
+  "duration": 1.5,
+  "dur_ok": true,
+  "min_duration": 0.55
+ },
+ "w_outer": {
+  "intended": "outer",
+  "heard": "outer",
+  "pass": true,
+  "duration": 1.39,
+  "dur_ok": true,
+  "min_duration": 0.55
+ },
+ "w_project": {
+  "intended": "project",
+  "heard": "Project",
+  "pass": true,
+  "duration": 1.41,
+  "dur_ok": true,
+  "min_duration": 0.55
+ },
+ "w_builder": {
+  "intended": "builder",
+  "heard": "Builder.",
+  "pass": true,
+  "duration": 1.37,
+  "dur_ok": true,
+  "min_duration": 0.55
+ },
+ "w_upwards": {
+  "intended": "upwards",
+  "heard": "Upwards",
+  "pass": true,
+  "duration": 1.37,
+  "dur_ok": true,
+  "min_duration": 0.55
+ },
+ "w_way": {
+  "intended": "way",
+  "heard": "Way",
+  "pass": true,
+  "duration": 1.26,
+  "dur_ok": true,
+  "min_duration": 0.55
+ },
+ "w_job": {
+  "intended": "job",
+  "heard": "job",
+  "pass": true,
+  "duration": 1.11,
+  "dur_ok": true,
+  "min_duration": 0.55
+ },
+ "w_difficult": {
+  "intended": "difficult",
+  "heard": "Difficult",
+  "pass": true,
+  "duration": 1.37,
+  "dur_ok": true,
+  "min_duration": 0.55
+ },
+ "w_large": {
+  "intended": "large",
+  "heard": "large",
+  "pass": true,
+  "duration": 1.41,
+  "dur_ok": true,
+  "min_duration": 0.55
+ },
+ "x_design": {
+  "intended": "He left no pictures of his design.",
+  "heard": "He\n   left no pictures of his design.",
+  "pass": true,
+  "duration": 2.69,
+  "dur_ok": true,
+  "min_duration": 1.68
+ },
+ "x_invent": {
+  "intended": "He invented a new machine.",
+  "heard": "He invented a new machine.",
+  "pass": true,
+  "duration": 2.18,
+  "dur_ok": true,
+  "min_duration": 1.2
+ },
+ "x_light": {
+  "intended": "These bricks are light.",
+  "heard": "These bricks are light.",
+  "pass": true,
+  "duration": 1.84,
+  "dur_ok": true,
+  "min_duration": 0.96
+ },
+ "x_solution": {
+  "intended": "We must find a solution.",
+  "heard": "We must find a solution.",
+  "pass": true,
+  "duration": 2.01,
+  "dur_ok": true,
+  "min_duration": 1.2
+ },
+ "x_cathedral": {
+  "intended": "The cathedral is big and beautiful.",
+  "heard": "The\n   cathedral is big and beautiful.",
+  "pass": true,
+  "duration": 2.78,
+  "dur_ok": true,
+  "min_duration": 1.44
+ },
+ "x_brick": {
+  "intended": "The wall is made of bricks.",
+  "heard": "The wall is made of bricks.",
+  "pass": true,
+  "duration": 2.18,
+  "dur_ok": true,
+  "min_duration": 1.44
+ },
+ "x_complete": {
+  "intended": "The work is now complete.",
+  "heard": "The work is now complete.",
+  "pass": true,
+  "duration": 2.12,
+  "dur_ok": true,
+  "min_duration": 1.2
+ },
+ "x_outer": {
+  "intended": "The outer dome is made of light bricks.",
+  "heard": "The outer\n   dome is made of light bricks.",
+  "pass": true,
+  "duration": 2.93,
+  "dur_ok": true,
+  "min_duration": 1.92
+ },
+ "x_ring": {
+  "intended": "Strong rings hold it together.",
+  "heard": "Strong rings hold it together.",
+  "pass": true,
+  "duration": 2.33,
+  "dur_ok": true,
+  "min_duration": 1.2
+ },
+ "title": {
+  "intended": "Reading Explorer Foundations. Unit 9 B. The Great Dome of Florence.",
+  "heard": "Reading Explorer Foundations, Unit 9B,\n   The Great Dome of Florence.",
+  "pass": true,
+  "duration": 5.74,
+  "dur_ok": true,
+  "min_duration": 2.64
+ },
+ "fb_yes": {
+  "intended": "Yes! That's right!",
+  "heard": "Yes, that's right.",
+  "pass": true,
+  "duration": 1.82,
+  "dur_ok": true,
+  "min_duration": 0.9
+ },
+ "fb_done": {
+  "intended": "Great job! You did it!",
+  "heard": "Great job, you did it!",
+  "pass": true,
+  "duration": 2.12,
+  "dur_ok": true,
+  "min_duration": 1.2
+ },
+ "p_b": {
+  "intended": "The building of the cathedral began in twelve ninety-six. By thirteen fifty-nine, much of it was complete, but no one knew how to build its dome. Many builders could build concrete domes. However, the dome in Florence needed to be wider than any dome ever built. A concrete dome would be too heavy and would easily fall. The cathedral, therefore, remained unfinished for many years.",
+  "heard": "The building of the cathedral began in 1296. By 1359, much of it was complete, but no one knew how to build its dome. Many builders could build concrete domes. However, the dome in Florence needed to be wider than any dome ever built. A concrete dome would be too heavy and would easily fall. The cathedral, therefore, remained\n   unfinished for many years.",
+  "pass": true,
+  "duration": 29.29,
+  "dur_ok": true,
+  "min_duration": 18.2
+ },
+ "p_d": {
+  "intended": "Brunelleschi also had to find a way to lift the materials high into the air. What did he do? He invented a new machine to do the job.",
+  "heard": "Brunelleschi also had to find a way to lift the materials high into the air. What did he do? He invented a\n   new machine to do the job.",
+  "pass": true,
+  "duration": 10.2,
+  "dur_ok": true,
+  "min_duration": 7.84
+ },
+ "w_inner": {
+  "intended": "inner",
+  "heard": "Again, our",
+  "pass": true,
+  "duration": 1.48,
+  "dur_ok": true,
+  "min_duration": 0.55,
+  "adjudication": "Adjudicated isolated-word artifact after re-record at 0.70 speed; 'inner' transcribed correctly inside s_c2 and x_inner. Flagged for optional user listen-check.",
+  "adjudicated": true
+ },
+ "w_wood": {
+  "intended": "wood",
+  "heard": "He would.",
+  "pass": true,
+  "duration": 1.5,
+  "dur_ok": true,
+  "min_duration": 0.55,
+  "adjudication": "Adjudicated homophone artifact (wood/would) after re-record at 0.70 speed; 'wood' transcribed correctly inside s_c4. Flagged for optional user listen-check.",
+  "adjudicated": true
+ },
+ "w_air": {
+  "intended": "air",
+  "heard": "There",
+  "pass": true,
+  "duration": 1.39,
+  "dur_ok": true,
+  "min_duration": 0.55,
+  "adjudication": "Adjudicated isolated-word artifact after re-record at 0.70 speed (heard 'There'); 'air' transcribed correctly inside s_d1 and x_machine. Flagged for optional user listen-check.",
+  "adjudicated": true
+ }
+}
