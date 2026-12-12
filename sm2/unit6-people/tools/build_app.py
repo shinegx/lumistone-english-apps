@@ -310,6 +310,8 @@ body{
 .quiz-pic .picbox{width:118px;height:118px;}
 .quiz-pic .picbox svg{width:100%;height:100%;}
 .pat-chip{display:inline-block;background:#FFF3D6;color:#8A5A00;border-radius:999px;padding:3px 14px;font-weight:900;font-size:17px;}
+.diag-banner{max-width:560px;margin:0 auto 16px;padding:12px 18px;border-radius:16px;background:#FFF3D6;border:2px dashed #E8A90C;color:#8A5A00;font-weight:800;font-size:15px;line-height:1.6;text-align:center;word-break:break-word;}
+.diag-banner.err{background:#FFE3E3;border-color:#FF6B6B;color:#B3261E;}
 </style>
 </head>
 <body>
@@ -325,36 +327,37 @@ body{
         <span class="chip"><span id="homeStarIcon"><svg viewBox="0 0 24 24"><path fill="#FFC93C" stroke="#E8A90C" stroke-width="1.4" d="M12 2.2l2.9 6.2 6.8.8-5 4.7 1.3 6.7L12 17.3l-6 3.3 1.3-6.7-5-4.7 6.8-.8z"/></svg></span><span id="homeStars">0</span>&nbsp;/ 53 stars</span>
       </div>
     </div>
+    <div class="diag-banner" id="diagBanner">正在加载训练程序…如果长时间看到这行字，请截图发给老师。</div>
     <div class="mode-grid" id="modeGrid">
-      <div class="mode-card" data-mode="vocab">
+      <div class="mode-card" data-mode="vocab" onclick="if(event.target.closest&&event.target.closest('[data-audio]'))return;if(window.startMode)window.startMode('vocab')">
         <button class="spk small" data-audio="mode_vocab" aria-label="Listen"><svg viewBox="0 0 24 24"><path d="M3 9v6h4l6 5V4L7 9H3z"/><path d="M16 8.5a5 5 0 010 7M18.5 6a8.5 8.5 0 010 12" stroke="#fff" stroke-width="2" fill="none" stroke-linecap="round"/></svg></button>
         <div class="m-icon" style="background:#E3F0FF"><svg viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="3" fill="#4EA8FF"/><text x="12" y="16.5" font-size="10" font-weight="bold" fill="#fff" text-anchor="middle">A</text></svg></div>
         <h3>Word Explorer</h3>
         <div class="m-cn">词汇点读</div>
         <div class="m-stars"><svg viewBox="0 0 24 24"><path fill="#FFC93C" stroke="#E8A90C" stroke-width="1.4" d="M12 2.2l2.9 6.2 6.8.8-5 4.7 1.3 6.7L12 17.3l-6 3.3 1.3-6.7-5-4.7 6.8-.8z"/></svg> 0 / 6</div>
       </div>
-      <div class="mode-card" data-mode="workshop">
+      <div class="mode-card" data-mode="workshop" onclick="if(event.target.closest&&event.target.closest('[data-audio]'))return;if(window.startMode)window.startMode('workshop')">
         <button class="spk small" data-audio="mode_workshop" aria-label="Listen"><svg viewBox="0 0 24 24"><path d="M3 9v6h4l6 5V4L7 9H3z"/><path d="M16 8.5a5 5 0 010 7M18.5 6a8.5 8.5 0 010 12" stroke="#fff" stroke-width="2" fill="none" stroke-linecap="round"/></svg></button>
         <div class="m-icon" style="background:#E3F6F3"><svg viewBox="0 0 24 24"><rect x="3" y="13" width="8" height="8" rx="2" fill="#FF6B6B"/><rect x="13" y="13" width="8" height="8" rx="2" fill="#2EC4B6"/><rect x="8" y="4" width="8" height="8" rx="2" fill="#FFC93C"/><text x="7" y="19.5" font-size="6" font-weight="bold" fill="#fff" text-anchor="middle">A</text><text x="17" y="19.5" font-size="6" font-weight="bold" fill="#fff" text-anchor="middle">B</text><text x="12" y="10.5" font-size="6" font-weight="bold" fill="#fff" text-anchor="middle">C</text></svg></div>
         <h3>Sentence Workshop</h3>
         <div class="m-cn">句型工坊</div>
         <div class="m-stars"><svg viewBox="0 0 24 24"><path fill="#FFC93C" stroke="#E8A90C" stroke-width="1.4" d="M12 2.2l2.9 6.2 6.8.8-5 4.7 1.3 6.7L12 17.3l-6 3.3 1.3-6.7-5-4.7 6.8-.8z"/></svg> 0 / 14</div>
       </div>
-      <div class="mode-card" data-mode="story">
+      <div class="mode-card" data-mode="story" onclick="if(event.target.closest&&event.target.closest('[data-audio]'))return;if(window.startMode)window.startMode('story')">
         <button class="spk small" data-audio="mode_story" aria-label="Listen"><svg viewBox="0 0 24 24"><path d="M3 9v6h4l6 5V4L7 9H3z"/><path d="M16 8.5a5 5 0 010 7M18.5 6a8.5 8.5 0 010 12" stroke="#fff" stroke-width="2" fill="none" stroke-linecap="round"/></svg></button>
         <div class="m-icon" style="background:#EFE9FF"><svg viewBox="0 0 24 24"><path d="M12 5 Q8 3 4 4 V19 Q8 18 12 20 Q16 18 20 19 V4 Q16 3 12 5Z" fill="#7B61C9"/><path d="M12 5 V20" stroke="#5E48A8" stroke-width="1.6"/><path d="M12 8 l1.2 2.6 2.8.3 -2.1 1.9.6 2.8 -2.5 -1.4 -2.5 1.4.6 -2.8 -2.1 -1.9 2.8 -.3z" fill="#FFC93C"/></svg></div>
         <h3>Story Time</h3>
         <div class="m-cn">故事时间</div>
         <div class="m-stars"><svg viewBox="0 0 24 24"><path fill="#FFC93C" stroke="#E8A90C" stroke-width="1.4" d="M12 2.2l2.9 6.2 6.8.8-5 4.7 1.3 6.7L12 17.3l-6 3.3 1.3-6.7-5-4.7 6.8-.8z"/></svg> 0 / 6</div>
       </div>
-      <div class="mode-card" data-mode="games">
+      <div class="mode-card" data-mode="games" onclick="if(event.target.closest&&event.target.closest('[data-audio]'))return;if(window.startMode)window.startMode('games')">
         <button class="spk small" data-audio="mode_games" aria-label="Listen"><svg viewBox="0 0 24 24"><path d="M3 9v6h4l6 5V4L7 9H3z"/><path d="M16 8.5a5 5 0 010 7M18.5 6a8.5 8.5 0 010 12" stroke="#fff" stroke-width="2" fill="none" stroke-linecap="round"/></svg></button>
         <div class="m-icon" style="background:#FFE3E3"><svg viewBox="0 0 24 24"><path d="M7 8h10a5 5 0 014.9 6.2c-.4 2-2.4 3-4.2 2.3L15 15H9l-2.7 1.5C4.5 17.2 2.5 16.2 2.1 14.2A5 5 0 017 8z" fill="#FF6B6B"/><path d="M8 10.5v3M6.5 12h3" stroke="#fff" stroke-width="1.8" stroke-linecap="round"/><circle cx="16" cy="11" r="1.3" fill="#FFC93C"/><circle cx="18.2" cy="13.2" r="1.3" fill="#2EC4B6"/></svg></div>
         <h3>Game Zone</h3>
         <div class="m-cn">游戏区</div>
         <div class="m-stars"><svg viewBox="0 0 24 24"><path fill="#FFC93C" stroke="#E8A90C" stroke-width="1.4" d="M12 2.2l2.9 6.2 6.8.8-5 4.7 1.3 6.7L12 17.3l-6 3.3 1.3-6.7-5-4.7 6.8-.8z"/></svg> 0 / 15</div>
       </div>
-      <div class="mode-card wide" data-mode="quiz">
+      <div class="mode-card wide" data-mode="quiz" onclick="if(event.target.closest&&event.target.closest('[data-audio]'))return;if(window.startMode)window.startMode('quiz')">
         <button class="spk small" data-audio="mode_quiz" aria-label="Listen"><svg viewBox="0 0 24 24"><path d="M3 9v6h4l6 5V4L7 9H3z"/><path d="M16 8.5a5 5 0 010 7M18.5 6a8.5 8.5 0 010 12" stroke="#fff" stroke-width="2" fill="none" stroke-linecap="round"/></svg></button>
         <div class="m-icon" style="background:#FFF3D6"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="#FFC93C"/><path d="M9.5 9.2A2.8 2.8 0 1112 12.6v1.2" stroke="#26324D" stroke-width="2.2" fill="none" stroke-linecap="round"/><circle cx="12" cy="17.2" r="1.5" fill="#26324D"/></svg></div>
         <h3>Challenge Quiz</h3>
@@ -404,7 +407,25 @@ body{
 <div class="confetti" id="confetti"></div>
 <noscript><p style="padding:16px;text-align:center;font-weight:800">练习需要开启 JavaScript。Please turn on JavaScript to play.</p></noscript>
 <script>
+(function(){
+  function show(msg){
+    var b=document.getElementById("diagBanner");
+    if(b){ b.className="diag-banner err"; b.style.display="block";
+      b.textContent="程序出错了，请截图发给老师："+msg; }
+  }
+  window.__diagError=show;
+  window.onerror=function(msg,src,line,col,err){
+    show((err&&err.message)||msg||"unknown error");
+    return false;
+  };
+  window.addEventListener("unhandledrejection",function(e){
+    show((e.reason&&e.reason.message)||String(e.reason||"unknown error"));
+  });
+})();
+</script>
+<script>
 "use strict";
+(function(){ var b=document.getElementById("diagBanner"); if(b) b.style.display="none"; })();
 const DATA = __DATA__;
 __JS__
 </script>
@@ -414,6 +435,7 @@ __JS__
 
 # ---------------- JS (icons + engine) ----------------
 JS = r"""
+window.startMode=startMode;
 /* ---- inline SVG icons (viewBox 200), SM3 style ---- */
 function faceIcon(part){
   const HL="#FF6B6B", SKIN="#FFD9B3", INK="#26324D", HAIR="#7A4A21";
@@ -580,12 +602,13 @@ let curAudio=null, curBtn=null;
 function stopAudio(){ if(curAudio){ try{curAudio.pause();}catch(e){} curAudio=null; } if(curBtn){curBtn.classList.remove("playing"); curBtn=null;} }
 function play(id, btn, done){
   stopAudio();
-  const a=new Audio("assets/audio/"+id+".mp3"); curAudio=a;
+  let a; try{ a=new Audio("assets/audio/"+id+".mp3"); }catch(e){ if(done) done(); return null; }
+  curAudio=a;
   if(btn){ curBtn=btn; btn.classList.add("playing"); }
   let finished=false;
   const fin=()=>{ if(finished) return; finished=true; if(curBtn){curBtn.classList.remove("playing"); curBtn=null;} if(done) done(); };
   a.onended=fin; a.onerror=fin;
-  a.play().catch(fin);
+  try{ const pr=a.play(); if(pr&&pr.catch) pr.catch(fin); }catch(e){ fin(); }
   setTimeout(fin, 10000);
   return a;
 }
@@ -599,7 +622,11 @@ document.addEventListener("click", e=>{
 });
 const LS_KEY="sm2u6_progress_v1";
 let progress={best:{vocab:0,workshop:0,story:0,quiz:0}, games:{scramble:0,memory:0,listen:0}};
-try{ const saved=JSON.parse(localStorage.getItem(LS_KEY)); if(saved&&saved.best) progress=saved; }catch(e){}
+try{ const saved=JSON.parse(localStorage.getItem(LS_KEY));
+  if(saved&&saved.best&&saved.games) progress={
+    best:Object.assign({vocab:0,workshop:0,story:0,quiz:0},saved.best),
+    games:Object.assign({scramble:0,memory:0,listen:0},saved.games)};
+}catch(e){}
 function saveProgress(){ try{ localStorage.setItem(LS_KEY, JSON.stringify(progress)); }catch(e){} }
 function gamesStars(){ return progress.games.scramble+progress.games.memory+progress.games.listen; }
 function modeStars(id){ return id==="games" ? gamesStars() : progress.best[id]; }
@@ -623,7 +650,7 @@ function renderHome(){
       <h3>${m.name}</h3>
       <div class="m-cn">${m.cn}</div>
       <div class="m-stars">${SVG.star} ${modeStars(m.id)} / ${m.max}</div>`;
-    card.addEventListener("click", ()=>startMode(m.id));
+    card.setAttribute("onclick", "if(event.target.closest&&event.target.closest('[data-audio]'))return;if(window.startMode)window.startMode('"+m.id+"')");
     grid.appendChild(card);
   });
 }
@@ -1259,7 +1286,7 @@ function renderQuizRound(){
     });
   });
 }
-renderHome();
+try{ renderHome(); }catch(e){ if(window.__diagError) window.__diagError(e&&e.message||String(e)); throw e; }
 """
 
 html = HTML.replace("__DATA__", json.dumps(DATA, ensure_ascii=False)).replace("__JS__", JS)
