@@ -1,0 +1,1477 @@
+{
+ "total": 294,
+ "pass": 294,
+ "fail": 0,
+ "results": [
+  {
+   "check": "face core 9 words",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "feelings 6 words",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "months 12 in order",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "month numbers 1-12",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "face ids unique",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "face example contains word: eyes",
+   "pass": true,
+   "detail": "I have two eyes."
+  },
+  {
+   "check": "face example contains word: hair",
+   "pass": true,
+   "detail": "Her hair is long."
+  },
+  {
+   "check": "face example contains word: ears",
+   "pass": true,
+   "detail": "We hear with our ears."
+  },
+  {
+   "check": "face example contains word: glasses",
+   "pass": true,
+   "detail": "Dad wears glasses."
+  },
+  {
+   "check": "face example contains word: nose",
+   "pass": true,
+   "detail": "Touch your nose."
+  },
+  {
+   "check": "face example contains word: mouth",
+   "pass": true,
+   "detail": "Open your mouth."
+  },
+  {
+   "check": "face example contains word: cheeks",
+   "pass": true,
+   "detail": "Her cheeks are pink."
+  },
+  {
+   "check": "face example contains word: chin",
+   "pass": true,
+   "detail": "This is my chin."
+  },
+  {
+   "check": "face example contains word: face",
+   "pass": true,
+   "detail": "Wash your face."
+  },
+  {
+   "check": "feelings ids unique",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "feelings example contains word: happy",
+   "pass": true,
+   "detail": "I am happy today."
+  },
+  {
+   "check": "feelings example contains word: sad",
+   "pass": true,
+   "detail": "She is sad."
+  },
+  {
+   "check": "feelings example contains word: angry",
+   "pass": true,
+   "detail": "He is angry."
+  },
+  {
+   "check": "feelings example contains word: scared",
+   "pass": true,
+   "detail": "Mia is scared."
+  },
+  {
+   "check": "feelings example contains word: tired",
+   "pass": true,
+   "detail": "Dad is tired."
+  },
+  {
+   "check": "feelings example contains word: excited",
+   "pass": true,
+   "detail": "We are excited."
+  },
+  {
+   "check": "months ids unique",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "months example contains word: January",
+   "pass": true,
+   "detail": "New Year is in January."
+  },
+  {
+   "check": "months example contains word: February",
+   "pass": true,
+   "detail": "Her birthday is in February."
+  },
+  {
+   "check": "months example contains word: March",
+   "pass": true,
+   "detail": "My birthday is in March."
+  },
+  {
+   "check": "months example contains word: April",
+   "pass": true,
+   "detail": "It rains in April."
+  },
+  {
+   "check": "months example contains word: May",
+   "pass": true,
+   "detail": "Our birthdays are in May."
+  },
+  {
+   "check": "months example contains word: June",
+   "pass": true,
+   "detail": "Their birthdays are in June."
+  },
+  {
+   "check": "months example contains word: July",
+   "pass": true,
+   "detail": "We swim in July."
+  },
+  {
+   "check": "months example contains word: August",
+   "pass": true,
+   "detail": "It is hot in August."
+  },
+  {
+   "check": "months example contains word: September",
+   "pass": true,
+   "detail": "School starts in September."
+  },
+  {
+   "check": "months example contains word: October",
+   "pass": true,
+   "detail": "His birthday is in October."
+  },
+  {
+   "check": "months example contains word: November",
+   "pass": true,
+   "detail": "It is cold in November."
+  },
+  {
+   "check": "months example contains word: December",
+   "pass": true,
+   "detail": "Their birthdays are in December."
+  },
+  {
+   "check": "phonics ids unique",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "phonics example contains word: cake",
+   "pass": true,
+   "detail": "I like cake."
+  },
+  {
+   "check": "phonics example contains word: face",
+   "pass": true,
+   "detail": "Wash your face."
+  },
+  {
+   "check": "phonics example contains word: plane",
+   "pass": true,
+   "detail": "The plane is big."
+  },
+  {
+   "check": "phonics example contains word: train",
+   "pass": true,
+   "detail": "The train is fast."
+  },
+  {
+   "check": "phonics example contains word: snail",
+   "pass": true,
+   "detail": "The snail is slow."
+  },
+  {
+   "check": "phonics example contains word: mail",
+   "pass": true,
+   "detail": "Mum reads her mail."
+  },
+  {
+   "check": "phonics example contains word: day",
+   "pass": true,
+   "detail": "Today is a sunny day."
+  },
+  {
+   "check": "phonics example contains word: play",
+   "pass": true,
+   "detail": "We play football."
+  },
+  {
+   "check": "phonics example contains word: May",
+   "pass": true,
+   "detail": "Our birthdays are in May."
+  },
+  {
+   "check": "phonics cake has a_e",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "phonics face has a_e",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "phonics plane has a_e",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "phonics train has ai",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "phonics snail has ai",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "phonics mail has ai",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "phonics day has ay",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "phonics play has ay",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "phonics May has ay",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "spelling cake answer in options once",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "spelling cake options distinct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "spelling cake answer has a_e",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "spelling distractor 'caik' is not a real word / wrong pattern",
+   "pass": true,
+   "detail": "caik"
+  },
+  {
+   "check": "spelling distractor 'cayk' is not a real word / wrong pattern",
+   "pass": true,
+   "detail": "cayk"
+  },
+  {
+   "check": "spelling train answer in options once",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "spelling train options distinct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "spelling train answer has ai",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "spelling distractor 'trane' is not a real word / wrong pattern",
+   "pass": true,
+   "detail": "trane"
+  },
+  {
+   "check": "spelling distractor 'trayn' is not a real word / wrong pattern",
+   "pass": true,
+   "detail": "trayn"
+  },
+  {
+   "check": "spelling day answer in options once",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "spelling day options distinct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "spelling day answer has ay",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "spelling distractor 'dai' is not a real word / wrong pattern",
+   "pass": true,
+   "detail": "dai"
+  },
+  {
+   "check": "spelling distractor 'dae' is not a real word / wrong pattern",
+   "pass": true,
+   "detail": "dae"
+  },
+  {
+   "check": "spelling snail answer in options once",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "spelling snail options distinct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "spelling snail answer has ai",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "spelling distractor 'snale' is not a real word / wrong pattern",
+   "pass": true,
+   "detail": "snale"
+  },
+  {
+   "check": "spelling distractor 'snayl' is not a real word / wrong pattern",
+   "pass": true,
+   "detail": "snayl"
+  },
+  {
+   "check": "spelling plane answer in options once",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "spelling plane options distinct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "spelling plane answer has a_e",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "spelling distractor 'plaine' is not a real word / wrong pattern",
+   "pass": true,
+   "detail": "plaine"
+  },
+  {
+   "check": "spelling distractor 'playne' is not a real word / wrong pattern",
+   "pass": true,
+   "detail": "playne"
+  },
+  {
+   "check": "spelling play answer in options once",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "spelling play options distinct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "spelling play answer has ay",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "spelling distractor 'plai' is not a real word / wrong pattern",
+   "pass": true,
+   "detail": "plai"
+  },
+  {
+   "check": "spelling distractor 'plae' is not a real word / wrong pattern",
+   "pass": true,
+   "detail": "plae"
+  },
+  {
+   "check": "spelling mail answer in options once",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "spelling mail options distinct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "spelling mail answer has ai",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "spelling distractor 'mael' is not a real word / wrong pattern",
+   "pass": true,
+   "detail": "mael"
+  },
+  {
+   "check": "spelling distractor 'mayl' is not a real word / wrong pattern",
+   "pass": true,
+   "detail": "mayl"
+  },
+  {
+   "check": "feel builder reconstructs: 'I am happy.'",
+   "pass": true,
+   "detail": "I am happy."
+  },
+  {
+   "check": "feel builder has feelings adjective: 'I am happy.'",
+   "pass": true,
+   "detail": "['happy']"
+  },
+  {
+   "check": "feel builder distractor not in sentence: 'I am happy.'",
+   "pass": true,
+   "detail": "is"
+  },
+  {
+   "check": "feel builder reconstructs: 'She is tired.'",
+   "pass": true,
+   "detail": "She is tired."
+  },
+  {
+   "check": "feel builder has feelings adjective: 'She is tired.'",
+   "pass": true,
+   "detail": "['tired']"
+  },
+  {
+   "check": "feel builder agreement she+is: 'She is tired.'",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "feel builder distractor not in sentence: 'She is tired.'",
+   "pass": true,
+   "detail": "are"
+  },
+  {
+   "check": "feel builder reconstructs: 'Are you angry?'",
+   "pass": true,
+   "detail": "Are you angry?"
+  },
+  {
+   "check": "feel builder has feelings adjective: 'Are you angry?'",
+   "pass": true,
+   "detail": "['angry']"
+  },
+  {
+   "check": "feel builder agreement you+are: 'Are you angry?'",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "feel builder distractor not in sentence: 'Are you angry?'",
+   "pass": true,
+   "detail": "Is"
+  },
+  {
+   "check": "feel builder reconstructs: 'No, I'm not sad.'",
+   "pass": true,
+   "detail": "No, I'm not sad."
+  },
+  {
+   "check": "feel builder has feelings adjective: 'No, I'm not sad.'",
+   "pass": true,
+   "detail": "['sad']"
+  },
+  {
+   "check": "feel builder I'm = I am: 'No, I'm not sad.'",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "feel builder distractor not in sentence: 'No, I'm not sad.'",
+   "pass": true,
+   "detail": "isn't"
+  },
+  {
+   "check": "feel builder reconstructs: 'They are excited.'",
+   "pass": true,
+   "detail": "They are excited."
+  },
+  {
+   "check": "feel builder has feelings adjective: 'They are excited.'",
+   "pass": true,
+   "detail": "['excited']"
+  },
+  {
+   "check": "feel builder agreement they+are: 'They are excited.'",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "feel builder distractor not in sentence: 'They are excited.'",
+   "pass": true,
+   "detail": "is"
+  },
+  {
+   "check": "feel builder reconstructs: 'Is he scared?'",
+   "pass": true,
+   "detail": "Is he scared?"
+  },
+  {
+   "check": "feel builder has feelings adjective: 'Is he scared?'",
+   "pass": true,
+   "detail": "['scared']"
+  },
+  {
+   "check": "feel builder agreement he+is: 'Is he scared?'",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "feel builder distractor not in sentence: 'Is he scared?'",
+   "pass": true,
+   "detail": "Are"
+  },
+  {
+   "check": "bday builder reconstructs: 'Our birthdays are in May.'",
+   "pass": true,
+   "detail": "Our birthdays are in May."
+  },
+  {
+   "check": "bday builder 'Mia and I' -> Our",
+   "pass": true,
+   "detail": "expected Our"
+  },
+  {
+   "check": "bday builder distractor is the other possessive: 'Our birthdays are in May.'",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "bday builder month is real: 'Our birthdays are in May.'",
+   "pass": true,
+   "detail": "May"
+  },
+  {
+   "check": "bday builder pattern: 'Our birthdays are in May.'",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "bday builder reconstructs: 'Their birthdays are in June.'",
+   "pass": true,
+   "detail": "Their birthdays are in June."
+  },
+  {
+   "check": "bday builder 'Mia and Tom' -> Their",
+   "pass": true,
+   "detail": "expected Their"
+  },
+  {
+   "check": "bday builder distractor is the other possessive: 'Their birthdays are in June.'",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "bday builder month is real: 'Their birthdays are in June.'",
+   "pass": true,
+   "detail": "June"
+  },
+  {
+   "check": "bday builder pattern: 'Their birthdays are in June.'",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "bday builder reconstructs: 'Our birthdays are in September.'",
+   "pass": true,
+   "detail": "Our birthdays are in September."
+  },
+  {
+   "check": "bday builder 'Tom and I' -> Our",
+   "pass": true,
+   "detail": "expected Our"
+  },
+  {
+   "check": "bday builder distractor is the other possessive: 'Our birthdays are in September.'",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "bday builder month is real: 'Our birthdays are in September.'",
+   "pass": true,
+   "detail": "September"
+  },
+  {
+   "check": "bday builder pattern: 'Our birthdays are in September.'",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "bday builder reconstructs: 'Their birthdays are in December.'",
+   "pass": true,
+   "detail": "Their birthdays are in December."
+  },
+  {
+   "check": "bday builder 'Mia and Ben' -> Their",
+   "pass": true,
+   "detail": "expected Their"
+  },
+  {
+   "check": "bday builder distractor is the other possessive: 'Their birthdays are in December.'",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "bday builder month is real: 'Their birthdays are in December.'",
+   "pass": true,
+   "detail": "December"
+  },
+  {
+   "check": "bday builder pattern: 'Their birthdays are in December.'",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "bday builder reconstructs: 'Our birthdays are in March.'",
+   "pass": true,
+   "detail": "Our birthdays are in March."
+  },
+  {
+   "check": "bday builder 'Ben and I' -> Our",
+   "pass": true,
+   "detail": "expected Our"
+  },
+  {
+   "check": "bday builder distractor is the other possessive: 'Our birthdays are in March.'",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "bday builder month is real: 'Our birthdays are in March.'",
+   "pass": true,
+   "detail": "March"
+  },
+  {
+   "check": "bday builder pattern: 'Our birthdays are in March.'",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "story p1 answer in options once",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "story p1 options distinct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "story p1 answer_word in answer",
+   "pass": true,
+   "detail": "excited"
+  },
+  {
+   "check": "story p1 answer_word supported by page text",
+   "pass": true,
+   "detail": "excited"
+  },
+  {
+   "check": "story p2 answer in options once",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "story p2 options distinct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "story p2 answer_word in answer",
+   "pass": true,
+   "detail": "Thunder"
+  },
+  {
+   "check": "story p2 answer_word supported by page text",
+   "pass": true,
+   "detail": "Thunder"
+  },
+  {
+   "check": "story p3 answer in options once",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "story p3 options distinct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "story p3 answer_word in answer",
+   "pass": true,
+   "detail": "Misty and Whisper"
+  },
+  {
+   "check": "story p3 answer_word supported by page text",
+   "pass": true,
+   "detail": "Misty and Whisper"
+  },
+  {
+   "check": "story p4 answer in options once",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "story p4 options distinct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "story p4 answer_word in answer",
+   "pass": true,
+   "detail": "nose"
+  },
+  {
+   "check": "story p4 answer_word supported by page text",
+   "pass": true,
+   "detail": "nose"
+  },
+  {
+   "check": "story p5 answer in options once",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "story p5 options distinct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "story p5 answer_word in answer",
+   "pass": true,
+   "detail": "angry"
+  },
+  {
+   "check": "story p5 answer_word supported by page text",
+   "pass": true,
+   "detail": "angry"
+  },
+  {
+   "check": "story p6 answer in options once",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "story p6 options distinct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "story p6 answer_word in answer",
+   "pass": true,
+   "detail": "Well done"
+  },
+  {
+   "check": "story p6 answer_word supported by page text",
+   "pass": true,
+   "detail": "Well done"
+  },
+  {
+   "check": "vocabcheck target in options once: nose",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "vocabcheck options all from face set: nose",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "vocabcheck audio speaks target word: nose",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "vocabcheck target in options once: happy",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "vocabcheck options all from feelings set: happy",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "vocabcheck audio speaks target word: happy",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "vocabcheck target in options once: march",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "vocabcheck options all from months set: march",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "vocabcheck audio speaks target word: march",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "vocabcheck target in options once: cake",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "vocabcheck options all from phonics set: cake",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "vocabcheck audio speaks target word: cake",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "vocabcheck target in options once: ears",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "vocabcheck options all from face set: ears",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "vocabcheck audio speaks target word: ears",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "vocabcheck target in options once: excited",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "vocabcheck options all from feelings set: excited",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "vocabcheck audio speaks target word: excited",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "listen target in options once: glasses",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "listen options all from face set: glasses",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "listen audio speaks target word: glasses",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "listen target in options once: scared",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "listen options all from feelings set: scared",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "listen audio speaks target word: scared",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "listen target in options once: june",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "listen options all from months set: june",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "listen audio speaks target word: june",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "listen target in options once: snail",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "listen options all from phonics set: snail",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "listen audio speaks target word: snail",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "listen target in options once: cheeks",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "listen options all from face set: cheeks",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "listen audio speaks target word: cheeks",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "listen target in options once: october",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "listen options all from months set: october",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "listen audio speaks target word: october",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "scramble nose word length>=4, letters only",
+   "pass": true,
+   "detail": "nose"
+  },
+  {
+   "check": "scramble hair word length>=4, letters only",
+   "pass": true,
+   "detail": "hair"
+  },
+  {
+   "check": "scramble happy word length>=4, letters only",
+   "pass": true,
+   "detail": "happy"
+  },
+  {
+   "check": "scramble mouth word length>=4, letters only",
+   "pass": true,
+   "detail": "mouth"
+  },
+  {
+   "check": "scramble train word length>=4, letters only",
+   "pass": true,
+   "detail": "train"
+  },
+  {
+   "check": "scramble cake word length>=4, letters only",
+   "pass": true,
+   "detail": "cake"
+  },
+  {
+   "check": "memory feelings are the 6 feelings",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "quiz q1 answer in options once",
+   "pass": true,
+   "detail": "nose"
+  },
+  {
+   "check": "quiz q1 answer_word in answer",
+   "pass": true,
+   "detail": "nose"
+  },
+  {
+   "check": "quiz q1 options distinct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "quiz q2 answer in options once",
+   "pass": true,
+   "detail": "glasses"
+  },
+  {
+   "check": "quiz q2 answer_word in answer",
+   "pass": true,
+   "detail": "glasses"
+  },
+  {
+   "check": "quiz q2 options distinct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "quiz q3 answer in options once",
+   "pass": true,
+   "detail": "am"
+  },
+  {
+   "check": "quiz q3 answer_word in answer",
+   "pass": true,
+   "detail": "am"
+  },
+  {
+   "check": "quiz q3 options distinct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "quiz q4 answer in options once",
+   "pass": true,
+   "detail": "is"
+  },
+  {
+   "check": "quiz q4 answer_word in answer",
+   "pass": true,
+   "detail": "is"
+  },
+  {
+   "check": "quiz q4 options distinct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "quiz q5 answer in options once",
+   "pass": true,
+   "detail": "are"
+  },
+  {
+   "check": "quiz q5 answer_word in answer",
+   "pass": true,
+   "detail": "are"
+  },
+  {
+   "check": "quiz q5 options distinct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "quiz q6 answer in options once",
+   "pass": true,
+   "detail": "happy"
+  },
+  {
+   "check": "quiz q6 answer_word in answer",
+   "pass": true,
+   "detail": "happy"
+  },
+  {
+   "check": "quiz q6 options distinct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "quiz q7 answer in options once",
+   "pass": true,
+   "detail": "May"
+  },
+  {
+   "check": "quiz q7 answer_word in answer",
+   "pass": true,
+   "detail": "May"
+  },
+  {
+   "check": "quiz q7 options distinct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "quiz q8 answer in options once",
+   "pass": true,
+   "detail": "Their"
+  },
+  {
+   "check": "quiz q8 answer_word in answer",
+   "pass": true,
+   "detail": "Their"
+  },
+  {
+   "check": "quiz q8 options distinct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "quiz q9 answer in options once",
+   "pass": true,
+   "detail": "train"
+  },
+  {
+   "check": "quiz q9 answer_word in answer",
+   "pass": true,
+   "detail": "train"
+  },
+  {
+   "check": "quiz q9 options distinct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "quiz q10 answer in options once",
+   "pass": true,
+   "detail": "October"
+  },
+  {
+   "check": "quiz q10 answer_word in answer",
+   "pass": true,
+   "detail": "October"
+  },
+  {
+   "check": "quiz q10 options distinct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "quiz q11 answer in options once",
+   "pass": true,
+   "detail": "Tug of war."
+  },
+  {
+   "check": "quiz q11 answer_word in answer",
+   "pass": true,
+   "detail": "tug of war"
+  },
+  {
+   "check": "quiz q11 options distinct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "quiz q12 answer in options once",
+   "pass": true,
+   "detail": "loser"
+  },
+  {
+   "check": "quiz q12 answer_word in answer",
+   "pass": true,
+   "detail": "loser"
+  },
+  {
+   "check": "quiz q12 options distinct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "quiz q1 pic is nose, answer nose",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "quiz q2 audio glasses, answer glasses",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "quiz q3 I am not",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "quiz q4 she is",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "quiz q5 they are",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "quiz q6 pic happy, answer happy",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "quiz q7 calendar 5 = May",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "quiz q8 Mia and Tom -> Their",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "quiz q9 only train has ai",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "quiz q10 audio October, answer October",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "quiz q11 first game tug of war in story p2",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "quiz q12 good loser in story",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists w_nose",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists x_nose",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists w_happy",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists x_happy",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists w_march",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists x_march",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists w_cake",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists x_cake",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists w_ears",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists x_ears",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists w_excited",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists x_excited",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists w_glasses",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists x_glasses",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists w_scared",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists x_scared",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists w_june",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists x_june",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists w_snail",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists x_snail",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists w_cheeks",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists x_cheeks",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists w_october",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists x_october",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists w_nose",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists w_hair",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists w_happy",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists w_mouth",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists w_train",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists w_cake",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists w_happy",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists w_sad",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists w_angry",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists w_scared",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists w_tired",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists w_excited",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists w_cake",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists w_train",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists w_day",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists w_snail",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists w_plane",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists w_play",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists w_mail",
+   "pass": true,
+   "detail": ""
+  }
+ ]
+}
