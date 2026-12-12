@@ -643,7 +643,7 @@ def build():
 <body>
 <header>
 <div class="brand"><img src="assets/mascot.png" alt="LumiStone mascot"><span>LumiStone 光石语言学苑</span></div>
-<h1>🐋 Song of the Humpback</h1><p>Reading Explorer 2 · Unit 2A · Animal Kingdom</p>
+<h1>🐋 Song of the Humpback</h1><p>Reading Explorer 2 · Unit 2A · Call of the Wild</p>
 <div class="stars">⭐ <span id="starnum">0</span> / <span id="startotal">70</span></div></header>
 <nav>
 <button data-mode="read" class="on">课文精读</button><button data-mode="vocab">词汇工坊</button>
