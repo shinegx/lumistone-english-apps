@@ -1,0 +1,508 @@
+{
+ "scanning_evidence": [
+  {
+   "where": "vocmeaning-0",
+   "evidence": "the most lighthearted of all the whales",
+   "found": true
+  },
+  {
+   "where": "vocmeaning-1",
+   "evidence": "to experience diving with a humpback",
+   "found": true
+  },
+  {
+   "where": "vocmeaning-2",
+   "evidence": "it was aware of him",
+   "found": true
+  },
+  {
+   "where": "vocmeaning-3",
+   "evidence": "looked him over curiously",
+   "found": true
+  },
+  {
+   "where": "vocmeaning-4",
+   "evidence": "can be long and complex",
+   "found": true
+  },
+  {
+   "where": "vocmeaning-5",
+   "evidence": "for unknown reasons",
+   "found": true
+  },
+  {
+   "where": "vocmeaning-6",
+   "evidence": "they sing to attract females",
+   "found": true
+  },
+  {
+   "where": "vocmeaning-7",
+   "evidence": "Apparently, the desire to understand",
+   "found": true
+  },
+  {
+   "where": "readq-1",
+   "evidence": "I felt it inside my head and bones",
+   "found": true
+  },
+  {
+   "where": "readq-2",
+   "evidence": "with flippers extended out to its sides, began to sing",
+   "found": true
+  },
+  {
+   "where": "readq-3",
+   "evidence": "lasting for 30 minutes or more",
+   "found": true
+  },
+  {
+   "where": "readq-4",
+   "evidence": "female whales did not respond",
+   "found": true
+  },
+  {
+   "where": "readq-5",
+   "evidence": "changing over time",
+   "found": true
+  },
+  {
+   "where": "readq-6",
+   "evidence": "looked him over curiously",
+   "found": true
+  },
+  {
+   "where": "readq-7",
+   "evidence": "gently carried Nicklin toward its eye with a flipper",
+   "found": true
+  },
+  {
+   "where": "skill-0",
+   "evidence": "they often swim in ocean areas close to land",
+   "found": true
+  },
+  {
+   "where": "skill-1",
+   "evidence": "it was aware of him",
+   "found": true
+  },
+  {
+   "where": "skill-2",
+   "evidence": "they sing to attract females",
+   "found": true
+  },
+  {
+   "where": "skill-3",
+   "evidence": "They may also be like hit tunes",
+   "found": true
+  },
+  {
+   "where": "skill-4",
+   "evidence": "it approached him until it was just a few meters away",
+   "found": true
+  },
+  {
+   "where": "skill-5",
+   "evidence": "he invited author Douglas Chadwick",
+   "found": true
+  },
+  {
+   "where": "skill-6",
+   "evidence": "looked him over curiously",
+   "found": true
+  },
+  {
+   "where": "skill-7",
+   "evidence": "toward its eye with a flipper",
+   "found": true
+  },
+  {
+   "where": "selfq-0",
+   "evidence": "the most lighthearted of all the whales",
+   "found": true
+  },
+  {
+   "where": "selfq-1",
+   "evidence": "be seen breaching",
+   "found": true
+  },
+  {
+   "where": "selfq-2",
+   "evidence": "for more than 25 years",
+   "found": true
+  },
+  {
+   "where": "selfq-3",
+   "evidence": "inside my head and bones",
+   "found": true
+  },
+  {
+   "where": "selfq-4",
+   "evidence": "The 13-meter-long giant",
+   "found": true
+  },
+  {
+   "where": "selfq-5",
+   "evidence": "lasting for 30 minutes or more",
+   "found": true
+  },
+  {
+   "where": "selfq-6",
+   "evidence": "only male humpbacks sing",
+   "found": true
+  },
+  {
+   "where": "selfq-7",
+   "evidence": "female whales did not respond",
+   "found": true
+  },
+  {
+   "where": "selfq-8",
+   "evidence": "songs are different in different parts of the world",
+   "found": true
+  },
+  {
+   "where": "selfq-9",
+   "evidence": "Human beings like puzzles",
+   "found": true
+  },
+  {
+   "where": "selfq-10",
+   "evidence": "toward its eye with a flipper",
+   "found": true
+  }
+ ],
+ "answer_words": [
+  {
+   "where": "mainidea-A",
+   "answer": "Humpbacks are cheerful, active, intelligent whales that people love to watch.",
+   "in_options": true
+  },
+  {
+   "where": "mainidea-B",
+   "answer": "A researcher and a writer experience a humpback's song in the water.",
+   "in_options": true
+  },
+  {
+   "where": "mainidea-C",
+   "answer": "The whale sang a long, complex song and did not harm the swimmer.",
+   "in_options": true
+  },
+  {
+   "where": "mainidea-D",
+   "answer": "Scientists have two ideas about why male humpbacks sing, but neither is proven.",
+   "in_options": true
+  },
+  {
+   "where": "mainidea-E",
+   "answer": "Whale songs differ by place and change over time, like popular songs.",
+   "in_options": true
+  },
+  {
+   "where": "mainidea-F",
+   "answer": "Much is still unknown, and Darling studies whales because he loves puzzles.",
+   "in_options": true
+  },
+  {
+   "where": "mainidea-G",
+   "answer": "A whale seemed to examine a photographer, so curiosity goes both ways.",
+   "in_options": true
+  },
+  {
+   "where": "vocmeaning-0",
+   "answer": "lighthearted",
+   "in_options": true
+  },
+  {
+   "where": "vocmeaning-1",
+   "answer": "experience",
+   "in_options": true
+  },
+  {
+   "where": "vocmeaning-2",
+   "answer": "aware",
+   "in_options": true
+  },
+  {
+   "where": "vocmeaning-3",
+   "answer": "curiously",
+   "in_options": true
+  },
+  {
+   "where": "vocmeaning-4",
+   "answer": "complex",
+   "in_options": true
+  },
+  {
+   "where": "vocmeaning-5",
+   "answer": "unknown",
+   "in_options": true
+  },
+  {
+   "where": "vocmeaning-6",
+   "answer": "attract",
+   "in_options": true
+  },
+  {
+   "where": "vocmeaning-7",
+   "answer": "Apparently",
+   "in_options": true
+  },
+  {
+   "where": "vocfill-0",
+   "answer": "recording",
+   "in_options": true
+  },
+  {
+   "where": "vocfill-1",
+   "answer": "interacting",
+   "in_options": true
+  },
+  {
+   "where": "vocfill-2",
+   "answer": "aware",
+   "in_options": true
+  },
+  {
+   "where": "vocfill-3",
+   "answer": "complex",
+   "in_options": true
+  },
+  {
+   "where": "vocfill-4",
+   "answer": "unknown",
+   "in_options": true
+  },
+  {
+   "where": "vocfill-5",
+   "answer": "attract",
+   "in_options": true
+  },
+  {
+   "where": "vocfill-6",
+   "answer": "apparently",
+   "in_options": true
+  },
+  {
+   "where": "vocfill-7",
+   "answer": "experience",
+   "in_options": true
+  },
+  {
+   "where": "readq-0",
+   "answer": "Humpback whale songs and the mystery of why males sing.",
+   "in_options": true
+  },
+  {
+   "where": "readq-1",
+   "answer": "Inside his head and bones.",
+   "in_options": true
+  },
+  {
+   "where": "readq-2",
+   "answer": "It pointed its head down and extended its flippers.",
+   "in_options": true
+  },
+  {
+   "where": "readq-3",
+   "answer": "30 minutes or more.",
+   "in_options": true
+  },
+  {
+   "where": "readq-4",
+   "answer": "Female whales did not respond.",
+   "in_options": true
+  },
+  {
+   "where": "readq-5",
+   "answer": "They change over time.",
+   "in_options": true
+  },
+  {
+   "where": "readq-6",
+   "answer": "examined him for a short time",
+   "in_options": true
+  },
+  {
+   "where": "readq-7",
+   "answer": "It carried him toward its eye with a flipper.",
+   "in_options": true
+  },
+  {
+   "where": "skill-0",
+   "answer": "humpback whales",
+   "in_options": true
+  },
+  {
+   "where": "skill-1",
+   "answer": "the whale",
+   "in_options": true
+  },
+  {
+   "where": "skill-2",
+   "answer": "male humpbacks",
+   "in_options": true
+  },
+  {
+   "where": "skill-3",
+   "answer": "humpback whale songs",
+   "in_options": true
+  },
+  {
+   "where": "skill-4",
+   "answer": "the huge animal (the humpback)",
+   "in_options": true
+  },
+  {
+   "where": "skill-5",
+   "answer": "Jim Darling",
+   "in_options": true
+  },
+  {
+   "where": "skill-6",
+   "answer": "Chadwick",
+   "in_options": true
+  },
+  {
+   "where": "skill-7",
+   "answer": "the whale's",
+   "in_options": true
+  },
+  {
+   "where": "selfq-0",
+   "answer": "lighthearted",
+   "in_options": true
+  },
+  {
+   "where": "selfq-1",
+   "answer": "breaching",
+   "in_options": true
+  },
+  {
+   "where": "selfq-2",
+   "answer": "25",
+   "in_options": true
+  },
+  {
+   "where": "selfq-3",
+   "answer": "head",
+   "in_options": true
+  },
+  {
+   "where": "selfq-4",
+   "answer": "13",
+   "in_options": true
+  },
+  {
+   "where": "selfq-5",
+   "answer": "30",
+   "in_options": true
+  },
+  {
+   "where": "selfq-6",
+   "answer": "male",
+   "in_options": true
+  },
+  {
+   "where": "selfq-7",
+   "answer": "did not respond",
+   "in_options": true
+  },
+  {
+   "where": "selfq-8",
+   "answer": "different",
+   "in_options": true
+  },
+  {
+   "where": "selfq-9",
+   "answer": "puzzles",
+   "in_options": true
+  },
+  {
+   "where": "selfq-10",
+   "answer": "eye",
+   "in_options": true
+  },
+  {
+   "where": "selfq-11",
+   "answer": "ten",
+   "in_options": true
+  },
+  {
+   "where": "chunks-a1",
+   "answer": "Herman Melville, the writer of the famou",
+   "in_options": true
+  },
+  {
+   "where": "chunks-b2",
+   "answer": "While recording whale songs on a boat ne",
+   "in_options": true
+  },
+  {
+   "where": "chunks-c4",
+   "answer": "It pointed its head down to the ocean fl",
+   "in_options": true
+  },
+  {
+   "where": "chunks-c6",
+   "answer": "Humpback whale songs can be long and com",
+   "in_options": true
+  },
+  {
+   "where": "chunks-d3",
+   "answer": "However, when a group of scientists play",
+   "in_options": true
+  },
+  {
+   "where": "chunks-e2",
+   "answer": "They may also be like hit tunes on the r",
+   "in_options": true
+  },
+  {
+   "where": "chunks-g2",
+   "answer": "While he was snorkeling some distance fr",
+   "in_options": true
+  }
+ ],
+ "numbers": [
+  {
+   "label": "Ideas scientists have about why males sing",
+   "value": 2
+  },
+  {
+   "label": "Years until a young humpback stops growing",
+   "value": 10
+  },
+  {
+   "label": "Length of the giant whale Chadwick met (meters)",
+   "value": 13
+  },
+  {
+   "label": "Years Darling has studied whale songs (more than ___)",
+   "value": 25
+  },
+  {
+   "label": "Minutes a humpback song can last (or more)",
+   "value": 30
+  }
+ ],
+ "star_breakdown": {
+  "main_idea": 7,
+  "voc_meaning": 8,
+  "voc_fill": 8,
+  "voc_match": 6,
+  "chunks": 7,
+  "read_q": 8,
+  "numbers": 5,
+  "number_rank": 1,
+  "skill": 5,
+  "skill_timed": 3,
+  "self_q": 12
+ },
+ "star_total": 70,
+ "stored_answer_position_counts_mod3": {
+  "0": 20,
+  "1": 18,
+  "2": 13
+ },
+ "fingerprint": "30/30 sentences match fingerprint (word count + first/last word)"
+}

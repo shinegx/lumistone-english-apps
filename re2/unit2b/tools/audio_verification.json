@@ -1,0 +1,1003 @@
+{
+ "s_a1": {
+  "intended": "Every summer, the calls of thousands of swamp sparrows can be heard across North America's wetlands.",
+  "heard": "Every summer, the calls of thousands of swamp sparrows can be heard\n   across North America's wetlands.",
+  "pass": true,
+  "exact": true,
+  "duration": 6.72,
+  "dur_ok": true,
+  "min_duration": 3.84
+ },
+ "s_a2": {
+  "intended": "These little brown birds know only a few songs, but they know them very well.",
+  "heard": "These little brown birds know only a few songs,\n   but they know them very well.",
+  "pass": true,
+  "exact": true,
+  "duration": 5.12,
+  "dur_ok": true,
+  "min_duration": 3.6
+ },
+ "s_a3": {
+  "intended": "In fact, their musical set list probably hasn't changed much for centuries.",
+  "heard": "In fact, their musical set list probably\n   hasn't changed much for centuries.",
+  "pass": true,
+  "exact": true,
+  "duration": 5.14,
+  "dur_ok": true,
+  "min_duration": 2.88
+ },
+ "s_b1": {
+  "intended": "Like humans, baby swamp sparrows learn to communicate by copying adults.",
+  "heard": "Like humans, baby swamp sparrows learn\n   to communicate by copying adults.",
+  "pass": true,
+  "exact": true,
+  "duration": 5.32,
+  "dur_ok": true,
+  "min_duration": 2.64
+ },
+ "s_b2": {
+  "intended": "From a young age, they learn to copy, or mimic, songs sung by their elders.",
+  "heard": "From a young age, they learn to copy or mimic\n   songs sung by their elders.",
+  "pass": true,
+  "exact": true,
+  "duration": 5.38,
+  "dur_ok": true,
+  "min_duration": 3.6
+ },
+ "s_b3": {
+  "intended": "Swamp sparrows very rarely make mistakes when they learn their songs, says biologist Robert Lachlan.",
+  "heard": "Swamp sparrows very rarely make mistakes when they learn their songs, says\n   biologist Robert Lacklin.",
+  "pass": true,
+  "exact": true,
+  "duration": 7.19,
+  "dur_ok": true,
+  "min_duration": 3.6
+ },
+ "s_b4": {
+  "intended": "In fact, their mimicry is so accurate that the music changes little between generations.",
+  "heard": "In fact, their mimicry is so accurate that the music\n   changes little between generations.",
+  "pass": true,
+  "exact": true,
+  "duration": 6.4,
+  "dur_ok": true,
+  "min_duration": 3.36
+ },
+ "s_c1": {
+  "intended": "Just like children, the sparrows don't remember every song they hear, Lachlan says.",
+  "heard": "Just like children, the sparrows don't remember every\n   song they hear, Lacklin says.",
+  "pass": true,
+  "exact": true,
+  "duration": 5.68,
+  "dur_ok": true,
+  "min_duration": 3.12
+ },
+ "s_c2": {
+  "intended": "They don't just learn songs at random; they pick up commoner songs rather than rarer songs.",
+  "heard": "They don't just learn songs at random, they pick up commoner\n   songs rather than rarer songs.",
+  "pass": true,
+  "exact": true,
+  "duration": 6.04,
+  "dur_ok": true,
+  "min_duration": 3.84
+ },
+ "s_c3": {
+  "intended": "In other words, they learn songs they hear most often.",
+  "heard": "In other words, they\n   learn songs they hear most often.",
+  "pass": true,
+  "exact": true,
+  "duration": 3.76,
+  "dur_ok": true,
+  "min_duration": 2.4
+ },
+ "s_c4": {
+  "intended": "It's an example of a strategy that scientists call conformist bias.",
+  "heard": "It's an example of a strategy that\n   scientists call conformist bias.",
+  "pass": true,
+  "exact": true,
+  "duration": 5.08,
+  "dur_ok": true,
+  "min_duration": 2.64
+ },
+ "s_c5": {
+  "intended": "Until recently, this learning ability was thought to be special only to humans.",
+  "heard": "Until recently, this learning ability was thought to\n   be special only to humans.",
+  "pass": true,
+  "exact": true,
+  "duration": 5.53,
+  "dur_ok": true,
+  "min_duration": 3.12
+ },
+ "s_d1": {
+  "intended": "Between two thousand eight and two thousand nine, Lachlan's research team recorded the calls of six hundred fifteen male swamp sparrows across the northeastern United States.",
+  "heard": "Between 2008 and 2009, Lackland's research team recorded the calls of 615 male swamp sparrows across\n   the northeastern United States.",
+  "pass": true,
+  "exact": true,
+  "duration": 12.1,
+  "dur_ok": true,
+  "min_duration": 6.24
+ },
+ "s_d2": {
+  "intended": "The researchers used computer software to break each song into a collection of notes, or syllables.",
+  "heard": "The researchers used computer software to break each song into a collection\n   of notes, or syllables.",
+  "pass": true,
+  "exact": true,
+  "duration": 7.0,
+  "dur_ok": true,
+  "min_duration": 3.84
+ },
+ "s_d3": {
+  "intended": "They then measured the differences between the tunes.",
+  "heard": "They then measured\n   the differences between the tunes.",
+  "pass": true,
+  "exact": true,
+  "duration": 3.22,
+  "dur_ok": true,
+  "min_duration": 1.92
+ },
+ "s_e1": {
+  "intended": "The research revealed that only two percent of male sparrows sung a different song from the standard tune.",
+  "heard": "The research revealed that only 2% of male sparrows sung a\n   different song from the standard tune.",
+  "pass": true,
+  "exact": true,
+  "duration": 6.79,
+  "dur_ok": true,
+  "min_duration": 4.32
+ },
+ "s_e2": {
+  "intended": "The combination of accurate mimicry and conformist bias allows the birds to create traditions that last for centuries.",
+  "heard": "The combination of accurate mimicry and conformist bias allows the birds to create traditions\n   that last for centuries.",
+  "pass": true,
+  "exact": true,
+  "duration": 8.86,
+  "dur_ok": true,
+  "min_duration": 4.32
+ },
+ "s_e3": {
+  "intended": "With those two ingredients together, you end up with traditions that are really stable, says Lachlan.",
+  "heard": "With those two ingredients together, you end up with traditions that are\n   really stable, says Lacklin.",
+  "pass": true,
+  "exact": true,
+  "duration": 6.75,
+  "dur_ok": true,
+  "min_duration": 3.84
+ },
+ "s_e4": {
+  "intended": "The song-types that you hear in the marshes of North America today may well have been there one thousand years ago.",
+  "heard": "The song types that you hear in the marshes of North America today may well have\n   been there 1,000 years ago.",
+  "pass": true,
+  "exact": true,
+  "duration": 7.15,
+  "dur_ok": true,
+  "min_duration": 5.04
+ },
+ "s_f1": {
+  "intended": "Lachlan's study is among the first to measure the longevity of song traditions within a bird species.",
+  "heard": "Lackland's study is among the first to measure the longevity of song\n   traditions within a bird species.",
+  "pass": true,
+  "exact": true,
+  "duration": 7.06,
+  "dur_ok": true,
+  "min_duration": 4.08
+ },
+ "s_f2": {
+  "intended": "Another aspect scientists are now exploring is the impact of habitat loss on songbirds.",
+  "heard": "Another aspect scientists are now exploring is the impact of\n   habitat loss on songbirds.",
+  "pass": true,
+  "exact": true,
+  "duration": 6.72,
+  "dur_ok": true,
+  "min_duration": 3.36
+ },
+ "s_f3": {
+  "intended": "Man-made barriers, such as cities, roads, and plantations, can break up a bird population into a number of isolated groups.",
+  "heard": "Man-made barriers, such as cities, roads, and plantations, can break up a bird population\n   into a number of isolated groups.",
+  "pass": true,
+  "exact": true,
+  "duration": 9.13,
+  "dur_ok": true,
+  "min_duration": 4.8
+ },
+ "s_f4": {
+  "intended": "These barriers may prevent cultural interaction between songbird populations, such as the exchange of song types.",
+  "heard": "These barriers may prevent cultural interaction between songbird populations, such as\n   the exchange of song types.",
+  "pass": true,
+  "exact": true,
+  "duration": 8.13,
+  "dur_ok": true,
+  "min_duration": 3.84
+ },
+ "s_g1": {
+  "intended": "The findings are really exciting, says scientist Andrew Farnsworth.",
+  "heard": "The findings are really exciting, says\n   scientist Andrew Farnsworth.",
+  "pass": true,
+  "exact": true,
+  "duration": 5.06,
+  "dur_ok": true,
+  "min_duration": 2.16
+ },
+ "s_g2": {
+  "intended": "He hopes that future research will evolve from these studies.",
+  "heard": "He hopes that future research\n   will evolve from these studies.",
+  "pass": true,
+  "exact": true,
+  "duration": 3.8,
+  "dur_ok": true,
+  "min_duration": 2.4
+ },
+ "s_g3": {
+  "intended": "For example, scientists may be able to identify how other animals are able to preserve their cultural traditions.",
+  "heard": "For example, scientists may be able to identify how other animals are able to\n   preserve their cultural traditions.",
+  "pass": true,
+  "exact": true,
+  "duration": 7.98,
+  "dur_ok": true,
+  "min_duration": 4.32
+ },
+ "s_g4": {
+  "intended": "Seeing the potential for it in other organisms is super cool, says Farnsworth.",
+  "heard": "Seeing the potential for it in other organisms is super\n   cool, says Farnsworth.",
+  "pass": true,
+  "exact": true,
+  "duration": 5.68,
+  "dur_ok": true,
+  "min_duration": 3.12
+ },
+ "w_humans": {
+  "intended": "humans",
+  "heard": "Humans",
+  "pass": true,
+  "exact": true,
+  "duration": 1.43,
+  "dur_ok": true,
+  "min_duration": 0.55
+ },
+ "w_accurate": {
+  "intended": "accurate",
+  "heard": "Accurate",
+  "pass": true,
+  "exact": true,
+  "duration": 1.52,
+  "dur_ok": true,
+  "min_duration": 0.55
+ },
+ "w_standard": {
+  "intended": "standard",
+  "heard": "Standard",
+  "pass": true,
+  "exact": true,
+  "duration": 1.45,
+  "dur_ok": true,
+  "min_duration": 0.55
+ },
+ "w_combination": {
+  "intended": "combination",
+  "heard": "Combination",
+  "pass": true,
+  "exact": true,
+  "duration": 1.52,
+  "dur_ok": true,
+  "min_duration": 0.55
+ },
+ "w_create": {
+  "intended": "create",
+  "heard": "Create.",
+  "pass": true,
+  "exact": true,
+  "duration": 1.39,
+  "dur_ok": true,
+  "min_duration": 0.55
+ },
+ "w_aspect": {
+  "intended": "aspect",
+  "heard": "Aspect",
+  "pass": true,
+  "exact": true,
+  "duration": 1.43,
+  "dur_ok": true,
+  "min_duration": 0.55
+ },
+ "w_impact": {
+  "intended": "impact",
+  "heard": "Impact",
+  "pass": true,
+  "exact": true,
+  "duration": 1.41,
+  "dur_ok": true,
+  "min_duration": 0.55
+ },
+ "w_cultural": {
+  "intended": "cultural",
+  "heard": "CULTURAL",
+  "pass": true,
+  "exact": true,
+  "duration": 1.35,
+  "dur_ok": true,
+  "min_duration": 0.55
+ },
+ "w_exchange": {
+  "intended": "exchange",
+  "heard": "Exchange",
+  "pass": true,
+  "exact": true,
+  "duration": 1.52,
+  "dur_ok": true,
+  "min_duration": 0.55
+ },
+ "w_evolve": {
+  "intended": "evolve",
+  "heard": "to evolve.",
+  "pass": true,
+  "exact": true,
+  "duration": 1.39,
+  "dur_ok": true,
+  "min_duration": 0.55
+ },
+ "w_mimic": {
+  "intended": "mimic",
+  "heard": "Mimic",
+  "pass": true,
+  "exact": true,
+  "duration": 1.37,
+  "dur_ok": true,
+  "min_duration": 0.55
+ },
+ "w_conformist_bias": {
+  "intended": "conformist bias",
+  "heard": "Conformist Bias",
+  "pass": true,
+  "exact": true,
+  "duration": 1.77,
+  "dur_ok": true,
+  "min_duration": 0.55
+ },
+ "w_tradition": {
+  "intended": "tradition",
+  "heard": "Tradition",
+  "pass": true,
+  "exact": true,
+  "duration": 1.43,
+  "dur_ok": true,
+  "min_duration": 0.55
+ },
+ "w_generation": {
+  "intended": "generation",
+  "heard": "GENERATION",
+  "pass": true,
+  "exact": true,
+  "duration": 1.52,
+  "dur_ok": true,
+  "min_duration": 0.55
+ },
+ "w_habitat": {
+  "intended": "habitat",
+  "heard": "Habitat",
+  "pass": true,
+  "exact": true,
+  "duration": 1.43,
+  "dur_ok": true,
+  "min_duration": 0.55
+ },
+ "w_barrier": {
+  "intended": "barrier",
+  "heard": "Barrier",
+  "pass": true,
+  "exact": true,
+  "duration": 1.35,
+  "dur_ok": true,
+  "min_duration": 0.55
+ },
+ "w_isolated": {
+  "intended": "isolated",
+  "heard": "Isolated.",
+  "pass": true,
+  "exact": true,
+  "duration": 1.52,
+  "dur_ok": true,
+  "min_duration": 0.55
+ },
+ "w_preserve": {
+  "intended": "preserve",
+  "heard": "Preserve",
+  "pass": true,
+  "exact": true,
+  "duration": 1.41,
+  "dur_ok": true,
+  "min_duration": 0.55
+ },
+ "w_identify": {
+  "intended": "identify",
+  "heard": "Identify",
+  "pass": true,
+  "exact": true,
+  "duration": 1.65,
+  "dur_ok": true,
+  "min_duration": 0.55
+ },
+ "w_potential": {
+  "intended": "potential",
+  "heard": "POTENTIAL",
+  "pass": true,
+  "exact": true,
+  "duration": 1.41,
+  "dur_ok": true,
+  "min_duration": 0.55
+ },
+ "w_swamp": {
+  "intended": "swamp",
+  "heard": "Swamp",
+  "pass": true,
+  "exact": true,
+  "duration": 1.35,
+  "dur_ok": true,
+  "min_duration": 0.55
+ },
+ "w_sparrow": {
+  "intended": "sparrow",
+  "heard": "Sparrow",
+  "pass": true,
+  "exact": true,
+  "duration": 1.48,
+  "dur_ok": true,
+  "min_duration": 0.55
+ },
+ "w_wetland": {
+  "intended": "wetland",
+  "heard": "Wetland",
+  "pass": true,
+  "exact": true,
+  "duration": 1.35,
+  "dur_ok": true,
+  "min_duration": 0.55
+ },
+ "w_set_list": {
+  "intended": "set list",
+  "heard": "A set list.",
+  "pass": true,
+  "exact": true,
+  "duration": 1.45,
+  "dur_ok": true,
+  "min_duration": 0.55
+ },
+ "w_century": {
+  "intended": "century",
+  "heard": "A century",
+  "pass": true,
+  "exact": true,
+  "duration": 1.35,
+  "dur_ok": true,
+  "min_duration": 0.55
+ },
+ "w_communicate": {
+  "intended": "communicate",
+  "heard": "Communicate",
+  "pass": true,
+  "exact": true,
+  "duration": 1.43,
+  "dur_ok": true,
+  "min_duration": 0.55
+ },
+ "w_elder": {
+  "intended": "elder",
+  "heard": "Elder.",
+  "pass": true,
+  "exact": true,
+  "duration": 1.37,
+  "dur_ok": true,
+  "min_duration": 0.55
+ },
+ "w_rarely": {
+  "intended": "rarely",
+  "heard": "Rarely.",
+  "pass": true,
+  "exact": true,
+  "duration": 1.39,
+  "dur_ok": true,
+  "min_duration": 0.55
+ },
+ "w_biologist": {
+  "intended": "biologist",
+  "heard": "Biologist",
+  "pass": true,
+  "exact": true,
+  "duration": 1.67,
+  "dur_ok": true,
+  "min_duration": 0.55
+ },
+ "w_random": {
+  "intended": "random",
+  "heard": "random",
+  "pass": true,
+  "exact": true,
+  "duration": 1.43,
+  "dur_ok": true,
+  "min_duration": 0.55
+ },
+ "w_common": {
+  "intended": "common",
+  "heard": "common",
+  "pass": true,
+  "exact": true,
+  "duration": 1.37,
+  "dur_ok": true,
+  "min_duration": 0.55
+ },
+ "w_rare": {
+  "intended": "rare",
+  "heard": "Rare",
+  "pass": true,
+  "exact": true,
+  "duration": 1.28,
+  "dur_ok": true,
+  "min_duration": 0.55
+ },
+ "w_strategy": {
+  "intended": "strategy",
+  "heard": "Strategy",
+  "pass": true,
+  "exact": true,
+  "duration": 1.54,
+  "dur_ok": true,
+  "min_duration": 0.55
+ },
+ "w_record": {
+  "intended": "record",
+  "heard": "Record",
+  "pass": true,
+  "exact": true,
+  "duration": 1.22,
+  "dur_ok": true,
+  "min_duration": 0.55
+ },
+ "w_software": {
+  "intended": "software",
+  "heard": "software",
+  "pass": true,
+  "exact": true,
+  "duration": 1.48,
+  "dur_ok": true,
+  "min_duration": 0.55
+ },
+ "w_syllable": {
+  "intended": "syllable",
+  "heard": "Syllable",
+  "pass": true,
+  "exact": true,
+  "duration": 1.39,
+  "dur_ok": true,
+  "min_duration": 0.55
+ },
+ "w_measure": {
+  "intended": "measure",
+  "heard": "Measure",
+  "pass": true,
+  "exact": true,
+  "duration": 1.33,
+  "dur_ok": true,
+  "min_duration": 0.55
+ },
+ "w_tune": {
+  "intended": "tune",
+  "heard": "The Tune.",
+  "pass": true,
+  "exact": true,
+  "duration": 1.5,
+  "dur_ok": true,
+  "min_duration": 0.55
+ },
+ "w_ingredient": {
+  "intended": "ingredient",
+  "heard": "Ingredient",
+  "pass": true,
+  "exact": true,
+  "duration": 1.52,
+  "dur_ok": true,
+  "min_duration": 0.55
+ },
+ "w_stable": {
+  "intended": "stable",
+  "heard": "STABLE",
+  "pass": true,
+  "exact": true,
+  "duration": 1.45,
+  "dur_ok": true,
+  "min_duration": 0.55
+ },
+ "w_marsh": {
+  "intended": "marsh",
+  "heard": "Marsh",
+  "pass": true,
+  "exact": true,
+  "duration": 1.39,
+  "dur_ok": true,
+  "min_duration": 0.55
+ },
+ "w_longevity": {
+  "intended": "longevity",
+  "heard": "Longevity",
+  "pass": true,
+  "exact": true,
+  "duration": 1.48,
+  "dur_ok": true,
+  "min_duration": 0.55
+ },
+ "w_species": {
+  "intended": "species",
+  "heard": "A Species",
+  "pass": true,
+  "exact": true,
+  "duration": 1.5,
+  "dur_ok": true,
+  "min_duration": 0.55
+ },
+ "w_songbird": {
+  "intended": "songbird",
+  "heard": "Songbird",
+  "pass": true,
+  "exact": true,
+  "duration": 1.07,
+  "dur_ok": true,
+  "min_duration": 0.55
+ },
+ "w_plantation": {
+  "intended": "plantation",
+  "heard": "Plantation",
+  "pass": true,
+  "exact": true,
+  "duration": 1.52,
+  "dur_ok": true,
+  "min_duration": 0.55
+ },
+ "w_population": {
+  "intended": "population",
+  "heard": "Population",
+  "pass": true,
+  "exact": true,
+  "duration": 1.54,
+  "dur_ok": true,
+  "min_duration": 0.55
+ },
+ "w_interaction": {
+  "intended": "interaction",
+  "heard": "Interaction",
+  "pass": true,
+  "exact": true,
+  "duration": 1.54,
+  "dur_ok": true,
+  "min_duration": 0.55
+ },
+ "w_finding": {
+  "intended": "finding",
+  "heard": "Finding",
+  "pass": true,
+  "exact": true,
+  "duration": 1.28,
+  "dur_ok": true,
+  "min_duration": 0.55
+ },
+ "w_organism": {
+  "intended": "organism",
+  "heard": "Organism",
+  "pass": true,
+  "exact": true,
+  "duration": 1.43,
+  "dur_ok": true,
+  "min_duration": 0.55
+ },
+ "w_mistake": {
+  "intended": "mistake",
+  "heard": "Mistake",
+  "pass": true,
+  "exact": true,
+  "duration": 1.52,
+  "dur_ok": true,
+  "min_duration": 0.55
+ },
+ "x_humans": {
+  "intended": "Humans learn language from other people.",
+  "heard": "Humans\n   learn language from other people.",
+  "pass": true,
+  "exact": true,
+  "duration": 2.82,
+  "dur_ok": true,
+  "min_duration": 1.44
+ },
+ "x_accurate": {
+  "intended": "Her copy of the song is very accurate.",
+  "heard": "Her copy\n   of the song is very accurate.",
+  "pass": true,
+  "exact": true,
+  "duration": 2.86,
+  "dur_ok": true,
+  "min_duration": 1.92
+ },
+ "x_standard": {
+  "intended": "This is the standard way to do it.",
+  "heard": "This\n   is the standard way to do it.",
+  "pass": true,
+  "exact": true,
+  "duration": 2.54,
+  "dur_ok": true,
+  "min_duration": 1.92
+ },
+ "x_combination": {
+  "intended": "The combination of practice and patience works well.",
+  "heard": "The combination of\n   practice and patience works well.",
+  "pass": true,
+  "exact": true,
+  "duration": 3.69,
+  "dur_ok": true,
+  "min_duration": 1.92
+ },
+ "x_create": {
+  "intended": "Birds create traditions over time.",
+  "heard": "Birds create traditions over time.",
+  "pass": true,
+  "exact": true,
+  "duration": 2.63,
+  "dur_ok": true,
+  "min_duration": 1.2
+ },
+ "x_aspect": {
+  "intended": "Reading is one aspect of learning English.",
+  "heard": "Reading is\n   one aspect of learning English.",
+  "pass": true,
+  "exact": true,
+  "duration": 3.08,
+  "dur_ok": true,
+  "min_duration": 1.68
+ },
+ "x_impact": {
+  "intended": "Roads can have an impact on animals.",
+  "heard": "Roads\n   can have an impact on animals.",
+  "pass": true,
+  "exact": true,
+  "duration": 2.8,
+  "dur_ok": true,
+  "min_duration": 1.68
+ },
+ "x_cultural": {
+  "intended": "This festival is a cultural tradition.",
+  "heard": "This festival\n   is a cultural tradition.",
+  "pass": true,
+  "exact": true,
+  "duration": 3.08,
+  "dur_ok": true,
+  "min_duration": 1.44
+ },
+ "x_exchange": {
+  "intended": "Students exchange ideas in class.",
+  "heard": "Students\n   exchange ideas in class.",
+  "pass": true,
+  "exact": true,
+  "duration": 2.73,
+  "dur_ok": true,
+  "min_duration": 1.2
+ },
+ "x_evolve": {
+  "intended": "Languages evolve over time.",
+  "heard": "Languages evolve over time.",
+  "pass": true,
+  "exact": true,
+  "duration": 2.58,
+  "dur_ok": true,
+  "min_duration": 0.96
+ },
+ "x_mimic": {
+  "intended": "Babies mimic the sounds they hear.",
+  "heard": "Babies mimic the sounds they hear.",
+  "pass": true,
+  "exact": true,
+  "duration": 2.5,
+  "dur_ok": true,
+  "min_duration": 1.44
+ },
+ "x_conformist_bias": {
+  "intended": "Conformist bias means copying what most others do.",
+  "heard": "Conformist bias means\n   copying what most others do.",
+  "pass": true,
+  "exact": true,
+  "duration": 3.82,
+  "dur_ok": true,
+  "min_duration": 1.92
+ },
+ "x_tradition": {
+  "intended": "Singing together is a family tradition.",
+  "heard": "Singing\n   together is a family tradition.",
+  "pass": true,
+  "exact": true,
+  "duration": 3.1,
+  "dur_ok": true,
+  "min_duration": 1.44
+ },
+ "x_generation": {
+  "intended": "Each generation learns from the last one.",
+  "heard": "Each\n   generation learns from the last one.",
+  "pass": true,
+  "exact": true,
+  "duration": 2.99,
+  "dur_ok": true,
+  "min_duration": 1.68
+ },
+ "x_habitat": {
+  "intended": "Wetlands are the habitat of swamp sparrows.",
+  "heard": "Wetlands are\n   the habitat of swamp sparrows.",
+  "pass": true,
+  "exact": true,
+  "duration": 3.03,
+  "dur_ok": true,
+  "min_duration": 1.68
+ },
+ "x_barrier": {
+  "intended": "A road can be a barrier for animals.",
+  "heard": "A\n   road can be a barrier for animals.",
+  "pass": true,
+  "exact": true,
+  "duration": 2.76,
+  "dur_ok": true,
+  "min_duration": 1.92
+ },
+ "x_isolated": {
+  "intended": "The small island is isolated from other land.",
+  "heard": "The small island\n   is isolated from other land.",
+  "pass": true,
+  "exact": true,
+  "duration": 3.48,
+  "dur_ok": true,
+  "min_duration": 1.92
+ },
+ "x_preserve": {
+  "intended": "We should preserve old traditions.",
+  "heard": "We\n   should preserve old traditions.",
+  "pass": true,
+  "exact": true,
+  "duration": 2.46,
+  "dur_ok": true,
+  "min_duration": 1.2
+ },
+ "x_identify": {
+  "intended": "Can you identify this bird by its song?",
+  "heard": "Can you\n   identify this bird by its song?",
+  "pass": true,
+  "exact": true,
+  "duration": 2.76,
+  "dur_ok": true,
+  "min_duration": 1.92
+ },
+ "x_potential": {
+  "intended": "Every child has great potential.",
+  "heard": "Every child has great potential.",
+  "pass": true,
+  "exact": true,
+  "duration": 2.56,
+  "dur_ok": true,
+  "min_duration": 1.2
+ },
+ "title": {
+  "intended": "Reading Explorer 2. Unit 2 B. The One Thousand Year Bird Song.",
+  "heard": "Reading Explorer 2, Unit 2B,\n   the 1,000-year birdsong.",
+  "pass": true,
+  "exact": false,
+  "duration": 5.21,
+  "dur_ok": true,
+  "min_duration": 2.88,
+  "adjudication": "heard 'the 1,000-year birdsong' -- compound spelling variant of 'bird song', identical pronunciation; rest exact, duration ok"
+ },
+ "fb_great": {
+  "intended": "Great job!",
+  "heard": "Great job!",
+  "pass": true,
+  "exact": true,
+  "duration": 1.52,
+  "dur_ok": true,
+  "min_duration": 0.9
+ },
+ "fb_yes": {
+  "intended": "Yes! That's right!",
+  "heard": "Yes, that's right.",
+  "pass": true,
+  "exact": true,
+  "duration": 1.82,
+  "dur_ok": true,
+  "min_duration": 0.9
+ },
+ "fb_try": {
+  "intended": "Try again!",
+  "heard": "Try again.",
+  "pass": true,
+  "exact": true,
+  "duration": 1.52,
+  "dur_ok": true,
+  "min_duration": 0.9
+ },
+ "fb_done": {
+  "intended": "Great job! You did it!",
+  "heard": "Great job, you did it!",
+  "pass": true,
+  "exact": true,
+  "duration": 2.12,
+  "dur_ok": true,
+  "min_duration": 1.2
+ },
+ "q_num": {
+  "intended": "What is the number?",
+  "heard": "What is the number?",
+  "pass": true,
+  "exact": true,
+  "duration": 1.6,
+  "dur_ok": true,
+  "min_duration": 0.96
+ },
+ "q_scan": {
+  "intended": "Scan for the detail!",
+  "heard": "Scan for the detail.",
+  "pass": true,
+  "exact": true,
+  "duration": 1.92,
+  "dur_ok": true,
+  "min_duration": 0.96
+ },
+ "p_a": {
+  "intended": "Every summer, the calls of thousands of swamp sparrows can be heard across North America's wetlands. These little brown birds know only a few songs, but they know them very well. In fact, their musical set list probably hasn't changed much for centuries.",
+  "heard": "Every summer, the calls of thousands of swamp sparrows can be heard across North America's wetlands. These little brown birds know only a few songs, but they know them very well. In fact, their musical set list probably hasn't\n   changed much for centuries.",
+  "pass": true,
+  "exact": true,
+  "duration": 19.57,
+  "dur_ok": true,
+  "min_duration": 12.04
+ },
+ "p_b": {
+  "intended": "Like humans, baby swamp sparrows learn to communicate by copying adults. From a young age, they learn to copy, or mimic, songs sung by their elders. Swamp sparrows very rarely make mistakes when they learn their songs, says biologist Robert Lachlan. In fact, their mimicry is so accurate that the music changes little between generations.",
+  "heard": "Like humans, baby swamp sparrows learn to communicate by copying adults. From a young age, they learn to copy, or mimic, songs sung by their elders. Swamp sparrows very rarely make mistakes when they learn their songs, says biologist Robert Lacklin. In fact, their mimicry is so accurate that the music changes\n   little between generations.",
+  "pass": true,
+  "exact": true,
+  "duration": 27.22,
+  "dur_ok": true,
+  "min_duration": 15.4
+ },
+ "p_c": {
+  "intended": "Just like children, the sparrows don't remember every song they hear, Lachlan says. They don't just learn songs at random; they pick up commoner songs rather than rarer songs. In other words, they learn songs they hear most often. It's an example of a strategy that scientists call conformist bias. Until recently, this learning ability was thought to be special only to humans.",
+  "heard": "Just like children, the sparrows don't remember every song they hear, Lacklin says. They don't just learn songs at random. They pick up commoner songs rather than rarer songs. In other words, they learn songs they hear most often. It's an example of a strategy that scientists call conformist bias. Until recently, this learning ability was thought to be\n   special only to humans. Thanks for watching!",
+  "pass": true,
+  "exact": false,
+  "duration": 28.72,
+  "dur_ok": true,
+  "min_duration": 17.64,
+  "adjudication": "passage transcribed verbatim and complete; whisper appended a hallucinated 'Thanks for watching!' after the final word. Tail check: last 0.4s mean volume -39.9 dB (silence pad), no such speech in the audio; duration ok"
+ },
+ "p_d": {
+  "intended": "Between two thousand eight and two thousand nine, Lachlan's research team recorded the calls of six hundred fifteen male swamp sparrows across the northeastern United States. The researchers used computer software to break each song into a collection of notes, or syllables. They then measured the differences between the tunes.",
+  "heard": "Between 2008 and 2009, Lackland's research team recorded the calls of 615 male swamp sparrows across the northeastern United States. The researchers used computer software to break each song into a collection of notes or syllables. They then measured\n   the differences between the tunes.",
+  "pass": true,
+  "exact": true,
+  "duration": 24.73,
+  "dur_ok": true,
+  "min_duration": 14.0
+ },
+ "p_e": {
+  "intended": "The research revealed that only two percent of male sparrows sung a different song from the standard tune. The combination of accurate mimicry and conformist bias allows the birds to create traditions that last for centuries. With those two ingredients together, you end up with traditions that are really stable, says Lachlan. The song-types that you hear in the marshes of North America today may well have been there one thousand years ago.",
+  "heard": "The research revealed that only 2% of male sparrows sung a different song from the standard tune. The combination of accurate mimicry and conformist bias allows the birds to create traditions that last for centuries. With those two ingredients together, you end up with traditions that are really stable, says Lacklin. The song types that you hear in the marshes of North America today may well have\n   been\n   there 1,000 years ago.",
+  "pass": true,
+  "exact": true,
+  "duration": 32.32,
+  "dur_ok": true,
+  "min_duration": 20.44
+ },
+ "p_f": {
+  "intended": "Lachlan's study is among the first to measure the longevity of song traditions within a bird species. Another aspect scientists are now exploring is the impact of habitat loss on songbirds. Man-made barriers, such as cities, roads, and plantations, can break up a bird population into a number of isolated groups. These barriers may prevent cultural interaction between songbird populations, such as the exchange of song types.",
+  "heard": "Lackland's study is among the first to measure the longevity of song traditions within a bird species. Another aspect scientists are now exploring is the impact of habitat loss on songbirds. Man-made barriers, such as cities, roads, and plantations, can break up a bird population into a number of isolated groups. These barriers may prevent cultural interaction between songbird populations,\n   such as the\n   exchange of song types.",
+  "pass": true,
+  "exact": true,
+  "duration": 33.26,
+  "dur_ok": true,
+  "min_duration": 18.76
+ },
+ "p_g": {
+  "intended": "The findings are really exciting, says scientist Andrew Farnsworth. He hopes that future research will evolve from these studies. For example, scientists may be able to identify how other animals are able to preserve their cultural traditions. Seeing the potential for it in other organisms is super cool, says Farnsworth.",
+  "heard": "The findings are really exciting, says scientist Andrew Farnsworth. He hopes that future research will evolve from these studies. For example, scientists may be able to identify how other animals are able to preserve their cultural traditions. Seeing the potential for it in other organisms is super\n   cool, says Farnsworth.",
+  "pass": true,
+  "exact": true,
+  "duration": 25.52,
+  "dur_ok": true,
+  "min_duration": 14.0
+ }
+}

@@ -1,0 +1,121 @@
+PASS s_a1 5.98s | intended: King Tutankhamen was still a teenager when he died around thirteen twe | heard: King Tutankhamen was still a teenager when he died around 1322 B.C.
+PASS s_a2 7.58s | intended: He ruled Egypt for ten years, the last king of a powerful family that  | heard: He ruled Egypt for 10 years, the last king of a powerful family that h
+PASS s_a3 8.09s | intended: After his death, the body of King Tut, as Tutankhamen is usually known | heard: After his death, the body of King Tut, as Tutankhamen is usually known
+PASS s_a4 5.14s | intended: There, he lay forgotten until the tomb's discovery in nineteen twenty- | heard: There, he lay forgotten until the tomb's discovery in 1922.
+PASS s_a5 10.39s | intended: Although we know a lot about his life, the reason for King Tut's death | heard: Although we know a lot about his life, the reason for King Tut's death
+FAIL s_a6 8.32s | intended: Now, improved X-ray technology and D N A testing are offering new clue | heard: Now, improved X-ray technology, and DN, a testing, are offering new cl
+PASS s_b1 7.64s | intended: When British archeologist Howard Carter opened King Tut's tomb, it was | heard: When British archaeologist Howard Carter opened King Tut's Tomb, it wa
+PASS s_b2 3.46s | intended: Carter spent months carefully recording the treasures. | heard: Carter spent months carefully recording the treasures.
+PASS s_b3 8.26s | intended: When he and his team attempted to remove King Tut's mummy, they found  | heard: When he and his team attempted to remove King Tut's mummy, they found 
+PASS s_b4 5.44s | intended: Unfortunately, they caused a great deal of damage to the mummy while r | heard: Unfortunately, they caused a great deal of damage to the mummy while r
+PASS s_c1 8.67s | intended: In nineteen sixty-eight, archeologists conducted an examination of Kin | heard: In 1968, archaeologists conducted an examination of King Tut's mummy u
+PASS s_c2 4.97s | intended: Three important discoveries led to various theories about his death. | heard: Three important discoveries led to various theories about his death.
+PASS s_c3 3.80s | intended: The X-rays showed that bones in Tut's chest were missing. | heard: The X-rays showed that bones in Tut's chest were missing.
+PASS s_c4 4.70s | intended: Some guessed the damage was caused by a war injury or an accident. | heard: Some guessed the damage was caused by a war injury or an accident.
+PASS s_c5 9.97s | intended: There was a small hole in the back of the skull, and pieces of bone in | heard: There was a small hole in the back of the skull and pieces of bone ins
+FAIL s_c6 4.12s | intended: Was he murdered by people wanting to take control of Egypt? | heard: with him murdered by people wanting to take control of Egypt.
+PASS s_c7 3.72s | intended: A serious fracture was discovered on Tut's left leg. | heard: A serious fracture was discovered on Tutt's left leg.
+PASS s_c8 3.12s | intended: Tut had been hurt a few hours before his death. | heard: Tut had been hurt a few hours before his death.
+PASS s_c9 3.40s | intended: Could an infection from the injury have killed Tut? | heard: Could an infection from the injury have killed Tut?
+PASS s_d1 11.91s | intended: In two thousand five, scientists under the direction of Egyptian arche | heard: In 2005, scientists under the direction of Egyptian archaeologist Zahi
+PASS s_d2 10.97s | intended: They discovered that the damage to Tut's chest was caused by Howard Ca | heard: They discovered that the damage to Tut's chest was caused by Howard Ca
+PASS s_d3 6.28s | intended: While this ruled out one theory, that of murder, it still doesn't tell | heard: While this ruled out one theory, that of murder, it still doesn't tell
+PASS s_e1 5.36s | intended: Then, in two thousand eight, Hawass and his team analyzed Tut's D N A. | heard: Then, in 2008, Hawass and his team analyzed Tut's DNA.
+PASS s_e2 4.63s | intended: They found that he suffered from flat feet as well as a bone disease. | heard: They found that he suffered from flat feet as well as a bone disease.
+PASS s_e3 3.12s | intended: This would have made it difficult for him to walk. | heard: This would have made it difficult for him to walk.
+FAIL s_e4 7.11s | intended: When they analyzed the D N A of the mummies in other tombs nearby, the | heard: When they analyzed the DN of the mummies in other tombs nearby, they m
+PASS s_e5 6.15s | intended: They found Tut's father and mother, who had similar D N A, were actual | heard: They found Tut's father and mother, who had similar DNA, were actually
+FAIL s_e6 6.66s | intended: The D N A they passed on to Tut may have left him highly vulnerable to | heard: The DN they passed on to Tut may have left him highly vulnerable to di
+PASS s_e7 6.25s | intended: Did an infection that started in his fractured leg, added to the bone  | heard: Did an infection that started in his fractured leg added to the bone d
+PASS s_e8 2.03s | intended: No one knows for sure. | heard: No one knows for sure.
+FAIL s_e9 5.74s | intended: But Hawass and his team hope they will someday have an answer to this  | heard: But how us and his team hope they will someday have an answer to this 
+PASS s_f1 4.65s | intended: The tomb of Tutankhamen was found hidden in the Valley of the Kings. | heard: The tomb of Tutankhamun was found hidden in the Valley of the Kings.
+PASS s_f2 6.28s | intended: Although some of its outer rooms were robbed in ancient times, the tom | heard: Although some of its outer rooms were robbed in ancient times, the tom
+PASS s_f3 9.37s | intended: Inside were walls decorated with colorful paintings and nine layers of | heard: Inside were walls decorated with colorful paintings and nine layers of
+PASS s_f4 6.75s | intended: To reach King Tut's mummy, Carter and his team had to remove four huge | heard: To reach King Tut's mummy, Carter and his team had to remove four huge
+PASS s_f5 6.02s | intended: Each shrine was made from heavy wood and covered with golden pictures  | heard: Each shrine was made from heavy wood and covered with golden pictures 
+PASS s_f6 7.73s | intended: Carter's team discovered a beautifully painted box called a sarcophagu | heard: Carter's team discovered a beautifully painted box called a sarcophagu
+PASS s_f7 4.55s | intended: Inside it were three mummy-shaped coffins, one inside the other. | heard: Inside it were three mummy-shaped coffins, one inside the other.
+PASS s_f8 8.88s | intended: In the last coffin, made of solid gold, lay the body of the boy-king,  | heard: In the last coffin, made of solid gold, lay the body of the boy king, 
+PASS w_murder 1.37s | intended: murder | heard: Murder.
+PASS w_offering 1.37s | intended: offering | heard: Offering.
+PASS w_attached 1.50s | intended: attached | heard: Attached.
+PASS w_caused 1.39s | intended: caused | heard: Caused.
+PASS w_conducted 1.41s | intended: conducted | heard: Conducted.
+PASS w_injury 1.33s | intended: injury | heard: An Injury
+PASS w_take_control 1.67s | intended: take control of | heard: Take control of.
+PASS w_infection 1.45s | intended: infection | heard: Infection.
+PASS w_effective 1.45s | intended: effective | heard: Effective.
+PASS w_analyzed 1.50s | intended: analyzed | heard: Analyzed
+FAIL w_tomb 1.35s | intended: tomb | heard: to him
+PASS w_archeologist 1.71s | intended: archeologist | heard: Archaeologist
+PASS w_coffin 1.33s | intended: coffin | heard: Coffin
+FAIL w_mummy 1.28s | intended: mummy | heard: Mommy
+PASS w_theory 1.37s | intended: theory | heard: Theory
+PASS w_fracture 1.50s | intended: fracture | heard: Fracture
+FAIL w_skull 1.33s | intended: skull | heard: Let's go.
+PASS w_vulnerable 1.52s | intended: vulnerable | heard: Vulnerable.
+PASS w_clue 1.24s | intended: clue | heard: a clue
+PASS w_mystery 1.45s | intended: mystery | heard: Mystery.
+PASS w_teenager 1.43s | intended: teenager | heard: Teenager
+PASS w_rule 1.33s | intended: rule | heard: A rule.
+PASS w_powerful 1.48s | intended: powerful | heard: Powerful.
+PASS w_century 1.35s | intended: century | heard: a century
+PASS w_forgotten 1.48s | intended: forgotten | heard: Forgotten
+PASS w_discovery 1.56s | intended: discovery | heard: Discovery
+FAIL w_extreme 1.52s | intended: extreme | heard: Xtreme
+PASS w_possibility 1.48s | intended: possibility | heard: Possibility.
+PASS w_treasure 1.35s | intended: treasure | heard: Treasure
+PASS w_attempt 1.37s | intended: attempt | heard: attempt
+PASS w_remove 1.20s | intended: remove | heard: Remove.
+PASS w_damage 1.33s | intended: damage | heard: Damage.
+PASS w_examination 1.67s | intended: examination | heard: Examination
+FAIL w_chest 1.33s | intended: chest | heard: You trust.
+PASS w_blow 1.30s | intended: blow | heard: Blow
+FAIL w_embalmer 1.45s | intended: embalmer | heard: and Bomber.
+PASS w_burial 1.45s | intended: burial | heard: Burial
+PASS w_disease 1.50s | intended: disease | heard: a disease.
+PASS w_similar 1.26s | intended: similar | heard: similar
+PASS w_malaria 1.26s | intended: malaria | heard: Malaria
+PASS w_hidden 1.30s | intended: hidden | heard: Hidden
+FAIL w_rob 0.99s | intended: rob | heard: Arab
+PASS w_decorate 1.39s | intended: decorate | heard: Decorate.
+PASS w_layer 1.33s | intended: layer | heard: Layer
+FAIL w_shrine 1.37s | intended: shrine | heard: Ishrine
+FAIL w_sarcophagus 1.58s | intended: sarcophagus | heard: It's Arcofagus.
+PASS w_mask 1.35s | intended: mask | heard: Mask.
+PASS w_stunning 1.41s | intended: stunning | heard: Stunning.
+FAIL w_cane 1.28s | intended: cane | heard: Kane
+PASS w_dna 1.60s | intended: D N A | heard: DNA.
+PASS x_murder 3.14s | intended: The police are looking for clues about the murder. | heard: The police are looking for clues about the murder.
+PASS x_offering 2.41s | intended: She is offering me a cup of tea. | heard: She is offering me a cup of tea.
+PASS x_attached 2.54s | intended: The sticker was attached to the box. | heard: The sticker was attached to the box.
+PASS x_caused 2.52s | intended: The storm caused a lot of damage. | heard: The storm caused a lot of damage.
+PASS x_conducted 3.22s | intended: Scientists conducted an experiment in the lab. | heard: Scientists conducted an experiment in the lab.
+PASS x_injury 3.72s | intended: He hurt his leg, but the injury was not serious. | heard: He hurt his leg, but the injury was not serious.
+PASS x_take_control 3.40s | intended: The new leader wanted to take control of the city. | heard: The new leader wanted to take control of the city.
+PASS x_infection 3.50s | intended: Wash the cut well so you do not get an infection. | heard: Wash the cut well so you do not get an infection.
+PASS x_effective 2.71s | intended: This medicine is very effective. | heard: This medicine is very effective.
+PASS x_analyzed 3.33s | intended: The doctor analyzed the test results carefully. | heard: The doctor analyzed the test results carefully.
+PASS x_tomb 2.52s | intended: The king was buried in a stone tomb. | heard: The king was buried in a stone tomb.
+PASS x_archeologist 3.46s | intended: The archeologist found an old coin in the ground. | heard: The archaeologist found an old coin in the ground.
+PASS x_coffin 2.78s | intended: The coffin was made of wood and gold. | heard: The coffin was made of wood and gold.
+PASS x_mummy 2.69s | intended: The museum has an Egyptian mummy. | heard: The museum has an Egyptian mummy.
+PASS x_theory 2.67s | intended: There are many theories about the mystery. | heard: There are many theories about the mystery.
+PASS x_fracture 2.76s | intended: The X-ray showed a fracture in his arm. | heard: The x-ray showed a fracture in his arm.
+PASS x_skull 2.24s | intended: The skull protects the brain. | heard: The skull protects the brain.
+PASS x_vulnerable 3.01s | intended: Young birds are vulnerable to cold weather. | heard: Young birds are vulnerable to cold weather.
+PASS x_clue 2.84s | intended: The detective found an important clue. | heard: The detective found an important clue.
+PASS x_mystery 3.35s | intended: No one knows the answer. It is a mystery. | heard: No one knows the answer. It is a mystery.
+PASS title 4.55s | intended: Reading Explorer 2. Unit 3 A. Was King Tut Murdered? | heard: Reading Explorer 2, Unit 3A, was King Tut murdered.
+PASS fb_great 1.52s | intended: Great job! | heard: Great job!
+PASS fb_yes 1.82s | intended: Yes! That's right! | heard: Yes, that's right.
+PASS fb_try 1.52s | intended: Try again! | heard: Try again.
+PASS fb_done 2.12s | intended: Great job! You did it! | heard: Great job! You did it!
+FAIL p_a 50.73s | intended: King Tutankhamen was still a teenager when he died around thirteen twe | heard: King Tutankhamun was still a teenager when he died around 1322 BC. He 
+PASS p_b 27.61s | intended: When British archeologist Howard Carter opened King Tut's tomb, it was | heard: When British archaeologist Howard Carter opened King Tut's tomb, it wa
+PASS p_c 52.71s | intended: In nineteen sixty-eight, archeologists conducted an examination of Kin | heard: In 1968, archaeologists conducted an examination of King Tut's mummy u
+PASS p_d 31.11s | intended: In two thousand five, scientists under the direction of Egyptian arche | heard: In 2005, scientists under the direction of Egyptian archaeologist Zahi
+FAIL p_e 51.86s | intended: Then, in two thousand eight, Hawass and his team analyzed Tut's D N A. | heard: Then, in 2008, Hawass and his team analyzed Tut's DNA. They found that
+PASS p_f 58.88s | intended: The tomb of Tutankhamen was found hidden in the Valley of the Kings. A | heard: The Tomb of Tutankhamun was found hidden in the Valley of the Kings. A
+TOTAL 120 PASS 103 FAIL 17 ['s_a6', 's_c6', 's_e4', 's_e6', 's_e9', 'w_tomb', 'w_mummy', 'w_skull', 'w_extreme', 'w_chest', 'w_embalmer', 'w_rob', 'w_shrine', 'w_sarcophagus', 'w_cane', 'p_a', 'p_e']

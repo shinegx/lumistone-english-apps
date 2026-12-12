@@ -1,0 +1,593 @@
+{
+ "scanning_evidence": [
+  {
+   "where": "vocmeaning-0",
+   "evidence": "their mimicry is so accurate",
+   "found": true
+  },
+  {
+   "where": "vocmeaning-1",
+   "evidence": "different song from the standard tune",
+   "found": true
+  },
+  {
+   "where": "vocmeaning-2",
+   "evidence": "The combination of accurate mimicry and conformist bias",
+   "found": true
+  },
+  {
+   "where": "vocmeaning-3",
+   "evidence": "a number of isolated groups",
+   "found": true
+  },
+  {
+   "where": "vocmeaning-4",
+   "evidence": "Another aspect scientists are now exploring",
+   "found": true
+  },
+  {
+   "where": "vocmeaning-5",
+   "evidence": "the exchange of song types",
+   "found": true
+  },
+  {
+   "where": "vocmeaning-6",
+   "evidence": "future research will evolve from these studies",
+   "found": true
+  },
+  {
+   "where": "vocmeaning-7",
+   "evidence": "Seeing the potential for it in other organisms",
+   "found": true
+  },
+  {
+   "where": "vocfill-0",
+   "evidence": "they learn to copy, or mimic, songs",
+   "found": true
+  },
+  {
+   "where": "vocfill-1",
+   "evidence": "the impact of habitat loss on songbirds",
+   "found": true
+  },
+  {
+   "where": "vocfill-2",
+   "evidence": "create traditions that last for centuries",
+   "found": true
+  },
+  {
+   "where": "vocfill-3",
+   "evidence": "changes little between generations",
+   "found": true
+  },
+  {
+   "where": "vocfill-4",
+   "evidence": "Man-made barriers—such as cities, roads",
+   "found": true
+  },
+  {
+   "where": "vocfill-5",
+   "evidence": "preserve their cultural traditions",
+   "found": true
+  },
+  {
+   "where": "vocfill-6",
+   "evidence": "identify how other animals are able to preserve",
+   "found": true
+  },
+  {
+   "where": "vocfill-7",
+   "evidence": "allows the birds to create traditions",
+   "found": true
+  },
+  {
+   "where": "readq-0",
+   "evidence": "create traditions that last for centuries",
+   "found": true
+  },
+  {
+   "where": "readq-1",
+   "evidence": "their mimicry is so accurate",
+   "found": true
+  },
+  {
+   "where": "readq-2",
+   "evidence": "they pick up commoner songs rather than rarer songs",
+   "found": true
+  },
+  {
+   "where": "readq-3",
+   "evidence": "learn songs at random",
+   "found": true
+  },
+  {
+   "where": "readq-4",
+   "evidence": "The combination of accurate mimicry and conformist bias",
+   "found": true
+  },
+  {
+   "where": "readq-5",
+   "evidence": "measured the differences between the tunes",
+   "found": true
+  },
+  {
+   "where": "readq-6",
+   "evidence": "may prevent cultural interaction",
+   "found": true
+  },
+  {
+   "where": "readq-7",
+   "evidence": "was thought to be special only to humans",
+   "found": true
+  },
+  {
+   "where": "readq-8",
+   "evidence": "identify how other animals are able to preserve their cultural traditions",
+   "found": true
+  },
+  {
+   "where": "readq-9",
+   "evidence": "isolated groups",
+   "found": true
+  },
+  {
+   "where": "scanq-0",
+   "evidence": "only 2 percent of male sparrows",
+   "found": true
+  },
+  {
+   "where": "scanq-1",
+   "evidence": "may well have been there 1,000 years ago",
+   "found": true
+  },
+  {
+   "where": "scanq-2",
+   "evidence": "such as cities, roads, and plantations",
+   "found": true
+  },
+  {
+   "where": "scanq-3",
+   "evidence": "across the northeastern United States",
+   "found": true
+  },
+  {
+   "where": "timedq-0",
+   "evidence": "is super cool,\" says Farnsworth",
+   "found": true
+  },
+  {
+   "where": "timedq-1",
+   "evidence": "break each song into a collection of notes, or syllables",
+   "found": true
+  },
+  {
+   "where": "selfq-0",
+   "evidence": "across North America's wetlands",
+   "found": true
+  },
+  {
+   "where": "selfq-1",
+   "evidence": "they learn to copy, or mimic, songs",
+   "found": true
+  },
+  {
+   "where": "selfq-2",
+   "evidence": "they pick up commoner songs rather than rarer songs",
+   "found": true
+  },
+  {
+   "where": "selfq-3",
+   "evidence": "scientists call conformist bias",
+   "found": true
+  },
+  {
+   "where": "selfq-4",
+   "evidence": "calls of 615 male swamp sparrows",
+   "found": true
+  },
+  {
+   "where": "selfq-5",
+   "evidence": "only 2 percent",
+   "found": true
+  },
+  {
+   "where": "selfq-6",
+   "evidence": "been there 1,000 years ago",
+   "found": true
+  },
+  {
+   "where": "selfq-7",
+   "evidence": "traditions that are really stable",
+   "found": true
+  },
+  {
+   "where": "selfq-8",
+   "evidence": "isolated groups",
+   "found": true
+  },
+  {
+   "where": "selfq-9",
+   "evidence": "the impact of habitat loss",
+   "found": true
+  },
+  {
+   "where": "selfq-10",
+   "evidence": "research will evolve from these studies",
+   "found": true
+  },
+  {
+   "where": "selfq-11",
+   "evidence": "preserve their cultural traditions",
+   "found": true
+  }
+ ],
+ "answer_words": [
+  {
+   "where": "mainidea-A",
+   "answer": "Swamp sparrows have sung almost the same songs for centuries.",
+   "in_options": true
+  },
+  {
+   "where": "mainidea-B",
+   "answer": "Baby sparrows learn songs by copying adults very accurately.",
+   "in_options": true
+  },
+  {
+   "where": "mainidea-C",
+   "answer": "Sparrows copy common songs more than rare ones — conformist bias.",
+   "in_options": true
+  },
+  {
+   "where": "mainidea-D",
+   "answer": "Researchers recorded 615 male sparrows and measured differences between their songs.",
+   "in_options": true
+  },
+  {
+   "where": "mainidea-E",
+   "answer": "Accurate copying plus conformist bias keeps song traditions stable for centuries.",
+   "in_options": true
+  },
+  {
+   "where": "mainidea-F",
+   "answer": "Scientists now study how habitat loss may break up songbird populations.",
+   "in_options": true
+  },
+  {
+   "where": "mainidea-G",
+   "answer": "Other animals may also preserve cultural traditions, and scientists want to find out.",
+   "in_options": true
+  },
+  {
+   "where": "vocmeaning-0",
+   "answer": "accurate",
+   "in_options": true
+  },
+  {
+   "where": "vocmeaning-1",
+   "answer": "standard",
+   "in_options": true
+  },
+  {
+   "where": "vocmeaning-2",
+   "answer": "combination",
+   "in_options": true
+  },
+  {
+   "where": "vocmeaning-3",
+   "answer": "isolated",
+   "in_options": true
+  },
+  {
+   "where": "vocmeaning-4",
+   "answer": "aspect",
+   "in_options": true
+  },
+  {
+   "where": "vocmeaning-5",
+   "answer": "exchange",
+   "in_options": true
+  },
+  {
+   "where": "vocmeaning-6",
+   "answer": "evolve",
+   "in_options": true
+  },
+  {
+   "where": "vocmeaning-7",
+   "answer": "potential",
+   "in_options": true
+  },
+  {
+   "where": "vocfill-0",
+   "answer": "mimic",
+   "in_options": true
+  },
+  {
+   "where": "vocfill-1",
+   "answer": "habitat",
+   "in_options": true
+  },
+  {
+   "where": "vocfill-2",
+   "answer": "traditions",
+   "in_options": true
+  },
+  {
+   "where": "vocfill-3",
+   "answer": "generations",
+   "in_options": true
+  },
+  {
+   "where": "vocfill-4",
+   "answer": "barrier",
+   "in_options": true
+  },
+  {
+   "where": "vocfill-5",
+   "answer": "preserve",
+   "in_options": true
+  },
+  {
+   "where": "vocfill-6",
+   "answer": "identify",
+   "in_options": true
+  },
+  {
+   "where": "vocfill-7",
+   "answer": "create",
+   "in_options": true
+  },
+  {
+   "where": "vocmatch-accurate",
+   "answer": "correct in every detail; exact",
+   "in_options": true
+  },
+  {
+   "where": "vocmatch-combination",
+   "answer": "two or more things joined together",
+   "in_options": true
+  },
+  {
+   "where": "vocmatch-aspect",
+   "answer": "one part or side of something",
+   "in_options": true
+  },
+  {
+   "where": "vocmatch-impact",
+   "answer": "a strong effect on something",
+   "in_options": true
+  },
+  {
+   "where": "vocmatch-exchange",
+   "answer": "giving and receiving things between groups",
+   "in_options": true
+  },
+  {
+   "where": "vocmatch-evolve",
+   "answer": "to develop and change slowly over time",
+   "in_options": true
+  },
+  {
+   "where": "readq-0",
+   "answer": "How swamp sparrows keep the same songs for a very long time.",
+   "in_options": true
+  },
+  {
+   "where": "readq-1",
+   "answer": "Young sparrows copy adults very accurately and prefer common songs.",
+   "in_options": true
+  },
+  {
+   "where": "readq-2",
+   "answer": "They are less likely to learn them than common songs.",
+   "in_options": true
+  },
+  {
+   "where": "readq-3",
+   "answer": "without a pattern or plan",
+   "in_options": true
+  },
+  {
+   "where": "readq-4",
+   "answer": "accurate mimicry and conformist bias",
+   "in_options": true
+  },
+  {
+   "where": "readq-5",
+   "answer": "The differences between the tunes.",
+   "in_options": true
+  },
+  {
+   "where": "readq-6",
+   "answer": "Groups may stop exchanging song types.",
+   "in_options": true
+  },
+  {
+   "where": "readq-7",
+   "answer": "not special to humans only",
+   "in_options": true
+  },
+  {
+   "where": "readq-8",
+   "answer": "Show how other animals preserve cultural traditions.",
+   "in_options": true
+  },
+  {
+   "where": "readq-9",
+   "answer": "separated from others",
+   "in_options": true
+  },
+  {
+   "where": "scanq-0",
+   "answer": "2 percent",
+   "in_options": true
+  },
+  {
+   "where": "scanq-1",
+   "answer": "1,000 years ago",
+   "in_options": true
+  },
+  {
+   "where": "scanq-2",
+   "answer": "plantations",
+   "in_options": true
+  },
+  {
+   "where": "scanq-3",
+   "answer": "the northeastern United States",
+   "in_options": true
+  },
+  {
+   "where": "timedq-0",
+   "answer": "Andrew Farnsworth",
+   "in_options": true
+  },
+  {
+   "where": "timedq-1",
+   "answer": "a collection of notes, or syllables",
+   "in_options": true
+  },
+  {
+   "where": "selfq-0",
+   "answer": "wetlands",
+   "in_options": true
+  },
+  {
+   "where": "selfq-1",
+   "answer": "mimic",
+   "in_options": true
+  },
+  {
+   "where": "selfq-2",
+   "answer": "commoner",
+   "in_options": true
+  },
+  {
+   "where": "selfq-3",
+   "answer": "conformist bias",
+   "in_options": true
+  },
+  {
+   "where": "selfq-4",
+   "answer": "615",
+   "in_options": true
+  },
+  {
+   "where": "selfq-5",
+   "answer": "2",
+   "in_options": true
+  },
+  {
+   "where": "selfq-6",
+   "answer": "1,000",
+   "in_options": true
+  },
+  {
+   "where": "selfq-7",
+   "answer": "stable",
+   "in_options": true
+  },
+  {
+   "where": "selfq-8",
+   "answer": "isolated",
+   "in_options": true
+  },
+  {
+   "where": "selfq-9",
+   "answer": "loss",
+   "in_options": true
+  },
+  {
+   "where": "selfq-10",
+   "answer": "evolve",
+   "in_options": true
+  },
+  {
+   "where": "selfq-11",
+   "answer": "cultural",
+   "in_options": true
+  },
+  {
+   "where": "chunks-a3",
+   "answer": "In fact, their musical set list probably",
+   "in_options": true
+  },
+  {
+   "where": "chunks-b4",
+   "answer": "In fact, their mimicry is so accurate th",
+   "in_options": true
+  },
+  {
+   "where": "chunks-c2",
+   "answer": "\"They don't just learn songs at random; ",
+   "in_options": true
+  },
+  {
+   "where": "chunks-d2",
+   "answer": "The researchers used computer software t",
+   "in_options": true
+  },
+  {
+   "where": "chunks-e2",
+   "answer": "The combination of accurate mimicry and ",
+   "in_options": true
+  },
+  {
+   "where": "chunks-f3",
+   "answer": "Man-made barriers—such as cities, roads,",
+   "in_options": true
+  },
+  {
+   "where": "chunks-g3",
+   "answer": "For example, scientists may be able to i",
+   "in_options": true
+  }
+ ],
+ "numbers": [
+  {
+   "label": "Male sparrows that sang a different song (only ___ percent)",
+   "value": 2
+  },
+  {
+   "label": "Male swamp sparrows recorded in the study (___ birds)",
+   "value": 615
+  },
+  {
+   "label": "Years ago the same song-types may have been heard (___ years ago)",
+   "value": 1000
+  },
+  {
+   "label": "The recording study began in the year ___",
+   "value": 2008
+  },
+  {
+   "label": "The recording study ended in the year ___",
+   "value": 2009
+  }
+ ],
+ "star_breakdown": {
+  "main_idea_A-G": 7,
+  "voc_meaning": 8,
+  "voc_fill": 8,
+  "voc_match": 6,
+  "chunks": 7,
+  "read_q": 10,
+  "numbers": 5,
+  "number_ranking": 1,
+  "skill_scan": 4,
+  "skill_timed_scan": 2,
+  "self_check": 12
+ },
+ "star_total": 70,
+ "word_tiers": {
+  "1": 10,
+  "2": 10,
+  "3": 30
+ },
+ "stored_answer_position_distribution": {
+  "0": 10,
+  "1": 19,
+  "2": 14
+ },
+ "fingerprint": "27/27 sentences match brief fingerprint (word count + first/last word)"
+}

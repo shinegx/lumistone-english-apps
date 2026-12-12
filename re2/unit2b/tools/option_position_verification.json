@@ -1,0 +1,212 @@
+{
+ "loads": 60,
+ "missing": [],
+ "types": {
+  "voc_match_defs": {
+   "options_per_item": 6,
+   "samples_per_word": 60,
+   "per_word_correct_position_distribution": {
+    "accurate": [
+     9,
+     10,
+     11,
+     7,
+     14,
+     9
+    ],
+    "combination": [
+     8,
+     10,
+     6,
+     10,
+     12,
+     14
+    ],
+    "aspect": [
+     9,
+     6,
+     13,
+     11,
+     11,
+     10
+    ],
+    "impact": [
+     15,
+     8,
+     10,
+     9,
+     10,
+     8
+    ],
+    "exchange": [
+     6,
+     15,
+     8,
+     17,
+     5,
+     9
+    ],
+    "evolve": [
+     13,
+     11,
+     12,
+     6,
+     8,
+     10
+    ]
+   },
+   "note": "shared shuffled list; per-word positions across loads are the meaningful check (aggregate over all definitions is a permutation)",
+   "roughly_uniform": true,
+   "per_word_chi2": {
+    "accurate": 2.8,
+    "combination": 4.0,
+    "aspect": 2.8,
+    "impact": 3.4,
+    "exchange": 12.0,
+    "evolve": 3.4
+   }
+  },
+  "main_idea": {
+   "options_per_item": 3,
+   "samples": 420,
+   "correct_position_distribution": [
+    142,
+    134,
+    144
+   ],
+   "expected_per_position": 140.0,
+   "roughly_uniform": true,
+   "chi2": 0.4,
+   "chi2_critical_p0.01": 9.21
+  },
+  "voc_meaning": {
+   "options_per_item": 3,
+   "samples": 480,
+   "correct_position_distribution": [
+    163,
+    155,
+    162
+   ],
+   "expected_per_position": 160.0,
+   "roughly_uniform": true,
+   "chi2": 0.24,
+   "chi2_critical_p0.01": 9.21
+  },
+  "voc_fill_bank": {
+   "options_per_item": 8,
+   "samples": 480,
+   "correct_position_distribution": [
+    55,
+    52,
+    66,
+    60,
+    58,
+    69,
+    56,
+    64
+   ],
+   "expected_per_position": 60.0,
+   "roughly_uniform": true,
+   "chi2": 4.03,
+   "chi2_critical_p0.01": 18.48
+  },
+  "chunk_first_chunk": {
+   "options_per_item": 4,
+   "samples": 420,
+   "correct_position_distribution": [
+    105,
+    102,
+    122,
+    91
+   ],
+   "expected_per_position": 105.0,
+   "roughly_uniform": true,
+   "chi2": 4.7,
+   "chi2_critical_p0.01": 11.34
+  },
+  "read_q": {
+   "options_per_item": 3,
+   "samples": 600,
+   "correct_position_distribution": [
+    190,
+    198,
+    212
+   ],
+   "expected_per_position": 200.0,
+   "roughly_uniform": true,
+   "chi2": 1.24,
+   "chi2_critical_p0.01": 9.21
+  },
+  "numbers_options": {
+   "options_per_item": 5,
+   "samples": 300,
+   "correct_position_distribution": [
+    67,
+    60,
+    50,
+    63,
+    60
+   ],
+   "expected_per_position": 60.0,
+   "roughly_uniform": true,
+   "chi2": 2.63,
+   "chi2_critical_p0.01": 13.28
+  },
+  "number_ranking_first": {
+   "options_per_item": 5,
+   "samples": 60,
+   "correct_position_distribution": [
+    9,
+    12,
+    7,
+    17,
+    15
+   ],
+   "expected_per_position": 12.0,
+   "roughly_uniform": true,
+   "chi2": 5.67,
+   "chi2_critical_p0.01": 13.28
+  },
+  "skill_scan": {
+   "options_per_item": 3,
+   "samples": 240,
+   "correct_position_distribution": [
+    90,
+    68,
+    82
+   ],
+   "expected_per_position": 80.0,
+   "roughly_uniform": true,
+   "chi2": 3.1,
+   "chi2_critical_p0.01": 9.21
+  },
+  "skill_timed_scan": {
+   "options_per_item": 3,
+   "samples": 120,
+   "correct_position_distribution": [
+    31,
+    42,
+    47
+   ],
+   "expected_per_position": 40.0,
+   "roughly_uniform": true,
+   "chi2": 3.35,
+   "chi2_critical_p0.01": 9.21
+  },
+  "self_q": {
+   "options_per_item": 3,
+   "samples": 720,
+   "correct_position_distribution": [
+    248,
+    244,
+    228
+   ],
+   "expected_per_position": 240.0,
+   "roughly_uniform": true,
+   "chi2": 0.93,
+   "chi2_critical_p0.01": 9.21
+  }
+ },
+ "uniformity_criterion": "chi-square vs uniform, p>0.01 critical values",
+ "all_roughly_uniform": true
+}

@@ -1,0 +1,468 @@
+{
+ "scanning_evidence": [
+  {
+   "where": "vocmeaning-0",
+   "evidence": "with murder the most extreme possibility",
+   "found": true
+  },
+  {
+   "where": "vocmeaning-1",
+   "evidence": "are offering new clues",
+   "found": true
+  },
+  {
+   "where": "vocmeaning-2",
+   "evidence": "it had become attached to its solid gold coffin",
+   "found": true
+  },
+  {
+   "where": "vocmeaning-3",
+   "evidence": "archeologists conducted an examination",
+   "found": true
+  },
+  {
+   "where": "vocmeaning-4",
+   "evidence": "an infection from the injury",
+   "found": true
+  },
+  {
+   "where": "vocmeaning-5",
+   "evidence": "Could an infection from the injury have killed Tut",
+   "found": true
+  },
+  {
+   "where": "vocmeaning-6",
+   "evidence": "new and more effective X-ray technology",
+   "found": true
+  },
+  {
+   "where": "vocmeaning-7",
+   "evidence": "Hawass and his team analyzed Tut's DNA",
+   "found": true
+  },
+  {
+   "where": "readq-1",
+   "evidence": "it had become attached to its solid gold coffin",
+   "found": true
+  },
+  {
+   "where": "readq-2",
+   "evidence": "There was a small hole in the back of the skull, and pieces of bone inside it",
+   "found": true
+  },
+  {
+   "where": "readq-3",
+   "evidence": "this ruled out one theory—that of murder",
+   "found": true
+  },
+  {
+   "where": "readq-4",
+   "evidence": "were actually brother and sister",
+   "found": true
+  },
+  {
+   "where": "readq-5",
+   "evidence": "left him highly vulnerable to disease",
+   "found": true
+  },
+  {
+   "where": "readq-6",
+   "evidence": "This suggests that Tut was unable to walk properly",
+   "found": true
+  },
+  {
+   "where": "readq-7",
+   "evidence": "Inside it were three mummy-shaped coffins",
+   "found": true
+  },
+  {
+   "where": "skillyear-0",
+   "evidence": "the tomb's discovery in 1922",
+   "found": true
+  },
+  {
+   "where": "skillyear-1",
+   "evidence": "In 1968, archeologists conducted an examination",
+   "found": true
+  },
+  {
+   "where": "skillyear-2",
+   "evidence": "In 2005, scientists under the direction of Egyptian archeologist Zahi Hawass",
+   "found": true
+  },
+  {
+   "where": "skillyear-3",
+   "evidence": "in 2008, Hawass and his team analyzed Tut's DNA",
+   "found": true
+  },
+  {
+   "where": "selfq-0",
+   "evidence": "died around 1322 b.c.",
+   "found": true
+  },
+  {
+   "where": "selfq-1",
+   "evidence": "He ruled Egypt for ten years",
+   "found": true
+  },
+  {
+   "where": "selfq-2",
+   "evidence": "the tomb's discovery in 1922",
+   "found": true
+  },
+  {
+   "where": "selfq-3",
+   "evidence": "damage to the mummy while removing it",
+   "found": true
+  },
+  {
+   "where": "selfq-4",
+   "evidence": "bones in Tut's chest were missing",
+   "found": true
+  },
+  {
+   "where": "selfq-5",
+   "evidence": "fracture was discovered on Tut's left leg",
+   "found": true
+  },
+  {
+   "where": "selfq-6",
+   "evidence": "the hole in Tut's skull was made when embalmers were preparing the body for burial",
+   "found": true
+  },
+  {
+   "where": "selfq-7",
+   "evidence": "flat feet as well as a bone disease",
+   "found": true
+  },
+  {
+   "where": "selfq-8",
+   "evidence": "were actually brother and sister",
+   "found": true
+  },
+  {
+   "where": "selfq-9",
+   "evidence": "vulnerable to disease, such as malaria",
+   "found": true
+  },
+  {
+   "where": "selfq-10",
+   "evidence": "Inside it were three mummy-shaped coffins",
+   "found": true
+  },
+  {
+   "where": "selfq-11",
+   "evidence": "More than 130 canes and walking sticks",
+   "found": true
+  }
+ ],
+ "answer_words": [
+  {
+   "where": "mainidea-A",
+   "answer": "King Tut died young, and new technology is offering clues about his mysterious death.",
+   "in_options": true
+  },
+  {
+   "where": "mainidea-B",
+   "answer": "Howard Carter opened the tomb and damaged the mummy while removing it.",
+   "in_options": true
+  },
+  {
+   "where": "mainidea-C",
+   "answer": "X-rays in 1968 found missing chest bones, a hole in the skull, and a leg fracture, leading to theories about his death.",
+   "in_options": true
+  },
+  {
+   "where": "mainidea-D",
+   "answer": "New X-rays in 2005 showed the chest and skull damage was not from murder.",
+   "in_options": true
+  },
+  {
+   "where": "mainidea-E",
+   "answer": "Tut's parents were brother and sister, and his DNA may have made him vulnerable to disease.",
+   "in_options": true
+  },
+  {
+   "where": "mainidea-F",
+   "answer": "Layers of shrines and coffins protected Tut's body, which wore a stunning gold mask.",
+   "in_options": true
+  },
+  {
+   "where": "vocmeaning-0",
+   "answer": "murder",
+   "in_options": true
+  },
+  {
+   "where": "vocmeaning-1",
+   "answer": "offering",
+   "in_options": true
+  },
+  {
+   "where": "vocmeaning-2",
+   "answer": "attached",
+   "in_options": true
+  },
+  {
+   "where": "vocmeaning-3",
+   "answer": "conducted",
+   "in_options": true
+  },
+  {
+   "where": "vocmeaning-4",
+   "answer": "injury",
+   "in_options": true
+  },
+  {
+   "where": "vocmeaning-5",
+   "answer": "infection",
+   "in_options": true
+  },
+  {
+   "where": "vocmeaning-6",
+   "answer": "effective",
+   "in_options": true
+  },
+  {
+   "where": "vocmeaning-7",
+   "answer": "analyzed",
+   "in_options": true
+  },
+  {
+   "where": "vocfill-0",
+   "answer": "caused",
+   "in_options": true
+  },
+  {
+   "where": "vocfill-1",
+   "answer": "take control of",
+   "in_options": true
+  },
+  {
+   "where": "vocfill-2",
+   "answer": "tomb",
+   "in_options": true
+  },
+  {
+   "where": "vocfill-3",
+   "answer": "coffin",
+   "in_options": true
+  },
+  {
+   "where": "vocfill-4",
+   "answer": "theory",
+   "in_options": true
+  },
+  {
+   "where": "vocfill-5",
+   "answer": "fracture",
+   "in_options": true
+  },
+  {
+   "where": "vocfill-6",
+   "answer": "vulnerable",
+   "in_options": true
+  },
+  {
+   "where": "vocfill-7",
+   "answer": "clue",
+   "in_options": true
+  },
+  {
+   "where": "readq-0",
+   "answer": "Why King Tut's death is still a mystery and how scientists study it.",
+   "in_options": true
+  },
+  {
+   "where": "readq-1",
+   "answer": "It had become attached to its solid gold coffin.",
+   "in_options": true
+  },
+  {
+   "where": "readq-2",
+   "answer": "Pieces of bone inside a small hole.",
+   "in_options": true
+  },
+  {
+   "where": "readq-3",
+   "answer": "The theory that Tut was murdered.",
+   "in_options": true
+  },
+  {
+   "where": "readq-4",
+   "answer": "They were brother and sister.",
+   "in_options": true
+  },
+  {
+   "where": "readq-5",
+   "answer": "easily harmed by disease",
+   "in_options": true
+  },
+  {
+   "where": "readq-6",
+   "answer": "They show Tut probably could not walk properly.",
+   "in_options": true
+  },
+  {
+   "where": "readq-7",
+   "answer": "Three.",
+   "in_options": true
+  },
+  {
+   "where": "skillyear-0",
+   "answer": "1922",
+   "in_options": true
+  },
+  {
+   "where": "skillyear-1",
+   "answer": "1968",
+   "in_options": true
+  },
+  {
+   "where": "skillyear-2",
+   "answer": "2005",
+   "in_options": true
+  },
+  {
+   "where": "skillyear-3",
+   "answer": "2008",
+   "in_options": true
+  },
+  {
+   "where": "selfq-0",
+   "answer": "1322 b.c.",
+   "in_options": true
+  },
+  {
+   "where": "selfq-1",
+   "answer": "ten",
+   "in_options": true
+  },
+  {
+   "where": "selfq-2",
+   "answer": "1922",
+   "in_options": true
+  },
+  {
+   "where": "selfq-3",
+   "answer": "removing",
+   "in_options": true
+  },
+  {
+   "where": "selfq-4",
+   "answer": "chest",
+   "in_options": true
+  },
+  {
+   "where": "selfq-5",
+   "answer": "leg",
+   "in_options": true
+  },
+  {
+   "where": "selfq-6",
+   "answer": "embalmers",
+   "in_options": true
+  },
+  {
+   "where": "selfq-7",
+   "answer": "bone",
+   "in_options": true
+  },
+  {
+   "where": "selfq-8",
+   "answer": "brother and sister",
+   "in_options": true
+  },
+  {
+   "where": "selfq-9",
+   "answer": "malaria",
+   "in_options": true
+  },
+  {
+   "where": "selfq-10",
+   "answer": "three",
+   "in_options": true
+  },
+  {
+   "where": "selfq-11",
+   "answer": "130",
+   "in_options": true
+  },
+  {
+   "where": "chunks-a2",
+   "answer": "He ruled Egypt for ten years, the last k",
+   "in_options": true
+  },
+  {
+   "where": "chunks-a5",
+   "answer": "Although we know a lot about his life, t",
+   "in_options": true
+  },
+  {
+   "where": "chunks-b3",
+   "answer": "When he and his team attempted to remove",
+   "in_options": true
+  },
+  {
+   "where": "chunks-c5",
+   "answer": "There was a small hole in the back of th",
+   "in_options": true
+  },
+  {
+   "where": "chunks-d2",
+   "answer": "They discovered that the damage to Tut's",
+   "in_options": true
+  },
+  {
+   "where": "chunks-e5",
+   "answer": "They found Tut's father and mother, who ",
+   "in_options": true
+  },
+  {
+   "where": "chunks-f3",
+   "answer": "Inside were walls decorated with colorfu",
+   "in_options": true
+  }
+ ],
+ "numbers": [
+  {
+   "label": "Mummy-shaped coffins inside the sarcophagus",
+   "value": 3
+  },
+  {
+   "label": "Huge shrines Carter's team had to remove",
+   "value": 4
+  },
+  {
+   "label": "Layers of wood, stone, and gold protecting the king",
+   "value": 9
+  },
+  {
+   "label": "Years King Tut ruled Egypt",
+   "value": 10
+  },
+  {
+   "label": "Canes and walking sticks found in the tomb (more than ___)",
+   "value": 130
+  }
+ ],
+ "star_breakdown": {
+  "main_idea": 6,
+  "voc_meaning": 8,
+  "voc_fill": 8,
+  "voc_match": 6,
+  "chunks": 7,
+  "read_q": 8,
+  "numbers": 5,
+  "number_rank": 1,
+  "skill_order": 5,
+  "skill_year": 4,
+  "self_q": 12
+ },
+ "star_total": 70,
+ "stored_answer_position_counts_mod3": {
+  "0": 18,
+  "1": 16,
+  "2": 12
+ },
+ "fingerprint": "39/39 sentences match fingerprint (word count + first/last word)"
+}
