@@ -1,0 +1,373 @@
+{
+ "Are there blank oranges?": {
+  "file": "00_1.mp3",
+  "dir": "/tmp/sm3u2variants",
+  "tts_text": "Are there blank oranges?",
+  "speed": 0.92,
+  "heard": "Are there blank oranges?",
+  "match": true,
+  "ids": [
+   "zq_5"
+  ],
+  "adjudicated": null
+ },
+ "Horax and Zelda.": {
+  "file": "01_0.mp3",
+  "dir": "/tmp/sm3u2variants",
+  "tts_text": "Horax and Zelda.",
+  "speed": 0.7,
+  "heard": "Horax and Zelda.",
+  "match": true,
+  "ids": [
+   "sto_0_1"
+  ],
+  "adjudicated": null
+ },
+ "Ill.": {
+  "file": "02_3.mp3",
+  "dir": "/tmp/sm3u2variants",
+  "tts_text": "Ill.",
+  "speed": 1.0,
+  "heard": "ill",
+  "match": true,
+  "ids": [
+   "sto_5_1"
+  ],
+  "adjudicated": null
+ },
+ "Some cheese.": {
+  "file": "04_3.mp3",
+  "dir": "/tmp/sm3u2variants",
+  "tts_text": "Some cheese.",
+  "speed": 1.0,
+  "heard": "Some cheese.",
+  "match": true,
+  "ids": [
+   "zo_11_1"
+  ],
+  "adjudicated": null
+ },
+ "Some soup.": {
+  "file": "05_1.mp3",
+  "dir": "/tmp/sm3u2variants",
+  "tts_text": "Some soup.",
+  "speed": 0.92,
+  "heard": "Some soup.",
+  "match": true,
+  "ids": [
+   "sto_2_1"
+  ],
+  "adjudicated": null
+ },
+ "Story Time. The golden apple.": {
+  "file": "06_2.mp3",
+  "dir": "/tmp/sm3u2variants",
+  "tts_text": "Story Time. The golden apple.",
+  "speed": 0.76,
+  "heard": "Storytime, the Golden Apple",
+  "match": true,
+  "ids": [
+   "mode_story"
+  ],
+  "adjudicated": null
+ },
+ "The golden apple tree is on top of the mountain.": {
+  "file": "07_1.mp3",
+  "dir": "/tmp/sm3u2variants",
+  "tts_text": "The golden apple tree is on top of the mountain.",
+  "speed": 0.92,
+  "heard": "The golden apple tree is on top of the mountain.",
+  "match": true,
+  "ids": [
+   "st_3_0"
+  ],
+  "adjudicated": null
+ },
+ "There is some apple juice.": {
+  "file": "11_1.mp3",
+  "dir": "/tmp/sm3u2variants",
+  "tts_text": "There is some apple juice.",
+  "speed": 0.92,
+  "heard": "There is some apple juice.",
+  "match": true,
+  "ids": [
+   "x_applejuice"
+  ],
+  "adjudicated": null
+ },
+ "There is some cheese and there are some rolls.": {
+  "file": "12_1.mp3",
+  "dir": "/tmp/sm3u2variants",
+  "tts_text": "There is some cheese and there are some rolls.",
+  "speed": 0.92,
+  "heard": "There is some cheese and there are some rolls.",
+  "match": true,
+  "ids": [
+   "st_0_1"
+  ],
+  "adjudicated": null
+ },
+ "a": {
+  "file": "13_1.mp3",
+  "dir": "/tmp/sm3u2variants",
+  "tts_text": "a",
+  "speed": 0.92,
+  "heard": "A",
+  "match": true,
+  "ids": [
+   "t_a",
+   "zo_3_2",
+   "zo_4_2",
+   "zo_7_0"
+  ],
+  "adjudicated": null
+ },
+ "any": {
+  "file": "15_2.mp3",
+  "dir": "/tmp/sm3u2variants",
+  "tts_text": "any.",
+  "speed": 0.85,
+  "heard": "Any",
+  "match": true,
+  "ids": [
+   "t_any",
+   "zo_2_1",
+   "zo_3_0",
+   "zo_4_0",
+   "zo_5_0",
+   "zo_7_2"
+  ],
+  "adjudicated": null
+ },
+ "carry": {
+  "file": "17_2.mp3",
+  "dir": "/tmp/sm3u2variants",
+  "tts_text": "carry.",
+  "speed": 0.85,
+  "heard": "Carry.",
+  "match": true,
+  "ids": [
+   "w_carry"
+  ],
+  "adjudicated": null
+ },
+ "egg": {
+  "file": "20_1.mp3",
+  "dir": "/tmp/sm3u2variants",
+  "tts_text": "egg",
+  "speed": 0.92,
+  "heard": "Egg.",
+  "match": true,
+  "ids": [
+   "w_egg"
+  ],
+  "adjudicated": null
+ },
+ "five": {
+  "file": "22_2.mp3",
+  "dir": "/tmp/sm3u2variants",
+  "tts_text": "five.",
+  "speed": 0.85,
+  "heard": "five",
+  "match": true,
+  "ids": [
+   "w_five"
+  ],
+  "adjudicated": null
+ },
+ "salad": {
+  "file": "25_1.mp3",
+  "dir": "/tmp/sm3u2variants",
+  "tts_text": "salad",
+  "speed": 0.92,
+  "heard": "Salad",
+  "match": true,
+  "ids": [
+   "w_salad",
+   "t_salad",
+   "zo_0_1",
+   "zo_10_1"
+  ],
+  "adjudicated": null
+ },
+ "six": {
+  "file": "26_1.mp3",
+  "dir": "/tmp/sm3u2variants",
+  "tts_text": "six",
+  "speed": 0.92,
+  "heard": "6",
+  "match": true,
+  "ids": [
+   "w_six"
+  ],
+  "adjudicated": null
+ },
+ "are": {
+  "file": "05_0.mp3",
+  "dir": "/tmp/sm3u2variants2",
+  "tts_text": "arr.",
+  "speed": 0.85,
+  "heard": "Are",
+  "match": true,
+  "ids": [
+   "t_are"
+  ],
+  "adjudicated": null
+ },
+ "cheese": {
+  "file": "06_3.mp3",
+  "dir": "/tmp/sm3u2variants2",
+  "tts_text": "cheese",
+  "speed": 1.0,
+  "heard": "cheese",
+  "match": true,
+  "ids": [
+   "w_cheese",
+   "t_cheese",
+   "zo_0_0"
+  ],
+  "adjudicated": null
+ },
+ "eat": {
+  "file": "07_3.mp3",
+  "dir": "/tmp/sm3u2variants2",
+  "tts_text": "eat",
+  "speed": 1.1,
+  "heard": "Eat.",
+  "match": true,
+  "ids": [
+   "w_eat",
+   "t_eat"
+  ],
+  "adjudicated": null
+ },
+ "fish": {
+  "file": "08_4.mp3",
+  "dir": "/tmp/sm3u2variants2",
+  "tts_text": "fish",
+  "speed": 1.1,
+  "heard": "Fish",
+  "match": true,
+  "ids": [
+   "w_fish",
+   "zo_9_1"
+  ],
+  "adjudicated": null
+ },
+ "lemonade": {
+  "file": "09_2.mp3",
+  "dir": "/tmp/sm3u2variants2",
+  "tts_text": "lemonade",
+  "speed": 1.0,
+  "heard": "Lemonade",
+  "match": true,
+  "ids": [
+   "w_lemonade",
+   "t_lemonade",
+   "zo_1_0"
+  ],
+  "adjudicated": null
+ },
+ "some": {
+  "file": "03_2.mp3",
+  "dir": "/tmp/sm3u2variants3",
+  "tts_text": "phonemes:sˈʌm",
+  "speed": 1.0,
+  "heard": "Some.",
+  "match": true,
+  "ids": [
+   "t_some",
+   "zo_2_0",
+   "zo_3_1",
+   "zo_4_1",
+   "zo_5_1"
+  ],
+  "adjudicated": null
+ },
+ "Shall": {
+  "file": "03_2.mp3",
+  "dir": "/tmp/sm3u2variants",
+  "tts_text": "Shall.",
+  "speed": 0.85,
+  "heard": "I shall.",
+  "match": false,
+  "ids": [
+   "t_shall"
+  ],
+  "adjudicated": "Isolated word; whisper hears 'I shall', 'shall' exact. Phonemes ʃˈæl. 'shall' verified in x_soup 'Shall we make some soup?' and sg_3 'Shall we eat some rolls?' (PASS)."
+ },
+ "soup": {
+  "file": "28_2.mp3",
+  "dir": "/tmp/sm3u2variants",
+  "tts_text": "soup.",
+  "speed": 0.85,
+  "heard": "A soup.",
+  "match": false,
+  "ids": [
+   "w_soup",
+   "t_soup",
+   "zo_0_2"
+  ],
+  "adjudicated": "Isolated word; whisper inserts article ('A soup'), 'soup' exact. Phonemes sˈuːp. 'soup' verified in x_soup 'Shall we make some soup?' and x_taste 'Taste the soup. Yum!' (PASS)."
+ },
+ "we": {
+  "file": "13_2.mp3",
+  "dir": "/tmp/sm3u2variants2",
+  "tts_text": "we",
+  "speed": 1.0,
+  "heard": "Wee.",
+  "match": false,
+  "ids": [
+   "t_we"
+  ],
+  "adjudicated": "Homophone (we/wee, also heard 'Oui'); phonemes wiː. 'we' verified in x_eat 'We eat rolls at the picnic.' and x_share 'We share the cake.' (PASS)."
+ },
+ "makes": {
+  "file": "24_4.mp3",
+  "dir": "/tmp/sm3u2variants",
+  "tts_text": "Makes.",
+  "speed": 0.85,
+  "heard": "Mix.",
+  "match": false,
+  "ids": [
+   "t_makes",
+   "zo_6_1"
+  ],
+  "adjudicated": "Isolated word; whisper hears 'Mix' for every variant (rounds 1-3, incl. phoneme input mˈeɪks, which the phonemizer confirms correct). No in-sentence 'makes' clip exists; 'make' verified in w_make/x_make 'Shall we make a salad?' (PASS). Flagged for human ear check."
+ },
+ "an": {
+  "file": null,
+  "kept_original": true,
+  "ids": [
+   "t_an",
+   "zo_2_2",
+   "zo_7_1"
+  ],
+  "adjudicated": "Isolated word; whisper hears 'and' for every variant (rounds 1-3, incl. phoneme input ˈæn; phonemizer: an=æn). 'an' verified in x_apple 'An apple is good to eat.' and sto_0_2 'An old man.' (PASS). Original recording kept."
+ },
+ "There are some rolls.": {
+  "file": null,
+  "kept_original": true,
+  "ids": [
+   "x_rolls",
+   "sa_3"
+  ],
+  "adjudicated": "Homophone (rolls/roles, identical phonemes ɹˈoʊlz); whisper writes 'roles' in this context for every variant. 'rolls' verified in w_rolls (PASS), x_eat 'We eat rolls at the picnic.' (PASS), sg_3 'Shall we eat some rolls?' (PASS). Original recording kept."
+ },
+ "There are six rolls.": {
+  "file": null,
+  "kept_original": true,
+  "ids": [
+   "x_six"
+  ],
+  "adjudicated": "Homophone (rolls/roles, identical phonemes ɹˈoʊlz); whisper writes 'roles' in this context for every variant. 'rolls' verified in w_rolls (PASS), x_eat 'We eat rolls at the picnic.' (PASS), sg_3 'Shall we eat some rolls?' (PASS). Original recording kept."
+ },
+ "There aren't blank rolls.": {
+  "file": null,
+  "kept_original": true,
+  "ids": [
+   "zq_4"
+  ],
+  "adjudicated": "Homophone (rolls/roles, identical phonemes ɹˈoʊlz); whisper writes 'roles' in this context for every variant. 'rolls' verified in w_rolls (PASS), x_eat 'We eat rolls at the picnic.' (PASS), sg_3 'Shall we eat some rolls?' (PASS). Original recording kept."
+ }
+}

@@ -1,0 +1,1346 @@
+{
+ "title": {
+  "text": "Super Minds 3, Unit 2. The picnic. What's good to eat?",
+  "tts_text": "Super Minds 3, Unit 2. The picnic. What's good to eat?",
+  "speed": 0.85,
+  "gain_db": 0.27
+ },
+ "mode_story": {
+  "text": "Story Time. The golden apple.",
+  "tts_text": "Story Time. The golden apple.",
+  "speed": 0.85,
+  "gain_db": -0.47
+ },
+ "g_scramble": {
+  "text": "Word Scramble. Tap the letters in order!",
+  "tts_text": "Word Scramble. Tap the letters in order!",
+  "speed": 0.85,
+  "gain_db": 0.75
+ },
+ "fb_yes": {
+  "text": "Yes! That's right!",
+  "tts_text": "Yes! That's right!",
+  "speed": 0.85,
+  "gain_db": 0.26
+ },
+ "fb_perfect": {
+  "text": "Perfect! Well done!",
+  "tts_text": "Perfect! Well done!",
+  "speed": 0.85,
+  "gain_db": 0.47
+ },
+ "x_applejuice": {
+  "text": "There is some apple juice.",
+  "tts_text": "There is some apple juice.",
+  "speed": 0.85,
+  "gain_db": -0.82
+ },
+ "w_lemonade": {
+  "text": "lemonade",
+  "tts_text": "lemonade",
+  "speed": 0.85,
+  "gain_db": -0.52
+ },
+ "x_salad": {
+  "text": "How about a salad?",
+  "tts_text": "How about a salad?",
+  "speed": 0.85,
+  "gain_db": 0.79
+ },
+ "w_soup": {
+  "text": "soup",
+  "tts_text": "soup",
+  "speed": 0.85,
+  "gain_db": -1.52
+ },
+ "x_vegetables": {
+  "text": "Vegetables are good to eat.",
+  "tts_text": "Vegetables are good to eat.",
+  "speed": 0.85,
+  "gain_db": 0.91
+ },
+ "w_bread": {
+  "text": "bread",
+  "tts_text": "bread",
+  "speed": 0.85,
+  "gain_db": -1.13
+ },
+ "x_milk": {
+  "text": "Is there any milk?",
+  "tts_text": "Is there any milk?",
+  "speed": 0.85,
+  "gain_db": -0.13
+ },
+ "w_cake": {
+  "text": "cake",
+  "tts_text": "cake",
+  "speed": 0.85,
+  "gain_db": -1.21
+ },
+ "x_apple": {
+  "text": "An apple is good to eat.",
+  "tts_text": "An apple is good to eat.",
+  "speed": 0.85,
+  "gain_db": 0.42
+ },
+ "w_eat": {
+  "text": "eat",
+  "tts_text": "eat",
+  "speed": 0.85,
+  "gain_db": -1.04
+ },
+ "x_drink": {
+  "text": "I drink some water.",
+  "tts_text": "I drink some water.",
+  "speed": 0.85,
+  "gain_db": 0.72
+ },
+ "w_carry": {
+  "text": "carry",
+  "tts_text": "carry",
+  "speed": 0.85,
+  "gain_db": -0.81
+ },
+ "x_share": {
+  "text": "We share the cake.",
+  "tts_text": "We share the cake.",
+  "speed": 0.85,
+  "gain_db": -0.33
+ },
+ "w_fish": {
+  "text": "fish",
+  "tts_text": "fish",
+  "speed": 0.85,
+  "gain_db": -0.74
+ },
+ "x_pig": {
+  "text": "The pig is pink.",
+  "tts_text": "The pig is pink.",
+  "speed": 0.85,
+  "gain_db": 0.09
+ },
+ "w_ship": {
+  "text": "ship",
+  "tts_text": "ship",
+  "speed": 0.85,
+  "gain_db": -1.45
+ },
+ "x_bike": {
+  "text": "I ride my bike.",
+  "tts_text": "I ride my bike.",
+  "speed": 0.85,
+  "gain_db": 0.79
+ },
+ "w_kite": {
+  "text": "kite",
+  "tts_text": "kite",
+  "speed": 0.85,
+  "gain_db": -0.67
+ },
+ "x_nine": {
+  "text": "There are nine eggs.",
+  "tts_text": "There are nine eggs.",
+  "speed": 0.85,
+  "gain_db": 0.19
+ },
+ "L_C": {
+  "text": "The letter C.",
+  "tts_text": "The letter C.",
+  "speed": 0.85,
+  "gain_db": -0.54
+ },
+ "L_F": {
+  "text": "The letter F.",
+  "tts_text": "The letter F.",
+  "speed": 0.85,
+  "gain_db": 0.02
+ },
+ "L_I": {
+  "text": "The letter I.",
+  "tts_text": "The letter I.",
+  "speed": 0.85,
+  "gain_db": 0.21
+ },
+ "L_L": {
+  "text": "The letter L.",
+  "tts_text": "The letter L.",
+  "speed": 0.85,
+  "gain_db": 0.05
+ },
+ "L_O": {
+  "text": "The letter O.",
+  "tts_text": "The letter O.",
+  "speed": 0.85,
+  "gain_db": 0.41
+ },
+ "L_R": {
+  "text": "The letter R.",
+  "tts_text": "The letter R.",
+  "speed": 0.85,
+  "gain_db": 0.33
+ },
+ "L_U": {
+  "text": "The letter U.",
+  "tts_text": "The letter U.",
+  "speed": 0.85,
+  "gain_db": 0.42
+ },
+ "L_X": {
+  "text": "The letter X.",
+  "tts_text": "The letter X.",
+  "speed": 0.85,
+  "gain_db": -0.28
+ },
+ "sa_0": {
+  "text": "There is some cheese.",
+  "tts_text": "There is some cheese.",
+  "speed": 0.85,
+  "gain_db": 0.42
+ },
+ "sa_3": {
+  "text": "There are some rolls.",
+  "tts_text": "There are some rolls.",
+  "speed": 0.85,
+  "gain_db": 0.49
+ },
+ "sg_0": {
+  "text": "Shall we make some soup?",
+  "tts_text": "Shall we make some soup?",
+  "speed": 0.85,
+  "gain_db": -0.06
+ },
+ "sg_3": {
+  "text": "Shall we eat some rolls?",
+  "tts_text": "Shall we eat some rolls?",
+  "speed": 0.85,
+  "gain_db": 1.04
+ },
+ "t_how": {
+  "text": "How",
+  "tts_text": "How",
+  "speed": 0.76,
+  "gain_db": 0.39
+ },
+ "t_there": {
+  "text": "there",
+  "tts_text": "there",
+  "speed": 0.76,
+  "gain_db": -0.45
+ },
+ "t_an": {
+  "text": "an",
+  "tts_text": "an",
+  "speed": 0.76,
+  "gain_db": 0.13
+ },
+ "t_cheese": {
+  "text": "cheese",
+  "tts_text": "cheese",
+  "speed": 0.85,
+  "gain_db": 0.29
+ },
+ "t_eat": {
+  "text": "eat",
+  "tts_text": "eat",
+  "speed": 0.85,
+  "copied_from": "w_eat.mp3"
+ },
+ "t_lemonade": {
+  "text": "lemonade",
+  "tts_text": "lemonade",
+  "speed": 0.85,
+  "copied_from": "w_lemonade.mp3"
+ },
+ "t_oranges": {
+  "text": "oranges",
+  "tts_text": "oranges",
+  "speed": 0.85,
+  "gain_db": -1.2
+ },
+ "t_some": {
+  "text": "some",
+  "tts_text": "some",
+  "speed": 0.76,
+  "gain_db": -1.17
+ },
+ "t_water": {
+  "text": "water",
+  "tts_text": "water",
+  "speed": 0.85,
+  "gain_db": -1.07
+ },
+ "st_0_1": {
+  "text": "There is some cheese and there are some rolls.",
+  "tts_text": "There is some cheese and there are some rolls.",
+  "speed": 0.85,
+  "gain_db": 0.57
+ },
+ "sto_0_0": {
+  "text": "Ben, Lucy and Buster.",
+  "tts_text": "Ben, Lucy and Buster.",
+  "speed": 0.85,
+  "gain_db": 0.75
+ },
+ "st_1_0": {
+  "text": "Suddenly, a snake bites Buster!",
+  "tts_text": "Suddenly, a snake bites Buster!",
+  "speed": 0.85,
+  "gain_db": 0.15
+ },
+ "stq_1": {
+  "text": "Why is Buster ill?",
+  "tts_text": "Why is Buster ill?",
+  "speed": 0.85,
+  "gain_db": 0.85
+ },
+ "sto_1_2": {
+  "text": "He falls in the water.",
+  "tts_text": "He falls in the water.",
+  "speed": 0.85,
+  "gain_db": 0.9
+ },
+ "st_2_2": {
+  "text": "The old man says, \"Buster must eat a golden apple.\"",
+  "tts_text": "The old man says, \"Buster must eat a golden apple.\"",
+  "speed": 0.85,
+  "gain_db": 0.97
+ },
+ "sto_2_1": {
+  "text": "Some soup.",
+  "tts_text": "Some soup.",
+  "speed": 0.85,
+  "gain_db": -1.38
+ },
+ "st_3_1": {
+  "text": "It is above a waterfall.",
+  "tts_text": "It is above a waterfall.",
+  "speed": 0.85,
+  "gain_db": 1.4
+ },
+ "sto_3_0": {
+  "text": "On top of the mountain.",
+  "tts_text": "On top of the mountain.",
+  "speed": 0.85,
+  "gain_db": 0.8
+ },
+ "st_4_0": {
+  "text": "Horax and Zelda want the apple first.",
+  "tts_text": "Horax and Zelda want the apple first.",
+  "speed": 0.85,
+  "gain_db": 0.91
+ },
+ "stq_4": {
+  "text": "Where does Ben find the golden apple?",
+  "tts_text": "Where does Ben find the golden apple?",
+  "speed": 0.85,
+  "gain_db": 1.31
+ },
+ "sto_4_2": {
+  "text": "In the basket.",
+  "tts_text": "In the basket.",
+  "speed": 0.85,
+  "gain_db": -1.15
+ },
+ "st_5_2": {
+  "text": "\"We didn't give up!\" says Lucy.",
+  "tts_text": "\"We didn't give up!\" says Lucy.",
+  "speed": 0.85,
+  "gain_db": 0.36
+ },
+ "sto_5_1": {
+  "text": "Ill.",
+  "tts_text": "Ill.",
+  "speed": 0.85,
+  "gain_db": -1.19
+ },
+ "zo_0_0": {
+  "text": "cheese",
+  "tts_text": "cheese",
+  "speed": 0.85,
+  "copied_from": "t_cheese.mp3"
+ },
+ "zq_1": {
+  "text": "Listen and choose the word.",
+  "tts_text": "Listen and choose the word.",
+  "speed": 0.85,
+  "gain_db": 0.73
+ },
+ "zo_1_2": {
+  "text": "water",
+  "tts_text": "water",
+  "speed": 0.85,
+  "copied_from": "t_water.mp3"
+ },
+ "zo_2_1": {
+  "text": "any",
+  "tts_text": "any",
+  "speed": 0.76,
+  "gain_db": -0.23
+ },
+ "zo_3_0": {
+  "text": "any",
+  "tts_text": "any",
+  "speed": 0.76,
+  "copied_from": "zo_2_1.mp3"
+ },
+ "zq_4": {
+  "text": "There aren't blank rolls.",
+  "tts_text": "There aren't blank rolls.",
+  "speed": 0.85,
+  "gain_db": 0.83
+ },
+ "zo_4_2": {
+  "text": "a",
+  "tts_text": "a",
+  "speed": 0.76,
+  "gain_db": -0.29
+ },
+ "zo_5_1": {
+  "text": "some",
+  "tts_text": "some",
+  "speed": 0.76,
+  "copied_from": "t_some.mp3"
+ },
+ "zo_6_0": {
+  "text": "make",
+  "tts_text": "make",
+  "speed": 0.85,
+  "gain_db": -2.03
+ },
+ "zq_7": {
+  "text": "How about blank salad?",
+  "tts_text": "How about blank salad?",
+  "speed": 0.85,
+  "gain_db": 0.8
+ },
+ "zo_7_2": {
+  "text": "any",
+  "tts_text": "any",
+  "speed": 0.76,
+  "copied_from": "zo_2_1.mp3"
+ },
+ "zo_8_1": {
+  "text": "drink",
+  "tts_text": "drink",
+  "speed": 0.85,
+  "gain_db": -1.29
+ },
+ "zo_9_0": {
+  "text": "bike",
+  "tts_text": "bike",
+  "speed": 0.85,
+  "gain_db": -1.55
+ },
+ "zq_10": {
+  "text": "Listen and choose the word.",
+  "tts_text": "Listen and choose the word.",
+  "speed": 0.85,
+  "copied_from": "zq_1.mp3"
+ },
+ "zo_10_2": {
+  "text": "rolls",
+  "tts_text": "rolls",
+  "speed": 0.85,
+  "gain_db": -0.73
+ },
+ "zo_11_1": {
+  "text": "Some cheese.",
+  "tts_text": "Some cheese.",
+  "speed": 0.85,
+  "gain_db": -0.65
+ },
+ "mode_vocab": {
+  "text": "Word Explorer. Tap a card and listen!",
+  "tts_text": "Word Explorer. Tap a card and listen!",
+  "speed": 0.85,
+  "gain_db": 0.78
+ },
+ "mode_games": {
+  "text": "Game Zone. Play and win stars!",
+  "tts_text": "Game Zone. Play and win stars!",
+  "speed": 0.85,
+  "gain_db": 0.71
+ },
+ "g_memory": {
+  "text": "Memory Match. Find the pairs!",
+  "tts_text": "Memory Match. Find the pairs!",
+  "speed": 0.85,
+  "gain_db": 0.25
+ },
+ "fb_try": {
+  "text": "Try again!",
+  "tts_text": "Try again!",
+  "speed": 0.85,
+  "gain_db": -0.03
+ },
+ "q_big": {
+  "text": "What's good to eat?",
+  "tts_text": "What's good to eat?",
+  "speed": 0.85,
+  "gain_db": -0.81
+ },
+ "w_cheese": {
+  "text": "cheese",
+  "tts_text": "cheese",
+  "speed": 0.85,
+  "gain_db": 0.29
+ },
+ "x_lemonade": {
+  "text": "How about some lemonade?",
+  "tts_text": "How about some lemonade?",
+  "speed": 0.85,
+  "gain_db": 0.74
+ },
+ "w_rolls": {
+  "text": "rolls",
+  "tts_text": "rolls",
+  "speed": 0.85,
+  "gain_db": -0.73
+ },
+ "x_soup": {
+  "text": "Shall we make some soup?",
+  "tts_text": "Shall we make some soup?",
+  "speed": 0.85,
+  "gain_db": -0.06
+ },
+ "w_water": {
+  "text": "water",
+  "tts_text": "water",
+  "speed": 0.85,
+  "gain_db": -1.07
+ },
+ "x_bread": {
+  "text": "There is some bread.",
+  "tts_text": "There is some bread.",
+  "speed": 0.85,
+  "gain_db": 0.11
+ },
+ "w_egg": {
+  "text": "egg",
+  "tts_text": "egg",
+  "speed": 0.85,
+  "gain_db": -0.58
+ },
+ "x_cake": {
+  "text": "How about some cake?",
+  "tts_text": "How about some cake?",
+  "speed": 0.85,
+  "gain_db": -0.09
+ },
+ "w_orange": {
+  "text": "orange",
+  "tts_text": "orange",
+  "speed": 0.85,
+  "gain_db": -1.02
+ },
+ "x_eat": {
+  "text": "We eat rolls at the picnic.",
+  "tts_text": "We eat rolls at the picnic.",
+  "speed": 0.85,
+  "gain_db": 0.71
+ },
+ "w_make": {
+  "text": "make",
+  "tts_text": "make",
+  "speed": 0.85,
+  "gain_db": -2.03
+ },
+ "x_carry": {
+  "text": "Ben can carry the basket.",
+  "tts_text": "Ben can carry the basket.",
+  "speed": 0.85,
+  "gain_db": 0.9
+ },
+ "w_taste": {
+  "text": "taste",
+  "tts_text": "taste",
+  "speed": 0.85,
+  "gain_db": -0.73
+ },
+ "x_fish": {
+  "text": "The fish is in the water.",
+  "tts_text": "The fish is in the water.",
+  "speed": 0.85,
+  "gain_db": 1.1
+ },
+ "w_six": {
+  "text": "six",
+  "tts_text": "six",
+  "speed": 0.85,
+  "gain_db": -0.82
+ },
+ "x_ship": {
+  "text": "The ship is big.",
+  "tts_text": "The ship is big.",
+  "speed": 0.85,
+  "gain_db": 0.43
+ },
+ "w_five": {
+  "text": "five",
+  "tts_text": "five",
+  "speed": 0.85,
+  "gain_db": -0.83
+ },
+ "x_kite": {
+  "text": "The kite is in the sky.",
+  "tts_text": "The kite is in the sky.",
+  "speed": 0.85,
+  "gain_db": 0.9
+ },
+ "L_A": {
+  "text": "The letter A.",
+  "tts_text": "The letter A.",
+  "speed": 0.85,
+  "gain_db": 0.08
+ },
+ "L_D": {
+  "text": "The letter D.",
+  "tts_text": "The letter D.",
+  "speed": 0.85,
+  "gain_db": -0.17
+ },
+ "L_G": {
+  "text": "The letter G.",
+  "tts_text": "The letter G.",
+  "speed": 0.85,
+  "gain_db": -0.29
+ },
+ "L_J": {
+  "text": "The letter J.",
+  "tts_text": "The letter J.",
+  "speed": 0.85,
+  "gain_db": -0.2
+ },
+ "L_M": {
+  "text": "The letter M.",
+  "tts_text": "The letter M.",
+  "speed": 0.85,
+  "gain_db": 0.03
+ },
+ "L_P": {
+  "text": "The letter P.",
+  "tts_text": "The letter P.",
+  "speed": 0.85,
+  "gain_db": -0.59
+ },
+ "L_S": {
+  "text": "The letter S.",
+  "tts_text": "The letter S.",
+  "speed": 0.85,
+  "gain_db": -0.16
+ },
+ "L_V": {
+  "text": "The letter V.",
+  "tts_text": "The letter V.",
+  "speed": 0.85,
+  "gain_db": -0.11
+ },
+ "L_Y": {
+  "text": "The letter Y.",
+  "tts_text": "The letter Y.",
+  "speed": 0.85,
+  "gain_db": 0.4
+ },
+ "sa_1": {
+  "text": "There isn't any soup.",
+  "tts_text": "There isn't any soup.",
+  "speed": 0.85,
+  "gain_db": 0.31
+ },
+ "sa_4": {
+  "text": "There aren't any vegetables.",
+  "tts_text": "There aren't any vegetables.",
+  "speed": 0.85,
+  "gain_db": 0.96
+ },
+ "sg_1": {
+  "text": "How about some lemonade?",
+  "tts_text": "How about some lemonade?",
+  "speed": 0.85,
+  "copied_from": "x_lemonade.mp3"
+ },
+ "sg_4": {
+  "text": "How about drinking some water?",
+  "tts_text": "How about drinking some water?",
+  "speed": 0.85,
+  "gain_db": 0.85
+ },
+ "t_is": {
+  "text": "is",
+  "tts_text": "is",
+  "speed": 0.76,
+  "gain_db": 0.6
+ },
+ "t_a": {
+  "text": "a",
+  "tts_text": "a",
+  "speed": 0.76,
+  "gain_db": -0.29
+ },
+ "t_any": {
+  "text": "any",
+  "tts_text": "any",
+  "speed": 0.76,
+  "gain_db": -0.23
+ },
+ "t_drink": {
+  "text": "drink",
+  "tts_text": "drink",
+  "speed": 0.85,
+  "gain_db": -1.29
+ },
+ "t_eats": {
+  "text": "eats",
+  "tts_text": "eats",
+  "speed": 0.85,
+  "gain_db": -0.77
+ },
+ "t_make": {
+  "text": "make",
+  "tts_text": "make",
+  "speed": 0.85,
+  "copied_from": "w_make.mp3"
+ },
+ "t_rolls": {
+  "text": "rolls",
+  "tts_text": "rolls",
+  "speed": 0.85,
+  "copied_from": "w_rolls.mp3"
+ },
+ "t_soup": {
+  "text": "soup",
+  "tts_text": "soup",
+  "speed": 0.85,
+  "gain_db": -1.52
+ },
+ "t_we": {
+  "text": "we",
+  "tts_text": "we",
+  "speed": 0.76,
+  "gain_db": 0.25
+ },
+ "st_0_2": {
+  "text": "\"What's good to eat?\" asks Lucy.",
+  "tts_text": "\"What's good to eat?\" asks Lucy.",
+  "speed": 0.85,
+  "gain_db": 0.36
+ },
+ "sto_0_1": {
+  "text": "Horax and Zelda.",
+  "tts_text": "Horax and Zelda.",
+  "speed": 0.85,
+  "gain_db": 0.16
+ },
+ "st_1_1": {
+  "text": "Poor Buster is ill.",
+  "tts_text": "Poor Buster is ill.",
+  "speed": 0.85,
+  "gain_db": 0.85
+ },
+ "sto_1_0": {
+  "text": "A snake bites him.",
+  "tts_text": "A snake bites him.",
+  "speed": 0.85,
+  "gain_db": -0.11
+ },
+ "st_2_0": {
+  "text": "A woman in the village helps them.",
+  "tts_text": "A woman in the village helps them.",
+  "speed": 0.85,
+  "gain_db": 0.7
+ },
+ "stq_2": {
+  "text": "What must Buster eat?",
+  "tts_text": "What must Buster eat?",
+  "speed": 0.85,
+  "gain_db": 0.14
+ },
+ "sto_2_2": {
+  "text": "A salad.",
+  "tts_text": "A salad.",
+  "speed": 0.85,
+  "gain_db": -0.36
+ },
+ "st_3_2": {
+  "text": "Ben and Lucy climb and climb. They don't give up.",
+  "tts_text": "Ben and Lucy climb and climb. They don't give up.",
+  "speed": 0.85,
+  "gain_db": 0.48
+ },
+ "sto_3_1": {
+  "text": "In the village.",
+  "tts_text": "In the village.",
+  "speed": 0.85,
+  "gain_db": -0.62
+ },
+ "st_4_1": {
+  "text": "Horax climbs the tree, but he drops the apple!",
+  "tts_text": "Horax climbs the tree, but he drops the apple!",
+  "speed": 0.85,
+  "gain_db": 0.64
+ },
+ "sto_4_0": {
+  "text": "In the pool below.",
+  "tts_text": "In the pool below.",
+  "speed": 0.85,
+  "gain_db": -0.08
+ },
+ "st_5_0": {
+  "text": "Buster eats the golden apple.",
+  "tts_text": "Buster eats the golden apple.",
+  "speed": 0.85,
+  "gain_db": 0.85
+ },
+ "stq_5": {
+  "text": "How is Buster now?",
+  "tts_text": "How is Buster now?",
+  "speed": 0.85,
+  "gain_db": 0.94
+ },
+ "sto_5_2": {
+  "text": "Hungry.",
+  "tts_text": "Hungry.",
+  "speed": 0.85,
+  "gain_db": -1.34
+ },
+ "zo_0_1": {
+  "text": "salad",
+  "tts_text": "salad",
+  "speed": 0.85,
+  "gain_db": -0.92
+ },
+ "zo_1_0": {
+  "text": "lemonade",
+  "tts_text": "lemonade",
+  "speed": 0.85,
+  "gain_db": -0.52
+ },
+ "zq_2": {
+  "text": "There is blank cheese.",
+  "tts_text": "There is blank cheese.",
+  "speed": 0.85,
+  "gain_db": 0.47
+ },
+ "zo_2_2": {
+  "text": "an",
+  "tts_text": "an",
+  "speed": 0.76,
+  "gain_db": 0.13
+ },
+ "zo_3_1": {
+  "text": "some",
+  "tts_text": "some",
+  "speed": 0.76,
+  "gain_db": -1.17
+ },
+ "zo_4_0": {
+  "text": "any",
+  "tts_text": "any",
+  "speed": 0.76,
+  "copied_from": "t_any.mp3"
+ },
+ "zq_5": {
+  "text": "Are there blank oranges?",
+  "tts_text": "Are there blank oranges?",
+  "speed": 0.85,
+  "gain_db": 0.42
+ },
+ "zo_5_2": {
+  "text": "is",
+  "tts_text": "is",
+  "speed": 0.76,
+  "copied_from": "t_is.mp3"
+ },
+ "zo_6_1": {
+  "text": "makes",
+  "tts_text": "makes",
+  "speed": 0.85,
+  "gain_db": -1.64
+ },
+ "zo_7_0": {
+  "text": "a",
+  "tts_text": "a",
+  "speed": 0.76,
+  "copied_from": "t_a.mp3"
+ },
+ "zq_8": {
+  "text": "How about blank some water?",
+  "tts_text": "How about blank some water?",
+  "speed": 0.85,
+  "gain_db": 0.91
+ },
+ "zo_8_2": {
+  "text": "drinks",
+  "tts_text": "drinks",
+  "speed": 0.85,
+  "gain_db": -0.84
+ },
+ "zo_9_1": {
+  "text": "fish",
+  "tts_text": "fish",
+  "speed": 0.85,
+  "gain_db": -0.74
+ },
+ "zo_10_0": {
+  "text": "vegetables",
+  "tts_text": "vegetables",
+  "speed": 0.85,
+  "gain_db": 0.21
+ },
+ "zq_11": {
+  "text": "What must Buster eat?",
+  "tts_text": "What must Buster eat?",
+  "speed": 0.85,
+  "copied_from": "stq_2.mp3"
+ },
+ "zo_11_2": {
+  "text": "A salad.",
+  "tts_text": "A salad.",
+  "speed": 0.85,
+  "copied_from": "sto_2_2.mp3"
+ },
+ "mode_workshop": {
+  "text": "Sentence Workshop. Build and spell!",
+  "tts_text": "Sentence Workshop. Build and spell!",
+  "speed": 0.85,
+  "gain_db": 0.78
+ },
+ "mode_quiz": {
+  "text": "Challenge Quiz. Show what you know!",
+  "tts_text": "Challenge Quiz. Show what you know!",
+  "speed": 0.85,
+  "gain_db": 0.76
+ },
+ "g_listen": {
+  "text": "Listen and Tap. Listen and tap the right one!",
+  "tts_text": "Listen and Tap. Listen and tap the right one!",
+  "speed": 0.85,
+  "gain_db": 0.74
+ },
+ "fb_done": {
+  "text": "Great job! You did it!",
+  "tts_text": "Great job! You did it!",
+  "speed": 0.85,
+  "gain_db": 0.48
+ },
+ "w_applejuice": {
+  "text": "apple juice",
+  "tts_text": "apple juice",
+  "speed": 0.85,
+  "gain_db": -0.18
+ },
+ "x_cheese": {
+  "text": "Is there any cheese?",
+  "tts_text": "Is there any cheese?",
+  "speed": 0.85,
+  "gain_db": 0.01
+ },
+ "w_salad": {
+  "text": "salad",
+  "tts_text": "salad",
+  "speed": 0.85,
+  "gain_db": -0.92
+ },
+ "x_rolls": {
+  "text": "There are some rolls.",
+  "tts_text": "There are some rolls.",
+  "speed": 0.85,
+  "gain_db": 0.49
+ },
+ "w_vegetables": {
+  "text": "vegetables",
+  "tts_text": "vegetables",
+  "speed": 0.85,
+  "gain_db": 0.21
+ },
+ "x_water": {
+  "text": "There is some water.",
+  "tts_text": "There is some water.",
+  "speed": 0.85,
+  "gain_db": -0.1
+ },
+ "w_milk": {
+  "text": "milk",
+  "tts_text": "milk",
+  "speed": 0.85,
+  "gain_db": -2.23
+ },
+ "x_egg": {
+  "text": "There are some eggs.",
+  "tts_text": "There are some eggs.",
+  "speed": 0.85,
+  "gain_db": 0.13
+ },
+ "w_apple": {
+  "text": "apple",
+  "tts_text": "apple",
+  "speed": 0.85,
+  "gain_db": -0.43
+ },
+ "x_orange": {
+  "text": "Are there any oranges?",
+  "tts_text": "Are there any oranges?",
+  "speed": 0.85,
+  "gain_db": 0.35
+ },
+ "w_drink": {
+  "text": "drink",
+  "tts_text": "drink",
+  "speed": 0.85,
+  "gain_db": -1.29
+ },
+ "x_make": {
+  "text": "Shall we make a salad?",
+  "tts_text": "Shall we make a salad?",
+  "speed": 0.85,
+  "gain_db": 0.49
+ },
+ "w_share": {
+  "text": "share",
+  "tts_text": "share",
+  "speed": 0.85,
+  "gain_db": -0.61
+ },
+ "x_taste": {
+  "text": "Taste the soup. Yum!",
+  "tts_text": "Taste the soup. Yum!",
+  "speed": 0.85,
+  "gain_db": -0.06
+ },
+ "w_pig": {
+  "text": "pig",
+  "tts_text": "pig",
+  "speed": 0.85,
+  "gain_db": -0.23
+ },
+ "x_six": {
+  "text": "There are six rolls.",
+  "tts_text": "There are six rolls.",
+  "speed": 0.85,
+  "gain_db": 0.47
+ },
+ "w_bike": {
+  "text": "bike",
+  "tts_text": "bike",
+  "speed": 0.85,
+  "gain_db": -1.55
+ },
+ "x_five": {
+  "text": "There are five apples.",
+  "tts_text": "There are five apples.",
+  "speed": 0.85,
+  "gain_db": 0.78
+ },
+ "w_nine": {
+  "text": "nine",
+  "tts_text": "nine",
+  "speed": 0.85,
+  "gain_db": -0.45
+ },
+ "L_B": {
+  "text": "The letter B.",
+  "tts_text": "The letter B.",
+  "speed": 0.85,
+  "gain_db": -0.2
+ },
+ "L_E": {
+  "text": "The letter E.",
+  "tts_text": "The letter E.",
+  "speed": 0.85,
+  "gain_db": -0.28
+ },
+ "L_H": {
+  "text": "The letter H.",
+  "tts_text": "The letter H.",
+  "speed": 0.85,
+  "gain_db": -0.2
+ },
+ "L_K": {
+  "text": "The letter K.",
+  "tts_text": "The letter K.",
+  "speed": 0.85,
+  "gain_db": -0.4
+ },
+ "L_N": {
+  "text": "The letter N.",
+  "tts_text": "The letter N.",
+  "speed": 0.85,
+  "gain_db": 0.2
+ },
+ "L_Q": {
+  "text": "The letter Q.",
+  "tts_text": "The letter Q.",
+  "speed": 0.85,
+  "gain_db": -0.26
+ },
+ "L_T": {
+  "text": "The letter T.",
+  "tts_text": "The letter T.",
+  "speed": 0.85,
+  "gain_db": -0.65
+ },
+ "L_W": {
+  "text": "The letter W.",
+  "tts_text": "The letter W.",
+  "speed": 0.85,
+  "gain_db": 0.82
+ },
+ "L_Z": {
+  "text": "The letter Z.",
+  "tts_text": "The letter Z.",
+  "speed": 0.85,
+  "gain_db": -0.28
+ },
+ "sa_2": {
+  "text": "Is there any lemonade?",
+  "tts_text": "Is there any lemonade?",
+  "speed": 0.85,
+  "gain_db": 0.98
+ },
+ "sa_5": {
+  "text": "Are there any oranges?",
+  "tts_text": "Are there any oranges?",
+  "speed": 0.85,
+  "copied_from": "x_orange.mp3"
+ },
+ "sg_2": {
+  "text": "How about a salad?",
+  "tts_text": "How about a salad?",
+  "speed": 0.85,
+  "gain_db": 0.79
+ },
+ "t_are": {
+  "text": "are",
+  "tts_text": "are",
+  "speed": 0.76,
+  "gain_db": -0.49
+ },
+ "t_shall": {
+  "text": "Shall",
+  "tts_text": "Shall",
+  "speed": 0.85,
+  "gain_db": -0.38
+ },
+ "t_about": {
+  "text": "about",
+  "tts_text": "about",
+  "speed": 0.85,
+  "gain_db": -0.77
+ },
+ "t_arent": {
+  "text": "aren't",
+  "tts_text": "aren't",
+  "speed": 0.85,
+  "gain_db": -1.51
+ },
+ "t_drinking": {
+  "text": "drinking",
+  "tts_text": "drinking",
+  "speed": 0.85,
+  "gain_db": -0.81
+ },
+ "t_isnt": {
+  "text": "isn't",
+  "tts_text": "isn't",
+  "speed": 0.85,
+  "gain_db": -0.95
+ },
+ "t_makes": {
+  "text": "makes",
+  "tts_text": "makes",
+  "speed": 0.85,
+  "gain_db": -1.64
+ },
+ "t_salad": {
+  "text": "salad",
+  "tts_text": "salad",
+  "speed": 0.85,
+  "copied_from": "w_salad.mp3"
+ },
+ "t_vegetables": {
+  "text": "vegetables",
+  "tts_text": "vegetables",
+  "speed": 0.85,
+  "copied_from": "w_vegetables.mp3"
+ },
+ "st_0_0": {
+  "text": "Ben, Lucy and Buster have a picnic.",
+  "tts_text": "Ben, Lucy and Buster have a picnic.",
+  "speed": 0.85,
+  "gain_db": 0.48
+ },
+ "stq_0": {
+  "text": "Who has a picnic?",
+  "tts_text": "Who has a picnic?",
+  "speed": 0.85,
+  "gain_db": -0.53
+ },
+ "sto_0_2": {
+  "text": "An old man.",
+  "tts_text": "An old man.",
+  "speed": 0.85,
+  "gain_db": 0.02
+ },
+ "st_1_2": {
+  "text": "\"We must help him!\" says Ben.",
+  "tts_text": "\"We must help him!\" says Ben.",
+  "speed": 0.85,
+  "gain_db": 0.0
+ },
+ "sto_1_1": {
+  "text": "He eats too much cake.",
+  "tts_text": "He eats too much cake.",
+  "speed": 0.85,
+  "gain_db": 0.14
+ },
+ "st_2_1": {
+  "text": "\"Go to the old man in the hut,\" she says.",
+  "tts_text": "\"Go to the old man in the hut,\" she says.",
+  "speed": 0.85,
+  "gain_db": 0.99
+ },
+ "sto_2_0": {
+  "text": "A golden apple.",
+  "tts_text": "A golden apple.",
+  "speed": 0.85,
+  "gain_db": 0.08
+ },
+ "st_3_0": {
+  "text": "The golden apple tree is on top of the mountain.",
+  "tts_text": "The golden apple tree is on top of the mountain.",
+  "speed": 0.85,
+  "gain_db": -1.13
+ },
+ "stq_3": {
+  "text": "Where is the golden apple tree?",
+  "tts_text": "Where is the golden apple tree?",
+  "speed": 0.85,
+  "gain_db": 1.06
+ },
+ "sto_3_2": {
+  "text": "In the hut.",
+  "tts_text": "In the hut.",
+  "speed": 0.85,
+  "gain_db": -1.42
+ },
+ "st_4_2": {
+  "text": "Ben finds it in the pool below, with a letter I next to it.",
+  "tts_text": "Ben finds it in the pool below, with a letter I next to it.",
+  "speed": 0.85,
+  "gain_db": 1.11
+ },
+ "sto_4_1": {
+  "text": "In the tree.",
+  "tts_text": "In the tree.",
+  "speed": 0.85,
+  "gain_db": -0.87
+ },
+ "st_5_1": {
+  "text": "Now Buster is better!",
+  "tts_text": "Now Buster is better!",
+  "speed": 0.85,
+  "gain_db": 0.45
+ },
+ "sto_5_0": {
+  "text": "Better.",
+  "tts_text": "Better.",
+  "speed": 0.85,
+  "gain_db": -0.81
+ },
+ "zq_0": {
+  "text": "What is this?",
+  "tts_text": "What is this?",
+  "speed": 0.85,
+  "gain_db": -1.06
+ },
+ "zo_0_2": {
+  "text": "soup",
+  "tts_text": "soup",
+  "speed": 0.85,
+  "gain_db": -1.52
+ },
+ "zo_1_1": {
+  "text": "apple juice",
+  "tts_text": "apple juice",
+  "speed": 0.85,
+  "copied_from": "w_applejuice.mp3"
+ },
+ "zo_2_0": {
+  "text": "some",
+  "tts_text": "some",
+  "speed": 0.76,
+  "gain_db": -1.17
+ },
+ "zq_3": {
+  "text": "Is there blank soup?",
+  "tts_text": "Is there blank soup?",
+  "speed": 0.85,
+  "gain_db": 0.08
+ },
+ "zo_3_2": {
+  "text": "a",
+  "tts_text": "a",
+  "speed": 0.76,
+  "gain_db": -0.29
+ },
+ "zo_4_1": {
+  "text": "some",
+  "tts_text": "some",
+  "speed": 0.76,
+  "copied_from": "zo_2_0.mp3"
+ },
+ "zo_5_0": {
+  "text": "any",
+  "tts_text": "any",
+  "speed": 0.76,
+  "gain_db": -0.23
+ },
+ "zq_6": {
+  "text": "Shall we blank some soup?",
+  "tts_text": "Shall we blank some soup?",
+  "speed": 0.85,
+  "gain_db": 0.58
+ },
+ "zo_6_2": {
+  "text": "making",
+  "tts_text": "making",
+  "speed": 0.85,
+  "gain_db": -0.76
+ },
+ "zo_7_1": {
+  "text": "an",
+  "tts_text": "an",
+  "speed": 0.76,
+  "gain_db": 0.13
+ },
+ "zo_8_0": {
+  "text": "drinking",
+  "tts_text": "drinking",
+  "speed": 0.85,
+  "copied_from": "t_drinking.mp3"
+ },
+ "zq_9": {
+  "text": "Which word has long i /aɪ/?",
+  "tts_text": "Which word has long i?",
+  "speed": 0.85,
+  "gain_db": 0.93
+ },
+ "zo_9_2": {
+  "text": "pig",
+  "tts_text": "pig",
+  "speed": 0.85,
+  "copied_from": "w_pig.mp3"
+ },
+ "zo_10_1": {
+  "text": "salad",
+  "tts_text": "salad",
+  "speed": 0.85,
+  "copied_from": "w_salad.mp3"
+ },
+ "zo_11_0": {
+  "text": "A golden apple.",
+  "tts_text": "A golden apple.",
+  "speed": 0.85,
+  "copied_from": "sto_2_0.mp3"
+ }
+}

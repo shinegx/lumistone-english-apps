@@ -1,0 +1,1722 @@
+{
+ "total": 343,
+ "pass": 343,
+ "fail": 0,
+ "results": [
+  {
+   "check": "food core 8 words",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "more food 6 expansion words",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "actions 6 words",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "food ids unique",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "food example contains word/plural: apple juice",
+   "pass": true,
+   "detail": "There is some apple juice."
+  },
+  {
+   "check": "food icon key present: apple juice",
+   "pass": true,
+   "detail": "fd_applejuice"
+  },
+  {
+   "check": "food example contains word/plural: cheese",
+   "pass": true,
+   "detail": "Is there any cheese?"
+  },
+  {
+   "check": "food icon key present: cheese",
+   "pass": true,
+   "detail": "fd_cheese"
+  },
+  {
+   "check": "food example contains word/plural: lemonade",
+   "pass": true,
+   "detail": "How about some lemonade?"
+  },
+  {
+   "check": "food icon key present: lemonade",
+   "pass": true,
+   "detail": "fd_lemonade"
+  },
+  {
+   "check": "food example contains word/plural: salad",
+   "pass": true,
+   "detail": "How about a salad?"
+  },
+  {
+   "check": "food icon key present: salad",
+   "pass": true,
+   "detail": "fd_salad"
+  },
+  {
+   "check": "food example contains word/plural: rolls",
+   "pass": true,
+   "detail": "There are some rolls."
+  },
+  {
+   "check": "food icon key present: rolls",
+   "pass": true,
+   "detail": "fd_rolls"
+  },
+  {
+   "check": "food example contains word/plural: soup",
+   "pass": true,
+   "detail": "Shall we make some soup?"
+  },
+  {
+   "check": "food icon key present: soup",
+   "pass": true,
+   "detail": "fd_soup"
+  },
+  {
+   "check": "food example contains word/plural: vegetables",
+   "pass": true,
+   "detail": "Vegetables are good to eat."
+  },
+  {
+   "check": "food icon key present: vegetables",
+   "pass": true,
+   "detail": "fd_vegetables"
+  },
+  {
+   "check": "food example contains word/plural: water",
+   "pass": true,
+   "detail": "There is some water."
+  },
+  {
+   "check": "food icon key present: water",
+   "pass": true,
+   "detail": "fd_water"
+  },
+  {
+   "check": "more ids unique",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "more example contains word/plural: bread",
+   "pass": true,
+   "detail": "There is some bread."
+  },
+  {
+   "check": "more icon key present: bread",
+   "pass": true,
+   "detail": "fd_bread"
+  },
+  {
+   "check": "more example contains word/plural: milk",
+   "pass": true,
+   "detail": "Is there any milk?"
+  },
+  {
+   "check": "more icon key present: milk",
+   "pass": true,
+   "detail": "fd_milk"
+  },
+  {
+   "check": "more example contains word/plural: egg",
+   "pass": true,
+   "detail": "There are some eggs."
+  },
+  {
+   "check": "more icon key present: egg",
+   "pass": true,
+   "detail": "fd_egg"
+  },
+  {
+   "check": "more example contains word/plural: cake",
+   "pass": true,
+   "detail": "How about some cake?"
+  },
+  {
+   "check": "more icon key present: cake",
+   "pass": true,
+   "detail": "fd_cake"
+  },
+  {
+   "check": "more example contains word/plural: apple",
+   "pass": true,
+   "detail": "An apple is good to eat."
+  },
+  {
+   "check": "more icon key present: apple",
+   "pass": true,
+   "detail": "fd_apple"
+  },
+  {
+   "check": "more example contains word/plural: orange",
+   "pass": true,
+   "detail": "Are there any oranges?"
+  },
+  {
+   "check": "more icon key present: orange",
+   "pass": true,
+   "detail": "fd_orange"
+  },
+  {
+   "check": "actions ids unique",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "actions example contains word/plural: eat",
+   "pass": true,
+   "detail": "We eat rolls at the picnic."
+  },
+  {
+   "check": "actions icon key present: eat",
+   "pass": true,
+   "detail": "act_eat"
+  },
+  {
+   "check": "actions example contains word/plural: drink",
+   "pass": true,
+   "detail": "I drink some water."
+  },
+  {
+   "check": "actions icon key present: drink",
+   "pass": true,
+   "detail": "act_drink"
+  },
+  {
+   "check": "actions example contains word/plural: make",
+   "pass": true,
+   "detail": "Shall we make a salad?"
+  },
+  {
+   "check": "actions icon key present: make",
+   "pass": true,
+   "detail": "act_make"
+  },
+  {
+   "check": "actions example contains word/plural: carry",
+   "pass": true,
+   "detail": "Ben can carry the basket."
+  },
+  {
+   "check": "actions icon key present: carry",
+   "pass": true,
+   "detail": "act_carry"
+  },
+  {
+   "check": "actions example contains word/plural: share",
+   "pass": true,
+   "detail": "We share the cake."
+  },
+  {
+   "check": "actions icon key present: share",
+   "pass": true,
+   "detail": "act_share"
+  },
+  {
+   "check": "actions example contains word/plural: taste",
+   "pass": true,
+   "detail": "Taste the soup. Yum!"
+  },
+  {
+   "check": "actions icon key present: taste",
+   "pass": true,
+   "detail": "act_taste"
+  },
+  {
+   "check": "phonics ids unique",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "phonics example contains word/plural: fish",
+   "pass": true,
+   "detail": "The fish is in the water."
+  },
+  {
+   "check": "phonics icon key present: fish",
+   "pass": true,
+   "detail": "ph_fish"
+  },
+  {
+   "check": "phonics example contains word/plural: pig",
+   "pass": true,
+   "detail": "The pig is pink."
+  },
+  {
+   "check": "phonics icon key present: pig",
+   "pass": true,
+   "detail": "ph_pig"
+  },
+  {
+   "check": "phonics example contains word/plural: six",
+   "pass": true,
+   "detail": "There are six rolls."
+  },
+  {
+   "check": "phonics icon key present: six",
+   "pass": true,
+   "detail": "ph_six"
+  },
+  {
+   "check": "phonics example contains word/plural: ship",
+   "pass": true,
+   "detail": "The ship is big."
+  },
+  {
+   "check": "phonics icon key present: ship",
+   "pass": true,
+   "detail": "ph_ship"
+  },
+  {
+   "check": "phonics example contains word/plural: bike",
+   "pass": true,
+   "detail": "I ride my bike."
+  },
+  {
+   "check": "phonics icon key present: bike",
+   "pass": true,
+   "detail": "ph_bike"
+  },
+  {
+   "check": "phonics example contains word/plural: five",
+   "pass": true,
+   "detail": "There are five apples."
+  },
+  {
+   "check": "phonics icon key present: five",
+   "pass": true,
+   "detail": "ph_five"
+  },
+  {
+   "check": "phonics example contains word/plural: kite",
+   "pass": true,
+   "detail": "The kite is in the sky."
+  },
+  {
+   "check": "phonics icon key present: kite",
+   "pass": true,
+   "detail": "ph_kite"
+  },
+  {
+   "check": "phonics example contains word/plural: nine",
+   "pass": true,
+   "detail": "There are nine eggs."
+  },
+  {
+   "check": "phonics icon key present: nine",
+   "pass": true,
+   "detail": "ph_nine"
+  },
+  {
+   "check": "phonics 8 words = 4 short i + 4 long i",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "phonics fish pattern /ɪ/ short i",
+   "pass": true,
+   "detail": "/ɪ/ short i"
+  },
+  {
+   "check": "phonics pig pattern /ɪ/ short i",
+   "pass": true,
+   "detail": "/ɪ/ short i"
+  },
+  {
+   "check": "phonics six pattern /ɪ/ short i",
+   "pass": true,
+   "detail": "/ɪ/ short i"
+  },
+  {
+   "check": "phonics ship pattern /ɪ/ short i",
+   "pass": true,
+   "detail": "/ɪ/ short i"
+  },
+  {
+   "check": "phonics bike pattern /aɪ/ long i",
+   "pass": true,
+   "detail": "/aɪ/ long i"
+  },
+  {
+   "check": "phonics bike has i_e spelling",
+   "pass": true,
+   "detail": "bike"
+  },
+  {
+   "check": "phonics five pattern /aɪ/ long i",
+   "pass": true,
+   "detail": "/aɪ/ long i"
+  },
+  {
+   "check": "phonics five has i_e spelling",
+   "pass": true,
+   "detail": "five"
+  },
+  {
+   "check": "phonics kite pattern /aɪ/ long i",
+   "pass": true,
+   "detail": "/aɪ/ long i"
+  },
+  {
+   "check": "phonics kite has i_e spelling",
+   "pass": true,
+   "detail": "kite"
+  },
+  {
+   "check": "phonics nine pattern /aɪ/ long i",
+   "pass": true,
+   "detail": "/aɪ/ long i"
+  },
+  {
+   "check": "phonics nine has i_e spelling",
+   "pass": true,
+   "detail": "nine"
+  },
+  {
+   "check": "spelling fish answer in options once",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "spelling fish options distinct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "spelling fish pattern label correct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "spelling fish rule names the answer word",
+   "pass": true,
+   "detail": "fish — short i /ɪ/, like pig and six."
+  },
+  {
+   "check": "spelling distractor 'fesh' not same-sound/inappropriate",
+   "pass": true,
+   "detail": "fesh"
+  },
+  {
+   "check": "spelling distractor 'faish' not same-sound/inappropriate",
+   "pass": true,
+   "detail": "faish"
+  },
+  {
+   "check": "spelling pig answer in options once",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "spelling pig options distinct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "spelling pig pattern label correct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "spelling pig rule names the answer word",
+   "pass": true,
+   "detail": "pig — short i /ɪ/, like fish and ship."
+  },
+  {
+   "check": "spelling distractor 'peg' not same-sound/inappropriate",
+   "pass": true,
+   "detail": "peg"
+  },
+  {
+   "check": "spelling distractor 'paig' not same-sound/inappropriate",
+   "pass": true,
+   "detail": "paig"
+  },
+  {
+   "check": "spelling ship answer in options once",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "spelling ship options distinct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "spelling ship pattern label correct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "spelling ship rule names the answer word",
+   "pass": true,
+   "detail": "ship — short i /ɪ/, like fish and pig."
+  },
+  {
+   "check": "spelling distractor 'sheep' not same-sound/inappropriate",
+   "pass": true,
+   "detail": "sheep"
+  },
+  {
+   "check": "spelling distractor 'shep' not same-sound/inappropriate",
+   "pass": true,
+   "detail": "shep"
+  },
+  {
+   "check": "spelling six answer in options once",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "spelling six options distinct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "spelling six pattern label correct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "spelling six rule names the answer word",
+   "pass": true,
+   "detail": "six — short i /ɪ/, like pig and fish."
+  },
+  {
+   "check": "spelling distractor 'seex' not same-sound/inappropriate",
+   "pass": true,
+   "detail": "seex"
+  },
+  {
+   "check": "spelling distractor 'saix' not same-sound/inappropriate",
+   "pass": true,
+   "detail": "saix"
+  },
+  {
+   "check": "spelling bike answer in options once",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "spelling bike options distinct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "spelling bike pattern label correct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "spelling bike rule names the answer word",
+   "pass": true,
+   "detail": "bike — long i /aɪ/, like kite and five."
+  },
+  {
+   "check": "spelling distractor 'bick' not same-sound/inappropriate",
+   "pass": true,
+   "detail": "bick"
+  },
+  {
+   "check": "spelling distractor 'beek' not same-sound/inappropriate",
+   "pass": true,
+   "detail": "beek"
+  },
+  {
+   "check": "spelling kite answer in options once",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "spelling kite options distinct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "spelling kite pattern label correct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "spelling kite rule names the answer word",
+   "pass": true,
+   "detail": "kite — long i /aɪ/, like bike and nine."
+  },
+  {
+   "check": "spelling distractor 'kit' not same-sound/inappropriate",
+   "pass": true,
+   "detail": "kit"
+  },
+  {
+   "check": "spelling distractor 'keet' not same-sound/inappropriate",
+   "pass": true,
+   "detail": "keet"
+  },
+  {
+   "check": "spelling five answer in options once",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "spelling five options distinct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "spelling five pattern label correct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "spelling five rule names the answer word",
+   "pass": true,
+   "detail": "five — long i /aɪ/, like bike and kite."
+  },
+  {
+   "check": "spelling distractor 'fiv' not same-sound/inappropriate",
+   "pass": true,
+   "detail": "fiv"
+  },
+  {
+   "check": "spelling distractor 'feev' not same-sound/inappropriate",
+   "pass": true,
+   "detail": "feev"
+  },
+  {
+   "check": "spelling nine answer in options once",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "spelling nine options distinct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "spelling nine pattern label correct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "spelling nine rule names the answer word",
+   "pass": true,
+   "detail": "nine — long i /aɪ/, like five and kite."
+  },
+  {
+   "check": "spelling distractor 'nin' not same-sound/inappropriate",
+   "pass": true,
+   "detail": "nin"
+  },
+  {
+   "check": "spelling distractor 'neen' not same-sound/inappropriate",
+   "pass": true,
+   "detail": "neen"
+  },
+  {
+   "check": "some/any builder reconstructs: 'There is some cheese.'",
+   "pass": true,
+   "detail": "There is some cheese."
+  },
+  {
+   "check": "some/any builder answer word 'some' in sentence: 'There is some cheese.'",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "some/any builder distractor is the wrong one: 'There is some cheese.'",
+   "pass": true,
+   "detail": "any"
+  },
+  {
+   "check": "some/any builder pic matches noun: 'There is some cheese.'",
+   "pass": true,
+   "detail": "fd_cheese"
+  },
+  {
+   "check": "some/any builder reconstructs: 'There isn't any soup.'",
+   "pass": true,
+   "detail": "There isn't any soup."
+  },
+  {
+   "check": "some/any builder answer word 'any' in sentence: 'There isn't any soup.'",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "some/any builder distractor is the wrong one: 'There isn't any soup.'",
+   "pass": true,
+   "detail": "some"
+  },
+  {
+   "check": "some/any builder pic matches noun: 'There isn't any soup.'",
+   "pass": true,
+   "detail": "fd_soup"
+  },
+  {
+   "check": "some/any builder reconstructs: 'Is there any lemonade?'",
+   "pass": true,
+   "detail": "Is there any lemonade?"
+  },
+  {
+   "check": "some/any builder answer word 'any' in sentence: 'Is there any lemonade?'",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "some/any builder distractor is the wrong one: 'Is there any lemonade?'",
+   "pass": true,
+   "detail": "some"
+  },
+  {
+   "check": "some/any builder pic matches noun: 'Is there any lemonade?'",
+   "pass": true,
+   "detail": "fd_lemonade"
+  },
+  {
+   "check": "some/any builder reconstructs: 'There are some rolls.'",
+   "pass": true,
+   "detail": "There are some rolls."
+  },
+  {
+   "check": "some/any builder answer word 'some' in sentence: 'There are some rolls.'",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "some/any builder distractor is the wrong one: 'There are some rolls.'",
+   "pass": true,
+   "detail": "any"
+  },
+  {
+   "check": "some/any builder pic matches noun: 'There are some rolls.'",
+   "pass": true,
+   "detail": "fd_rolls"
+  },
+  {
+   "check": "some/any builder reconstructs: 'There aren't any vegetables.'",
+   "pass": true,
+   "detail": "There aren't any vegetables."
+  },
+  {
+   "check": "some/any builder answer word 'any' in sentence: 'There aren't any vegetables.'",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "some/any builder distractor is the wrong one: 'There aren't any vegetables.'",
+   "pass": true,
+   "detail": "some"
+  },
+  {
+   "check": "some/any builder pic matches noun: 'There aren't any vegetables.'",
+   "pass": true,
+   "detail": "fd_vegetables"
+  },
+  {
+   "check": "some/any builder reconstructs: 'Are there any oranges?'",
+   "pass": true,
+   "detail": "Are there any oranges?"
+  },
+  {
+   "check": "some/any builder answer word 'any' in sentence: 'Are there any oranges?'",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "some/any builder distractor is the wrong one: 'Are there any oranges?'",
+   "pass": true,
+   "detail": "some"
+  },
+  {
+   "check": "some/any builder pic matches noun: 'Are there any oranges?'",
+   "pass": true,
+   "detail": "fd_orange"
+  },
+  {
+   "check": "suggest builder reconstructs: 'Shall we make some soup?'",
+   "pass": true,
+   "detail": "Shall we make some soup?"
+  },
+  {
+   "check": "suggest Shall we + base verb 'make': 'Shall we make some soup?'",
+   "pass": true,
+   "detail": "makes"
+  },
+  {
+   "check": "suggest builder distractor not in sentence: 'Shall we make some soup?'",
+   "pass": true,
+   "detail": "makes"
+  },
+  {
+   "check": "suggest builder pic matches noun: 'Shall we make some soup?'",
+   "pass": true,
+   "detail": "fd_soup"
+  },
+  {
+   "check": "suggest builder reconstructs: 'How about some lemonade?'",
+   "pass": true,
+   "detail": "How about some lemonade?"
+  },
+  {
+   "check": "suggest How about some: 'How about some lemonade?'",
+   "pass": true,
+   "detail": "any"
+  },
+  {
+   "check": "suggest builder distractor not in sentence: 'How about some lemonade?'",
+   "pass": true,
+   "detail": "any"
+  },
+  {
+   "check": "suggest builder pic matches noun: 'How about some lemonade?'",
+   "pass": true,
+   "detail": "fd_lemonade"
+  },
+  {
+   "check": "suggest builder reconstructs: 'How about a salad?'",
+   "pass": true,
+   "detail": "How about a salad?"
+  },
+  {
+   "check": "suggest How about a + consonant noun: 'How about a salad?'",
+   "pass": true,
+   "detail": "an"
+  },
+  {
+   "check": "suggest builder distractor not in sentence: 'How about a salad?'",
+   "pass": true,
+   "detail": "an"
+  },
+  {
+   "check": "suggest builder pic matches noun: 'How about a salad?'",
+   "pass": true,
+   "detail": "fd_salad"
+  },
+  {
+   "check": "suggest builder reconstructs: 'Shall we eat some rolls?'",
+   "pass": true,
+   "detail": "Shall we eat some rolls?"
+  },
+  {
+   "check": "suggest Shall we + base verb 'eat': 'Shall we eat some rolls?'",
+   "pass": true,
+   "detail": "eats"
+  },
+  {
+   "check": "suggest builder distractor not in sentence: 'Shall we eat some rolls?'",
+   "pass": true,
+   "detail": "eats"
+  },
+  {
+   "check": "suggest builder pic matches noun: 'Shall we eat some rolls?'",
+   "pass": true,
+   "detail": "fd_rolls"
+  },
+  {
+   "check": "suggest builder reconstructs: 'How about drinking some water?'",
+   "pass": true,
+   "detail": "How about drinking some water?"
+  },
+  {
+   "check": "suggest How about + verb-ing: 'How about drinking some water?'",
+   "pass": true,
+   "detail": "drink"
+  },
+  {
+   "check": "suggest builder distractor not in sentence: 'How about drinking some water?'",
+   "pass": true,
+   "detail": "drink"
+  },
+  {
+   "check": "suggest builder pic matches noun: 'How about drinking some water?'",
+   "pass": true,
+   "detail": "fd_water"
+  },
+  {
+   "check": "story scenes 6",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "story p1 answer in options once",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "story p1 options distinct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "story p1 answer_word in answer",
+   "pass": true,
+   "detail": "Ben, Lucy and Buster"
+  },
+  {
+   "check": "story p1 answer_word supported by page text",
+   "pass": true,
+   "detail": "Ben, Lucy and Buster"
+  },
+  {
+   "check": "story p1 3 lines + question present",
+   "pass": true,
+   "detail": "Who has a picnic?"
+  },
+  {
+   "check": "story p2 answer in options once",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "story p2 options distinct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "story p2 answer_word in answer",
+   "pass": true,
+   "detail": "snake"
+  },
+  {
+   "check": "story p2 answer_word supported by page text",
+   "pass": true,
+   "detail": "snake"
+  },
+  {
+   "check": "story p2 3 lines + question present",
+   "pass": true,
+   "detail": "Why is Buster ill?"
+  },
+  {
+   "check": "story p3 answer in options once",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "story p3 options distinct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "story p3 answer_word in answer",
+   "pass": true,
+   "detail": "golden apple"
+  },
+  {
+   "check": "story p3 answer_word supported by page text",
+   "pass": true,
+   "detail": "golden apple"
+  },
+  {
+   "check": "story p3 3 lines + question present",
+   "pass": true,
+   "detail": "What must Buster eat?"
+  },
+  {
+   "check": "story p4 answer in options once",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "story p4 options distinct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "story p4 answer_word in answer",
+   "pass": true,
+   "detail": "mountain"
+  },
+  {
+   "check": "story p4 answer_word supported by page text",
+   "pass": true,
+   "detail": "mountain"
+  },
+  {
+   "check": "story p4 3 lines + question present",
+   "pass": true,
+   "detail": "Where is the golden apple tree?"
+  },
+  {
+   "check": "story p5 answer in options once",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "story p5 options distinct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "story p5 answer_word in answer",
+   "pass": true,
+   "detail": "pool"
+  },
+  {
+   "check": "story p5 answer_word supported by page text",
+   "pass": true,
+   "detail": "pool"
+  },
+  {
+   "check": "story p5 3 lines + question present",
+   "pass": true,
+   "detail": "Where does Ben find the golden apple?"
+  },
+  {
+   "check": "story p6 answer in options once",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "story p6 options distinct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "story p6 answer_word in answer",
+   "pass": true,
+   "detail": "Better"
+  },
+  {
+   "check": "story p6 answer_word supported by page text",
+   "pass": true,
+   "detail": "Better"
+  },
+  {
+   "check": "story p6 3 lines + question present",
+   "pass": true,
+   "detail": "How is Buster now?"
+  },
+  {
+   "check": "story verified element present: ben, lucy and buster have a picnic",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "story verified element present: snake bites buster",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "story verified element present: woman in the village",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "story verified element present: old man in the hut",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "story verified element present: golden apple",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "story verified element present: on top of the mountain",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "story verified element present: above a waterfall",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "story verified element present: horax and zelda",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "story verified element present: drops the apple",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "story verified element present: pool below",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "story verified element present: letter i next to it",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "story verified element present: buster is better",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "vocabcheck target in options once: cheese",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "vocabcheck options all from food category: cheese",
+   "pass": true,
+   "detail": "['cheese', 'salad', 'rolls', 'soup']"
+  },
+  {
+   "check": "vocabcheck audio speaks target word: cheese",
+   "pass": true,
+   "detail": "cheese"
+  },
+  {
+   "check": "vocabcheck target in options once: lemonade",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "vocabcheck options all from food category: lemonade",
+   "pass": true,
+   "detail": "['lemonade', 'applejuice', 'water', 'milk']"
+  },
+  {
+   "check": "vocabcheck audio speaks target word: lemonade",
+   "pass": true,
+   "detail": "lemonade"
+  },
+  {
+   "check": "vocabcheck target in options once: vegetables",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "vocabcheck options all from food category: vegetables",
+   "pass": true,
+   "detail": "['vegetables', 'salad', 'cheese', 'rolls']"
+  },
+  {
+   "check": "vocabcheck audio speaks target word: vegetables",
+   "pass": true,
+   "detail": "vegetables"
+  },
+  {
+   "check": "vocabcheck target in options once: carry",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "vocabcheck options all from actions category: carry",
+   "pass": true,
+   "detail": "['carry', 'eat', 'drink', 'make']"
+  },
+  {
+   "check": "vocabcheck audio speaks target word: carry",
+   "pass": true,
+   "detail": "carry"
+  },
+  {
+   "check": "vocabcheck target in options once: fish",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "vocabcheck options all from phonics category: fish",
+   "pass": true,
+   "detail": "['fish', 'pig', 'bike', 'kite']"
+  },
+  {
+   "check": "vocabcheck audio speaks target word: fish",
+   "pass": true,
+   "detail": "fish"
+  },
+  {
+   "check": "vocabcheck target in options once: applejuice",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "vocabcheck options all from food category: applejuice",
+   "pass": true,
+   "detail": "['applejuice', 'lemonade', 'water', 'soup']"
+  },
+  {
+   "check": "vocabcheck audio speaks target word: applejuice",
+   "pass": true,
+   "detail": "apple juice"
+  },
+  {
+   "check": "listen target in options once: soup",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "listen options all from food category: soup",
+   "pass": true,
+   "detail": "['soup', 'salad', 'cheese', 'water']"
+  },
+  {
+   "check": "listen audio speaks target word: soup",
+   "pass": true,
+   "detail": "soup"
+  },
+  {
+   "check": "listen target in options once: rolls",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "listen options all from food category: rolls",
+   "pass": true,
+   "detail": "['rolls', 'bread', 'cake', 'egg']"
+  },
+  {
+   "check": "listen audio speaks target word: rolls",
+   "pass": true,
+   "detail": "rolls"
+  },
+  {
+   "check": "listen target in options once: drink",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "listen options all from actions category: drink",
+   "pass": true,
+   "detail": "['drink', 'eat', 'taste', 'share']"
+  },
+  {
+   "check": "listen audio speaks target word: drink",
+   "pass": true,
+   "detail": "drink"
+  },
+  {
+   "check": "listen target in options once: water",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "listen options all from food category: water",
+   "pass": true,
+   "detail": "['water', 'lemonade', 'milk', 'applejuice']"
+  },
+  {
+   "check": "listen audio speaks target word: water",
+   "pass": true,
+   "detail": "water"
+  },
+  {
+   "check": "listen target in options once: kite",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "listen options all from phonics category: kite",
+   "pass": true,
+   "detail": "['kite', 'bike', 'fish', 'pig']"
+  },
+  {
+   "check": "listen audio speaks target word: kite",
+   "pass": true,
+   "detail": "kite"
+  },
+  {
+   "check": "listen target in options once: salad",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "listen options all from food category: salad",
+   "pass": true,
+   "detail": "['salad', 'vegetables', 'soup', 'cheese']"
+  },
+  {
+   "check": "listen audio speaks target word: salad",
+   "pass": true,
+   "detail": "salad"
+  },
+  {
+   "check": "scramble cheese word length>=4, letters only",
+   "pass": true,
+   "detail": "cheese"
+  },
+  {
+   "check": "scramble salad word length>=4, letters only",
+   "pass": true,
+   "detail": "salad"
+  },
+  {
+   "check": "scramble rolls word length>=4, letters only",
+   "pass": true,
+   "detail": "rolls"
+  },
+  {
+   "check": "scramble water word length>=4, letters only",
+   "pass": true,
+   "detail": "water"
+  },
+  {
+   "check": "scramble bread word length>=4, letters only",
+   "pass": true,
+   "detail": "bread"
+  },
+  {
+   "check": "scramble apple word length>=4, letters only",
+   "pass": true,
+   "detail": "apple"
+  },
+  {
+   "check": "memory set is 6 food words",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "quiz q1 answer in options once",
+   "pass": true,
+   "detail": "cheese"
+  },
+  {
+   "check": "quiz q1 answer_word in answer",
+   "pass": true,
+   "detail": "cheese"
+  },
+  {
+   "check": "quiz q1 options distinct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "quiz q2 answer in options once",
+   "pass": true,
+   "detail": "lemonade"
+  },
+  {
+   "check": "quiz q2 answer_word in answer",
+   "pass": true,
+   "detail": "lemonade"
+  },
+  {
+   "check": "quiz q2 options distinct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "quiz q3 answer in options once",
+   "pass": true,
+   "detail": "some"
+  },
+  {
+   "check": "quiz q3 answer_word in answer",
+   "pass": true,
+   "detail": "some"
+  },
+  {
+   "check": "quiz q3 options distinct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "quiz q4 answer in options once",
+   "pass": true,
+   "detail": "any"
+  },
+  {
+   "check": "quiz q4 answer_word in answer",
+   "pass": true,
+   "detail": "any"
+  },
+  {
+   "check": "quiz q4 options distinct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "quiz q5 answer in options once",
+   "pass": true,
+   "detail": "any"
+  },
+  {
+   "check": "quiz q5 answer_word in answer",
+   "pass": true,
+   "detail": "any"
+  },
+  {
+   "check": "quiz q5 options distinct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "quiz q6 answer in options once",
+   "pass": true,
+   "detail": "any"
+  },
+  {
+   "check": "quiz q6 answer_word in answer",
+   "pass": true,
+   "detail": "any"
+  },
+  {
+   "check": "quiz q6 options distinct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "quiz q7 answer in options once",
+   "pass": true,
+   "detail": "make"
+  },
+  {
+   "check": "quiz q7 answer_word in answer",
+   "pass": true,
+   "detail": "make"
+  },
+  {
+   "check": "quiz q7 options distinct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "quiz q8 answer in options once",
+   "pass": true,
+   "detail": "a"
+  },
+  {
+   "check": "quiz q8 answer_word in answer",
+   "pass": true,
+   "detail": "a"
+  },
+  {
+   "check": "quiz q8 options distinct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "quiz q9 answer in options once",
+   "pass": true,
+   "detail": "drinking"
+  },
+  {
+   "check": "quiz q9 answer_word in answer",
+   "pass": true,
+   "detail": "drinking"
+  },
+  {
+   "check": "quiz q9 options distinct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "quiz q10 answer in options once",
+   "pass": true,
+   "detail": "bike"
+  },
+  {
+   "check": "quiz q10 answer_word in answer",
+   "pass": true,
+   "detail": "bike"
+  },
+  {
+   "check": "quiz q10 options distinct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "quiz q11 answer in options once",
+   "pass": true,
+   "detail": "vegetables"
+  },
+  {
+   "check": "quiz q11 answer_word in answer",
+   "pass": true,
+   "detail": "vegetables"
+  },
+  {
+   "check": "quiz q11 options distinct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "quiz q12 answer in options once",
+   "pass": true,
+   "detail": "A golden apple."
+  },
+  {
+   "check": "quiz q12 answer_word in answer",
+   "pass": true,
+   "detail": "golden apple"
+  },
+  {
+   "check": "quiz q12 options distinct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "quiz q1 pic is cheese, answer cheese",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "quiz q2 audio lemonade, answer lemonade",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "quiz q3 some/any unique answer 'some': There is ___ cheese.",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "quiz q4 some/any unique answer 'any': Is there ___ soup?",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "quiz q5 some/any unique answer 'any': There aren't ___ rolls.",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "quiz q6 some/any unique answer 'any': Are there ___ oranges?",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "quiz q7 Shall we make (base verb only)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "quiz q8 How about a salad (a before consonant)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "quiz q9 How about drinking (verb-ing only)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "quiz q10 only bike has long i",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "quiz q11 audio vegetables, answer vegetables",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "quiz q12 Buster must eat a golden apple (story)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "mode star totals 6+14+6+15+12=53",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "workshop rounds 5 some/any + 4 suggest + 5 spelling = 14",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "builder pools >= play counts",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "vocab check 6, story 6, scramble 6, listen 6, quiz 12",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "games stars scramble6+memory3+listen6=15",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "build_clips = 224",
+   "pass": true,
+   "detail": "224"
+  },
+  {
+   "check": "manifest keys == clip keys",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "manifest texts == clip texts",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "every clip mp3 exists on disk",
+   "pass": true,
+   "detail": "[]"
+  },
+  {
+   "check": "clip exists x_cheese",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists x_lemonade",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists x_vegetables",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists x_carry",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists x_fish",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists x_applejuice",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists x_soup",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists x_rolls",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists x_drink",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists x_water",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists x_kite",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists x_salad",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists w_cheese",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists w_salad",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists w_rolls",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists w_water",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists w_bread",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists w_apple",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists w_cheese",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists w_salad",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists w_rolls",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists w_soup",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists w_cake",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists w_orange",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists w_fish",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists w_pig",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists w_ship",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists w_six",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists w_bike",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists w_kite",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists w_five",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists w_nine",
+   "pass": true,
+   "detail": ""
+  }
+ ]
+}
