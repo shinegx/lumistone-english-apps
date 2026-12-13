@@ -1,0 +1,814 @@
+{
+ "s_a2": {
+  "intended": "By mid-July, large areas were flooded.",
+  "heard": "By mid-July, large areas were flooded.",
+  "duration": 3.15,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "s_a4": {
+  "intended": "Cars and trucks floated down the streets.",
+  "heard": "Cars and trucks floated down the streets.",
+  "duration": 2.83,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "s_a5": {
+  "intended": "Whole buildings were washed away.",
+  "heard": "Whole buildings were washed away.",
+  "duration": 2.37,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "s_b1": {
+  "intended": "The weather is changing.",
+  "heard": "The weather is changing.",
+  "duration": 1.85,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "s_b2": {
+  "intended": "Over the last few years, heavy rains have caused floods in many parts of the world.",
+  "heard": "Over the last few years,  heavy rains have caused floods in many parts of the world.",
+  "duration": 5.52,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "s_b3": {
+  "intended": "There have been droughts in Brazil and Australia.",
+  "heard": "There have been droughts in Brazil and Australia.",
+  "duration": 3.13,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "s_b4": {
+  "intended": "Heat waves in Europe have killed thousands.",
+  "heard": "Heat waves in Europe have killed thousands.",
+  "duration": 2.94,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "s_b5": {
+  "intended": "There have been more hurricanes and tornadoes, and they have struck with more power than ever before.",
+  "heard": "There have been more hurricanes and tornadoes,  and they have struck with more power than ever before.",
+  "duration": 6.06,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "p_c": {
+  "intended": "As more wild weather events happen, people are asking questions: What is happening with the weather? And why? Is this natural, or are we to blame?",
+  "heard": "As more wild weather events happen, people are asking questions.  What is happening with the weather and why?  Is this natural or are we to blame?",
+  "duration": 11.39,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "s_c1": {
+  "intended": "As more wild weather events happen, people are asking questions:",
+  "heard": "As more wild weather events happen, people are asking questions.",
+  "duration": 4.52,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "p_a": {
+  "intended": "In late June two thousand eighteen, the weather forecast for western Japan predicted heavy rain, but no one was prepared for what was to come. By mid-July, large areas were flooded. Some areas received over one hundred centimeters of rain. Cars and trucks floated down the streets. Whole buildings were washed away. At least two hundred twenty-five people died, and millions had to leave their homes.",
+  "heard": "In late June 2018, the weather forecast for western Japan predicted heavy rain,  but no one was prepared for what was to come.  By mid-July, large areas were flooded.  Some areas received over 100 centimeters of rain.  Cars and trucks floated down the streets.  Whole buildings were washed away.  At least 225 people died, and millions had to leave their homes.",
+  "duration": 29.39,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "p_b": {
+  "intended": "The weather is changing. Over the last few years, heavy rains have caused floods in many parts of the world. There have been droughts in Brazil and Australia. Heat waves in Europe have killed thousands. There have been more hurricanes and tornadoes, and they have struck with more power than ever before. In two thousand seventeen alone, the financial cost from weather events around the world was three hundred forty billion dollars.",
+  "heard": "The weather is changing. Over the last few years, heavy rains have caused floods in many parts of the world.  There have been droughts in Brazil and Australia. Heat waves in Europe have killed thousands.  There have been more hurricanes and tornadoes, and they have struck with more power than ever before.  In 2017 alone, the financial cost from weather events around the world was $340 billion.",
+  "duration": 30.14,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "s_c4": {
+  "intended": "Is this natural, or are we to blame?",
+  "heard": "Is this natural, or are we to blame?",
+  "duration": 2.81,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "s_d3": {
+  "intended": "But most scientists agree human activity has made the Earth warmer.",
+  "heard": "But most scientists agree human activity has made the Earth warmer.",
+  "duration": 4.69,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "s_d7": {
+  "intended": "Many scientists also believe global warming makes hurricanes and other storms stronger.",
+  "heard": "Many scientists also believe global warming makes hurricanes  and other storms stronger.",
+  "duration": 6.55,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "s_e3": {
+  "intended": "He and other experts say we need to stop the Earth from getting warmer.",
+  "heard": "He and other experts say we need to stop the earth from getting warmer.",
+  "duration": 4.58,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "w_at_least": {
+  "intended": "at least",
+  "heard": "At least.",
+  "duration": 1.41,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "w_cause": {
+  "intended": "cause",
+  "heard": "Cause",
+  "duration": 1.26,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "w_drought": {
+  "intended": "drought",
+  "heard": "drought",
+  "duration": 1.21,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "w_financial": {
+  "intended": "financial",
+  "heard": "Financial",
+  "duration": 1.36,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "w_frequent": {
+  "intended": "frequent",
+  "heard": "A frequent.",
+  "duration": 1.32,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "adjudicated": "Isolated word; whisper inserts article ('A frequent'), 'frequent' exact. Verified in s_d6/x_frequent (PASS).",
+  "machine_undecidable": true
+ },
+ "w_hurricane": {
+  "intended": "hurricane",
+  "heard": "Hurricane",
+  "duration": 1.36,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "w_million": {
+  "intended": "million",
+  "heard": "million.",
+  "duration": 1.36,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "w_prepared": {
+  "intended": "prepared",
+  "heard": "Prepared",
+  "duration": 1.32,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "w_strong": {
+  "intended": "strong",
+  "heard": "Strong.",
+  "duration": 1.36,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "w_truck": {
+  "intended": "truck",
+  "heard": "truck",
+  "duration": 1.19,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "w_wild": {
+  "intended": "wild",
+  "heard": "Wild.",
+  "duration": 1.32,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "x_float": {
+  "intended": "Wood can float on water.",
+  "heard": "Wood can float on water.",
+  "duration": 2.02,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "x_at_least": {
+  "intended": "At least two hundred twenty-five people died.",
+  "heard": "At least 225 people died.",
+  "duration": 3.01,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "x_tornado": {
+  "intended": "A tornado can destroy houses.",
+  "heard": "A tornado can destroy houses.",
+  "duration": 2.6,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "x_natural": {
+  "intended": "Wild weather is natural.",
+  "heard": "Wild weather is natural.",
+  "duration": 2.09,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "fb_yes": {
+  "intended": "Yes! That's right!",
+  "heard": "Yes, that's right.",
+  "duration": 1.75,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "s_a1": {
+  "intended": "In late June two thousand eighteen, the weather forecast for western Japan predicted heavy rain, but no one was prepared for what was to come.",
+  "heard": "In late June 2018, the weather forecast for western Japan predicted heavy rain,  but no one was prepared for what was to come.",
+  "duration": 9.68,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "s_b6": {
+  "intended": "In two thousand seventeen alone, the financial cost from weather events around the world was three hundred forty billion dollars.",
+  "heard": "In 2017 alone, the financial cost from weather events around the world  was $340 billion.",
+  "duration": 8.64,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "p_d": {
+  "intended": "The answer seems to be: a little of both. Wild weather is natural. But most scientists agree human activity has made the Earth warmer. This global warming makes heat waves more likely. The higher temperatures also cause more water to enter the air. This causes heavier and more frequent rain. Many scientists also believe global warming makes hurricanes and other storms stronger.",
+  "heard": "The answer seems to be a little of both.  Wild weather is natural.  But most scientists agree human activity has made the earth warmer.  This global warming makes heat waves more likely.  The higher temperatures also cause more water to enter the air.  This causes heavier and more frequent rain.  Many scientists also believe global warming makes hurricanes  and other storms stronger.",
+  "duration": 29.78,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "s_d4": {
+  "intended": "This global warming makes heat waves more likely.",
+  "heard": "This global warming makes heat waves more likely.",
+  "duration": 3.35,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "p_e": {
+  "intended": "This means we're likely to see more wild weather. we don't have to just stand there and take it, says scientist Michael Oppenheimer. He and other experts say we need to stop the Earth from getting warmer. We also need to be prepared, to do things that will help save lives.",
+  "heard": "This means we're likely to see more wild weather.  We don't have to just stand there and take it,  says scientist Michael Oppenheimer.  He and other experts say we need to stop the Earth from getting warmer.  We also need to be prepared to do things that will help save lives.",
+  "duration": 20.03,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "s_e4": {
+  "intended": "We also need to be prepared, to do things that will help save lives.",
+  "heard": "We also need to be prepared to do things that will help save lives.",
+  "duration": 4.75,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "w_believe": {
+  "intended": "believe",
+  "heard": "Believe.",
+  "duration": 1.32,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "w_centimeter": {
+  "intended": "centimeter",
+  "heard": "centimeter.",
+  "duration": 1.38,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "w_enter": {
+  "intended": "enter",
+  "heard": "Enter.",
+  "duration": 1.28,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "w_float": {
+  "intended": "float",
+  "heard": "Float.",
+  "duration": 1.28,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "w_global": {
+  "intended": "global",
+  "heard": "Global",
+  "duration": 1.3,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "w_kill": {
+  "intended": "kill",
+  "heard": "Kill.",
+  "duration": 1.17,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "w_natural": {
+  "intended": "natural",
+  "heard": "Natural",
+  "duration": 1.26,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "w_receive": {
+  "intended": "receive",
+  "heard": "Receive.",
+  "duration": 1.23,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "w_temperature": {
+  "intended": "temperature",
+  "heard": "Temperature",
+  "duration": 1.47,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "w_warming": {
+  "intended": "warming",
+  "heard": "Warming",
+  "duration": 1.32,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "x_forecast": {
+  "intended": "The forecast says it will rain tomorrow.",
+  "heard": "The forecast says it will rain tomorrow.",
+  "duration": 2.88,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "x_large": {
+  "intended": "Large areas were flooded.",
+  "heard": "Large areas were flooded.",
+  "duration": 2.15,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "x_flood": {
+  "intended": "The flood covered the streets.",
+  "heard": "The flood covered the streets.",
+  "duration": 1.98,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "x_global": {
+  "intended": "Global warming is a serious problem.",
+  "heard": "Global warming is a serious problem.",
+  "duration": 2.83,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "x_expert": {
+  "intended": "Experts say we must be prepared.",
+  "heard": "Experts say we must be prepared.",
+  "duration": 2.45,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "fb_try": {
+  "intended": "Try again!",
+  "heard": "Try again.",
+  "duration": 1.45,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "s_a3": {
+  "intended": "Some areas received over one hundred centimeters of rain.",
+  "heard": "Some areas received over 100 centimeters of rain.",
+  "duration": 3.88,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "s_c2": {
+  "intended": "What is happening with the weather?",
+  "heard": "What is happening with the weather?",
+  "duration": 2.15,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "s_d1": {
+  "intended": "The answer seems to be: a little of both.",
+  "heard": "The answer seems to be a little of both.",
+  "duration": 3.11,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "s_d5": {
+  "intended": "The higher temperatures also cause more water to enter the air.",
+  "heard": "The higher temperatures also cause more water to enter the air.",
+  "duration": 4.22,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "s_e1": {
+  "intended": "This means we're likely to see more wild weather.",
+  "heard": "This means we're likely to see more wild weather.",
+  "duration": 3.41,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "w_activity": {
+  "intended": "activity",
+  "heard": "Activity",
+  "duration": 1.43,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "w_billion": {
+  "intended": "billion",
+  "heard": "Billion.",
+  "duration": 1.36,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "w_change": {
+  "intended": "change",
+  "heard": "Change",
+  "duration": 1.34,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "w_event": {
+  "intended": "event",
+  "heard": "Event",
+  "duration": 1.34,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "w_flood": {
+  "intended": "flood",
+  "heard": "flood",
+  "duration": 1.21,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "w_heat": {
+  "intended": "heat",
+  "heard": "heat.",
+  "duration": 1.19,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "w_large": {
+  "intended": "large",
+  "heard": "large",
+  "duration": 1.34,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "w_power": {
+  "intended": "power",
+  "heard": "Power.",
+  "duration": 1.3,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "w_scientist": {
+  "intended": "scientist",
+  "heard": "The Scientist.",
+  "duration": 1.36,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "adjudicated": "Isolated word; whisper inserts article ('The Scientist'), 'scientist' exact. Verified in s_d3/s_e2 (PASS).",
+  "machine_undecidable": true
+ },
+ "w_thousand": {
+  "intended": "thousand",
+  "heard": "thousand",
+  "duration": 1.47,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "w_wave": {
+  "intended": "wave",
+  "heard": "wave",
+  "duration": 1.19,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "x_blame": {
+  "intended": "Don't blame me for the bad weather.",
+  "heard": "Don't blame me for the bad weather.",
+  "duration": 2.28,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "x_power": {
+  "intended": "The storm struck with great power.",
+  "heard": "The storm struck with great power.",
+  "duration": 2.37,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "x_drought": {
+  "intended": "The drought lasted for months.",
+  "heard": "The drought lasted for months.",
+  "duration": 2.09,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "x_likely": {
+  "intended": "We are likely to see more rain.",
+  "heard": "we are likely to see more rain.",
+  "duration": 2.24,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "x_predict": {
+  "intended": "Scientists predict heavier rain.",
+  "heard": "Scientists predict heavier rain.",
+  "duration": 2.43,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "fb_done": {
+  "intended": "Great job! You did it!",
+  "heard": "Great job, you did it!",
+  "duration": 2.05,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "s_a6": {
+  "intended": "At least two hundred twenty-five people died, and millions had to leave their homes.",
+  "heard": "At least 225 people died, and millions had to leave their homes.",
+  "duration": 5.44,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "s_c3": {
+  "intended": "And why?",
+  "heard": "and why.",
+  "duration": 1.28,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "s_d2": {
+  "intended": "Wild weather is natural.",
+  "heard": "Wild weather is natural.",
+  "duration": 2.09,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "s_d6": {
+  "intended": "This causes heavier and more frequent rain.",
+  "heard": "This causes heavier and more frequent rain.",
+  "duration": 3.11,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "s_e2": {
+  "intended": "we don't have to just stand there and take it, says scientist Michael Oppenheimer.",
+  "heard": "We don't have to just stand there and take it,  says scientist Michael Oppenheimer.",
+  "duration": 4.97,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "w_agree": {
+  "intended": "agree",
+  "heard": "Agree.",
+  "duration": 1.36,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "w_blame": {
+  "intended": "blame",
+  "heard": "A blame.",
+  "duration": 1.28,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "adjudicated": "Isolated word; whisper inserts article ('A blame'), 'blame' exact. Verified in s_c4/x_blame (PASS).",
+  "machine_undecidable": true
+ },
+ "w_cost": {
+  "intended": "cost",
+  "heard": "Cost",
+  "duration": 1.26,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "w_expert": {
+  "intended": "expert",
+  "heard": "Expert",
+  "duration": 1.34,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "w_forecast": {
+  "intended": "forecast",
+  "heard": "Forecast",
+  "duration": 1.43,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "w_heavy": {
+  "intended": "heavy",
+  "heard": "Heavy",
+  "duration": 1.13,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "w_likely": {
+  "intended": "likely",
+  "heard": "likely",
+  "duration": 1.28,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "w_predict": {
+  "intended": "predict",
+  "heard": "Predict.",
+  "duration": 1.3,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "w_strike": {
+  "intended": "strike",
+  "heard": "a strike",
+  "duration": 1.36,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "adjudicated": "Isolated word; whisper inserts article ('a strike'), 'strike' exact. Verified in s_b5 'have struck' (PASS).",
+  "machine_undecidable": true
+ },
+ "w_tornado": {
+  "intended": "tornado",
+  "heard": "Tornado",
+  "duration": 1.36,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "w_whole": {
+  "intended": "whole",
+  "heard": "A hole.",
+  "duration": 1.15,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "adjudicated": "Homophone whole/hole (identical phonemes); whisper writes 'A hole'. 'whole' verified in s_a5 'Whole buildings were washed away.' (PASS). Flagged for optional ear check.",
+  "machine_undecidable": true
+ },
+ "x_financial": {
+  "intended": "The financial cost was very high.",
+  "heard": "The financial cost was very high.",
+  "duration": 2.62,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "x_temperature": {
+  "intended": "The temperature is higher today.",
+  "heard": "The temperature is higher today.",
+  "duration": 2.34,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "x_hurricane": {
+  "intended": "The hurricane hit Florida in two thousand seventeen.",
+  "heard": "The hurricane hit Florida in 2017.",
+  "duration": 3.75,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "x_frequent": {
+  "intended": "Rain is more frequent now.",
+  "heard": "Rain is more frequent now.",
+  "duration": 2.24,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "title": {
+  "intended": "Reading Explorer Foundations. Unit 10 A. Wild Weather.",
+  "heard": "Reading Explorer Foundations, Unit 10A, Wild Weather.",
+  "duration": 4.78,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "_summary": {
+  "total": 97,
+  "strict_pass": 92,
+  "adjudicated_machine_undecidable": [
+   "w_blame",
+   "w_frequent",
+   "w_scientist",
+   "w_strike",
+   "w_whole"
+  ],
+  "pass_including_adjudicated": 97,
+  "fail": 0,
+  "fails": [],
+  "bitrate_kbps_all": [
+   96
+  ],
+  "duration_ok_all": true,
+  "noise_summary": {
+   "clips": 97,
+   "clipping_total": 0,
+   "word_rms_min": -20.97,
+   "word_rms_max": -20.62,
+   "word_rms_spread_db": 0.35,
+   "peak_max_db": -1.89
+  }
+ }
+}

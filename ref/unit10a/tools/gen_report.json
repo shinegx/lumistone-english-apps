@@ -1,0 +1,12 @@
+{
+ "w_at_least": {
+  "text": "at least",
+  "speed": 0.85,
+  "gain_db": -0.75
+ },
+ "x_at_least": {
+  "text": "At least two hundred twenty-five people died.",
+  "speed": 0.85,
+  "gain_db": 1.04
+ }
+}

@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Reading Explorer Foundations · Unit 10A — Wild Weather</title>
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:-apple-system,'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif;background:#fdf6ec;color:#33302b}
+header{background:linear-gradient(135deg,#f2c48d,#e8875a);color:#4a2c14;padding:18px 16px 12px;text-align:center;position:relative}
+header h1{margin:0;font-size:20px;padding:0 44px}header p{margin:4px 0 0;font-size:14px}
+.logo{position:absolute;top:10px;right:12px;width:46px;height:46px}
+.stars{font-size:15px;font-weight:700;margin-top:6px}
+nav{display:flex;flex-wrap:wrap;gap:6px;justify-content:center;padding:10px;background:#fff;position:sticky;top:0;z-index:5;box-shadow:0 1px 6px rgba(0,0,0,.08)}
+nav button{border:2px solid #c96f2e;background:#fdf0e2;border-radius:999px;padding:7px 12px;font-size:14px;cursor:pointer}
+nav button.on{background:#c96f2e;color:#fff;font-weight:700}
+main{max-width:760px;margin:0 auto;padding:14px}
+section.mode{display:none}section.mode.on{display:block}
+.card,.para{background:#fff;border-radius:16px;padding:16px;margin:12px 0;box-shadow:0 2px 10px rgba(0,0,0,.06)}
+.para-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:8px}
+.para-tag{background:#c96f2e;color:#fff;border-radius:8px;padding:3px 10px;font-weight:700;font-size:13px}
+.play-para,.speak,.act{background:#c96f2e;color:#fff;border:0;border-radius:999px;padding:8px 14px;font-size:14px;cursor:pointer}
+.speak{padding:6px 12px;font-size:13px;margin-top:6px}
+.ptext{font-size:18px;line-height:1.75}
+.sent{cursor:pointer;border-radius:6px;padding:1px 2px}.sent:hover{background:#fff3cd}.sent.playing{background:#d3f9d8}
+button.w{background:#ffe9a8;border:0;border-bottom:2px solid #ffb703;border-radius:4px;font:inherit;cursor:pointer;padding:0 3px;color:#7a4a00}
+.check{margin-top:12px;border-top:1px dashed #ddd;padding-top:10px}
+.q{font-weight:700;margin:14px 0 8px;font-size:16px}
+.opt{display:block;width:100%;text-align:left;background:#fdf6ec;border:2px solid #e8b06a;border-radius:12px;padding:11px 13px;margin:6px 0;font-size:16px;cursor:pointer}
+.opt.right{background:#d3f9d8;border-color:#2b8a3e}.opt.wrong{background:#ffe3e3;border-color:#e63946}
+.fb{font-weight:700;margin-top:6px;min-height:20px}
+.wordgrid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.wcard{background:#fff;border:2px solid #f0d3ae;border-radius:14px;padding:12px}
+.wcard b{font-size:18px}.gloss{font-size:14px;margin:4px 0}.fam{font-size:12px;color:#666}.ex{font-size:13px;color:#555;margin-top:4px}
+.chip{display:inline-block;background:#e7f5ff;border:2px solid #4dabf7;border-radius:999px;padding:8px 13px;margin:4px;font-size:15px;cursor:pointer}
+.chip.used{opacity:.35;pointer-events:none}.chip.sel{background:#4dabf7;color:#fff}
+.slot{min-height:44px;border:2px dashed #e8b06a;border-radius:12px;padding:8px;margin:8px 0;font-size:16px;background:#fffdf7}
+.tier{background:#fff;border-left:5px solid #e8875a;border-radius:10px;padding:10px 14px;margin:10px 0}
+.tier p{margin:4px 0;font-size:15px}
+.info{width:100%;height:auto;background:#fffdf7;border-radius:12px}
+#popup{position:fixed;left:50%;bottom:18px;transform:translateX(-50%);background:#fff;border:2px solid #e8875a;border-radius:16px;padding:14px 18px;box-shadow:0 8px 30px rgba(0,0,0,.2);display:none;z-index:50;max-width:92vw}
+#popup b{font-size:20px}#popup .close{float:right;border:0;background:none;font-size:18px;cursor:pointer}
+footer{text-align:center;padding:22px 10px 30px;color:#8a6d4b;font-size:14px}
+.timer{font-weight:800;color:#c0392b;font-size:18px}
+h2{font-size:20px}h3{font-size:17px;margin-top:22px}
+</style></head><body>
+<header><svg class="logo" viewBox="0 0 100 100" aria-label="小光石"><polygon points="50,6 88,38 50,94 12,38" fill="#f5a623"/><polygon points="50,6 88,38 50,38" fill="#ffd98a"/><polygon points="50,6 50,38 12,38" fill="#f7c65c"/><circle cx="41" cy="52" r="3.4" fill="#5b3a00"/><circle cx="59" cy="52" r="3.4" fill="#5b3a00"/><path d="M42 63 Q50 70 58 63" stroke="#5b3a00" stroke-width="3" fill="none" stroke-linecap="round"/><circle cx="34" cy="60" r="4" fill="#ffb3a0" opacity=".8"/><circle cx="66" cy="60" r="4" fill="#ffb3a0" opacity=".8"/></svg><h1>🌩️ Wild Weather</h1>
+<p>Reading Explorer Foundations · Unit 10A · Forces of Nature</p><p>LumiStone 光石语言学苑</p>
+<div class="stars">⭐ <span id="starCount">0</span> / 70</div>
+<button class="speak" data-audio="title">🔊 听标题</button></header>
+<div id="diag" style="background:#fff3cd;color:#7a4a00;text-align:center;padding:8px;font-size:14px">正在加载训练程序…如果长时间停在这里，请截图发给老师。</div>
+<nav id="nav">
+<button class="on" onclick="showMode('m-read',this)">课文精读</button>
+<button onclick="showMode('m-vocab',this)">词汇工坊</button>
+<button onclick="showMode('m-rebuild',this)">拆句训练</button>
+<button onclick="showMode('m-comp',this)">阅读理解</button>
+<button onclick="showMode('m-skill',this)">技能攻略</button>
+<button onclick="showMode('m-check',this)">分层自查</button>
+</nav>
+<main>
+<section class="mode on" id="m-read"><h2>课文精读</h2>
+<p>点句子听朗读，点黄色生词看意思，每段听完做一道主旨题。</p>
+<div class="card"><b>图片说明</b><p>Areas along the Kamo River in Kyoto, Japan, were affected by heavy flooding in July 2018.（2018年7月，日本京都鸭川沿岸地区遭受严重洪水。）</p><p>Lightning can heat the air around it to five times the temperature of the sun.（闪电能把周围空气加热到太阳表面温度的五倍。）</p></div>
+<div class="para"><div class="para-head"><span class="para-tag">Paragraph A</span>
+<button class="play-para" data-audio="p_a">▶ 整段跟读</button></div>
+<p class="ptext"><span class="sent" data-audio="s_a1">In late June 2018, the weather <button class="w" data-lemma="forecast" data-gloss="n./v. 预报" data-fam="fore- 在前 + cast 投掷">forecast</button> for western Japan <button class="w" data-lemma="predict" data-gloss="v. 预测" data-fam="prediction n. 预测">predicted</button> heavy rain, but no one was <button class="w" data-lemma="prepared" data-gloss="adj. 有准备的" data-fam="be prepared for 为……做准备">prepared</button> for what was to come.</span> <span class="sent" data-audio="s_a2">By mid-July, <button class="w" data-lemma="large" data-gloss="adj. 大的" data-fam="large areas 大片地区">large</button> areas were <button class="w" data-lemma="flood" data-gloss="v. 淹没；n. 洪水" data-fam="floods 洪水（复数）">flooded.</button></span> <span class="sent" data-audio="s_a3">Some areas <button class="w" data-lemma="receive" data-gloss="v. 收到；遭受" data-fam="">received</button> over 100 <button class="w" data-lemma="centimeter" data-gloss="n. 厘米" data-fam="100 centimeters = 1 metre">centimeters</button> of rain.</span> <span class="sent" data-audio="s_a4">Cars and <button class="w" data-lemma="truck" data-gloss="n. 卡车" data-fam="">trucks</button> <button class="w" data-lemma="float" data-gloss="v. 漂浮" data-fam="反义词 sink 下沉">floated</button> down the streets.</span> <span class="sent" data-audio="s_a5"><button class="w" data-lemma="whole" data-gloss="adj. 整个的" data-fam="whole buildings 整栋建筑">Whole</button> buildings were washed away.</span> <span class="sent" data-audio="s_a6">At <button class="w" data-lemma="at least" data-gloss="至少" data-fam="at least 225 至少225">least</button> 225 people died, and <button class="w" data-lemma="million" data-gloss="n. 百万" data-fam="millions of 数以百万计的">millions</button> had to leave their homes.</span></p><div class="check" data-check="A"></div></div><h3 class="para-heading">Changing Weather</h3><div class="para"><div class="para-head"><span class="para-tag">Paragraph B</span>
+<button class="play-para" data-audio="p_b">▶ 整段跟读</button></div>
+<p class="ptext"><span class="sent" data-audio="s_b1">The weather is <button class="w" data-lemma="change" data-gloss="v. 改变；变化" data-fam="weather is changing 天气正在变化">changing.</button></span> <span class="sent" data-audio="s_b2">Over the last few years, heavy rains have <button class="w" data-lemma="cause" data-gloss="v. 导致；引起" data-fam="cause floods 引发洪水">caused</button> <button class="w" data-lemma="flood" data-gloss="n. 洪水" data-fam="">floods</button> in many parts of the world.</span> <span class="sent" data-audio="s_b3">There have been <button class="w" data-lemma="drought" data-gloss="n. 干旱" data-fam="反义词 flood 洪水">droughts</button> in Brazil and Australia.</span> <span class="sent" data-audio="s_b4"><button class="w" data-lemma="heat" data-gloss="n. 热" data-fam="heat wave 热浪">Heat</button> <button class="w" data-lemma="wave" data-gloss="n. 浪；波" data-fam="heat waves 热浪">waves</button> in Europe have <button class="w" data-lemma="kill" data-gloss="v. 杀死；使丧生" data-fam="">killed</button> <button class="w" data-lemma="thousand" data-gloss="n. 千" data-fam="thousands of 数以千计的">thousands.</button></span> <span class="sent" data-audio="s_b5">There have been more <button class="w" data-lemma="hurricane" data-gloss="n. 飓风" data-fam="">hurricanes</button> and <button class="w" data-lemma="tornado" data-gloss="n. 龙卷风" data-fam="">tornadoes,</button> and they have <button class="w" data-lemma="strike" data-gloss="v. 袭击；打击" data-fam="strike–struck–struck">struck</button> with more <button class="w" data-lemma="power" data-gloss="n. 力量；威力" data-fam="powerful adj. 强大的">power</button> than ever before.</span> <span class="sent" data-audio="s_b6">In 2017 alone, the <button class="w" data-lemma="financial" data-gloss="adj. 财政的；金钱上的" data-fam="finance n. 财政">financial</button> <button class="w" data-lemma="cost" data-gloss="n. 成本；代价" data-fam="financial cost 经济损失">cost</button> from weather <button class="w" data-lemma="event" data-gloss="n. 事件" data-fam="weather events 天气事件">events</button> around the world was 340 <button class="w" data-lemma="billion" data-gloss="n. 十亿" data-fam="340 billion 3400亿">billion</button> dollars.</span></p><div class="check" data-check="B"></div></div><h3 class="para-heading">Warmer and Wetter</h3><div class="para"><div class="para-head"><span class="para-tag">Paragraph C</span>
+<button class="play-para" data-audio="p_c">▶ 整段跟读</button></div>
+<p class="ptext"><span class="sent" data-audio="s_c1">As more <button class="w" data-lemma="wild" data-gloss="adj. 狂野的；极端的" data-fam="wild weather 极端天气">wild</button> weather <button class="w" data-lemma="event" data-gloss="n. 事件" data-fam="weather events 天气事件">events</button> happen, people are asking questions:</span> <span class="sent" data-audio="s_c2">What is happening with the weather?</span> <span class="sent" data-audio="s_c3">And why?</span> <span class="sent" data-audio="s_c4">Is this <button class="w" data-lemma="natural" data-gloss="adj. 自然的" data-fam="nature n. 自然">natural,</button> or are we to <button class="w" data-lemma="blame" data-gloss="v. 责备；归咎于" data-fam="be to blame 应受责备">blame?</button></span></p><div class="check" data-check="C"></div></div><div class="para"><div class="para-head"><span class="para-tag">Paragraph D</span>
+<button class="play-para" data-audio="p_d">▶ 整段跟读</button></div>
+<p class="ptext"><span class="sent" data-audio="s_d1">The answer seems to be: a little of both.</span> <span class="sent" data-audio="s_d2"><button class="w" data-lemma="wild" data-gloss="adj. 狂野的；极端的" data-fam="wild weather 极端天气">Wild</button> weather is <button class="w" data-lemma="natural" data-gloss="adj. 自然的" data-fam="nature n. 自然">natural.</button></span> <span class="sent" data-audio="s_d3">But most <button class="w" data-lemma="scientist" data-gloss="n. 科学家" data-fam="science n. 科学">scientists</button> <button class="w" data-lemma="agree" data-gloss="v. 同意" data-fam="agree with sb. 同意某人">agree</button> human <button class="w" data-lemma="activity" data-gloss="n. 活动" data-fam="human activity 人类活动">activity</button> has made the Earth warmer.</span> <span class="sent" data-audio="s_d4">This <button class="w" data-lemma="global" data-gloss="adj. 全球的" data-fam="global warming 全球变暖">global</button> <button class="w" data-lemma="warming" data-gloss="n. 变暖" data-fam="warm adj. 温暖的">warming</button> makes <button class="w" data-lemma="heat" data-gloss="n. 热" data-fam="heat wave 热浪">heat</button> <button class="w" data-lemma="wave" data-gloss="n. 浪；波" data-fam="heat waves 热浪">waves</button> more <button class="w" data-lemma="likely" data-gloss="adj. 很可能的" data-fam="be likely to do 很可能做">likely.</button></span> <span class="sent" data-audio="s_d5">The higher <button class="w" data-lemma="temperature" data-gloss="n. 温度；气温" data-fam="higher temperatures 更高的气温">temperatures</button> also cause more water to <button class="w" data-lemma="enter" data-gloss="v. 进入" data-fam="enter the air 进入空气中">enter</button> the air.</span> <span class="sent" data-audio="s_d6">This causes <button class="w" data-lemma="heavy" data-gloss="adj. 更重的；更大的（雨）" data-fam="heavy rain 大雨">heavier</button> and more <button class="w" data-lemma="frequent" data-gloss="adj. 频繁的" data-fam="frequently adv. 频繁地">frequent</button> rain.</span> <span class="sent" data-audio="s_d7">Many <button class="w" data-lemma="scientist" data-gloss="n. 科学家" data-fam="science n. 科学">scientists</button> also <button class="w" data-lemma="believe" data-gloss="v. 相信；认为" data-fam="">believe</button> <button class="w" data-lemma="global" data-gloss="adj. 全球的" data-fam="global warming 全球变暖">global</button> <button class="w" data-lemma="warming" data-gloss="n. 变暖" data-fam="warm adj. 温暖的">warming</button> makes <button class="w" data-lemma="hurricane" data-gloss="n. 飓风" data-fam="">hurricanes</button> and other storms <button class="w" data-lemma="strong" data-gloss="adj. 更强的" data-fam="strong–stronger–strongest">stronger.</button></span></p><div class="check" data-check="D"></div></div><div class="para"><div class="para-head"><span class="para-tag">Paragraph E</span>
+<button class="play-para" data-audio="p_e">▶ 整段跟读</button></div>
+<p class="ptext"><span class="sent" data-audio="s_e1">This means we&#x27;re <button class="w" data-lemma="likely" data-gloss="adj. 很可能的" data-fam="be likely to do 很可能做">likely</button> to see more <button class="w" data-lemma="wild" data-gloss="adj. 狂野的；极端的" data-fam="wild weather 极端天气">wild</button> weather.</span> <span class="sent" data-audio="s_e2">“[But] we don&#x27;t have to just stand there and take it,” says scientist Michael Oppenheimer.</span> <span class="sent" data-audio="s_e3">He and other <button class="w" data-lemma="expert" data-gloss="n. 专家" data-fam="">experts</button> say we need to stop the Earth from getting warmer.</span> <span class="sent" data-audio="s_e4">We also need to be <button class="w" data-lemma="prepared" data-gloss="adj. 有准备的" data-fam="be prepared for 为……做准备">prepared,</button> to do things that will help save lives.</span></p><div class="check" data-check="E"></div></div></section>
+
+<section class="mode" id="m-vocab"><h2>词汇工坊</h2><h3>生词卡片</h3>
+<div class="wordgrid"><div class="wcard"><b>forecast</b><div class="gloss">n./v. 预报</div><div class="fam">fore- + cast</div><div class="ex">The forecast says it will rain tomorrow.</div><button class="speak" data-audio="w_forecast">🔊 单词</button> <button class="speak" data-audio="x_forecast">🔊 例句</button></div><div class="wcard"><b>blame</b><div class="gloss">v. 责备；归咎于</div><div class="fam">be to blame</div><div class="ex">Don't blame me for the bad weather.</div><button class="speak" data-audio="w_blame">🔊 单词</button> <button class="speak" data-audio="x_blame">🔊 例句</button></div><div class="wcard"><b>financial</b><div class="gloss">adj. 财政的；金钱上的</div><div class="fam">finance 财政</div><div class="ex">The financial cost was very high.</div><button class="speak" data-audio="w_financial">🔊 单词</button> <button class="speak" data-audio="x_financial">🔊 例句</button></div><div class="wcard"><b>float</b><div class="gloss">v. 漂浮</div><div class="fam">反义词 sink</div><div class="ex">Wood can float on water.</div><button class="speak" data-audio="w_float">🔊 单词</button> <button class="speak" data-audio="x_float">🔊 例句</button></div><div class="wcard"><b>large</b><div class="gloss">adj. 大的</div><div class="fam">large areas 大片地区</div><div class="ex">Large areas were flooded.</div><button class="speak" data-audio="w_large">🔊 单词</button> <button class="speak" data-audio="x_large">🔊 例句</button></div><div class="wcard"><b>power</b><div class="gloss">n. 力量；威力</div><div class="fam">powerful 强大的</div><div class="ex">The storm struck with great power.</div><button class="speak" data-audio="w_power">🔊 单词</button> <button class="speak" data-audio="x_power">🔊 例句</button></div><div class="wcard"><b>temperature</b><div class="gloss">n. 温度；气温</div><div class="fam">higher temperatures</div><div class="ex">The temperature is higher today.</div><button class="speak" data-audio="w_temperature">🔊 单词</button> <button class="speak" data-audio="x_temperature">🔊 例句</button></div><div class="wcard"><b>at least</b><div class="gloss">至少</div><div class="fam">at least 225</div><div class="ex">At least 225 people died.</div><button class="speak" data-audio="w_at_least">🔊 单词</button> <button class="speak" data-audio="x_at_least">🔊 例句</button></div><div class="wcard"><b>flood</b><div class="gloss">n./v. 洪水；淹没</div><div class="ex">The flood covered the streets.</div><button class="speak" data-audio="w_flood">🔊 单词</button> <button class="speak" data-audio="x_flood">🔊 例句</button></div><div class="wcard"><b>drought</b><div class="gloss">n. 干旱</div><div class="fam">反义词 flood</div><div class="ex">The drought lasted for months.</div><button class="speak" data-audio="w_drought">🔊 单词</button> <button class="speak" data-audio="x_drought">🔊 例句</button></div><div class="wcard"><b>hurricane</b><div class="gloss">n. 飓风</div><div class="ex">The hurricane hit Florida in 2017.</div><button class="speak" data-audio="w_hurricane">🔊 单词</button> <button class="speak" data-audio="x_hurricane">🔊 例句</button></div><div class="wcard"><b>tornado</b><div class="gloss">n. 龙卷风</div><div class="ex">A tornado can destroy houses.</div><button class="speak" data-audio="w_tornado">🔊 单词</button> <button class="speak" data-audio="x_tornado">🔊 例句</button></div><div class="wcard"><b>global</b><div class="gloss">adj. 全球的</div><div class="fam">global warming 全球变暖</div><div class="ex">Global warming is a serious problem.</div><button class="speak" data-audio="w_global">🔊 单词</button> <button class="speak" data-audio="x_global">🔊 例句</button></div><div class="wcard"><b>likely</b><div class="gloss">adj. 很可能的</div><div class="fam">be likely to do</div><div class="ex">We are likely to see more rain.</div><button class="speak" data-audio="w_likely">🔊 单词</button> <button class="speak" data-audio="x_likely">🔊 例句</button></div><div class="wcard"><b>frequent</b><div class="gloss">adj. 频繁的</div><div class="fam">frequently 频繁地</div><div class="ex">Rain is more frequent now.</div><button class="speak" data-audio="w_frequent">🔊 单词</button> <button class="speak" data-audio="x_frequent">🔊 例句</button></div><div class="wcard"><b>natural</b><div class="gloss">adj. 自然的</div><div class="fam">nature 自然</div><div class="ex">Wild weather is natural.</div><button class="speak" data-audio="w_natural">🔊 单词</button> <button class="speak" data-audio="x_natural">🔊 例句</button></div><div class="wcard"><b>expert</b><div class="gloss">n. 专家</div><div class="ex">Experts say we must be prepared.</div><button class="speak" data-audio="w_expert">🔊 单词</button> <button class="speak" data-audio="x_expert">🔊 例句</button></div><div class="wcard"><b>predict</b><div class="gloss">v. 预测</div><div class="fam">prediction 预测</div><div class="ex">Scientists predict heavier rain.</div><button class="speak" data-audio="w_predict">🔊 单词</button> <button class="speak" data-audio="x_predict">🔊 例句</button></div></div>
+<h3>练习 1：选词填空</h3><div id="vocab1"></div>
+<h3>练习 2：词库填空</h3><div id="vocab2"></div>
+<h3>练习 3：配对（词 ↔ 英文解释）</h3><p>先点左边的词，再点右边的解释。</p><div id="match"></div>
+</section>
+
+<section class="mode" id="m-rebuild"><h2>拆句训练</h2>
+<p>点语块，按正确顺序拼成课文原句。</p><div id="rebuild"></div></section>
+
+<section class="mode" id="m-comp"><h2>阅读理解</h2><div id="reading"></div>
+<h3>🔢 数字侦探：课文里的数字</h3><div id="numbers"></div>
+<h3>⏳ 时间排序挑战</h3><p>按时间先后顺序，依次点击四件事。</p><div id="order"></div></section>
+
+<section class="mode" id="m-skill"><h2>技能攻略：Understanding Tenses（理解时态）</h2>
+<div class="card"><p>时态告诉你事件的<b>时间状态</b>：一般现在时讲<b>事实</b>，现在进行时讲<b>正在变化</b>，一般过去时讲<b>已结束的事件</b>，现在完成时讲<b>近期发生、与现在有关</b>。读课文时圈出动词，时态就帮你理清时间线。</p></div>
+<div class="card"><svg viewBox="0 0 700 345" class="info" role="img" aria-label="Understanding tenses chart">
+<text x="4" y="20" font-size="16" font-weight="700" fill="#4a2c14">Understanding Tenses — What Each Tense Tells You</text><rect x="4" y="26" width="692" height="62" rx="12" fill="#2b8a3e" opacity="0.12"/><text x="16" y="52" font-size="17" font-weight="700" fill="#2b8a3e">Simple present</text><text x="230" y="52" font-size="15" fill="#555">= facts</text><text x="16" y="76" font-size="15" fill="#333">Wild weather is natural.</text><rect x="4" y="98" width="692" height="62" rx="12" fill="#1971c2" opacity="0.12"/><text x="16" y="124" font-size="17" font-weight="700" fill="#1971c2">Present continuous</text><text x="230" y="124" font-size="15" fill="#555">= changing situations</text><text x="16" y="148" font-size="15" fill="#333">The weather is changing.</text><rect x="4" y="170" width="692" height="62" rx="12" fill="#e8590c" opacity="0.12"/><text x="16" y="196" font-size="17" font-weight="700" fill="#e8590c">Simple past</text><text x="230" y="196" font-size="15" fill="#555">= finished events</text><text x="16" y="220" font-size="15" fill="#333">Cars floated down the streets.</text><rect x="4" y="242" width="692" height="62" rx="12" fill="#862e9c" opacity="0.12"/><text x="16" y="268" font-size="17" font-weight="700" fill="#862e9c">Present perfect</text><text x="230" y="268" font-size="15" fill="#555">= recent / unfinished</text><text x="16" y="292" font-size="15" fill="#333">Rains have caused floods.</text></svg></div>
+<div class="card"><svg viewBox="0 0 700 300" class="info" role="img" aria-label="Wild weather facts">
+<text x="4" y="20" font-size="16" font-weight="700" fill="#4a2c14">Wild Weather Around the World</text>
+<text x="16" y="70" font-size="16" fill="#1971c2" font-weight="700">Floods</text><text x="150" y="70" font-size="15" fill="#333">heavy rains — many parts of the world</text>
+<text x="16" y="120" font-size="16" fill="#e8590c" font-weight="700">Droughts</text><text x="150" y="120" font-size="15" fill="#333">Brazil and Australia</text>
+<text x="16" y="170" font-size="16" fill="#c0392b" font-weight="700">Heat waves</text><text x="150" y="170" font-size="15" fill="#333">Europe — killed thousands</text>
+<text x="16" y="220" font-size="16" fill="#862e9c" font-weight="700">Storms</text><text x="150" y="220" font-size="15" fill="#333">more hurricanes and tornadoes, more power</text>
+<text x="16" y="270" font-size="15" fill="#666">2017 financial cost: 340 billion dollars</text></svg></div>
+<h3>时态侦探练习</h3><div id="skill"></div>
+<h3>⚡ 10 秒速读挑战</h3>
+<div class="card"><b>速读卡：Japan Flood 2018</b><p>Rain: over 100 centimeters · Died: at least 225 · 2017 cost: 340 billion dollars</p></div>
+<div id="speed"></div></section>
+
+<section class="mode" id="m-check"><h2>分层自查</h2><h3>知识点分层</h3><div class="tier"><b>必须掌握（目标词）</b><p>forecast · blame · financial · float · large · power · temperature · at least</p></div><div class="tier"><b>中考高频</b><p>cause · natural · likely · frequent · global · expert · predict · prepare</p></div><div class="tier"><b>先认识，不强求</b><p>flood · drought · hurricane · tornado · centimeter · billion</p></div>
+<h3>句型宝库</h3><div class="tier"><b>have caused / have been / have struck</b><p>现在完成时：过去发生、与现在有关（近年来一直如此）</p></div><div class="tier"><b>is changing / are asking</b><p>现在进行时：正在变化的情况</p></div><div class="tier"><b>floated / died / was</b><p>一般过去时：2018 年已结束的事件</p></div><div class="tier"><b>makes heat waves more likely</b><p>make + 宾语 + 形容词比较级：使……更可能</p></div><div class="tier"><b>cause more water to enter the air</b><p>cause + 宾语 + to do：导致……</p></div><div class="tier"><b>more power than ever before</b><p>than ever before：比以往任何时候都……</p></div><div class="tier"><b>are we to blame?</b><p>be to blame：应受责备（主动表被动）</p></div><div class="tier"><b>be likely to see</b><p>be likely to do：很可能做某事</p></div>
+<h3>终极自查（12 题）</h3><div id="final"></div></section>
+</main>
+<div id="popup"><button class="close" onclick="document.getElementById('popup').style.display='none'">✕</button>
+<b id="popWord"></b><div id="popGloss"></div><div id="popFam" class="fam"></div><div id="popEx" class="ex"></div>
+<button class="speak" id="popAudio">🔊 发音</button></div>
+<footer>LumiStone语言学苑出品<br>语言之中，遇见文化根脉 · Where Language Meets Heritage</footer>
+<script>
+const DATA={"mainIdea": [{"q": "Paragraph A is mainly about ___ .", "opts": [{"t": "a deadly flood in western Japan in 2018", "ok": 1}, {"t": "how scientists predict the weather"}, {"t": "why Japan has four seasons"}, {"t": "a heat wave in Europe"}], "note": ""}, {"q": "What does paragraph B mainly tell us?", "opts": [{"t": "Wild weather events are happening in many parts of the world", "ok": 1}, {"t": "Japan received over 100 centimeters of rain"}, {"t": "Scientists agree about global warming"}, {"t": "We need to be prepared"}], "note": ""}, {"q": "Paragraph C is mainly about ___ .", "opts": [{"t": "the questions people are asking about the weather", "ok": 1}, {"t": "the cost of weather events"}, {"t": "how hurricanes form"}, {"t": "the life of a scientist"}], "note": ""}, {"q": "What is the main idea of paragraph D?", "opts": [{"t": "Global warming is making wild weather worse", "ok": 1}, {"t": "Wild weather is only natural"}, {"t": "Rain is good for farms"}, {"t": "Temperatures never change"}], "note": ""}, {"q": "Paragraph E tells us that we should ___ .", "opts": [{"t": "stop the Earth from getting warmer and be prepared", "ok": 1}, {"t": "just stand there and take it"}, {"t": "move to another country"}, {"t": "stop watching the weather forecast"}], "note": ""}], "cards": [["forecast", "n./v. 预报", "fore- + cast"], ["blame", "v. 责备；归咎于", "be to blame"], ["financial", "adj. 财政的；金钱上的", "finance 财政"], ["float", "v. 漂浮", "反义词 sink"], ["large", "adj. 大的", "large areas 大片地区"], ["power", "n. 力量；威力", "powerful 强大的"], ["temperature", "n. 温度；气温", "higher temperatures"], ["at least", "至少", "at least 225"], ["flood", "n./v. 洪水；淹没", ""], ["drought", "n. 干旱", "反义词 flood"], ["hurricane", "n. 飓风", ""], ["tornado", "n. 龙卷风", ""], ["global", "adj. 全球的", "global warming 全球变暖"], ["likely", "adj. 很可能的", "be likely to do"], ["frequent", "adj. 频繁的", "frequently 频繁地"], ["natural", "adj. 自然的", "nature 自然"], ["expert", "n. 专家", ""], ["predict", "v. 预测", "prediction 预测"]], "vocab1": [{"q": "The weather ___ says it will rain tomorrow.", "opts": [{"t": "forecast", "ok": 1}, {"t": "blame"}, {"t": "power"}, {"t": "temperature"}], "note": ""}, {"q": "Don't ___ me for the bad weather. It is not my fault.", "opts": [{"t": "blame", "ok": 1}, {"t": "float"}, {"t": "forecast"}, {"t": "predict"}], "note": ""}, {"q": "Wood can ___ on water, but a stone cannot.", "opts": [{"t": "float", "ok": 1}, {"t": "blame"}, {"t": "forecast"}, {"t": "strike"}], "note": ""}, {"q": "The ___ cost of the flood was billions of dollars.", "opts": [{"t": "financial", "ok": 1}, {"t": "natural"}, {"t": "frequent"}, {"t": "large"}], "note": ""}, {"q": "The storm struck the coast with great ___ .", "opts": [{"t": "power", "ok": 1}, {"t": "temperature"}, {"t": "forecast"}, {"t": "blame"}], "note": ""}, {"q": "The ___ today is 35 degrees. It is very hot.", "opts": [{"t": "temperature", "ok": 1}, {"t": "power"}, {"t": "flood"}, {"t": "drought"}], "note": ""}, {"q": "___ areas of the city were under water.", "opts": [{"t": "Large", "ok": 1}, {"t": "Frequent"}, {"t": "Natural"}, {"t": "Financial"}], "note": ""}, {"q": "___ 225 people died in the flood. The number may be higher.", "opts": [{"t": "At least", "ok": 1}, {"t": "At last"}, {"t": "At first"}, {"t": "At once"}], "note": ""}], "vocab2": [{"q": "Heavy rain caused a ___ in the town.", "opts": [{"t": "flood", "ok": 1}, {"t": "drought"}, {"t": "forecast"}, {"t": "temperature"}], "note": ""}, {"q": "There was no rain for months. It was a long ___ .", "opts": [{"t": "drought", "ok": 1}, {"t": "flood"}, {"t": "hurricane"}, {"t": "wave"}], "note": ""}, {"q": "A ___ hit Florida with strong winds and heavy rain.", "opts": [{"t": "hurricane", "ok": 1}, {"t": "drought"}, {"t": "forecast"}, {"t": "expert"}], "note": ""}, {"q": "___ warming makes heat waves more likely.", "opts": [{"t": "Global", "ok": 1}, {"t": "Natural"}, {"t": "Frequent"}, {"t": "Financial"}], "note": ""}, {"q": "We are ___ to see more wild weather in the future.", "opts": [{"t": "likely", "ok": 1}, {"t": "natural"}, {"t": "large"}, {"t": "financial"}], "note": ""}, {"q": "Rain is heavier and more ___ than before.", "opts": [{"t": "frequent", "ok": 1}, {"t": "natural"}, {"t": "large"}, {"t": "global"}], "note": ""}], "match": [["forecast", "a report that says what the weather will be like"], ["blame", "to say someone caused something bad"], ["float", "to stay on top of water"], ["power", "strength or force"], ["temperature", "how hot or cold something is"], ["financial", "about money"]], "rebuild": [[["Cars and trucks", "floated", "down the streets."], "float 漂浮"], [["At least 225 people died,", "and millions had to", "leave their homes."], "at least 至少；have to 不得不"], [["Heavy rains", "have caused floods", "in many parts of the world."], "现在完成时 have caused：已经造成"], [["They have struck", "with more power", "than ever before."], "than ever before：比以往任何时候都……"], [["This global warming", "makes heat waves", "more likely."], "make + 宾语 + 形容词：使……更可能"], [["The higher temperatures", "also cause more water", "to enter the air."], "cause sb./sth. to do：导致……做"], [["We also need to be prepared,", "to do things", "that will help save lives."], "be prepared：做好准备"]], "reading": [{"q": "When did the flood in western Japan happen?", "opts": [{"t": "In July 2018", "ok": 1}, {"t": "In June 2017"}, {"t": "In July 2017"}, {"t": "In June 2019"}], "note": ""}, {"q": "How much rain did some areas of Japan receive?", "opts": [{"t": "Over 100 centimeters", "ok": 1}, {"t": "Over 10 centimeters"}, {"t": "About 225 centimeters"}, {"t": "340 centimeters"}], "note": ""}, {"q": "At least how many people died in the Japan flood?", "opts": [{"t": "225", "ok": 1}, {"t": "100"}, {"t": "340"}, {"t": "1,000"}], "note": ""}, {"q": "Which two countries had droughts?", "opts": [{"t": "Brazil and Australia", "ok": 1}, {"t": "Japan and Europe"}, {"t": "Brazil and Japan"}, {"t": "Australia and Europe"}], "note": ""}, {"q": "Where have heat waves killed thousands?", "opts": [{"t": "In Europe", "ok": 1}, {"t": "In Brazil"}, {"t": "In Japan"}, {"t": "In Australia"}], "note": ""}, {"q": "What was the financial cost of weather events in 2017?", "opts": [{"t": "340 billion dollars", "ok": 1}, {"t": "225 billion dollars"}, {"t": "100 billion dollars"}, {"t": "340 million dollars"}], "note": ""}, {"q": "What do most scientists agree on?", "opts": [{"t": "Human activity has made the Earth warmer", "ok": 1}, {"t": "Wild weather is only natural"}, {"t": "The Earth is getting colder"}, {"t": "Humans cannot change the weather"}], "note": ""}, {"q": "Why does more water enter the air?", "opts": [{"t": "Because temperatures are higher", "ok": 1}, {"t": "Because there are more hurricanes"}, {"t": "Because people use more water"}, {"t": "Because the sea is smaller"}], "note": ""}, {"q": "What does global warming do to rain?", "opts": [{"t": "It makes rain heavier and more frequent", "ok": 1}, {"t": "It stops rain completely"}, {"t": "It makes rain lighter"}, {"t": "It only rains in Japan"}], "note": ""}, {"q": "Who said we don't have to just stand there and take it?", "opts": [{"t": "Michael Oppenheimer", "ok": 1}, {"t": "A weather forecaster in Japan"}, {"t": "A farmer in Brazil"}, {"t": "An expert in Europe"}], "note": ""}], "numbers": [{"q": "2018 — What happened in western Japan in this year?", "opts": [{"t": "A flood killed at least 225 people", "ok": 1}, {"t": "A drought killed thousands"}, {"t": "A hurricane hit Florida"}, {"t": "The weather cost 340 billion dollars"}], "note": ""}, {"q": "100 — What does this number tell us?", "opts": [{"t": "Some areas received over 100 centimeters of rain", "ok": 1}, {"t": "100 people died in the flood"}, {"t": "The temperature was 100 degrees"}, {"t": "100 buildings were washed away"}], "note": ""}, {"q": "225 — What does this number mean?", "opts": [{"t": "At least 225 people died in the flood", "ok": 1}, {"t": "225 buildings were flooded"}, {"t": "Rain fell for 225 days"}, {"t": "225 trucks floated away"}], "note": ""}, {"q": "2017 — What is true about this year?", "opts": [{"t": "Weather events cost 340 billion dollars", "ok": 1}, {"t": "Japan had its worst flood"}, {"t": "Europe had no heat waves"}, {"t": "Scientists stopped global warming"}], "note": ""}, {"q": "340 billion — What does this number describe?", "opts": [{"t": "The financial cost of weather events in 2017", "ok": 1}, {"t": "The number of people who left home"}, {"t": "The amount of rain in Japan"}, {"t": "The cost of one hurricane"}], "note": ""}], "order": ["The forecast predicted heavy rain in western Japan (late June 2018)", "Large areas of Japan were flooded (mid-July 2018)", "Millions of people had to leave their homes", "Experts say: stop the warming and be prepared"], "skill": [{"q": "“The weather is changing.” Which tense is this?", "opts": [{"t": "Present continuous — a changing situation", "ok": 1}, {"t": "Simple past — a finished event"}, {"t": "Simple present — a fact"}, {"t": "Present perfect — a recent event"}], "note": ""}, {"q": "“Cars and trucks floated down the streets.” Which tense is this?", "opts": [{"t": "Simple past — a finished past event", "ok": 1}, {"t": "Present continuous — a changing situation"}, {"t": "Simple present — a fact"}, {"t": "Present perfect — a recent event"}], "note": ""}, {"q": "“Heavy rains have caused floods.” Which tense is this?", "opts": [{"t": "Present perfect — recent events with results now", "ok": 1}, {"t": "Simple past — one finished event"}, {"t": "Present continuous — happening now"}, {"t": "Simple present — a general fact"}], "note": ""}, {"q": "“Wild weather is natural.” Which tense is this?", "opts": [{"t": "Simple present — a fact", "ok": 1}, {"t": "Present continuous — a changing situation"}, {"t": "Simple past — a finished event"}, {"t": "Present perfect — a recent event"}], "note": ""}, {"q": "“People are asking questions.” What does the tense show?", "opts": [{"t": "A situation that is changing / happening around now", "ok": 1}, {"t": "A finished event in 2018"}, {"t": "A fact that is always true"}, {"t": "An event that will never happen"}], "note": ""}], "speed": [{"q": "How much rain fell in some areas of Japan?", "opts": [{"t": "Over 100 centimeters", "ok": 1}, {"t": "Over 10 centimeters"}, {"t": "225 centimeters"}, {"t": "340 centimeters"}], "note": ""}, {"q": "How many people died, at least?", "opts": [{"t": "225", "ok": 1}, {"t": "100"}, {"t": "340"}, {"t": "1,000"}], "note": ""}, {"q": "What did weather events cost in 2017?", "opts": [{"t": "340 billion dollars", "ok": 1}, {"t": "225 billion dollars"}, {"t": "100 billion dollars"}, {"t": "34 billion dollars"}], "note": ""}], "final": [{"q": "The weather ___ predicted heavy rain.", "opts": [{"t": "forecast", "ok": 1}, {"t": "blame"}, {"t": "power"}, {"t": "temperature"}], "note": ""}, {"q": "Cars and trucks ___ down the streets.", "opts": [{"t": "floated", "ok": 1}, {"t": "blamed"}, {"t": "predicted"}, {"t": "struck"}], "note": ""}, {"q": "___ 225 people died in the flood.", "opts": [{"t": "At least", "ok": 1}, {"t": "At last"}, {"t": "At first"}, {"t": "At once"}], "note": ""}, {"q": "There have been ___ in Brazil and Australia.", "opts": [{"t": "droughts", "ok": 1}, {"t": "floods"}, {"t": "hurricanes"}, {"t": "heat waves"}], "note": ""}, {"q": "Heat waves in Europe have killed ___ .", "opts": [{"t": "thousands", "ok": 1}, {"t": "millions of dollars"}, {"t": "100 centimeters"}, {"t": "experts"}], "note": ""}, {"q": "The ___ cost in 2017 was 340 billion dollars.", "opts": [{"t": "financial", "ok": 1}, {"t": "natural"}, {"t": "frequent"}, {"t": "global"}], "note": ""}, {"q": "Is this natural, or are we to ___ ?", "opts": [{"t": "blame", "ok": 1}, {"t": "float"}, {"t": "forecast"}, {"t": "predict"}], "note": ""}, {"q": "Human activity has made the Earth ___ .", "opts": [{"t": "warmer", "ok": 1}, {"t": "colder"}, {"t": "smaller"}, {"t": "quieter"}], "note": ""}, {"q": "Higher ___ cause more water to enter the air.", "opts": [{"t": "temperatures", "ok": 1}, {"t": "forecasts"}, {"t": "droughts"}, {"t": "experts"}], "note": ""}, {"q": "Rain is heavier and more ___ now.", "opts": [{"t": "frequent", "ok": 1}, {"t": "natural"}, {"t": "financial"}, {"t": "large"}], "note": ""}, {"q": "We're ___ to see more wild weather.", "opts": [{"t": "likely", "ok": 1}, {"t": "natural"}, {"t": "global"}, {"t": "financial"}], "note": ""}, {"q": "“The weather is changing” uses the present continuous to show ___ .", "opts": [{"t": "a changing situation", "ok": 1}, {"t": "a finished past event"}, {"t": "a general fact"}, {"t": "a future plan"}], "note": ""}], "examples": {"forecast": "The forecast says it will rain tomorrow.", "blame": "Don't blame me for the bad weather.", "financial": "The financial cost was very high.", "float": "Wood can float on water.", "large": "Large areas were flooded.", "power": "The storm struck with great power.", "temperature": "The temperature is higher today.", "flood": "The flood covered the streets.", "drought": "The drought lasted for months.", "hurricane": "The hurricane hit Florida in 2017.", "tornado": "A tornado can destroy houses.", "global": "Global warming is a serious problem.", "likely": "We are likely to see more rain.", "frequent": "Rain is more frequent now.", "natural": "Wild weather is natural.", "expert": "Experts say we must be prepared.", "predict": "Scientists predict heavier rain.", "prepare": "We need to be prepared.", "at least": "At least 225 people died."}};
+window.__posLog=[];  /* QC: correct-option position per render */
+function shuffle(a){a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]];}return a;}
+const KEY='ref10a_stars';
+let stars=new Set(JSON.parse(localStorage.getItem(KEY)||'[]'));
+function award(id){if(!stars.has(id)){stars.add(id);localStorage.setItem(KEY,JSON.stringify([...stars]));document.getElementById('starCount').textContent=stars.size;}}
+document.getElementById('starCount').textContent=stars.size;
+let curAudio=null;
+function play(name){if(curAudio)curAudio.pause();curAudio=new Audio('assets/audio/'+name+'.mp3');curAudio.play().catch(()=>{});}
+document.addEventListener('click',e=>{
+  const s=e.target.closest('[data-audio]');
+  if(s&&!e.target.closest('button.w')){play(s.dataset.audio);
+    if(s.classList.contains('sent')){document.querySelectorAll('.sent.playing').forEach(x=>x.classList.remove('playing'));s.classList.add('playing');}}
+  const w=e.target.closest('button.w');
+  if(w){const p=document.getElementById('popup');p.style.display='block';
+    document.getElementById('popWord').textContent=w.dataset.lemma;
+    document.getElementById('popGloss').textContent=w.dataset.gloss;
+    document.getElementById('popFam').textContent=w.dataset.fam||'';
+    const ex=DATA.examples[w.dataset.lemma];
+    document.getElementById('popEx').textContent=ex||'';
+    document.getElementById('popAudio').onclick=()=>play('w_'+w.dataset.lemma.replace(/ /g,'_'));
+    play('w_'+w.dataset.lemma.replace(/ /g,'_'));}
+});
+window.showMode=function(id,btn){document.querySelectorAll('section.mode').forEach(s=>s.classList.remove('on'));
+  document.querySelectorAll('nav button').forEach(x=>x.classList.remove('on'));
+  document.getElementById(id).classList.add('on');if(btn)btn.classList.add('on');window.scrollTo(0,0);};
+window.addEventListener('error',function(e){var d=document.getElementById('diag');
+  if(d){d.style.display='block';d.style.background='#ffe3e3';d.textContent='程序出错：'+e.message+' 请截图发给老师。';}});
+/* ---- generic choice renderer: options shuffled EVERY render ---- */
+function renderChoice(box,q,starId,onDone){
+  const opts=shuffle(q.opts);
+  window.__posLog.push(opts.findIndex(o=>o.ok));
+  const wrap=document.createElement('div');
+  const qt=document.createElement('div');qt.className='q';qt.textContent=q.q;wrap.appendChild(qt);
+  const fb=document.createElement('div');fb.className='fb';
+  let done=false;
+  opts.forEach(o=>{const b=document.createElement('button');b.className='opt';b.textContent=o.t;
+    b.onclick=()=>{if(done)return;
+      if(o.ok){done=true;b.classList.add('right');fb.textContent='✅ 答对了！'+(q.note||'');play('fb_yes');award(starId);if(onDone)onDone(true);}
+      else{b.classList.add('wrong');fb.textContent='❌ 再想想';play('fb_try');}};
+    wrap.appendChild(b);});
+  wrap.appendChild(fb);box.appendChild(wrap);return wrap;
+}
+function renderQuiz(boxId,qs,prefix,shuffleQs=true){
+  const box=document.getElementById(boxId);
+  const order=shuffleQs?shuffle(qs.map((q,i)=>[q,i])):qs.map((q,i)=>[q,i]);
+  order.forEach(([q,i])=>renderChoice(box,q,prefix+i));
+}
+document.querySelectorAll('[data-check]').forEach((el,i)=>renderChoice(el,DATA.mainIdea[i],'mi'+i));
+renderQuiz('vocab1',DATA.vocab1,'v1_');
+renderQuiz('vocab2',DATA.vocab2,'v2_');
+renderQuiz('reading',DATA.reading,'r_');
+renderQuiz('numbers',DATA.numbers,'n_');
+renderQuiz('skill',DATA.skill,'sk_',false);
+renderQuiz('final',DATA.final,'f_');
+
+/* matching: definitions shuffled */
+(function(){
+  const box=document.getElementById('match');
+  const defs=shuffle(DATA.match.map((m,i)=>({d:m[1],i})));
+  window.__posLog.push(-1);
+  let sel=null;const solved=new Set();
+  const wrow=document.createElement('div'),drow=document.createElement('div');
+  DATA.match.forEach((m,i)=>{const c=document.createElement('button');c.className='chip';c.textContent=m[0];
+    c.onclick=()=>{if(solved.has(i))return;sel=i;wrow.querySelectorAll('.chip').forEach(x=>x.classList.remove('sel'));c.classList.add('sel');};
+    wrow.appendChild(c);});
+  defs.forEach(o=>{const b=document.createElement('button');b.className='opt';b.textContent=o.d;
+    b.onclick=()=>{if(sel===null||solved.has(o.i))return;
+      if(sel===o.i){solved.add(o.i);b.classList.add('right');award('m_'+o.i);play('fb_yes');
+        wrow.children[o.i].classList.add('used');sel=null;}
+      else{b.classList.add('wrong');play('fb_try');setTimeout(()=>b.classList.remove('wrong'),700);}};
+    drow.appendChild(b);});
+  box.appendChild(wrow);box.appendChild(drow);
+})();
+
+/* sentence rebuild: chips shuffled */
+(function(){
+  const box=document.getElementById('rebuild');
+  DATA.rebuild.forEach((item,idx)=>{
+    const [chunks,note]=item;
+    const wrap=document.createElement('div');wrap.className='card';
+    wrap.innerHTML='<div class="q">第 '+(idx+1)+' 句</div>';
+    const slot=document.createElement('div');slot.className='slot';
+    const pool=document.createElement('div');const fb=document.createElement('div');fb.className='fb';
+    let picked=[];
+    shuffle(chunks).forEach(c=>{const b=document.createElement('button');b.className='chip';b.textContent=c;
+      b.onclick=()=>{picked.push(c);b.classList.add('used');slot.textContent=picked.join(' ');
+        if(picked.length===chunks.length){
+          if(picked.join('|')===chunks.join('|')){fb.textContent='✅ 拼对了！'+note;play('fb_yes');award('rb'+idx);}
+          else{fb.textContent='❌ 顺序不对，已重置，再试一次';play('fb_try');
+            picked=[];slot.textContent='';pool.querySelectorAll('.chip').forEach(x=>x.classList.remove('used'));}}};
+      pool.appendChild(b);});
+    const reset=document.createElement('button');reset.className='act';reset.textContent='重来';
+    reset.onclick=()=>{picked=[];slot.textContent='';pool.querySelectorAll('.chip').forEach(x=>x.classList.remove('used'));};
+    wrap.appendChild(slot);wrap.appendChild(pool);wrap.appendChild(reset);wrap.appendChild(fb);
+    box.appendChild(wrap);
+  });
+})();
+
+/* ordering challenge: events shuffled */
+(function(){
+  const box=document.getElementById('order');
+  const fb=document.createElement('div');fb.className='fb';
+  let next=0;
+  shuffle(DATA.order.map((t,i)=>({t,i}))).forEach(o=>{
+    const b=document.createElement('button');b.className='opt';b.textContent=o.t;
+    b.onclick=()=>{if(o.i===next){b.classList.add('right');next++;
+        if(next===DATA.order.length){fb.textContent='✅ 顺序全对！';play('fb_done');
+          award('ord1');award('ord2');award('ord3');}}
+      else{b.classList.add('wrong');fb.textContent='❌ 顺序不对，从头再来';play('fb_try');
+        next=0;box.querySelectorAll('.opt').forEach(x=>x.classList.remove('right','wrong'));}};
+    box.appendChild(b);});
+  box.appendChild(fb);
+})();
+
+/* speed challenge: 10s timer, options shuffled */
+(function(){
+  const box=document.getElementById('speed');
+  DATA.speed.forEach((q,i)=>{
+    const start=document.createElement('button');start.className='act';
+    start.textContent='开始第 '+(i+1)+' 题（10 秒）';
+    const holder=document.createElement('div');
+    start.onclick=()=>{start.remove();
+      const t=document.createElement('div');t.className='timer';let left=10;t.textContent='⏱ '+left;
+      holder.appendChild(t);
+      const iv=setInterval(()=>{left--;t.textContent='⏱ '+left;
+        if(left<=0){clearInterval(iv);t.textContent='⏱ 时间到！再点一次重来';
+          holder.querySelectorAll('.opt').forEach(b=>b.disabled=true);}},1000);
+      renderChoice(holder,q,'sp'+i,()=>clearInterval(iv));};
+    box.appendChild(start);box.appendChild(holder);
+  });
+})();
+var _d=document.getElementById('diag');if(_d)_d.style.display='none';
+</script></body></html>
