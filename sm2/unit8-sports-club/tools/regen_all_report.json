@@ -1,0 +1,1217 @@
+{
+ "title": {
+  "text": "Super Minds 2, Unit 8. Sports club!",
+  "speed": 0.85,
+  "gain_db": 0.54
+ },
+ "mode_vocab": {
+  "text": "Word Explorer. Tap a card and listen!",
+  "speed": 0.85,
+  "gain_db": 0.78
+ },
+ "mode_workshop": {
+  "text": "Sentence Workshop. Build and spell!",
+  "speed": 0.85,
+  "gain_db": 0.78
+ },
+ "mode_story": {
+  "text": "Story Time. The football club.",
+  "speed": 0.85,
+  "gain_db": 0.75
+ },
+ "mode_games": {
+  "text": "Game Zone. Play and win stars!",
+  "speed": 0.85,
+  "gain_db": 0.71
+ },
+ "mode_quiz": {
+  "text": "Challenge Quiz. Show what you know!",
+  "speed": 0.85,
+  "gain_db": 0.76
+ },
+ "g_scramble": {
+  "text": "Word Scramble. Tap the letters in order!",
+  "speed": 0.85,
+  "gain_db": 0.75
+ },
+ "g_memory": {
+  "text": "Memory Match. Find the pairs!",
+  "speed": 0.85,
+  "gain_db": 0.25
+ },
+ "g_listen": {
+  "text": "Listen and Tap. Listen and tap the right one!",
+  "speed": 0.85,
+  "gain_db": 0.74
+ },
+ "fb_great": {
+  "text": "Great job!",
+  "speed": 0.85,
+  "gain_db": -0.31
+ },
+ "fb_yes": {
+  "text": "Yes! That's right!",
+  "speed": 0.85,
+  "gain_db": 0.26
+ },
+ "fb_try": {
+  "text": "Try again!",
+  "speed": 0.85,
+  "gain_db": -0.03
+ },
+ "fb_done": {
+  "text": "Great job! You did it!",
+  "speed": 0.85,
+  "gain_db": 0.48
+ },
+ "fb_perfect": {
+  "text": "Perfect! Well done!",
+  "speed": 0.85,
+  "gain_db": 0.47
+ },
+ "q_listen": {
+  "text": "Listen!",
+  "speed": 0.85,
+  "gain_db": -0.47
+ },
+ "q_where": {
+  "text": "What do we need to play sports?",
+  "speed": 0.85,
+  "gain_db": 0.37
+ },
+ "w_football": {
+  "text": "football",
+  "speed": 0.85,
+  "gain_db": -0.9
+ },
+ "x_football": {
+  "text": "I like playing football.",
+  "speed": 0.85,
+  "gain_db": 0.71
+ },
+ "w_basketball": {
+  "text": "basketball",
+  "speed": 0.85,
+  "gain_db": -0.29
+ },
+ "x_basketball": {
+  "text": "Playing basketball is exciting.",
+  "speed": 0.85,
+  "gain_db": 0.75
+ },
+ "w_tennis": {
+  "text": "tennis",
+  "speed": 0.85,
+  "gain_db": -0.54
+ },
+ "x_tennis": {
+  "text": "Playing tennis is difficult.",
+  "speed": 0.85,
+  "gain_db": 0.87
+ },
+ "w_tabletennis": {
+  "text": "table tennis",
+  "speed": 0.85,
+  "gain_db": 0.22
+ },
+ "x_tabletennis": {
+  "text": "We play table tennis at school.",
+  "speed": 0.85,
+  "gain_db": 1.13
+ },
+ "w_badminton": {
+  "text": "badminton",
+  "speed": 0.85,
+  "gain_db": -0.28
+ },
+ "x_badminton": {
+  "text": "Badminton is fun.",
+  "speed": 0.85,
+  "gain_db": 0.33
+ },
+ "w_swimming": {
+  "text": "swimming",
+  "speed": 0.85,
+  "gain_db": -0.93
+ },
+ "x_swimming": {
+  "text": "Swimming is fun.",
+  "speed": 0.85,
+  "gain_db": -0.2
+ },
+ "w_baseball": {
+  "text": "baseball",
+  "speed": 0.85,
+  "gain_db": -0.84
+ },
+ "x_baseball": {
+  "text": "Playing baseball is great.",
+  "speed": 0.85,
+  "gain_db": 0.67
+ },
+ "w_volleyball": {
+  "text": "volleyball",
+  "speed": 0.85,
+  "gain_db": -0.31
+ },
+ "x_volleyball": {
+  "text": "We play volleyball on the beach.",
+  "speed": 0.85,
+  "gain_db": 1.17
+ },
+ "w_hockey": {
+  "text": "hockey",
+  "speed": 0.85,
+  "gain_db": -0.52
+ },
+ "x_hockey": {
+  "text": "Playing hockey is exciting.",
+  "speed": 0.85,
+  "gain_db": 0.89
+ },
+ "w_athletics": {
+  "text": "athletics",
+  "speed": 0.85,
+  "gain_db": -0.21
+ },
+ "x_athletics": {
+  "text": "Doing athletics is great.",
+  "speed": 0.85,
+  "gain_db": 0.77
+ },
+ "w_fun": {
+  "text": "fun",
+  "speed": 0.76,
+  "gain_db": -0.97
+ },
+ "x_fun": {
+  "text": "Swimming is fun.",
+  "speed": 0.85,
+  "copied_from": "x_swimming.mp3"
+ },
+ "w_great": {
+  "text": "great",
+  "speed": 0.85,
+  "gain_db": -1.16
+ },
+ "x_great": {
+  "text": "Dancing is great.",
+  "speed": 0.85,
+  "gain_db": 0.44
+ },
+ "w_exciting": {
+  "text": "exciting",
+  "speed": 0.85,
+  "gain_db": -0.09
+ },
+ "x_exciting": {
+  "text": "Playing football is exciting.",
+  "speed": 0.85,
+  "gain_db": 0.67
+ },
+ "w_easy": {
+  "text": "easy",
+  "speed": 0.85,
+  "gain_db": -0.35
+ },
+ "x_easy": {
+  "text": "Singing is easy.",
+  "speed": 0.85,
+  "gain_db": 0.21
+ },
+ "w_difficult": {
+  "text": "difficult",
+  "speed": 0.85,
+  "gain_db": -0.47
+ },
+ "x_difficult": {
+  "text": "Playing tennis is difficult.",
+  "speed": 0.85,
+  "copied_from": "x_tennis.mp3"
+ },
+ "w_boring": {
+  "text": "boring",
+  "speed": 0.85,
+  "gain_db": -1.05
+ },
+ "x_boring": {
+  "text": "Table tennis is boring.",
+  "speed": 0.85,
+  "gain_db": 1.2
+ },
+ "w_ball": {
+  "text": "ball",
+  "speed": 0.85,
+  "gain_db": -1.29
+ },
+ "x_ball": {
+  "text": "We need a ball to play football.",
+  "speed": 0.85,
+  "gain_db": 0.06
+ },
+ "w_racket": {
+  "text": "racket",
+  "speed": 0.85,
+  "gain_db": -0.67
+ },
+ "x_racket": {
+  "text": "We need a racket to play tennis.",
+  "speed": 0.85,
+  "gain_db": 0.04
+ },
+ "w_bat": {
+  "text": "bat",
+  "speed": 0.76,
+  "gain_db": -0.66
+ },
+ "x_bat": {
+  "text": "We need a bat to play baseball.",
+  "speed": 0.85,
+  "gain_db": 0.06
+ },
+ "w_net": {
+  "text": "net",
+  "speed": 0.76,
+  "gain_db": -1.22
+ },
+ "x_net": {
+  "text": "The net is in the middle.",
+  "speed": 0.85,
+  "gain_db": 0.29
+ },
+ "w_goggles": {
+  "text": "goggles",
+  "speed": 0.85,
+  "gain_db": -0.12
+ },
+ "x_goggles": {
+  "text": "I wear goggles when I swim.",
+  "speed": 0.85,
+  "gain_db": -0.06
+ },
+ "w_board": {
+  "text": "board",
+  "speed": 0.85,
+  "gain_db": -1.51
+ },
+ "x_board": {
+  "text": "The board is on the water.",
+  "speed": 0.85,
+  "gain_db": 0.82
+ },
+ "w_go": {
+  "text": "go",
+  "speed": 0.76,
+  "gain_db": -0.76
+ },
+ "x_go": {
+  "text": "Let's go to the park.",
+  "speed": 0.85,
+  "gain_db": -0.13
+ },
+ "w_no": {
+  "text": "no",
+  "speed": 0.76,
+  "gain_db": -0.01
+ },
+ "x_no": {
+  "text": "No, thank you.",
+  "speed": 0.85,
+  "gain_db": -0.47
+ },
+ "w_so": {
+  "text": "so",
+  "speed": 0.76,
+  "gain_db": -0.28
+ },
+ "x_so": {
+  "text": "So do I.",
+  "speed": 0.85,
+  "gain_db": -0.51
+ },
+ "w_boat": {
+  "text": "boat",
+  "speed": 0.85,
+  "gain_db": -1.65
+ },
+ "x_boat": {
+  "text": "The boat is on the sea.",
+  "speed": 0.85,
+  "gain_db": 0.34
+ },
+ "w_coat": {
+  "text": "coat",
+  "speed": 0.85,
+  "gain_db": -1.63
+ },
+ "x_coat": {
+  "text": "I wear a coat in winter.",
+  "speed": 0.85,
+  "gain_db": 0.9
+ },
+ "w_goat": {
+  "text": "goat",
+  "speed": 0.85,
+  "gain_db": -1.77
+ },
+ "x_goat": {
+  "text": "The goat is on the hill.",
+  "speed": 0.85,
+  "gain_db": 0.55
+ },
+ "w_nose": {
+  "text": "nose",
+  "speed": 0.85,
+  "gain_db": -1.08
+ },
+ "x_nose": {
+  "text": "Touch your nose.",
+  "speed": 0.85,
+  "gain_db": 0.17
+ },
+ "w_home": {
+  "text": "home",
+  "speed": 0.85,
+  "gain_db": -1.51
+ },
+ "x_home": {
+  "text": "I go home at five.",
+  "speed": 0.85,
+  "gain_db": 0.81
+ },
+ "w_rose": {
+  "text": "rose",
+  "speed": 0.85,
+  "gain_db": -0.44
+ },
+ "x_rose": {
+  "text": "The rose is red.",
+  "speed": 0.85,
+  "gain_db": 0.01
+ },
+ "L_A": {
+  "text": "The letter A.",
+  "speed": 0.85,
+  "gain_db": 0.08
+ },
+ "L_B": {
+  "text": "The letter B.",
+  "speed": 0.85,
+  "gain_db": -0.2
+ },
+ "L_C": {
+  "text": "The letter C.",
+  "speed": 0.85,
+  "gain_db": -0.54
+ },
+ "L_D": {
+  "text": "The letter D.",
+  "speed": 0.85,
+  "gain_db": -0.17
+ },
+ "L_E": {
+  "text": "The letter E.",
+  "speed": 0.85,
+  "gain_db": -0.28
+ },
+ "L_F": {
+  "text": "The letter F.",
+  "speed": 0.85,
+  "gain_db": 0.02
+ },
+ "L_G": {
+  "text": "The letter G.",
+  "speed": 0.85,
+  "gain_db": -0.29
+ },
+ "L_H": {
+  "text": "The letter H.",
+  "speed": 0.85,
+  "gain_db": -0.2
+ },
+ "L_I": {
+  "text": "The letter I.",
+  "speed": 0.85,
+  "gain_db": 0.21
+ },
+ "L_J": {
+  "text": "The letter J.",
+  "speed": 0.85,
+  "gain_db": -0.2
+ },
+ "L_K": {
+  "text": "The letter K.",
+  "speed": 0.85,
+  "gain_db": -0.4
+ },
+ "L_L": {
+  "text": "The letter L.",
+  "speed": 0.85,
+  "gain_db": 0.05
+ },
+ "L_M": {
+  "text": "The letter M.",
+  "speed": 0.85,
+  "gain_db": 0.03
+ },
+ "L_N": {
+  "text": "The letter N.",
+  "speed": 0.85,
+  "gain_db": 0.2
+ },
+ "L_O": {
+  "text": "The letter O.",
+  "speed": 0.85,
+  "gain_db": 0.41
+ },
+ "L_P": {
+  "text": "The letter P.",
+  "speed": 0.85,
+  "gain_db": -0.59
+ },
+ "L_Q": {
+  "text": "The letter Q.",
+  "speed": 0.85,
+  "gain_db": -0.26
+ },
+ "L_R": {
+  "text": "The letter R.",
+  "speed": 0.85,
+  "gain_db": 0.33
+ },
+ "L_S": {
+  "text": "The letter S.",
+  "speed": 0.85,
+  "gain_db": -0.16
+ },
+ "L_T": {
+  "text": "The letter T.",
+  "speed": 0.85,
+  "gain_db": -0.65
+ },
+ "L_U": {
+  "text": "The letter U.",
+  "speed": 0.85,
+  "gain_db": 0.42
+ },
+ "L_V": {
+  "text": "The letter V.",
+  "speed": 0.85,
+  "gain_db": -0.11
+ },
+ "L_W": {
+  "text": "The letter W.",
+  "speed": 0.85,
+  "gain_db": 0.82
+ },
+ "L_X": {
+  "text": "The letter X.",
+  "speed": 0.85,
+  "gain_db": -0.28
+ },
+ "L_Y": {
+  "text": "The letter Y.",
+  "speed": 0.85,
+  "gain_db": 0.4
+ },
+ "L_Z": {
+  "text": "The letter Z.",
+  "speed": 0.85,
+  "gain_db": -0.28
+ },
+ "lb_0": {
+  "text": "I like playing football.",
+  "speed": 0.85,
+  "copied_from": "x_football.mp3"
+ },
+ "lb_1": {
+  "text": "I like swimming in the sea.",
+  "speed": 0.85,
+  "gain_db": 0.78
+ },
+ "lb_2": {
+  "text": "She likes playing tennis.",
+  "speed": 0.85,
+  "gain_db": 0.85
+ },
+ "lb_3": {
+  "text": "What sport do you like doing?",
+  "speed": 0.85,
+  "gain_db": 0.16
+ },
+ "lb_4": {
+  "text": "We like playing badminton.",
+  "speed": 0.85,
+  "gain_db": 0.61
+ },
+ "lb_5": {
+  "text": "He likes playing table tennis.",
+  "speed": 0.85,
+  "gain_db": 0.68
+ },
+ "db_0": {
+  "text": "Swimming is fun.",
+  "speed": 0.85,
+  "copied_from": "x_swimming.mp3"
+ },
+ "db_1": {
+  "text": "Playing tennis is difficult.",
+  "speed": 0.85,
+  "copied_from": "x_tennis.mp3"
+ },
+ "db_2": {
+  "text": "Dancing is great.",
+  "speed": 0.85,
+  "copied_from": "x_great.mp3"
+ },
+ "db_3": {
+  "text": "Playing football is exciting.",
+  "speed": 0.85,
+  "copied_from": "x_exciting.mp3"
+ },
+ "db_4": {
+  "text": "Singing is easy.",
+  "speed": 0.85,
+  "copied_from": "x_easy.mp3"
+ },
+ "db_5": {
+  "text": "Playing baseball is boring.",
+  "speed": 0.85,
+  "gain_db": 0.9
+ },
+ "t_dance": {
+  "text": "Dance",
+  "speed": 0.85,
+  "gain_db": -1.09
+ },
+ "t_dancing": {
+  "text": "Dancing",
+  "speed": 0.85,
+  "gain_db": -0.95
+ },
+ "t_he": {
+  "text": "He",
+  "speed": 0.85,
+  "gain_db": -0.39
+ },
+ "t_i": {
+  "text": "I",
+  "speed": 0.85,
+  "gain_db": -0.24
+ },
+ "t_play": {
+  "text": "play",
+  "speed": 0.85,
+  "gain_db": -0.73
+ },
+ "t_playing": {
+  "text": "playing",
+  "speed": 0.85,
+  "gain_db": -0.76
+ },
+ "t_she": {
+  "text": "She",
+  "speed": 0.85,
+  "gain_db": -0.05
+ },
+ "t_sing": {
+  "text": "Sing",
+  "speed": 0.85,
+  "gain_db": -0.6
+ },
+ "t_singing": {
+  "text": "Singing",
+  "speed": 0.85,
+  "gain_db": -0.81
+ },
+ "t_swim": {
+  "text": "swim",
+  "speed": 0.85,
+  "gain_db": -1.07
+ },
+ "t_swimming": {
+  "text": "swimming",
+  "speed": 0.85,
+  "copied_from": "w_swimming.mp3"
+ },
+ "t_we": {
+  "text": "We",
+  "speed": 0.85,
+  "gain_db": -0.09
+ },
+ "t_what": {
+  "text": "What",
+  "speed": 0.85,
+  "gain_db": -1.9
+ },
+ "t_are": {
+  "text": "are",
+  "speed": 0.85,
+  "gain_db": -0.69
+ },
+ "t_badminton": {
+  "text": "badminton",
+  "speed": 0.85,
+  "copied_from": "w_badminton.mp3"
+ },
+ "t_baseball": {
+  "text": "baseball",
+  "speed": 0.85,
+  "copied_from": "w_baseball.mp3"
+ },
+ "t_boring": {
+  "text": "boring",
+  "speed": 0.85,
+  "copied_from": "w_boring.mp3"
+ },
+ "t_difficult": {
+  "text": "difficult",
+  "speed": 0.85,
+  "copied_from": "w_difficult.mp3"
+ },
+ "t_do": {
+  "text": "do",
+  "speed": 0.76,
+  "gain_db": -0.26
+ },
+ "t_does": {
+  "text": "does",
+  "speed": 0.85,
+  "gain_db": -0.74
+ },
+ "t_doing": {
+  "text": "doing",
+  "speed": 0.85,
+  "gain_db": -0.51
+ },
+ "t_easy": {
+  "text": "easy",
+  "speed": 0.85,
+  "copied_from": "w_easy.mp3"
+ },
+ "t_exciting": {
+  "text": "exciting",
+  "speed": 0.85,
+  "copied_from": "w_exciting.mp3"
+ },
+ "t_football": {
+  "text": "football",
+  "speed": 0.85,
+  "copied_from": "w_football.mp3"
+ },
+ "t_fun": {
+  "text": "fun",
+  "speed": 0.76,
+  "copied_from": "w_fun.mp3"
+ },
+ "t_great": {
+  "text": "great",
+  "speed": 0.85,
+  "copied_from": "w_great.mp3"
+ },
+ "t_in": {
+  "text": "in",
+  "speed": 0.85,
+  "gain_db": -0.9
+ },
+ "t_is": {
+  "text": "is",
+  "speed": 0.76,
+  "gain_db": 0.6
+ },
+ "t_like": {
+  "text": "like",
+  "speed": 0.85,
+  "gain_db": -1.41
+ },
+ "t_likes": {
+  "text": "likes",
+  "speed": 0.85,
+  "gain_db": -1.51
+ },
+ "t_plays": {
+  "text": "plays",
+  "speed": 0.85,
+  "gain_db": -0.75
+ },
+ "t_sea": {
+  "text": "sea",
+  "speed": 0.85,
+  "gain_db": -0.53
+ },
+ "t_sport": {
+  "text": "sport",
+  "speed": 0.85,
+  "gain_db": -1.48
+ },
+ "t_table": {
+  "text": "table",
+  "speed": 0.85,
+  "gain_db": -0.78
+ },
+ "t_tennis": {
+  "text": "tennis",
+  "speed": 0.85,
+  "copied_from": "w_tennis.mp3"
+ },
+ "t_the": {
+  "text": "the",
+  "speed": 0.85,
+  "gain_db": -0.47
+ },
+ "t_you": {
+  "text": "you",
+  "speed": 0.85,
+  "gain_db": -0.61
+ },
+ "st_0_0": {
+  "text": "Flash loves playing football.",
+  "speed": 0.85,
+  "gain_db": 1.02
+ },
+ "st_0_1": {
+  "text": "\"Can I join the football team?\" she asks.",
+  "speed": 0.85,
+  "gain_db": 0.57
+ },
+ "st_0_2": {
+  "text": "But the boys' team is full.",
+  "speed": 0.85,
+  "gain_db": 0.5
+ },
+ "stq_0": {
+  "text": "What does Flash love playing?",
+  "speed": 0.85,
+  "gain_db": 0.99
+ },
+ "sto_0_0": {
+  "text": "Football.",
+  "speed": 0.85,
+  "gain_db": -0.8
+ },
+ "sto_0_1": {
+  "text": "Table tennis.",
+  "speed": 0.85,
+  "gain_db": 0.22
+ },
+ "sto_0_2": {
+  "text": "Tennis.",
+  "speed": 0.85,
+  "gain_db": -0.46
+ },
+ "st_1_0": {
+  "text": "Flash is sad.",
+  "speed": 0.85,
+  "gain_db": 0.58
+ },
+ "st_1_1": {
+  "text": "\"You can play table tennis,\" says Misty.",
+  "speed": 0.85,
+  "gain_db": 0.71
+ },
+ "st_1_2": {
+  "text": "\"Table tennis is boring. I like playing football.\"",
+  "speed": 0.85,
+  "gain_db": 1.0
+ },
+ "stq_1": {
+  "text": "How is Flash?",
+  "speed": 0.85,
+  "gain_db": -0.01
+ },
+ "sto_1_0": {
+  "text": "Sad.",
+  "speed": 0.85,
+  "gain_db": -0.27
+ },
+ "sto_1_1": {
+  "text": "Happy.",
+  "speed": 0.85,
+  "gain_db": -0.05
+ },
+ "sto_1_2": {
+  "text": "Tired.",
+  "speed": 0.85,
+  "gain_db": -0.49
+ },
+ "st_2_0": {
+  "text": "\"Let's start a new team!\" says Misty.",
+  "speed": 0.85,
+  "gain_db": 0.07
+ },
+ "st_2_1": {
+  "text": "Flash smiles. \"Great idea!\"",
+  "speed": 0.85,
+  "gain_db": 0.94
+ },
+ "st_2_2": {
+  "text": "Now they have a team too.",
+  "speed": 0.85,
+  "gain_db": 0.69
+ },
+ "stq_2": {
+  "text": "Who starts a new team with Flash?",
+  "speed": 0.85,
+  "gain_db": 0.29
+ },
+ "sto_2_0": {
+  "text": "Misty.",
+  "speed": 0.85,
+  "gain_db": -1.42
+ },
+ "sto_2_1": {
+  "text": "Thunder.",
+  "speed": 0.85,
+  "gain_db": -1.64
+ },
+ "sto_2_2": {
+  "text": "Whisper.",
+  "speed": 0.85,
+  "gain_db": -1.41
+ },
+ "st_3_0": {
+  "text": "Today is the match.",
+  "speed": 0.85,
+  "gain_db": 0.01
+ },
+ "st_3_1": {
+  "text": "The boys laugh. \"This is going to be easy!\"",
+  "speed": 0.85,
+  "gain_db": 0.71
+ },
+ "st_3_2": {
+  "text": "But Flash runs very fast.",
+  "speed": 0.85,
+  "gain_db": 1.64
+ },
+ "stq_3": {
+  "text": "What do the boys think?",
+  "speed": 0.85,
+  "gain_db": 0.23
+ },
+ "sto_3_0": {
+  "text": "It is going to be easy.",
+  "speed": 0.85,
+  "gain_db": 0.64
+ },
+ "sto_3_1": {
+  "text": "It is difficult.",
+  "speed": 0.85,
+  "gain_db": 0.31
+ },
+ "sto_3_2": {
+  "text": "It is boring.",
+  "speed": 0.85,
+  "gain_db": 0.21
+ },
+ "st_4_0": {
+  "text": "Flash kicks the ball. Goal!",
+  "speed": 0.85,
+  "gain_db": 0.62
+ },
+ "st_4_1": {
+  "text": "Then Misty kicks the ball. Goal!",
+  "speed": 0.85,
+  "gain_db": 0.13
+ },
+ "st_4_2": {
+  "text": "\"Great goals!\" says Whisper.",
+  "speed": 0.85,
+  "gain_db": 0.71
+ },
+ "stq_4": {
+  "text": "Who scores the first goal?",
+  "speed": 0.85,
+  "gain_db": 0.27
+ },
+ "sto_4_0": {
+  "text": "Flash.",
+  "speed": 0.85,
+  "gain_db": -0.24
+ },
+ "sto_4_1": {
+  "text": "Misty.",
+  "speed": 0.85,
+  "copied_from": "sto_2_0.mp3"
+ },
+ "sto_4_2": {
+  "text": "Thunder.",
+  "speed": 0.85,
+  "copied_from": "sto_2_1.mp3"
+ },
+ "st_5_0": {
+  "text": "The boys are surprised.",
+  "speed": 0.85,
+  "gain_db": 0.8
+ },
+ "st_5_1": {
+  "text": "\"You play very well!\" they say.",
+  "speed": 0.85,
+  "gain_db": 0.52
+ },
+ "st_5_2": {
+  "text": "Now everyone plays together.",
+  "speed": 0.85,
+  "gain_db": 1.07
+ },
+ "stq_5": {
+  "text": "What do they do now?",
+  "speed": 0.85,
+  "gain_db": 0.54
+ },
+ "sto_5_0": {
+  "text": "Play together.",
+  "speed": 0.85,
+  "gain_db": -0.25
+ },
+ "sto_5_1": {
+  "text": "Go home.",
+  "speed": 0.85,
+  "gain_db": -0.83
+ },
+ "sto_5_2": {
+  "text": "Play table tennis.",
+  "speed": 0.85,
+  "gain_db": 0.87
+ },
+ "zq_0": {
+  "text": "What is this?",
+  "speed": 0.85,
+  "gain_db": -1.06
+ },
+ "zo_0_0": {
+  "text": "football",
+  "speed": 0.85,
+  "copied_from": "w_football.mp3"
+ },
+ "zo_0_1": {
+  "text": "basketball",
+  "speed": 0.85,
+  "copied_from": "w_basketball.mp3"
+ },
+ "zo_0_2": {
+  "text": "tennis",
+  "speed": 0.85,
+  "copied_from": "w_tennis.mp3"
+ },
+ "zq_1": {
+  "text": "Listen and choose the word.",
+  "speed": 0.85,
+  "gain_db": 0.73
+ },
+ "zo_1_0": {
+  "text": "swimming",
+  "speed": 0.85,
+  "copied_from": "w_swimming.mp3"
+ },
+ "zo_1_1": {
+  "text": "athletics",
+  "speed": 0.85,
+  "copied_from": "w_athletics.mp3"
+ },
+ "zo_1_2": {
+  "text": "hockey",
+  "speed": 0.85,
+  "copied_from": "w_hockey.mp3"
+ },
+ "zq_2": {
+  "text": "I like blank football.",
+  "speed": 0.85,
+  "gain_db": 0.71
+ },
+ "zo_2_0": {
+  "text": "playing",
+  "speed": 0.85,
+  "copied_from": "t_playing.mp3"
+ },
+ "zo_2_1": {
+  "text": "play",
+  "speed": 0.85,
+  "copied_from": "t_play.mp3"
+ },
+ "zo_2_2": {
+  "text": "plays",
+  "speed": 0.85,
+  "copied_from": "t_plays.mp3"
+ },
+ "zq_3": {
+  "text": "What sport do you like blank?",
+  "speed": 0.85,
+  "gain_db": 0.04
+ },
+ "zo_3_0": {
+  "text": "doing",
+  "speed": 0.85,
+  "copied_from": "t_doing.mp3"
+ },
+ "zo_3_1": {
+  "text": "do",
+  "speed": 0.76,
+  "copied_from": "t_do.mp3"
+ },
+ "zo_3_2": {
+  "text": "does",
+  "speed": 0.85,
+  "copied_from": "t_does.mp3"
+ },
+ "zq_4": {
+  "text": "Swimming blank fun.",
+  "speed": 0.85,
+  "gain_db": 0.27
+ },
+ "zo_4_0": {
+  "text": "is",
+  "speed": 0.76,
+  "copied_from": "t_is.mp3"
+ },
+ "zo_4_1": {
+  "text": "are",
+  "speed": 0.85,
+  "copied_from": "t_are.mp3"
+ },
+ "zo_4_2": {
+  "text": "am",
+  "speed": 0.85,
+  "gain_db": -0.26
+ },
+ "zq_5": {
+  "text": "Playing tennis is blank.",
+  "speed": 0.85,
+  "gain_db": 0.59
+ },
+ "zo_5_0": {
+  "text": "difficult",
+  "speed": 0.85,
+  "copied_from": "w_difficult.mp3"
+ },
+ "zo_5_1": {
+  "text": "boring",
+  "speed": 0.85,
+  "copied_from": "w_boring.mp3"
+ },
+ "zo_5_2": {
+  "text": "easy",
+  "speed": 0.85,
+  "copied_from": "w_easy.mp3"
+ },
+ "zq_6": {
+  "text": "We need a blank to play tennis.",
+  "speed": 0.85,
+  "gain_db": 0.26
+ },
+ "zo_6_0": {
+  "text": "racket",
+  "speed": 0.85,
+  "copied_from": "w_racket.mp3"
+ },
+ "zo_6_1": {
+  "text": "bat",
+  "speed": 0.76,
+  "copied_from": "w_bat.mp3"
+ },
+ "zo_6_2": {
+  "text": "goggles",
+  "speed": 0.85,
+  "copied_from": "w_goggles.mp3"
+ },
+ "zq_7": {
+  "text": "We need a blank to play baseball.",
+  "speed": 0.85,
+  "gain_db": 0.25
+ },
+ "zo_7_0": {
+  "text": "bat",
+  "speed": 0.76,
+  "copied_from": "w_bat.mp3"
+ },
+ "zo_7_1": {
+  "text": "racket",
+  "speed": 0.85,
+  "copied_from": "w_racket.mp3"
+ },
+ "zo_7_2": {
+  "text": "net",
+  "speed": 0.76,
+  "copied_from": "w_net.mp3"
+ },
+ "zq_8": {
+  "text": "Which word has oa?",
+  "speed": 0.85,
+  "gain_db": 0.58
+ },
+ "zo_8_0": {
+  "text": "boat",
+  "speed": 0.85,
+  "copied_from": "w_boat.mp3"
+ },
+ "zo_8_1": {
+  "text": "nose",
+  "speed": 0.85,
+  "copied_from": "w_nose.mp3"
+ },
+ "zo_8_2": {
+  "text": "go",
+  "speed": 0.76,
+  "copied_from": "w_go.mp3"
+ },
+ "zq_9": {
+  "text": "Listen and choose the word.",
+  "speed": 0.85,
+  "copied_from": "zq_1.mp3"
+ },
+ "zo_9_0": {
+  "text": "basketball",
+  "speed": 0.85,
+  "copied_from": "w_basketball.mp3"
+ },
+ "zo_9_1": {
+  "text": "football",
+  "speed": 0.85,
+  "copied_from": "w_football.mp3"
+ },
+ "zo_9_2": {
+  "text": "volleyball",
+  "speed": 0.85,
+  "copied_from": "w_volleyball.mp3"
+ },
+ "zq_10": {
+  "text": "Who scores the first goal?",
+  "speed": 0.85,
+  "copied_from": "stq_4.mp3"
+ },
+ "zo_10_0": {
+  "text": "Flash",
+  "speed": 0.85,
+  "gain_db": -0.35
+ },
+ "zo_10_1": {
+  "text": "Misty",
+  "speed": 0.85,
+  "gain_db": -1.17
+ },
+ "zo_10_2": {
+  "text": "Thunder",
+  "speed": 0.85,
+  "gain_db": -1.39
+ },
+ "zq_11": {
+  "text": "Flash and Misty start a new blank.",
+  "speed": 0.85,
+  "gain_db": 0.48
+ },
+ "zo_11_0": {
+  "text": "team",
+  "speed": 0.85,
+  "gain_db": -1.17
+ },
+ "zo_11_1": {
+  "text": "club",
+  "speed": 0.85,
+  "gain_db": -0.51
+ },
+ "zo_11_2": {
+  "text": "match",
+  "speed": 0.85,
+  "gain_db": -1.59
+ }
+}

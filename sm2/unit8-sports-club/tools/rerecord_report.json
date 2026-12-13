@@ -1,0 +1,128 @@
+{
+ "But the boys' team is full.": {
+  "file": "00_0.mp3",
+  "speed": 0.7,
+  "match": true,
+  "heard": "But the boys' team is full.",
+  "ids": [
+   "st_0_2"
+  ]
+ },
+ "He": {
+  "file": "01_1.mp3",
+  "speed": 0.92,
+  "match": false,
+  "heard": "here.",
+  "ids": [
+   "t_he"
+  ]
+ },
+ "I": {
+  "file": "02_0.mp3",
+  "speed": 0.7,
+  "match": true,
+  "heard": "I",
+  "ids": [
+   "t_i"
+  ]
+ },
+ "I wear a coat in winter.": {
+  "file": "03_1.mp3",
+  "speed": 0.92,
+  "match": true,
+  "heard": "I wear a coat in winter.",
+  "ids": [
+   "x_coat"
+  ]
+ },
+ "Sad.": {
+  "file": "04_1.mp3",
+  "speed": 0.92,
+  "match": true,
+  "heard": "Sad",
+  "ids": [
+   "sto_1_0"
+  ]
+ },
+ "She": {
+  "file": "05_2.mp3",
+  "speed": 0.85,
+  "match": false,
+  "heard": "a she",
+  "ids": [
+   "t_she"
+  ]
+ },
+ "Sing": {
+  "file": "06_2.mp3",
+  "speed": 0.85,
+  "match": true,
+  "heard": "Sing",
+  "ids": [
+   "t_sing"
+  ]
+ },
+ "are": {
+  "file": "07_0.mp3",
+  "speed": 0.7,
+  "match": false,
+  "heard": "I are.",
+  "ids": [
+   "t_are"
+  ]
+ },
+ "club": {
+  "file": "08_3.mp3",
+  "speed": 0.85,
+  "match": true,
+  "heard": "club",
+  "ids": [
+   "zo_11_1"
+  ]
+ },
+ "do": {
+  "file": "09_2.mp3",
+  "speed": 0.85,
+  "match": true,
+  "heard": "Do",
+  "ids": [
+   "t_do"
+  ]
+ },
+ "play": {
+  "file": "10_2.mp3",
+  "speed": 0.85,
+  "match": true,
+  "heard": "Play.",
+  "ids": [
+   "t_play"
+  ]
+ },
+ "sea": {
+  "file": "11_1.mp3",
+  "speed": 0.92,
+  "match": false,
+  "heard": "See",
+  "ids": [
+   "t_sea"
+  ]
+ },
+ "the": {
+  "file": "12_1.mp3",
+  "speed": 0.92,
+  "match": false,
+  "heard": "There.",
+  "ids": [
+   "t_the"
+  ]
+ },
+ "volleyball": {
+  "file": "13_2.mp3",
+  "speed": 0.85,
+  "match": true,
+  "heard": "Volleyball.",
+  "ids": [
+   "w_volleyball"
+  ]
+ }
+}

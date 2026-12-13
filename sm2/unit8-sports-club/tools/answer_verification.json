@@ -1,0 +1,1667 @@
+{
+ "total": 332,
+ "pass": 332,
+ "fail": 0,
+ "results": [
+  {
+   "check": "sport core 10 words",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "feelings 6 words",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "equipment 6 words",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "equipment tennis -> racket is an equipment word",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "equipment badminton -> racket is an equipment word",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "equipment baseball -> bat is an equipment word",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "equipment swimming -> goggles is an equipment word",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "equipment football -> ball is an equipment word",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "equipment volleyball -> net is an equipment word",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "transport ids unique",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "transport example contains word: football",
+   "pass": true,
+   "detail": "I like playing football."
+  },
+  {
+   "check": "transport example contains word: basketball",
+   "pass": true,
+   "detail": "Playing basketball is exciting."
+  },
+  {
+   "check": "transport example contains word: tennis",
+   "pass": true,
+   "detail": "Playing tennis is difficult."
+  },
+  {
+   "check": "transport example contains word: table tennis",
+   "pass": true,
+   "detail": "We play table tennis at school."
+  },
+  {
+   "check": "transport example contains word: badminton",
+   "pass": true,
+   "detail": "Badminton is fun."
+  },
+  {
+   "check": "transport example contains word: swimming",
+   "pass": true,
+   "detail": "Swimming is fun."
+  },
+  {
+   "check": "transport example contains word: baseball",
+   "pass": true,
+   "detail": "Playing baseball is great."
+  },
+  {
+   "check": "transport example contains word: volleyball",
+   "pass": true,
+   "detail": "We play volleyball on the beach."
+  },
+  {
+   "check": "transport example contains word: hockey",
+   "pass": true,
+   "detail": "Playing hockey is exciting."
+  },
+  {
+   "check": "transport example contains word: athletics",
+   "pass": true,
+   "detail": "Doing athletics is great."
+  },
+  {
+   "check": "actions ids unique",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "actions example contains word: fun",
+   "pass": true,
+   "detail": "Swimming is fun."
+  },
+  {
+   "check": "actions example contains word: great",
+   "pass": true,
+   "detail": "Dancing is great."
+  },
+  {
+   "check": "actions example contains word: exciting",
+   "pass": true,
+   "detail": "Playing football is exciting."
+  },
+  {
+   "check": "actions example contains word: easy",
+   "pass": true,
+   "detail": "Singing is easy."
+  },
+  {
+   "check": "actions example contains word: difficult",
+   "pass": true,
+   "detail": "Playing tennis is difficult."
+  },
+  {
+   "check": "actions example contains word: boring",
+   "pass": true,
+   "detail": "Table tennis is boring."
+  },
+  {
+   "check": "places ids unique",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "places example contains word: ball",
+   "pass": true,
+   "detail": "We need a ball to play football."
+  },
+  {
+   "check": "places example contains word: racket",
+   "pass": true,
+   "detail": "We need a racket to play tennis."
+  },
+  {
+   "check": "places example contains word: bat",
+   "pass": true,
+   "detail": "We need a bat to play baseball."
+  },
+  {
+   "check": "places example contains word: net",
+   "pass": true,
+   "detail": "The net is in the middle."
+  },
+  {
+   "check": "places example contains word: goggles",
+   "pass": true,
+   "detail": "I wear goggles when I swim."
+  },
+  {
+   "check": "places example contains word: board",
+   "pass": true,
+   "detail": "The board is on the water."
+  },
+  {
+   "check": "phonics ids unique",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "phonics example contains word: go",
+   "pass": true,
+   "detail": "Let's go to the park."
+  },
+  {
+   "check": "phonics example contains word: no",
+   "pass": true,
+   "detail": "No, thank you."
+  },
+  {
+   "check": "phonics example contains word: so",
+   "pass": true,
+   "detail": "So do I."
+  },
+  {
+   "check": "phonics example contains word: boat",
+   "pass": true,
+   "detail": "The boat is on the sea."
+  },
+  {
+   "check": "phonics example contains word: coat",
+   "pass": true,
+   "detail": "I wear a coat in winter."
+  },
+  {
+   "check": "phonics example contains word: goat",
+   "pass": true,
+   "detail": "The goat is on the hill."
+  },
+  {
+   "check": "phonics example contains word: nose",
+   "pass": true,
+   "detail": "Touch your nose."
+  },
+  {
+   "check": "phonics example contains word: home",
+   "pass": true,
+   "detail": "I go home at five."
+  },
+  {
+   "check": "phonics example contains word: rose",
+   "pass": true,
+   "detail": "The rose is red."
+  },
+  {
+   "check": "phonics patterns are o/oa/o_e",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "phonics go has o",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "phonics no has o",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "phonics so has o",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "phonics boat has oa",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "phonics coat has oa",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "phonics goat has oa",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "phonics nose has o_e",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "phonics home has o_e",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "phonics rose has o_e",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "spelling boat answer in options once",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "spelling boat options distinct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "spelling boat answer has oa",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "spelling distractor 'bote' is not the answer word / wrong pattern",
+   "pass": true,
+   "detail": "bote"
+  },
+  {
+   "check": "spelling distractor 'bot' is not the answer word / wrong pattern",
+   "pass": true,
+   "detail": "bot"
+  },
+  {
+   "check": "spelling nose answer in options once",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "spelling nose options distinct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "spelling nose answer has o_e",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "spelling distractor 'noas' is not the answer word / wrong pattern",
+   "pass": true,
+   "detail": "noas"
+  },
+  {
+   "check": "spelling distractor 'nos' is not the answer word / wrong pattern",
+   "pass": true,
+   "detail": "nos"
+  },
+  {
+   "check": "spelling goat answer in options once",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "spelling goat options distinct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "spelling goat answer has oa",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "spelling distractor 'gote' is not the answer word / wrong pattern",
+   "pass": true,
+   "detail": "gote"
+  },
+  {
+   "check": "spelling distractor 'got' is not the answer word / wrong pattern",
+   "pass": true,
+   "detail": "got"
+  },
+  {
+   "check": "spelling home answer in options once",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "spelling home options distinct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "spelling home answer has o_e",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "spelling distractor 'hoam' is not the answer word / wrong pattern",
+   "pass": true,
+   "detail": "hoam"
+  },
+  {
+   "check": "spelling distractor 'hom' is not the answer word / wrong pattern",
+   "pass": true,
+   "detail": "hom"
+  },
+  {
+   "check": "spelling coat answer in options once",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "spelling coat options distinct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "spelling coat answer has oa",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "spelling distractor 'cote' is not the answer word / wrong pattern",
+   "pass": true,
+   "detail": "cote"
+  },
+  {
+   "check": "spelling distractor 'cot' is not the answer word / wrong pattern",
+   "pass": true,
+   "detail": "cot"
+  },
+  {
+   "check": "spelling rose answer in options once",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "spelling rose options distinct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "spelling rose answer has o_e",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "spelling distractor 'roas' is not the answer word / wrong pattern",
+   "pass": true,
+   "detail": "roas"
+  },
+  {
+   "check": "spelling distractor 'ros' is not the answer word / wrong pattern",
+   "pass": true,
+   "detail": "ros"
+  },
+  {
+   "check": "spelling go answer in options once",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "spelling go options distinct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "spelling go answer has o",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "spelling distractor 'goe' is not the answer word / wrong pattern",
+   "pass": true,
+   "detail": "goe"
+  },
+  {
+   "check": "spelling distractor 'gow' is not the answer word / wrong pattern",
+   "pass": true,
+   "detail": "gow"
+  },
+  {
+   "check": "like builder reconstructs: 'I like playing football.'",
+   "pass": true,
+   "detail": "I like playing football."
+  },
+  {
+   "check": "like builder has like/likes + -ing: 'I like playing football.'",
+   "pass": true,
+   "detail": "I like playing football."
+  },
+  {
+   "check": "like builder distractor not in sentence: 'I like playing football.'",
+   "pass": true,
+   "detail": "play"
+  },
+  {
+   "check": "like builder reconstructs: 'I like swimming in the sea.'",
+   "pass": true,
+   "detail": "I like swimming in the sea."
+  },
+  {
+   "check": "like builder has like/likes + -ing: 'I like swimming in the sea.'",
+   "pass": true,
+   "detail": "I like swimming in the sea."
+  },
+  {
+   "check": "like builder distractor not in sentence: 'I like swimming in the sea.'",
+   "pass": true,
+   "detail": "swim"
+  },
+  {
+   "check": "like builder reconstructs: 'She likes playing tennis.'",
+   "pass": true,
+   "detail": "She likes playing tennis."
+  },
+  {
+   "check": "like builder has like/likes + -ing: 'She likes playing tennis.'",
+   "pass": true,
+   "detail": "She likes playing tennis."
+  },
+  {
+   "check": "like builder distractor not in sentence: 'She likes playing tennis.'",
+   "pass": true,
+   "detail": "like"
+  },
+  {
+   "check": "like builder reconstructs: 'What sport do you like doing?'",
+   "pass": true,
+   "detail": "What sport do you like doing?"
+  },
+  {
+   "check": "like builder has like/likes + -ing: 'What sport do you like doing?'",
+   "pass": true,
+   "detail": "What sport do you like doing?"
+  },
+  {
+   "check": "like builder distractor not in sentence: 'What sport do you like doing?'",
+   "pass": true,
+   "detail": "does"
+  },
+  {
+   "check": "like builder reconstructs: 'We like playing badminton.'",
+   "pass": true,
+   "detail": "We like playing badminton."
+  },
+  {
+   "check": "like builder has like/likes + -ing: 'We like playing badminton.'",
+   "pass": true,
+   "detail": "We like playing badminton."
+  },
+  {
+   "check": "like builder distractor not in sentence: 'We like playing badminton.'",
+   "pass": true,
+   "detail": "plays"
+  },
+  {
+   "check": "like builder reconstructs: 'He likes playing table tennis.'",
+   "pass": true,
+   "detail": "He likes playing table tennis."
+  },
+  {
+   "check": "like builder has like/likes + -ing: 'He likes playing table tennis.'",
+   "pass": true,
+   "detail": "He likes playing table tennis."
+  },
+  {
+   "check": "like builder distractor not in sentence: 'He likes playing table tennis.'",
+   "pass": true,
+   "detail": "like"
+  },
+  {
+   "check": "doing builder reconstructs: 'Swimming is fun.'",
+   "pass": true,
+   "detail": "Swimming is fun."
+  },
+  {
+   "check": "doing builder starts with -ing subject: 'Swimming is fun.'",
+   "pass": true,
+   "detail": "Swimming"
+  },
+  {
+   "check": "doing builder has is + adjective: 'Swimming is fun.'",
+   "pass": true,
+   "detail": "Swimming is fun."
+  },
+  {
+   "check": "doing builder distractor not in sentence: 'Swimming is fun.'",
+   "pass": true,
+   "detail": "Swim"
+  },
+  {
+   "check": "doing builder reconstructs: 'Playing tennis is difficult.'",
+   "pass": true,
+   "detail": "Playing tennis is difficult."
+  },
+  {
+   "check": "doing builder starts with -ing subject: 'Playing tennis is difficult.'",
+   "pass": true,
+   "detail": "Playing"
+  },
+  {
+   "check": "doing builder has is + adjective: 'Playing tennis is difficult.'",
+   "pass": true,
+   "detail": "Playing tennis is difficult."
+  },
+  {
+   "check": "doing builder distractor not in sentence: 'Playing tennis is difficult.'",
+   "pass": true,
+   "detail": "Play"
+  },
+  {
+   "check": "doing builder reconstructs: 'Dancing is great.'",
+   "pass": true,
+   "detail": "Dancing is great."
+  },
+  {
+   "check": "doing builder starts with -ing subject: 'Dancing is great.'",
+   "pass": true,
+   "detail": "Dancing"
+  },
+  {
+   "check": "doing builder has is + adjective: 'Dancing is great.'",
+   "pass": true,
+   "detail": "Dancing is great."
+  },
+  {
+   "check": "doing builder distractor not in sentence: 'Dancing is great.'",
+   "pass": true,
+   "detail": "Dance"
+  },
+  {
+   "check": "doing builder reconstructs: 'Playing football is exciting.'",
+   "pass": true,
+   "detail": "Playing football is exciting."
+  },
+  {
+   "check": "doing builder starts with -ing subject: 'Playing football is exciting.'",
+   "pass": true,
+   "detail": "Playing"
+  },
+  {
+   "check": "doing builder has is + adjective: 'Playing football is exciting.'",
+   "pass": true,
+   "detail": "Playing football is exciting."
+  },
+  {
+   "check": "doing builder distractor not in sentence: 'Playing football is exciting.'",
+   "pass": true,
+   "detail": "are"
+  },
+  {
+   "check": "doing builder reconstructs: 'Singing is easy.'",
+   "pass": true,
+   "detail": "Singing is easy."
+  },
+  {
+   "check": "doing builder starts with -ing subject: 'Singing is easy.'",
+   "pass": true,
+   "detail": "Singing"
+  },
+  {
+   "check": "doing builder has is + adjective: 'Singing is easy.'",
+   "pass": true,
+   "detail": "Singing is easy."
+  },
+  {
+   "check": "doing builder distractor not in sentence: 'Singing is easy.'",
+   "pass": true,
+   "detail": "Sing"
+  },
+  {
+   "check": "doing builder reconstructs: 'Playing baseball is boring.'",
+   "pass": true,
+   "detail": "Playing baseball is boring."
+  },
+  {
+   "check": "doing builder starts with -ing subject: 'Playing baseball is boring.'",
+   "pass": true,
+   "detail": "Playing"
+  },
+  {
+   "check": "doing builder has is + adjective: 'Playing baseball is boring.'",
+   "pass": true,
+   "detail": "Playing baseball is boring."
+  },
+  {
+   "check": "doing builder distractor not in sentence: 'Playing baseball is boring.'",
+   "pass": true,
+   "detail": "are"
+  },
+  {
+   "check": "story scenes 6",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "story p1 answer in options once",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "story p1 options distinct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "story p1 answer_word in answer",
+   "pass": true,
+   "detail": "football"
+  },
+  {
+   "check": "story p1 answer_word supported by page text",
+   "pass": true,
+   "detail": "football"
+  },
+  {
+   "check": "story p2 answer in options once",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "story p2 options distinct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "story p2 answer_word in answer",
+   "pass": true,
+   "detail": "sad"
+  },
+  {
+   "check": "story p2 answer_word supported by page text",
+   "pass": true,
+   "detail": "sad"
+  },
+  {
+   "check": "story p3 answer in options once",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "story p3 options distinct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "story p3 answer_word in answer",
+   "pass": true,
+   "detail": "Misty"
+  },
+  {
+   "check": "story p3 answer_word supported by page text",
+   "pass": true,
+   "detail": "Misty"
+  },
+  {
+   "check": "story p4 answer in options once",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "story p4 options distinct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "story p4 answer_word in answer",
+   "pass": true,
+   "detail": "easy"
+  },
+  {
+   "check": "story p4 answer_word supported by page text",
+   "pass": true,
+   "detail": "easy"
+  },
+  {
+   "check": "story p5 answer in options once",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "story p5 options distinct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "story p5 answer_word in answer",
+   "pass": true,
+   "detail": "Flash"
+  },
+  {
+   "check": "story p5 answer_word supported by page text",
+   "pass": true,
+   "detail": "Flash"
+  },
+  {
+   "check": "story p6 answer in options once",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "story p6 options distinct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "story p6 answer_word in answer",
+   "pass": true,
+   "detail": "together"
+  },
+  {
+   "check": "story p6 answer_word supported by page text",
+   "pass": true,
+   "detail": "together"
+  },
+  {
+   "check": "story verified element present: football team",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "story verified element present: team is full",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "story verified element present: table tennis is boring",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "story verified element present: start a new team",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "story verified element present: going to be easy",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "story verified element present: goal",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "story verified element present: plays together",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "vocabcheck target in options once: football",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "vocabcheck options all from transport set: football",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "vocabcheck audio speaks target word: football",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "vocabcheck target in options once: swimming",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "vocabcheck options all from transport set: swimming",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "vocabcheck audio speaks target word: swimming",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "vocabcheck target in options once: exciting",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "vocabcheck options all from actions set: exciting",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "vocabcheck audio speaks target word: exciting",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "vocabcheck target in options once: racket",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "vocabcheck options all from places set: racket",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "vocabcheck audio speaks target word: racket",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "vocabcheck target in options once: boat",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "vocabcheck options all from phonics set: boat",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "vocabcheck audio speaks target word: boat",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "vocabcheck target in options once: basketball",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "vocabcheck options all from transport set: basketball",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "vocabcheck audio speaks target word: basketball",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "listen target in options once: tennis",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "listen options all from transport set: tennis",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "listen audio speaks target word: tennis",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "listen target in options once: volleyball",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "listen options all from transport set: volleyball",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "listen audio speaks target word: volleyball",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "listen target in options once: boring",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "listen options all from actions set: boring",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "listen audio speaks target word: boring",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "listen target in options once: goggles",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "listen options all from places set: goggles",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "listen audio speaks target word: goggles",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "listen target in options once: home",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "listen options all from phonics set: home",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "listen audio speaks target word: home",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "listen target in options once: hockey",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "listen options all from transport set: hockey",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "listen audio speaks target word: hockey",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "scramble tennis word length>=4, letters only",
+   "pass": true,
+   "detail": "tennis"
+  },
+  {
+   "check": "scramble hockey word length>=4, letters only",
+   "pass": true,
+   "detail": "hockey"
+  },
+  {
+   "check": "scramble boat word length>=4, letters only",
+   "pass": true,
+   "detail": "boat"
+  },
+  {
+   "check": "scramble nose word length>=4, letters only",
+   "pass": true,
+   "detail": "nose"
+  },
+  {
+   "check": "scramble football word length>=4, letters only",
+   "pass": true,
+   "detail": "football"
+  },
+  {
+   "check": "scramble swimming word length>=4, letters only",
+   "pass": true,
+   "detail": "swimming"
+  },
+  {
+   "check": "memory set is 6 sport words",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "quiz q1 answer in options once",
+   "pass": true,
+   "detail": "football"
+  },
+  {
+   "check": "quiz q1 answer_word in answer",
+   "pass": true,
+   "detail": "football"
+  },
+  {
+   "check": "quiz q1 options distinct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "quiz q2 answer in options once",
+   "pass": true,
+   "detail": "swimming"
+  },
+  {
+   "check": "quiz q2 answer_word in answer",
+   "pass": true,
+   "detail": "swimming"
+  },
+  {
+   "check": "quiz q2 options distinct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "quiz q3 answer in options once",
+   "pass": true,
+   "detail": "playing"
+  },
+  {
+   "check": "quiz q3 answer_word in answer",
+   "pass": true,
+   "detail": "playing"
+  },
+  {
+   "check": "quiz q3 options distinct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "quiz q4 answer in options once",
+   "pass": true,
+   "detail": "doing"
+  },
+  {
+   "check": "quiz q4 answer_word in answer",
+   "pass": true,
+   "detail": "doing"
+  },
+  {
+   "check": "quiz q4 options distinct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "quiz q5 answer in options once",
+   "pass": true,
+   "detail": "is"
+  },
+  {
+   "check": "quiz q5 answer_word in answer",
+   "pass": true,
+   "detail": "is"
+  },
+  {
+   "check": "quiz q5 options distinct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "quiz q6 answer in options once",
+   "pass": true,
+   "detail": "difficult"
+  },
+  {
+   "check": "quiz q6 answer_word in answer",
+   "pass": true,
+   "detail": "difficult"
+  },
+  {
+   "check": "quiz q6 options distinct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "quiz q7 answer in options once",
+   "pass": true,
+   "detail": "racket"
+  },
+  {
+   "check": "quiz q7 answer_word in answer",
+   "pass": true,
+   "detail": "racket"
+  },
+  {
+   "check": "quiz q7 options distinct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "quiz q8 answer in options once",
+   "pass": true,
+   "detail": "bat"
+  },
+  {
+   "check": "quiz q8 answer_word in answer",
+   "pass": true,
+   "detail": "bat"
+  },
+  {
+   "check": "quiz q8 options distinct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "quiz q9 answer in options once",
+   "pass": true,
+   "detail": "boat"
+  },
+  {
+   "check": "quiz q9 answer_word in answer",
+   "pass": true,
+   "detail": "boat"
+  },
+  {
+   "check": "quiz q9 options distinct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "quiz q10 answer in options once",
+   "pass": true,
+   "detail": "basketball"
+  },
+  {
+   "check": "quiz q10 answer_word in answer",
+   "pass": true,
+   "detail": "basketball"
+  },
+  {
+   "check": "quiz q10 options distinct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "quiz q11 answer in options once",
+   "pass": true,
+   "detail": "Flash"
+  },
+  {
+   "check": "quiz q11 answer_word in answer",
+   "pass": true,
+   "detail": "Flash"
+  },
+  {
+   "check": "quiz q11 options distinct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "quiz q12 answer in options once",
+   "pass": true,
+   "detail": "team"
+  },
+  {
+   "check": "quiz q12 answer_word in answer",
+   "pass": true,
+   "detail": "team"
+  },
+  {
+   "check": "quiz q12 options distinct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "quiz q1 pic is football, answer football",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "quiz q2 audio swimming, answer swimming",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "quiz q3 like + playing (only -ing form)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "quiz q4 like doing",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "quiz q5 Swimming is fun",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "quiz q6 Playing tennis is difficult (book sentence)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "quiz q7 racket for tennis",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "quiz q8 bat for baseball",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "quiz q9 only boat has oa",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "quiz q10 audio basketball, answer basketball",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "quiz q11 Flash scores first goal in story",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "quiz q12 new team in story",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "mode star totals 6+14+6+15+12=53",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "workshop rounds 5 like + 4 doing + 5 spelling = 14",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "builder pools >= play counts",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "vocab check 6, story 6, scramble 6, listen 6, quiz 12",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists w_football",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists x_football",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists w_swimming",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists x_swimming",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists w_exciting",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists x_exciting",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists w_racket",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists x_racket",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists w_boat",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists x_boat",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists w_basketball",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists x_basketball",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists w_tennis",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists x_tennis",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists w_volleyball",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists x_volleyball",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists w_boring",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists x_boring",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists w_goggles",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists x_goggles",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists w_home",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists x_home",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists w_hockey",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists x_hockey",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists w_tennis",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists w_hockey",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists w_boat",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists w_nose",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists w_football",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists w_swimming",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists w_football",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists w_basketball",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists w_tennis",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists w_swimming",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists w_baseball",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists w_volleyball",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists w_boat",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists w_nose",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists w_goat",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists w_home",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists w_coat",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists w_rose",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists w_go",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clips exist w_/x_ football",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clips exist w_/x_ basketball",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clips exist w_/x_ tennis",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clips exist w_/x_ tabletennis",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clips exist w_/x_ badminton",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clips exist w_/x_ swimming",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clips exist w_/x_ baseball",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clips exist w_/x_ volleyball",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clips exist w_/x_ hockey",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clips exist w_/x_ athletics",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clips exist w_/x_ fun",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clips exist w_/x_ great",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clips exist w_/x_ exciting",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clips exist w_/x_ easy",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clips exist w_/x_ difficult",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clips exist w_/x_ boring",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clips exist w_/x_ ball",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clips exist w_/x_ racket",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clips exist w_/x_ bat",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clips exist w_/x_ net",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clips exist w_/x_ goggles",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clips exist w_/x_ board",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clips exist w_/x_ go",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clips exist w_/x_ no",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clips exist w_/x_ so",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clips exist w_/x_ boat",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clips exist w_/x_ coat",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clips exist w_/x_ goat",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clips exist w_/x_ nose",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clips exist w_/x_ home",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clips exist w_/x_ rose",
+   "pass": true,
+   "detail": ""
+  }
+ ]
+}
