@@ -1,0 +1,349 @@
+{
+ "I'd": {
+  "file": "00_1.mp3",
+  "tts_text": "I'd",
+  "speed": 0.92,
+  "heard": "I'd.",
+  "match": true,
+  "ids": [
+   "t_id"
+  ]
+ },
+ "I'm": {
+  "file": "01_1.mp3",
+  "tts_text": "I'm",
+  "speed": 0.92,
+  "heard": "I'm...",
+  "match": true,
+  "ids": [
+   "t_im"
+  ]
+ },
+ "No": {
+  "file": "02_1.mp3",
+  "tts_text": "No",
+  "speed": 0.92,
+  "heard": "No.",
+  "match": true,
+  "ids": [
+   "t_no"
+  ]
+ },
+ "She": {
+  "file": "03_2.mp3",
+  "tts_text": "She.",
+  "speed": 0.85,
+  "heard": "a she",
+  "match": false,
+  "ids": [
+   "t_she"
+  ]
+ },
+ "She is blank a boat.": {
+  "file": "04_2.mp3",
+  "tts_text": "She is blank a boat.",
+  "speed": 0.76,
+  "heard": "She is blank a boat.",
+  "match": true,
+  "ids": [
+   "zq_3"
+  ]
+ },
+ "Sleep.": {
+  "file": "05_1.mp3",
+  "tts_text": "Sleep.",
+  "speed": 0.92,
+  "heard": "Sleep.",
+  "match": true,
+  "ids": [
+   "sto_5_1"
+  ]
+ },
+ "They change the tyre together.": {
+  "file": "06_2.mp3",
+  "tts_text": "They change the tyre together.",
+  "speed": 0.76,
+  "heard": "They change the tire together.",
+  "match": true,
+  "ids": [
+   "st_2_2"
+  ]
+ },
+ "To school.": {
+  "file": "07_1.mp3",
+  "tts_text": "To school.",
+  "speed": 0.92,
+  "heard": "to school.",
+  "match": true,
+  "ids": [
+   "sto_0_1"
+  ]
+ },
+ "To the beach.": {
+  "file": "08_1.mp3",
+  "tts_text": "To the beach.",
+  "speed": 0.92,
+  "heard": "To the beach.",
+  "match": true,
+  "ids": [
+   "sto_0_0",
+   "sto_3_1"
+  ]
+ },
+ "What are you doing? I'm blank a plane.": {
+  "file": "09_3.mp3",
+  "tts_text": "What are you doing? I'm blank a plane.",
+  "speed": 1.0,
+  "heard": "What are you doing? I'm blank a plane.",
+  "match": true,
+  "ids": [
+   "zq_4"
+  ]
+ },
+ "Which word has oo?": {
+  "file": "10_2.mp3",
+  "tts_text": "Which word has oo?",
+  "speed": 0.76,
+  "heard": "Which word has oo?",
+  "match": true,
+  "ids": [
+   "zq_8"
+  ]
+ },
+ "a": {
+  "file": "11_1.mp3",
+  "tts_text": "a",
+  "speed": 0.92,
+  "heard": "A",
+  "match": true,
+  "ids": [
+   "t_a"
+  ]
+ },
+ "are": {
+  "file": "12_0.mp3",
+  "tts_text": "are",
+  "speed": 0.7,
+  "heard": "I are.",
+  "match": false,
+  "ids": [
+   "t_are"
+  ]
+ },
+ "blue": {
+  "file": "13_1.mp3",
+  "tts_text": "blue",
+  "speed": 0.92,
+  "heard": "Blue",
+  "match": true,
+  "ids": [
+   "w_blue",
+   "zo_8_2"
+  ]
+ },
+ "by": {
+  "file": "14_2.mp3",
+  "tts_text": "by.",
+  "speed": 0.85,
+  "heard": "Bye.",
+  "match": false,
+  "ids": [
+   "t_by"
+  ]
+ },
+ "cube": {
+  "file": "15_1.mp3",
+  "tts_text": "cube",
+  "speed": 0.92,
+  "heard": "CUBE",
+  "match": true,
+  "ids": [
+   "zo_8_1",
+   "w_cube"
+  ]
+ },
+ "flew": {
+  "file": "16_0.mp3",
+  "tts_text": "flew",
+  "speed": 0.7,
+  "heard": "I flew.",
+  "match": false,
+  "ids": [
+   "w_flew"
+  ]
+ },
+ "for": {
+  "file": "17_2.mp3",
+  "tts_text": "for.",
+  "speed": 0.85,
+  "heard": "4",
+  "match": false,
+  "ids": [
+   "t_for"
+  ]
+ },
+ "glue": {
+  "file": "18_1.mp3",
+  "tts_text": "glue",
+  "speed": 0.92,
+  "heard": "Glue",
+  "match": true,
+  "ids": [
+   "w_glue"
+  ]
+ },
+ "lorry": {
+  "file": "19_0.mp3",
+  "tts_text": "lorry",
+  "speed": 0.7,
+  "heard": "a lorry.",
+  "match": false,
+  "ids": [
+   "t_lorry",
+   "zo_9_1",
+   "w_lorry"
+  ]
+ },
+ "new": {
+  "file": "20_1.mp3",
+  "tts_text": "new",
+  "speed": 0.92,
+  "heard": "New",
+  "match": true,
+  "ids": [
+   "w_new"
+  ]
+ },
+ "on": {
+  "file": "21_1.mp3",
+  "tts_text": "on",
+  "speed": 0.92,
+  "heard": "On.",
+  "match": true,
+  "ids": [
+   "t_on"
+  ]
+ },
+ "park": {
+  "file": "22_2.mp3",
+  "tts_text": "park.",
+  "speed": 0.85,
+  "heard": "Park",
+  "match": true,
+  "ids": [
+   "w_park",
+   "zo_6_2"
+  ]
+ },
+ "ride": {
+  "file": "23_2.mp3",
+  "tts_text": "ride.",
+  "speed": 0.85,
+  "heard": "Ride",
+  "match": true,
+  "ids": [
+   "t_ride",
+   "w_ride"
+  ]
+ },
+ "riding": {
+  "file": "24_0.mp3",
+  "tts_text": "riding",
+  "speed": 0.7,
+  "heard": "Riding.",
+  "match": true,
+  "ids": [
+   "t_riding",
+   "zo_3_2"
+  ]
+ },
+ "sail": {
+  "file": "25_3.mp3",
+  "tts_text": "Sail!",
+  "speed": 0.85,
+  "heard": "SAIL",
+  "match": true,
+  "ids": [
+   "w_sail",
+   "zo_2_2",
+   "t_sail"
+  ]
+ },
+ "scooter": {
+  "file": "26_1.mp3",
+  "tts_text": "scooter",
+  "speed": 0.92,
+  "heard": "Scooter",
+  "match": true,
+  "ids": [
+   "w_scooter",
+   "t_scooter",
+   "zo_1_0"
+  ]
+ },
+ "sea": {
+  "file": "27_1.mp3",
+  "tts_text": "sea",
+  "speed": 0.92,
+  "heard": "See",
+  "match": false,
+  "ids": [
+   "w_sea",
+   "zo_6_1",
+   "zo_5_0"
+  ]
+ },
+ "sky": {
+  "file": "28_1.mp3",
+  "tts_text": "sky",
+  "speed": 0.92,
+  "heard": "Sky",
+  "match": true,
+  "ids": [
+   "zo_5_1",
+   "zo_6_0",
+   "w_sky"
+  ]
+ },
+ "spoon": {
+  "file": "29_1.mp3",
+  "tts_text": "spoon",
+  "speed": 0.92,
+  "heard": "A spoon.",
+  "match": false,
+  "ids": [
+   "w_spoon"
+  ]
+ },
+ "street": {
+  "file": "30_0.mp3",
+  "tts_text": "street",
+  "speed": 0.7,
+  "heard": "A street",
+  "match": false,
+  "ids": [
+   "zo_5_2",
+   "w_street"
+  ]
+ },
+ "to": {
+  "file": "31_2.mp3",
+  "tts_text": "to.",
+  "speed": 0.85,
+  "heard": "2",
+  "match": false,
+  "ids": [
+   "t_to"
+  ]
+ },
+ "zoo": {
+  "file": "32_1.mp3",
+  "tts_text": "zoo",
+  "speed": 0.92,
+  "heard": "Zoo",
+  "match": true,
+  "ids": [
+   "w_zoo"
+  ]
+ }
+}

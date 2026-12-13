@@ -1,0 +1,1197 @@
+{
+ "title": {
+  "text": "Super Minds 2, Unit 7. Off we go!",
+  "speed": 0.85,
+  "gain_db": 0.4
+ },
+ "mode_vocab": {
+  "text": "Word Explorer. Tap a card and listen!",
+  "speed": 0.85,
+  "gain_db": 0.78
+ },
+ "mode_workshop": {
+  "text": "Sentence Workshop. Build and spell!",
+  "speed": 0.85,
+  "gain_db": 0.78
+ },
+ "mode_story": {
+  "text": "Story Time. The bus trip.",
+  "speed": 0.85,
+  "gain_db": 0.66
+ },
+ "mode_games": {
+  "text": "Game Zone. Play and win stars!",
+  "speed": 0.85,
+  "gain_db": 0.71
+ },
+ "mode_quiz": {
+  "text": "Challenge Quiz. Show what you know!",
+  "speed": 0.85,
+  "gain_db": 0.76
+ },
+ "g_scramble": {
+  "text": "Word Scramble. Tap the letters in order!",
+  "speed": 0.85,
+  "gain_db": 0.75
+ },
+ "g_memory": {
+  "text": "Memory Match. Find the pairs!",
+  "speed": 0.85,
+  "gain_db": 0.25
+ },
+ "g_listen": {
+  "text": "Listen and Tap. Listen and tap the right one!",
+  "speed": 0.85,
+  "gain_db": 0.74
+ },
+ "fb_great": {
+  "text": "Great job!",
+  "speed": 0.85,
+  "gain_db": -0.31
+ },
+ "fb_yes": {
+  "text": "Yes! That's right!",
+  "speed": 0.85,
+  "gain_db": 0.26
+ },
+ "fb_try": {
+  "text": "Try again!",
+  "speed": 0.85,
+  "gain_db": -0.03
+ },
+ "fb_done": {
+  "text": "Great job! You did it!",
+  "speed": 0.85,
+  "gain_db": 0.48
+ },
+ "fb_perfect": {
+  "text": "Perfect! Well done!",
+  "speed": 0.85,
+  "gain_db": 0.47
+ },
+ "q_listen": {
+  "text": "Listen!",
+  "speed": 0.85,
+  "gain_db": -0.47
+ },
+ "q_where": {
+  "text": "Where can transport go?",
+  "speed": 0.85,
+  "gain_db": 0.47
+ },
+ "w_helicopter": {
+  "text": "helicopter",
+  "speed": 0.85,
+  "gain_db": 0.5
+ },
+ "x_helicopter": {
+  "text": "The helicopter is in the sky.",
+  "speed": 0.85,
+  "gain_db": 1.23
+ },
+ "w_boat": {
+  "text": "boat",
+  "speed": 0.85,
+  "gain_db": -1.65
+ },
+ "x_boat": {
+  "text": "The boat is on the sea.",
+  "speed": 0.85,
+  "gain_db": 0.34
+ },
+ "w_lorry": {
+  "text": "lorry",
+  "speed": 0.85,
+  "gain_db": -0.93
+ },
+ "x_lorry": {
+  "text": "The lorry is big.",
+  "speed": 0.85,
+  "gain_db": -0.04
+ },
+ "w_scooter": {
+  "text": "scooter",
+  "speed": 0.85,
+  "gain_db": -0.94
+ },
+ "x_scooter": {
+  "text": "I ride my scooter in the park.",
+  "speed": 0.85,
+  "gain_db": 0.81
+ },
+ "w_bus": {
+  "text": "bus",
+  "speed": 0.85,
+  "gain_db": -1.28
+ },
+ "x_bus": {
+  "text": "The bus is on the street.",
+  "speed": 0.85,
+  "gain_db": 0.77
+ },
+ "w_skateboard": {
+  "text": "skateboard",
+  "speed": 0.85,
+  "gain_db": -0.22
+ },
+ "x_skateboard": {
+  "text": "He rides a skateboard.",
+  "speed": 0.85,
+  "gain_db": -0.03
+ },
+ "w_taxi": {
+  "text": "taxi",
+  "speed": 0.85,
+  "gain_db": -0.27
+ },
+ "x_taxi": {
+  "text": "The taxi is yellow.",
+  "speed": 0.85,
+  "gain_db": 0.88
+ },
+ "w_motorbike": {
+  "text": "motorbike",
+  "speed": 0.85,
+  "gain_db": -1.51
+ },
+ "x_motorbike": {
+  "text": "She rides a motorbike.",
+  "speed": 0.85,
+  "gain_db": 0.51
+ },
+ "w_fly": {
+  "text": "fly",
+  "speed": 0.76,
+  "gain_db": -0.17
+ },
+ "x_fly": {
+  "text": "I can fly a helicopter.",
+  "speed": 0.85,
+  "gain_db": 1.08
+ },
+ "w_sail": {
+  "text": "sail",
+  "speed": 0.85,
+  "gain_db": -0.53
+ },
+ "x_sail": {
+  "text": "We sail a boat on the sea.",
+  "speed": 0.85,
+  "gain_db": 0.93
+ },
+ "w_drive": {
+  "text": "drive",
+  "speed": 0.85,
+  "gain_db": -0.59
+ },
+ "x_drive": {
+  "text": "Dad can drive a lorry.",
+  "speed": 0.85,
+  "gain_db": 1.03
+ },
+ "w_ride": {
+  "text": "ride",
+  "speed": 0.85,
+  "gain_db": -0.71
+ },
+ "x_ride": {
+  "text": "I ride a bike in the park.",
+  "speed": 0.85,
+  "gain_db": 0.83
+ },
+ "w_wait": {
+  "text": "wait",
+  "speed": 0.85,
+  "gain_db": -1.61
+ },
+ "x_wait": {
+  "text": "We wait for a bus.",
+  "speed": 0.85,
+  "gain_db": 0.08
+ },
+ "w_go": {
+  "text": "go",
+  "speed": 0.76,
+  "gain_db": -0.76
+ },
+ "x_go": {
+  "text": "Off we go!",
+  "speed": 0.85,
+  "gain_db": 0.32
+ },
+ "w_street": {
+  "text": "street",
+  "speed": 0.85,
+  "gain_db": -0.82
+ },
+ "x_street": {
+  "text": "Cars and buses go on the street.",
+  "speed": 0.85,
+  "gain_db": 1.27
+ },
+ "w_park": {
+  "text": "park",
+  "speed": 0.85,
+  "gain_db": -1.69
+ },
+ "x_park": {
+  "text": "Scooters go in the park.",
+  "speed": 0.85,
+  "gain_db": 0.29
+ },
+ "w_sea": {
+  "text": "sea",
+  "speed": 0.76,
+  "gain_db": -0.24
+ },
+ "x_sea": {
+  "text": "Boats go on the sea.",
+  "speed": 0.85,
+  "gain_db": 0.33
+ },
+ "w_sky": {
+  "text": "sky",
+  "speed": 0.85,
+  "gain_db": -0.59
+ },
+ "x_sky": {
+  "text": "Helicopters go in the sky.",
+  "speed": 0.85,
+  "gain_db": 1.35
+ },
+ "w_beach": {
+  "text": "beach",
+  "speed": 0.85,
+  "gain_db": -0.62
+ },
+ "x_beach": {
+  "text": "We swim at the beach.",
+  "speed": 0.85,
+  "gain_db": 0.0
+ },
+ "w_airport": {
+  "text": "airport",
+  "speed": 0.85,
+  "gain_db": -0.61
+ },
+ "x_airport": {
+  "text": "Planes are at the airport.",
+  "speed": 0.85,
+  "gain_db": 0.57
+ },
+ "w_cube": {
+  "text": "cube",
+  "speed": 0.85,
+  "gain_db": -0.9
+ },
+ "x_cube": {
+  "text": "This is a cube.",
+  "speed": 0.85,
+  "gain_db": 0.43
+ },
+ "w_tube": {
+  "text": "tube",
+  "speed": 0.76,
+  "gain_db": 0.97
+ },
+ "x_tube": {
+  "text": "The tube is long.",
+  "speed": 0.85,
+  "gain_db": 0.54
+ },
+ "w_new": {
+  "text": "new",
+  "speed": 0.76,
+  "gain_db": 0.01
+ },
+ "x_new": {
+  "text": "I have a new scooter.",
+  "speed": 0.85,
+  "gain_db": 0.19
+ },
+ "w_flew": {
+  "text": "flew",
+  "speed": 0.76,
+  "gain_db": -1.16
+ },
+ "x_flew": {
+  "text": "The bird flew away.",
+  "speed": 0.85,
+  "gain_db": 0.8
+ },
+ "w_blue": {
+  "text": "blue",
+  "speed": 0.76,
+  "gain_db": -0.61
+ },
+ "x_blue": {
+  "text": "The sky is blue.",
+  "speed": 0.85,
+  "gain_db": 0.31
+ },
+ "w_glue": {
+  "text": "glue",
+  "speed": 0.76,
+  "gain_db": -0.36
+ },
+ "x_glue": {
+  "text": "I use glue for my picture.",
+  "speed": 0.85,
+  "gain_db": 0.51
+ },
+ "w_moon": {
+  "text": "moon",
+  "speed": 0.85,
+  "gain_db": -1.11
+ },
+ "x_moon": {
+  "text": "The moon is in the sky.",
+  "speed": 0.85,
+  "gain_db": 0.1
+ },
+ "w_zoo": {
+  "text": "zoo",
+  "speed": 0.76,
+  "gain_db": -0.47
+ },
+ "x_zoo": {
+  "text": "We see lions at the zoo.",
+  "speed": 0.85,
+  "gain_db": 1.3
+ },
+ "w_spoon": {
+  "text": "spoon",
+  "speed": 0.85,
+  "gain_db": -1.07
+ },
+ "x_spoon": {
+  "text": "I eat with a spoon.",
+  "speed": 0.85,
+  "gain_db": 0.23
+ },
+ "L_A": {
+  "text": "The letter A.",
+  "speed": 0.85,
+  "gain_db": 0.08
+ },
+ "L_B": {
+  "text": "The letter B.",
+  "speed": 0.85,
+  "gain_db": -0.2
+ },
+ "L_C": {
+  "text": "The letter C.",
+  "speed": 0.85,
+  "gain_db": -0.54
+ },
+ "L_D": {
+  "text": "The letter D.",
+  "speed": 0.85,
+  "gain_db": -0.17
+ },
+ "L_E": {
+  "text": "The letter E.",
+  "speed": 0.85,
+  "gain_db": -0.28
+ },
+ "L_F": {
+  "text": "The letter F.",
+  "speed": 0.85,
+  "gain_db": 0.02
+ },
+ "L_G": {
+  "text": "The letter G.",
+  "speed": 0.85,
+  "gain_db": -0.29
+ },
+ "L_H": {
+  "text": "The letter H.",
+  "speed": 0.85,
+  "gain_db": -0.2
+ },
+ "L_I": {
+  "text": "The letter I.",
+  "speed": 0.85,
+  "gain_db": 0.21
+ },
+ "L_J": {
+  "text": "The letter J.",
+  "speed": 0.85,
+  "gain_db": -0.2
+ },
+ "L_K": {
+  "text": "The letter K.",
+  "speed": 0.85,
+  "gain_db": -0.4
+ },
+ "L_L": {
+  "text": "The letter L.",
+  "speed": 0.85,
+  "gain_db": 0.05
+ },
+ "L_M": {
+  "text": "The letter M.",
+  "speed": 0.85,
+  "gain_db": 0.03
+ },
+ "L_N": {
+  "text": "The letter N.",
+  "speed": 0.85,
+  "gain_db": 0.2
+ },
+ "L_O": {
+  "text": "The letter O.",
+  "speed": 0.85,
+  "gain_db": 0.41
+ },
+ "L_P": {
+  "text": "The letter P.",
+  "speed": 0.85,
+  "gain_db": -0.59
+ },
+ "L_Q": {
+  "text": "The letter Q.",
+  "speed": 0.85,
+  "gain_db": -0.26
+ },
+ "L_R": {
+  "text": "The letter R.",
+  "speed": 0.85,
+  "gain_db": 0.33
+ },
+ "L_S": {
+  "text": "The letter S.",
+  "speed": 0.85,
+  "gain_db": -0.16
+ },
+ "L_T": {
+  "text": "The letter T.",
+  "speed": 0.85,
+  "gain_db": -0.65
+ },
+ "L_U": {
+  "text": "The letter U.",
+  "speed": 0.85,
+  "gain_db": 0.42
+ },
+ "L_V": {
+  "text": "The letter V.",
+  "speed": 0.85,
+  "gain_db": -0.11
+ },
+ "L_W": {
+  "text": "The letter W.",
+  "speed": 0.85,
+  "gain_db": 0.82
+ },
+ "L_X": {
+  "text": "The letter X.",
+  "speed": 0.85,
+  "gain_db": -0.28
+ },
+ "L_Y": {
+  "text": "The letter Y.",
+  "speed": 0.85,
+  "gain_db": 0.4
+ },
+ "L_Z": {
+  "text": "The letter Z.",
+  "speed": 0.85,
+  "gain_db": -0.28
+ },
+ "lb_0": {
+  "text": "I'd like to fly a helicopter.",
+  "speed": 0.85,
+  "gain_db": 1.25
+ },
+ "lb_1": {
+  "text": "I'd like to drive a lorry.",
+  "speed": 0.85,
+  "gain_db": 1.35
+ },
+ "lb_2": {
+  "text": "I'd like to sail a boat.",
+  "speed": 0.85,
+  "gain_db": 0.81
+ },
+ "lb_3": {
+  "text": "I'd like to ride a motorbike.",
+  "speed": 0.85,
+  "gain_db": 0.92
+ },
+ "lb_4": {
+  "text": "I'd like to go to Africa by plane.",
+  "speed": 0.85,
+  "gain_db": 0.93
+ },
+ "lb_5": {
+  "text": "I'd like to ride a scooter.",
+  "speed": 0.85,
+  "gain_db": 0.77
+ },
+ "db_0": {
+  "text": "I'm flying a plane.",
+  "speed": 0.85,
+  "gain_db": 0.6
+ },
+ "db_1": {
+  "text": "She is sailing a boat.",
+  "speed": 0.85,
+  "gain_db": 1.19
+ },
+ "db_2": {
+  "text": "Are you driving a bus?",
+  "speed": 0.85,
+  "gain_db": 0.56
+ },
+ "db_3": {
+  "text": "No, I'm not riding a bike.",
+  "speed": 0.85,
+  "gain_db": 1.05
+ },
+ "db_4": {
+  "text": "They are waiting for a bus.",
+  "speed": 0.85,
+  "gain_db": 1.23
+ },
+ "db_5": {
+  "text": "What are you doing?",
+  "speed": 0.85,
+  "gain_db": 0.03
+ },
+ "t_africa": {
+  "text": "Africa",
+  "speed": 0.85,
+  "gain_db": 0.33
+ },
+ "t_are": {
+  "text": "are",
+  "speed": 0.85,
+  "gain_db": -0.69
+ },
+ "t_id": {
+  "text": "I'd",
+  "speed": 0.76,
+  "gain_db": -0.1
+ },
+ "t_im": {
+  "text": "I'm",
+  "speed": 0.76,
+  "gain_db": -0.39
+ },
+ "t_is": {
+  "text": "is",
+  "speed": 0.85,
+  "gain_db": 0.06
+ },
+ "t_no": {
+  "text": "No",
+  "speed": 0.85,
+  "gain_db": -0.58
+ },
+ "t_she": {
+  "text": "She",
+  "speed": 0.85,
+  "gain_db": -0.05
+ },
+ "t_they": {
+  "text": "They",
+  "speed": 0.85,
+  "gain_db": -1.11
+ },
+ "t_what": {
+  "text": "What",
+  "speed": 0.85,
+  "gain_db": -1.9
+ },
+ "t_a": {
+  "text": "a",
+  "speed": 0.76,
+  "gain_db": -0.29
+ },
+ "t_bike": {
+  "text": "bike",
+  "speed": 0.85,
+  "gain_db": -1.55
+ },
+ "t_boat": {
+  "text": "boat",
+  "speed": 0.85,
+  "copied_from": "w_boat.mp3"
+ },
+ "t_bus": {
+  "text": "bus",
+  "speed": 0.85,
+  "copied_from": "w_bus.mp3"
+ },
+ "t_by": {
+  "text": "by",
+  "speed": 0.85,
+  "gain_db": -0.85
+ },
+ "t_doing": {
+  "text": "doing",
+  "speed": 0.85,
+  "gain_db": -0.51
+ },
+ "t_drive": {
+  "text": "drive",
+  "speed": 0.85,
+  "copied_from": "w_drive.mp3"
+ },
+ "t_driving": {
+  "text": "driving",
+  "speed": 0.85,
+  "gain_db": -0.79
+ },
+ "t_fly": {
+  "text": "fly",
+  "speed": 0.76,
+  "copied_from": "w_fly.mp3"
+ },
+ "t_flying": {
+  "text": "flying",
+  "speed": 0.85,
+  "gain_db": -0.5
+ },
+ "t_for": {
+  "text": "for",
+  "speed": 0.85,
+  "gain_db": -1.52
+ },
+ "t_go": {
+  "text": "go",
+  "speed": 0.76,
+  "copied_from": "w_go.mp3"
+ },
+ "t_helicopter": {
+  "text": "helicopter",
+  "speed": 0.85,
+  "copied_from": "w_helicopter.mp3"
+ },
+ "t_isnt": {
+  "text": "isn't",
+  "speed": 0.85,
+  "gain_db": -0.95
+ },
+ "t_like": {
+  "text": "like",
+  "speed": 0.85,
+  "gain_db": -1.41
+ },
+ "t_lorry": {
+  "text": "lorry",
+  "speed": 0.85,
+  "copied_from": "w_lorry.mp3"
+ },
+ "t_motorbike": {
+  "text": "motorbike",
+  "speed": 0.85,
+  "copied_from": "w_motorbike.mp3"
+ },
+ "t_not": {
+  "text": "not",
+  "speed": 0.85,
+  "gain_db": -1.86
+ },
+ "t_on": {
+  "text": "on",
+  "speed": 0.85,
+  "gain_db": -0.4
+ },
+ "t_plane": {
+  "text": "plane",
+  "speed": 0.85,
+  "gain_db": -0.69
+ },
+ "t_ride": {
+  "text": "ride",
+  "speed": 0.85,
+  "copied_from": "w_ride.mp3"
+ },
+ "t_riding": {
+  "text": "riding",
+  "speed": 0.85,
+  "gain_db": -0.37
+ },
+ "t_sail": {
+  "text": "sail",
+  "speed": 0.85,
+  "copied_from": "w_sail.mp3"
+ },
+ "t_sailing": {
+  "text": "sailing",
+  "speed": 0.85,
+  "gain_db": -0.34
+ },
+ "t_scooter": {
+  "text": "scooter",
+  "speed": 0.85,
+  "copied_from": "w_scooter.mp3"
+ },
+ "t_to": {
+  "text": "to",
+  "speed": 0.85,
+  "gain_db": -0.92
+ },
+ "t_waiting": {
+  "text": "waiting",
+  "speed": 0.85,
+  "gain_db": -0.52
+ },
+ "t_you": {
+  "text": "you",
+  "speed": 0.85,
+  "gain_db": -0.61
+ },
+ "st_0_0": {
+  "text": "Today the Super Friends go on a bus trip.",
+  "speed": 0.85,
+  "gain_db": 1.12
+ },
+ "st_0_1": {
+  "text": "They want to go to the beach.",
+  "speed": 0.85,
+  "gain_db": 0.6
+ },
+ "st_0_2": {
+  "text": "\"Off we go!\" says Flash.",
+  "speed": 0.85,
+  "gain_db": 1.01
+ },
+ "stq_0": {
+  "text": "Where do they want to go?",
+  "speed": 0.85,
+  "gain_db": 0.46
+ },
+ "sto_0_0": {
+  "text": "To the beach.",
+  "speed": 0.85,
+  "gain_db": -0.16
+ },
+ "sto_0_1": {
+  "text": "To school.",
+  "speed": 0.85,
+  "gain_db": -0.46
+ },
+ "sto_0_2": {
+  "text": "To the park.",
+  "speed": 0.85,
+  "gain_db": -0.63
+ },
+ "st_1_0": {
+  "text": "Oh no! Sheep are on the road.",
+  "speed": 0.85,
+  "gain_db": 0.72
+ },
+ "st_1_1": {
+  "text": "The bus stops.",
+  "speed": 0.85,
+  "gain_db": -0.52
+ },
+ "st_1_2": {
+  "text": "Whisper talks to the sheep, and they move.",
+  "speed": 0.85,
+  "gain_db": 0.16
+ },
+ "stq_1": {
+  "text": "Who talks to the sheep?",
+  "speed": 0.85,
+  "gain_db": -0.37
+ },
+ "sto_1_0": {
+  "text": "Whisper.",
+  "speed": 0.85,
+  "gain_db": -1.41
+ },
+ "sto_1_1": {
+  "text": "Thunder.",
+  "speed": 0.85,
+  "gain_db": -1.64
+ },
+ "sto_1_2": {
+  "text": "Flash.",
+  "speed": 0.85,
+  "gain_db": -0.24
+ },
+ "st_2_0": {
+  "text": "Then the bus has a tyre problem.",
+  "speed": 0.85,
+  "gain_db": 0.71
+ },
+ "st_2_1": {
+  "text": "Thunder helps the driver.",
+  "speed": 0.85,
+  "gain_db": 0.28
+ },
+ "st_2_2": {
+  "text": "They change the tyre together.",
+  "speed": 0.85,
+  "gain_db": 0.65
+ },
+ "stq_2": {
+  "text": "Who helps the driver?",
+  "speed": 0.85,
+  "gain_db": 0.23
+ },
+ "sto_2_0": {
+  "text": "Thunder.",
+  "speed": 0.85,
+  "copied_from": "sto_1_1.mp3"
+ },
+ "sto_2_1": {
+  "text": "Misty.",
+  "speed": 0.85,
+  "gain_db": -1.42
+ },
+ "sto_2_2": {
+  "text": "Whisper.",
+  "speed": 0.85,
+  "copied_from": "sto_1_0.mp3"
+ },
+ "st_3_0": {
+  "text": "The bus goes to the airport!",
+  "speed": 0.85,
+  "gain_db": 0.75
+ },
+ "st_3_1": {
+  "text": "\"This is not the beach!\" says Misty.",
+  "speed": 0.85,
+  "gain_db": 0.18
+ },
+ "st_3_2": {
+  "text": "The driver smiles.",
+  "speed": 0.85,
+  "gain_db": 0.87
+ },
+ "stq_3": {
+  "text": "Where does the bus go?",
+  "speed": 0.85,
+  "gain_db": 0.24
+ },
+ "sto_3_0": {
+  "text": "To the airport.",
+  "speed": 0.85,
+  "gain_db": 0.02
+ },
+ "sto_3_1": {
+  "text": "To the beach.",
+  "speed": 0.85,
+  "copied_from": "sto_0_0.mp3"
+ },
+ "sto_3_2": {
+  "text": "To the park.",
+  "speed": 0.85,
+  "copied_from": "sto_0_2.mp3"
+ },
+ "st_4_0": {
+  "text": "The driver is kind and generous.",
+  "speed": 0.85,
+  "gain_db": 1.33
+ },
+ "st_4_1": {
+  "text": "\"I can take you to the beach,\" he says.",
+  "speed": 0.85,
+  "gain_db": 0.53
+ },
+ "st_4_2": {
+  "text": "\"Thank you!\" say the Super Friends.",
+  "speed": 0.85,
+  "gain_db": 0.89
+ },
+ "stq_4": {
+  "text": "How is the driver?",
+  "speed": 0.85,
+  "gain_db": 0.16
+ },
+ "sto_4_0": {
+  "text": "Kind and generous.",
+  "speed": 0.85,
+  "gain_db": 1.09
+ },
+ "sto_4_1": {
+  "text": "Angry.",
+  "speed": 0.85,
+  "gain_db": -1.07
+ },
+ "sto_4_2": {
+  "text": "Tired.",
+  "speed": 0.85,
+  "gain_db": -0.49
+ },
+ "st_5_0": {
+  "text": "Now they are at the beach.",
+  "speed": 0.85,
+  "gain_db": 0.6
+ },
+ "st_5_1": {
+  "text": "They swim and play in the sea.",
+  "speed": 0.85,
+  "gain_db": 1.18
+ },
+ "st_5_2": {
+  "text": "\"What a great trip!\" says Whisper.",
+  "speed": 0.85,
+  "gain_db": 0.53
+ },
+ "stq_5": {
+  "text": "What do they do at the beach?",
+  "speed": 0.85,
+  "gain_db": 0.03
+ },
+ "sto_5_0": {
+  "text": "Swim and play.",
+  "speed": 0.85,
+  "gain_db": -0.42
+ },
+ "sto_5_1": {
+  "text": "Sleep.",
+  "speed": 0.85,
+  "gain_db": -0.79
+ },
+ "sto_5_2": {
+  "text": "Drive a lorry.",
+  "speed": 0.85,
+  "gain_db": 0.05
+ },
+ "zq_0": {
+  "text": "What is this?",
+  "speed": 0.85,
+  "gain_db": -1.06
+ },
+ "zo_0_0": {
+  "text": "helicopter",
+  "speed": 0.85,
+  "copied_from": "w_helicopter.mp3"
+ },
+ "zo_0_1": {
+  "text": "bus",
+  "speed": 0.85,
+  "copied_from": "w_bus.mp3"
+ },
+ "zo_0_2": {
+  "text": "boat",
+  "speed": 0.85,
+  "copied_from": "w_boat.mp3"
+ },
+ "zq_1": {
+  "text": "Listen and choose the word.",
+  "speed": 0.85,
+  "gain_db": 0.73
+ },
+ "zo_1_0": {
+  "text": "scooter",
+  "speed": 0.85,
+  "copied_from": "w_scooter.mp3"
+ },
+ "zo_1_1": {
+  "text": "skateboard",
+  "speed": 0.85,
+  "copied_from": "w_skateboard.mp3"
+ },
+ "zo_1_2": {
+  "text": "motorbike",
+  "speed": 0.85,
+  "copied_from": "w_motorbike.mp3"
+ },
+ "zq_2": {
+  "text": "I'd like to blank a lorry.",
+  "speed": 0.85,
+  "gain_db": 0.72
+ },
+ "zo_2_0": {
+  "text": "drive",
+  "speed": 0.85,
+  "copied_from": "w_drive.mp3"
+ },
+ "zo_2_1": {
+  "text": "fly",
+  "speed": 0.76,
+  "copied_from": "w_fly.mp3"
+ },
+ "zo_2_2": {
+  "text": "sail",
+  "speed": 0.85,
+  "copied_from": "w_sail.mp3"
+ },
+ "zq_3": {
+  "text": "She is blank a boat.",
+  "speed": 0.85,
+  "gain_db": 0.66
+ },
+ "zo_3_0": {
+  "text": "sailing",
+  "speed": 0.85,
+  "copied_from": "t_sailing.mp3"
+ },
+ "zo_3_1": {
+  "text": "driving",
+  "speed": 0.85,
+  "copied_from": "t_driving.mp3"
+ },
+ "zo_3_2": {
+  "text": "riding",
+  "speed": 0.85,
+  "copied_from": "t_riding.mp3"
+ },
+ "zq_4": {
+  "text": "What are you doing? I'm blank a plane.",
+  "speed": 0.85,
+  "gain_db": -0.94
+ },
+ "zo_4_0": {
+  "text": "flying",
+  "speed": 0.85,
+  "copied_from": "t_flying.mp3"
+ },
+ "zo_4_1": {
+  "text": "driving",
+  "speed": 0.85,
+  "copied_from": "t_driving.mp3"
+ },
+ "zo_4_2": {
+  "text": "waiting",
+  "speed": 0.85,
+  "copied_from": "t_waiting.mp3"
+ },
+ "zq_5": {
+  "text": "Where can a boat go?",
+  "speed": 0.85,
+  "gain_db": 0.65
+ },
+ "zo_5_0": {
+  "text": "sea",
+  "speed": 0.76,
+  "copied_from": "w_sea.mp3"
+ },
+ "zo_5_1": {
+  "text": "sky",
+  "speed": 0.85,
+  "copied_from": "w_sky.mp3"
+ },
+ "zo_5_2": {
+  "text": "street",
+  "speed": 0.85,
+  "copied_from": "w_street.mp3"
+ },
+ "zq_6": {
+  "text": "Where can a helicopter go?",
+  "speed": 0.85,
+  "gain_db": 0.73
+ },
+ "zo_6_0": {
+  "text": "sky",
+  "speed": 0.85,
+  "copied_from": "w_sky.mp3"
+ },
+ "zo_6_1": {
+  "text": "sea",
+  "speed": 0.76,
+  "copied_from": "w_sea.mp3"
+ },
+ "zo_6_2": {
+  "text": "park",
+  "speed": 0.85,
+  "copied_from": "w_park.mp3"
+ },
+ "zq_7": {
+  "text": "We wait for a blank.",
+  "speed": 0.85,
+  "gain_db": 0.42
+ },
+ "zo_7_0": {
+  "text": "bus",
+  "speed": 0.85,
+  "copied_from": "w_bus.mp3"
+ },
+ "zo_7_1": {
+  "text": "boat",
+  "speed": 0.85,
+  "copied_from": "w_boat.mp3"
+ },
+ "zo_7_2": {
+  "text": "helicopter",
+  "speed": 0.85,
+  "copied_from": "w_helicopter.mp3"
+ },
+ "zq_8": {
+  "text": "Which word has oo?",
+  "speed": 0.85,
+  "gain_db": 0.39
+ },
+ "zo_8_0": {
+  "text": "moon",
+  "speed": 0.85,
+  "copied_from": "w_moon.mp3"
+ },
+ "zo_8_1": {
+  "text": "cube",
+  "speed": 0.85,
+  "copied_from": "w_cube.mp3"
+ },
+ "zo_8_2": {
+  "text": "blue",
+  "speed": 0.76,
+  "copied_from": "w_blue.mp3"
+ },
+ "zq_9": {
+  "text": "Listen and choose the word.",
+  "speed": 0.85,
+  "copied_from": "zq_1.mp3"
+ },
+ "zo_9_0": {
+  "text": "taxi",
+  "speed": 0.85,
+  "copied_from": "w_taxi.mp3"
+ },
+ "zo_9_1": {
+  "text": "lorry",
+  "speed": 0.85,
+  "copied_from": "w_lorry.mp3"
+ },
+ "zo_9_2": {
+  "text": "bus",
+  "speed": 0.85,
+  "copied_from": "w_bus.mp3"
+ },
+ "zq_10": {
+  "text": "Who talks to the sheep?",
+  "speed": 0.85,
+  "copied_from": "stq_1.mp3"
+ },
+ "zo_10_0": {
+  "text": "Whisper",
+  "speed": 0.85,
+  "gain_db": -1.11
+ },
+ "zo_10_1": {
+  "text": "Thunder",
+  "speed": 0.85,
+  "gain_db": -1.39
+ },
+ "zo_10_2": {
+  "text": "Flash",
+  "speed": 0.85,
+  "gain_db": -0.35
+ },
+ "zq_11": {
+  "text": "The driver is kind and blank.",
+  "speed": 0.85,
+  "gain_db": 0.85
+ },
+ "zo_11_0": {
+  "text": "generous",
+  "speed": 0.85,
+  "gain_db": -0.72
+ },
+ "zo_11_1": {
+  "text": "angry",
+  "speed": 0.85,
+  "gain_db": -1.01
+ },
+ "zo_11_2": {
+  "text": "tired",
+  "speed": 0.85,
+  "gain_db": -0.4
+ }
+}

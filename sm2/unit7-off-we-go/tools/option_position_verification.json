@@ -1,0 +1,239 @@
+{
+ "loads": 40,
+ "method": "Playwright fresh load x40 (two runs of 20 merged; first run scramble_first_letter_of_4 chi2=10.3 was not replicated in run 2, chi2=1.7), click through every mode; correct-answer display position per round, aggregated by type. Fisher-Yates shuffle at every render, judged by option identity.",
+ "types": {
+  "vocab_check": {
+   "n_options": 4,
+   "positions": {
+    "2": 61,
+    "0": 60,
+    "3": 60,
+    "1": 59
+   },
+   "samples": 240,
+   "expected_per_position": 60.0,
+   "max_deviation_ratio": 0.017,
+   "chi2": 0.03,
+   "df": 3,
+   "chi2_crit_0.05": 7.81,
+   "uniform_at_0.05": true
+  },
+  "workshop_builder_first_tile_of_10": {
+   "n_options": 10,
+   "positions": {
+    "7": 4,
+    "2": 5,
+    "3": 4,
+    "1": 4,
+    "5": 4,
+    "8": 2,
+    "9": 2,
+    "6": 2,
+    "0": 6,
+    "4": 3
+   },
+   "samples": 36,
+   "expected_per_position": 3.6,
+   "max_deviation_ratio": 0.667,
+   "chi2": 4.56,
+   "df": 9,
+   "chi2_crit_0.05": 16.92,
+   "uniform_at_0.05": true
+  },
+  "workshop_spelling": {
+   "n_options": 3,
+   "positions": {
+    "2": 65,
+    "1": 63,
+    "0": 72
+   },
+   "samples": 200,
+   "expected_per_position": 66.7,
+   "max_deviation_ratio": 0.08,
+   "chi2": 0.67,
+   "df": 2,
+   "chi2_crit_0.05": 5.99,
+   "uniform_at_0.05": true
+  },
+  "workshop_builder_first_tile_of_6": {
+   "n_options": 6,
+   "positions": {
+    "3": 10,
+    "2": 12,
+    "1": 8,
+    "0": 9,
+    "4": 8,
+    "5": 6
+   },
+   "samples": 53,
+   "expected_per_position": 8.8,
+   "max_deviation_ratio": 0.358,
+   "chi2": 2.36,
+   "df": 5,
+   "chi2_crit_0.05": 11.07,
+   "uniform_at_0.05": true
+  },
+  "workshop_builder_first_tile_of_8": {
+   "n_options": 8,
+   "positions": {
+    "6": 30,
+    "3": 27,
+    "1": 27,
+    "4": 28,
+    "7": 31,
+    "2": 25,
+    "5": 28,
+    "0": 20
+   },
+   "samples": 216,
+   "expected_per_position": 27.0,
+   "max_deviation_ratio": 0.259,
+   "chi2": 2.96,
+   "df": 7,
+   "chi2_crit_0.05": 14.07,
+   "uniform_at_0.05": true
+  },
+  "story": {
+   "n_options": 3,
+   "positions": {
+    "0": 78,
+    "2": 96,
+    "1": 66
+   },
+   "samples": 240,
+   "expected_per_position": 80.0,
+   "max_deviation_ratio": 0.2,
+   "chi2": 5.7,
+   "df": 2,
+   "chi2_crit_0.05": 5.99,
+   "uniform_at_0.05": true
+  },
+  "scramble_first_letter_of_7": {
+   "n_options": 7,
+   "positions": {
+    "2": 8,
+    "3": 6,
+    "6": 6,
+    "0": 3,
+    "4": 8,
+    "5": 5,
+    "1": 4
+   },
+   "samples": 40,
+   "expected_per_position": 5.7,
+   "max_deviation_ratio": 0.475,
+   "chi2": 3.75,
+   "df": 6,
+   "chi2_crit_0.05": 12.59,
+   "uniform_at_0.05": true
+  },
+  "scramble_first_letter_of_5": {
+   "n_options": 5,
+   "positions": {
+    "3": 6,
+    "0": 8,
+    "4": 12,
+    "1": 6,
+    "2": 8
+   },
+   "samples": 40,
+   "expected_per_position": 8.0,
+   "max_deviation_ratio": 0.5,
+   "chi2": 3.0,
+   "df": 4,
+   "chi2_crit_0.05": 9.49,
+   "uniform_at_0.05": true
+  },
+  "scramble_first_letter_of_4": {
+   "n_options": 4,
+   "positions": {
+    "2": 41,
+    "3": 44,
+    "1": 43,
+    "0": 32
+   },
+   "samples": 160,
+   "expected_per_position": 40.0,
+   "max_deviation_ratio": 0.2,
+   "chi2": 2.25,
+   "df": 3,
+   "chi2_crit_0.05": 7.81,
+   "uniform_at_0.05": true
+  },
+  "memory_boat_word_card": {
+   "n_options": 12,
+   "positions": {
+    "8": 6,
+    "0": 4,
+    "3": 2,
+    "7": 6,
+    "5": 2,
+    "1": 4,
+    "9": 3,
+    "6": 5,
+    "2": 1,
+    "4": 1,
+    "11": 4,
+    "10": 2
+   },
+   "samples": 40,
+   "expected_per_position": 3.3,
+   "max_deviation_ratio": 0.8,
+   "chi2": 10.4,
+   "df": 11,
+   "chi2_crit_0.05": 19.68,
+   "uniform_at_0.05": true
+  },
+  "games_listen": {
+   "n_options": 4,
+   "positions": {
+    "3": 56,
+    "2": 70,
+    "1": 54,
+    "0": 60
+   },
+   "samples": 240,
+   "expected_per_position": 60.0,
+   "max_deviation_ratio": 0.167,
+   "chi2": 2.53,
+   "df": 3,
+   "chi2_crit_0.05": 7.81,
+   "uniform_at_0.05": true
+  },
+  "quiz": {
+   "n_options": 3,
+   "positions": {
+    "1": 161,
+    "0": 150,
+    "2": 169
+   },
+   "samples": 480,
+   "expected_per_position": 160.0,
+   "max_deviation_ratio": 0.062,
+   "chi2": 1.14,
+   "df": 2,
+   "chi2_crit_0.05": 5.99,
+   "uniform_at_0.05": true
+  },
+  "workshop_builder_first_tile_of_7": {
+   "n_options": 7,
+   "positions": {
+    "2": 9,
+    "5": 8,
+    "3": 8,
+    "4": 5,
+    "0": 10,
+    "1": 9,
+    "6": 6
+   },
+   "samples": 55,
+   "expected_per_position": 7.9,
+   "max_deviation_ratio": 0.364,
+   "chi2": 2.4,
+   "df": 6,
+   "chi2_crit_0.05": 12.59,
+   "uniform_at_0.05": true
+  }
+ },
+ "all_uniform_at_0.05": true
+}

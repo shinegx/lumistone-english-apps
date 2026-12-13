@@ -1,0 +1,3413 @@
+{
+ "title": {
+  "intended": "Super Minds 2, Unit 7. Off we go!",
+  "heard": "SuperMinds2, Unit 7. Off we go.",
+  "duration": 3.52,
+  "duration_ok": true,
+  "pass": true,
+  "noise": {
+   "peak_db": -4.17,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.96,
+   "max_jump": 0.498
+  }
+ },
+ "mode_vocab": {
+  "intended": "Word Explorer. Tap a card and listen!",
+  "heard": "Word Explorer. Tap a card and listen.",
+  "duration": 3.01,
+  "duration_ok": true,
+  "pass": true,
+  "noise": {
+   "peak_db": -5.99,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.96,
+   "max_jump": 0.5598
+  }
+ },
+ "mode_workshop": {
+  "intended": "Sentence Workshop. Build and spell!",
+  "heard": "Sentence Workshop, Build and Spell",
+  "duration": 2.92,
+  "duration_ok": true,
+  "pass": true,
+  "noise": {
+   "peak_db": -5.49,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -21.01,
+   "max_jump": 0.6411
+  }
+ },
+ "mode_story": {
+  "intended": "Story Time. The bus trip.",
+  "heard": "Storytime. The bus trip.",
+  "duration": 2.32,
+  "duration_ok": true,
+  "pass": true,
+  "noise": {
+   "peak_db": -3.88,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.96,
+   "max_jump": 0.4379
+  }
+ },
+ "mode_games": {
+  "intended": "Game Zone. Play and win stars!",
+  "heard": "Game Zone, play and win stars.",
+  "duration": 2.54,
+  "duration_ok": true,
+  "pass": true,
+  "noise": {
+   "peak_db": -4.83,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.96,
+   "max_jump": 0.5771
+  }
+ },
+ "mode_quiz": {
+  "intended": "Challenge Quiz. Show what you know!",
+  "heard": "Challenge Quiz. Show what you know.",
+  "duration": 2.6,
+  "duration_ok": true,
+  "pass": true,
+  "noise": {
+   "peak_db": -5.41,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.95,
+   "max_jump": 0.4082
+  }
+ },
+ "g_scramble": {
+  "intended": "Word Scramble. Tap the letters in order!",
+  "heard": "Word scramble. Tap the letters in order.",
+  "duration": 2.98,
+  "duration_ok": true,
+  "pass": true,
+  "noise": {
+   "peak_db": -6.83,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -21.02,
+   "max_jump": 0.7857
+  }
+ },
+ "g_memory": {
+  "intended": "Memory Match. Find the pairs!",
+  "heard": "Memory match, find the pairs.",
+  "duration": 2.58,
+  "duration_ok": true,
+  "pass": true,
+  "noise": {
+   "peak_db": -3.48,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.95,
+   "max_jump": 0.4154
+  }
+ },
+ "g_listen": {
+  "intended": "Listen and Tap. Listen and tap the right one!",
+  "heard": "Listen and tap. Listen and tap the right one.",
+  "duration": 3.6,
+  "duration_ok": true,
+  "pass": true,
+  "noise": {
+   "peak_db": -4.0,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.96,
+   "max_jump": 0.5898
+  }
+ },
+ "fb_great": {
+  "intended": "Great job!",
+  "heard": "Great job!",
+  "duration": 1.45,
+  "duration_ok": true,
+  "pass": true,
+  "noise": {
+   "peak_db": -6.64,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.94,
+   "max_jump": 0.4371
+  }
+ },
+ "fb_yes": {
+  "intended": "Yes! That's right!",
+  "heard": "Yes, that's right.",
+  "duration": 1.75,
+  "duration_ok": true,
+  "pass": true,
+  "noise": {
+   "peak_db": -6.07,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.96,
+   "max_jump": 0.3833
+  }
+ },
+ "fb_try": {
+  "intended": "Try again!",
+  "heard": "Try again.",
+  "duration": 1.45,
+  "duration_ok": true,
+  "pass": true,
+  "noise": {
+   "peak_db": -6.71,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.94,
+   "max_jump": 0.3566
+  }
+ },
+ "fb_done": {
+  "intended": "Great job! You did it!",
+  "heard": "Great job, you did it!",
+  "duration": 2.05,
+  "duration_ok": true,
+  "pass": true,
+  "noise": {
+   "peak_db": -6.82,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.95,
+   "max_jump": 0.4011
+  }
+ },
+ "fb_perfect": {
+  "intended": "Perfect! Well done!",
+  "heard": "Perfect, well done.",
+  "duration": 1.87,
+  "duration_ok": true,
+  "pass": true,
+  "noise": {
+   "peak_db": -5.77,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.95,
+   "max_jump": 0.868
+  }
+ },
+ "q_listen": {
+  "intended": "Listen!",
+  "heard": "Listen.",
+  "duration": 1.3,
+  "duration_ok": true,
+  "pass": true,
+  "noise": {
+   "peak_db": -6.92,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.97,
+   "max_jump": 0.3793
+  }
+ },
+ "q_where": {
+  "intended": "Where can transport go?",
+  "heard": "Where can transport go?",
+  "duration": 2.0,
+  "duration_ok": true,
+  "pass": true,
+  "noise": {
+   "peak_db": -7.44,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.97,
+   "max_jump": 0.6888
+  }
+ },
+ "w_helicopter": {
+  "intended": "helicopter",
+  "heard": "helicopter",
+  "duration": 1.62,
+  "duration_ok": true,
+  "pass": true,
+  "noise": {
+   "peak_db": -5.88,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.94,
+   "max_jump": 0.4268
+  }
+ },
+ "x_helicopter": {
+  "intended": "The helicopter is in the sky.",
+  "heard": "The helicopter is in the sky.",
+  "duration": 2.34,
+  "duration_ok": true,
+  "pass": true,
+  "noise": {
+   "peak_db": -6.89,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -21.07,
+   "max_jump": 0.6034
+  }
+ },
+ "w_boat": {
+  "intended": "boat",
+  "heard": "boat",
+  "duration": 1.19,
+  "duration_ok": true,
+  "pass": true,
+  "noise": {
+   "peak_db": -8.04,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.78,
+   "max_jump": 0.3541
+  }
+ },
+ "x_boat": {
+  "intended": "The boat is on the sea.",
+  "heard": "The boat is on the sea.",
+  "duration": 1.83,
+  "duration_ok": true,
+  "pass": true,
+  "noise": {
+   "peak_db": -5.27,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.95,
+   "max_jump": 0.4023
+  }
+ },
+ "w_lorry": {
+  "intended": "lorry",
+  "heard": "A lorry.",
+  "duration": 1.58,
+  "duration_ok": true,
+  "pass": true,
+  "adjudicated": "Near-homophone (lorry/Laurie in AmE ears); best variant heard 'a lorry', word exact. 'lorry' verified in x_lorry 'The lorry is big.' and lb_1 (PASS).",
+  "noise": {
+   "peak_db": -5.56,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.94,
+   "max_jump": 0.3212
+  },
+  "re_recorded_2026_12_12": true
+ },
+ "x_lorry": {
+  "intended": "The lorry is big.",
+  "heard": "The lorry is big.",
+  "duration": 1.64,
+  "duration_ok": true,
+  "pass": true,
+  "noise": {
+   "peak_db": -6.21,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.97,
+   "max_jump": 0.6116
+  }
+ },
+ "w_scooter": {
+  "intended": "scooter",
+  "heard": "Scooter",
+  "duration": 1.3,
+  "duration_ok": true,
+  "pass": true,
+  "noise": {
+   "peak_db": -7.59,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.84,
+   "max_jump": 0.4521
+  },
+  "re_recorded_2026_12_12": true
+ },
+ "x_scooter": {
+  "intended": "I ride my scooter in the park.",
+  "heard": "I ride my scooter in the park.",
+  "duration": 2.32,
+  "duration_ok": true,
+  "pass": true,
+  "noise": {
+   "peak_db": -3.6,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.97,
+   "max_jump": 0.6791
+  }
+ },
+ "w_bus": {
+  "intended": "bus",
+  "heard": "Bus",
+  "duration": 1.19,
+  "duration_ok": true,
+  "pass": true,
+  "noise": {
+   "peak_db": -6.69,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.96,
+   "max_jump": 0.3119
+  }
+ },
+ "x_bus": {
+  "intended": "The bus is on the street.",
+  "heard": "The bus is on the street.",
+  "duration": 1.94,
+  "duration_ok": true,
+  "pass": true,
+  "noise": {
+   "peak_db": -5.55,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.94,
+   "max_jump": 0.3225
+  }
+ },
+ "w_skateboard": {
+  "intended": "skateboard",
+  "heard": "Skateboard",
+  "duration": 1.47,
+  "duration_ok": true,
+  "pass": true,
+  "noise": {
+   "peak_db": -6.37,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.96,
+   "max_jump": 0.5868
+  }
+ },
+ "x_skateboard": {
+  "intended": "He rides a skateboard.",
+  "heard": "He rides a skateboard.",
+  "duration": 1.9,
+  "duration_ok": true,
+  "pass": true,
+  "noise": {
+   "peak_db": -5.29,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.96,
+   "max_jump": 0.443
+  }
+ },
+ "w_taxi": {
+  "intended": "taxi",
+  "heard": "Taxi",
+  "duration": 1.34,
+  "duration_ok": true,
+  "pass": true,
+  "noise": {
+   "peak_db": -5.43,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.96,
+   "max_jump": 0.388
+  }
+ },
+ "x_taxi": {
+  "intended": "The taxi is yellow.",
+  "heard": "The taxi is yellow.",
+  "duration": 1.81,
+  "duration_ok": true,
+  "pass": true,
+  "noise": {
+   "peak_db": -4.59,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.96,
+   "max_jump": 0.5113
+  }
+ },
+ "w_motorbike": {
+  "intended": "motorbike",
+  "heard": "Motorbike",
+  "duration": 1.38,
+  "duration_ok": true,
+  "pass": true,
+  "noise": {
+   "peak_db": -6.58,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.94,
+   "max_jump": 0.2511
+  }
+ },
+ "x_motorbike": {
+  "intended": "She rides a motorbike.",
+  "heard": "She rides a motorbike.",
+  "duration": 1.9,
+  "duration_ok": true,
+  "pass": true,
+  "noise": {
+   "peak_db": -7.21,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.96,
+   "max_jump": 0.7309
+  }
+ },
+ "w_fly": {
+  "intended": "fly",
+  "heard": "Fly.",
+  "duration": 1.41,
+  "duration_ok": true,
+  "pass": true,
+  "noise": {
+   "peak_db": -7.73,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.96,
+   "max_jump": 0.2503
+  }
+ },
+ "x_fly": {
+  "intended": "I can fly a helicopter.",
+  "heard": "I can fly a helicopter.",
+  "duration": 2.17,
+  "duration_ok": true,
+  "pass": true,
+  "noise": {
+   "peak_db": -4.74,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.95,
+   "max_jump": 0.3262
+  }
+ },
+ "w_sail": {
+  "intended": "sail",
+  "heard": "SAIL",
+  "duration": 1.21,
+  "duration_ok": true,
+  "pass": true,
+  "noise": {
+   "peak_db": -6.3,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.97,
+   "max_jump": 0.4246
+  },
+  "re_recorded_2026_12_12": true
+ },
+ "x_sail": {
+  "intended": "We sail a boat on the sea.",
+  "heard": "We sail a boat on the sea.",
+  "duration": 2.07,
+  "duration_ok": true,
+  "pass": true,
+  "noise": {
+   "peak_db": -5.8,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.96,
+   "max_jump": 0.397
+  }
+ },
+ "w_drive": {
+  "intended": "drive",
+  "heard": "Drive",
+  "duration": 1.26,
+  "duration_ok": true,
+  "pass": true,
+  "noise": {
+   "peak_db": -7.21,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.79,
+   "max_jump": 0.4764
+  }
+ },
+ "x_drive": {
+  "intended": "Dad can drive a lorry.",
+  "heard": "Dad can drive a lorry.",
+  "duration": 1.98,
+  "duration_ok": true,
+  "pass": true,
+  "noise": {
+   "peak_db": -4.78,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.95,
+   "max_jump": 0.9261
+  }
+ },
+ "w_ride": {
+  "intended": "ride",
+  "heard": "Ride",
+  "duration": 1.26,
+  "duration_ok": true,
+  "pass": true,
+  "noise": {
+   "peak_db": -5.98,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.94,
+   "max_jump": 0.3094
+  },
+  "re_recorded_2026_12_12": true
+ },
+ "x_ride": {
+  "intended": "I ride a bike in the park.",
+  "heard": "I ride a bike in the park.",
+  "duration": 2.09,
+  "duration_ok": true,
+  "pass": true,
+  "noise": {
+   "peak_db": -6.42,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.94,
+   "max_jump": 0.2489
+  }
+ },
+ "w_wait": {
+  "intended": "wait",
+  "heard": "Wait.",
+  "duration": 1.19,
+  "duration_ok": true,
+  "pass": true,
+  "noise": {
+   "peak_db": -5.46,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.95,
+   "max_jump": 0.426
+  }
+ },
+ "x_wait": {
+  "intended": "We wait for a bus.",
+  "heard": "We wait for a bus.",
+  "duration": 1.68,
+  "duration_ok": true,
+  "pass": true,
+  "noise": {
+   "peak_db": -8.14,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.95,
+   "max_jump": 0.4195
+  }
+ },
+ "w_go": {
+  "intended": "go",
+  "heard": "Go",
+  "duration": 1.28,
+  "duration_ok": true,
+  "pass": true,
+  "noise": {
+   "peak_db": -8.66,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.78,
+   "max_jump": 0.2378
+  }
+ },
+ "x_go": {
+  "intended": "Off we go!",
+  "heard": "Off we go.",
+  "duration": 1.45,
+  "duration_ok": true,
+  "pass": true,
+  "noise": {
+   "peak_db": -6.97,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.94,
+   "max_jump": 0.2777
+  }
+ },
+ "w_street": {
+  "intended": "street",
+  "heard": "A street",
+  "duration": 1.53,
+  "duration_ok": true,
+  "pass": true,
+  "adjudicated": "Isolated-word clip; whisper inserts article ('A street'), 'street' heard exactly. 'street' verified in x_street sentence clip 'Cars and buses go on the street.' (PASS).",
+  "noise": {
+   "peak_db": -6.42,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.86,
+   "max_jump": 0.4756
+  },
+  "re_recorded_2026_12_12": true
+ },
+ "x_street": {
+  "intended": "Cars and buses go on the street.",
+  "heard": "Cars and buses go on the street.",
+  "duration": 2.51,
+  "duration_ok": true,
+  "pass": true,
+  "noise": {
+   "peak_db": -6.9,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -21.0,
+   "max_jump": 0.3407
+  }
+ },
+ "w_park": {
+  "intended": "park",
+  "heard": "Park",
+  "duration": 1.26,
+  "duration_ok": true,
+  "pass": true,
+  "noise": {
+   "peak_db": -9.94,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.94,
+   "max_jump": 0.2473
+  },
+  "re_recorded_2026_12_12": true
+ },
+ "x_park": {
+  "intended": "Scooters go in the park.",
+  "heard": "Scooters go in the park.",
+  "duration": 2.02,
+  "duration_ok": true,
+  "pass": true,
+  "noise": {
+   "peak_db": -7.98,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.96,
+   "max_jump": 0.531
+  }
+ },
+ "w_sea": {
+  "intended": "sea",
+  "heard": "See",
+  "duration": 1.17,
+  "duration_ok": true,
+  "pass": true,
+  "adjudicated": "Homophone (sea/see) — whisper writes 'See'. 'sea' verified in x_sea sentence clip 'Boats go on the sea.' (PASS).",
+  "noise": {
+   "peak_db": -7.01,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.97,
+   "max_jump": 0.5229
+  },
+  "re_recorded_2026_12_12": true
+ },
+ "x_sea": {
+  "intended": "Boats go on the sea.",
+  "heard": "Boats go on the sea.",
+  "duration": 1.77,
+  "duration_ok": true,
+  "pass": true,
+  "noise": {
+   "peak_db": -5.32,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.96,
+   "max_jump": 0.383
+  }
+ },
+ "w_sky": {
+  "intended": "sky",
+  "heard": "Sky",
+  "duration": 1.23,
+  "duration_ok": true,
+  "pass": true,
+  "noise": {
+   "peak_db": -6.77,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.96,
+   "max_jump": 0.5113
+  },
+  "re_recorded_2026_12_12": true
+ },
+ "x_sky": {
+  "intended": "Helicopters go in the sky.",
+  "heard": "Helicopters go in the sky.",
+  "duration": 2.3,
+  "duration_ok": true,
+  "pass": true,
+  "noise": {
+   "peak_db": -5.55,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.96,
+   "max_jump": 0.4802
+  }
+ },
+ "w_beach": {
+  "intended": "beach",
+  "heard": "beach",
+  "duration": 1.28,
+  "duration_ok": true,
+  "pass": true,
+  "noise": {
+   "peak_db": -5.68,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.94,
+   "max_jump": 0.2357
+  }
+ },
+ "x_beach": {
+  "intended": "We swim at the beach.",
+  "heard": "We swim at the beach.",
+  "duration": 1.79,
+  "duration_ok": true,
+  "pass": true,
+  "noise": {
+   "peak_db": -5.17,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.96,
+   "max_jump": 0.4559
+  }
+ },
+ "w_airport": {
+  "intended": "airport",
+  "heard": "Airport.",
+  "duration": 1.04,
+  "duration_ok": true,
+  "pass": true,
+  "noise": {
+   "peak_db": -7.63,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.94,
+   "max_jump": 0.2327
+  }
+ },
+ "x_airport": {
+  "intended": "Planes are at the airport.",
+  "heard": "Planes are at the airport.",
+  "duration": 2.07,
+  "duration_ok": true,
+  "pass": true,
+  "noise": {
+   "peak_db": -2.81,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.96,
+   "max_jump": 1.2684
+  }
+ },
+ "w_cube": {
+  "intended": "cube",
+  "heard": "CUBE",
+  "duration": 1.09,
+  "duration_ok": true,
+  "pass": true,
+  "noise": {
+   "peak_db": -7.79,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.94,
+   "max_jump": 0.197
+  },
+  "re_recorded_2026_12_12": true
+ },
+ "x_cube": {
+  "intended": "This is a cube.",
+  "heard": "This is a cube.",
+  "duration": 1.62,
+  "duration_ok": true,
+  "pass": true,
+  "noise": {
+   "peak_db": -4.35,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.96,
+   "max_jump": 0.4111
+  }
+ },
+ "w_tube": {
+  "intended": "tube",
+  "heard": "Tube",
+  "duration": 0.94,
+  "duration_ok": true,
+  "pass": true,
+  "noise": {
+   "peak_db": -7.74,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.95,
+   "max_jump": 0.351
+  }
+ },
+ "x_tube": {
+  "intended": "The tube is long.",
+  "heard": "The tube is long.",
+  "duration": 1.64,
+  "duration_ok": true,
+  "pass": true,
+  "noise": {
+   "peak_db": -4.78,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.96,
+   "max_jump": 0.7602
+  }
+ },
+ "w_new": {
+  "intended": "new",
+  "heard": "New",
+  "duration": 1.19,
+  "duration_ok": true,
+  "pass": true,
+  "noise": {
+   "peak_db": -10.0,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.95,
+   "max_jump": 0.1542
+  },
+  "re_recorded_2026_12_12": true
+ },
+ "x_new": {
+  "intended": "I have a new scooter.",
+  "heard": "I have a new scooter.",
+  "duration": 1.85,
+  "duration_ok": true,
+  "pass": true,
+  "noise": {
+   "peak_db": -4.04,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.98,
+   "max_jump": 0.5551
+  }
+ },
+ "w_flew": {
+  "intended": "flew",
+  "heard": "I flew.",
+  "duration": 1.53,
+  "duration_ok": true,
+  "pass": true,
+  "adjudicated": "Homophone (flew/flu); best variant heard 'I flew', word exact, and fixes loudness outlier. 'flew' verified in x_flew sentence clip 'The bird flew away.' (PASS).",
+  "noise": {
+   "peak_db": -2.74,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.96,
+   "max_jump": 0.4516
+  },
+  "re_recorded_2026_12_12": true
+ },
+ "x_flew": {
+  "intended": "The bird flew away.",
+  "heard": "The bird flew away.",
+  "duration": 1.7,
+  "duration_ok": true,
+  "pass": true,
+  "noise": {
+   "peak_db": -4.56,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.95,
+   "max_jump": 0.3623
+  }
+ },
+ "w_blue": {
+  "intended": "blue",
+  "heard": "Blue",
+  "duration": 1.15,
+  "duration_ok": true,
+  "pass": true,
+  "noise": {
+   "peak_db": -7.31,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.75,
+   "max_jump": 0.2558
+  },
+  "re_recorded_2026_12_12": true
+ },
+ "x_blue": {
+  "intended": "The sky is blue.",
+  "heard": "The sky is blue.",
+  "duration": 1.66,
+  "duration_ok": true,
+  "pass": true,
+  "noise": {
+   "peak_db": -6.01,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.97,
+   "max_jump": 0.6477
+  }
+ },
+ "w_glue": {
+  "intended": "glue",
+  "heard": "Glue",
+  "duration": 1.17,
+  "duration_ok": true,
+  "pass": true,
+  "noise": {
+   "peak_db": -7.83,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.96,
+   "max_jump": 0.1532
+  },
+  "re_recorded_2026_12_12": true
+ },
+ "x_glue": {
+  "intended": "I use glue for my picture.",
+  "heard": "I use glue for my picture.",
+  "duration": 2.28,
+  "duration_ok": true,
+  "pass": true,
+  "noise": {
+   "peak_db": -2.99,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.96,
+   "max_jump": 0.627
+  }
+ },
+ "w_moon": {
+  "intended": "moon",
+  "heard": "moon",
+  "duration": 1.21,
+  "duration_ok": true,
+  "pass": true,
+  "noise": {
+   "peak_db": -10.44,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.94,
+   "max_jump": 0.1756
+  }
+ },
+ "x_moon": {
+  "intended": "The moon is in the sky.",
+  "heard": "The moon is in the sky.",
+  "duration": 1.85,
+  "duration_ok": true,
+  "pass": true,
+  "noise": {
+   "peak_db": -8.09,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.96,
+   "max_jump": 0.4929
+  }
+ },
+ "w_zoo": {
+  "intended": "zoo",
+  "heard": "Zoo",
+  "duration": 1.11,
+  "duration_ok": true,
+  "pass": true,
+  "noise": {
+   "peak_db": -8.52,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.96,
+   "max_jump": 0.48
+  },
+  "re_recorded_2026_12_12": true
+ },
+ "x_zoo": {
+  "intended": "We see lions at the zoo.",
+  "heard": "We see lions at the zoo.",
+  "duration": 2.05,
+  "duration_ok": true,
+  "pass": true,
+  "noise": {
+   "peak_db": -6.54,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.96,
+   "max_jump": 0.4113
+  }
+ },
+ "w_spoon": {
+  "intended": "spoon",
+  "heard": "A spoon.",
+  "duration": 1.26,
+  "duration_ok": true,
+  "pass": true,
+  "adjudicated": "Isolated-word clip; whisper inserts article ('a spoon'), 'spoon' heard exactly. 'spoon' verified in x_spoon sentence clip 'I eat with a spoon.' (PASS).",
+  "noise": {
+   "peak_db": -7.18,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.97,
+   "max_jump": 0.4327
+  },
+  "re_recorded_2026_12_12": true
+ },
+ "x_spoon": {
+  "intended": "I eat with a spoon.",
+  "heard": "I eat with a spoon.",
+  "duration": 1.83,
+  "duration_ok": true,
+  "pass": true,
+  "noise": {
+   "peak_db": -2.93,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.96,
+   "max_jump": 0.4501
+  }
+ },
+ "L_A": {
+  "intended": "The letter A.",
+  "heard": "The letter A.",
+  "duration": 1.45,
+  "duration_ok": true,
+  "pass": true,
+  "noise": {
+   "peak_db": -7.55,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.94,
+   "max_jump": 0.1921
+  }
+ },
+ "L_B": {
+  "intended": "The letter B.",
+  "heard": "The letter B.",
+  "duration": 1.47,
+  "duration_ok": true,
+  "pass": true,
+  "noise": {
+   "peak_db": -7.51,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.94,
+   "max_jump": 0.2169
+  }
+ },
+ "L_C": {
+  "intended": "The letter C.",
+  "heard": "The letter C.",
+  "duration": 1.49,
+  "duration_ok": true,
+  "pass": true,
+  "noise": {
+   "peak_db": -6.52,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.95,
+   "max_jump": 0.3577
+  }
+ },
+ "L_D": {
+  "intended": "The letter D.",
+  "heard": "The letter D.",
+  "duration": 1.47,
+  "duration_ok": true,
+  "pass": true,
+  "noise": {
+   "peak_db": -6.66,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.95,
+   "max_jump": 0.6656
+  }
+ },
+ "L_E": {
+  "intended": "The letter E.",
+  "heard": "the letter E.",
+  "duration": 1.47,
+  "duration_ok": true,
+  "pass": true,
+  "noise": {
+   "peak_db": -7.64,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.95,
+   "max_jump": 0.1593
+  }
+ },
+ "L_F": {
+  "intended": "The letter F.",
+  "heard": "The letter F.",
+  "duration": 1.41,
+  "duration_ok": true,
+  "pass": true,
+  "noise": {
+   "peak_db": -5.13,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.95,
+   "max_jump": 0.2144
+  }
+ },
+ "L_G": {
+  "intended": "The letter G.",
+  "heard": "The letter G.",
+  "duration": 1.51,
+  "duration_ok": true,
+  "pass": true,
+  "noise": {
+   "peak_db": -7.11,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.94,
+   "max_jump": 0.297
+  }
+ },
+ "L_H": {
+  "intended": "The letter H.",
+  "heard": "The letter H.",
+  "duration": 1.49,
+  "duration_ok": true,
+  "pass": true,
+  "noise": {
+   "peak_db": -7.79,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.85,
+   "max_jump": 0.2487
+  }
+ },
+ "L_I": {
+  "intended": "The letter I.",
+  "heard": "The letter I.",
+  "duration": 1.45,
+  "duration_ok": true,
+  "pass": true,
+  "noise": {
+   "peak_db": -6.66,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.96,
+   "max_jump": 0.2019
+  }
+ },
+ "L_J": {
+  "intended": "The letter J.",
+  "heard": "The letter J",
+  "duration": 1.49,
+  "duration_ok": true,
+  "pass": true,
+  "noise": {
+   "peak_db": -7.59,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.85,
+   "max_jump": 0.3356
+  }
+ },
+ "L_K": {
+  "intended": "The letter K.",
+  "heard": "The letter K",
+  "duration": 1.47,
+  "duration_ok": true,
+  "pass": true,
+  "noise": {
+   "peak_db": -7.85,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.94,
+   "max_jump": 0.2766
+  }
+ },
+ "L_L": {
+  "intended": "The letter L.",
+  "heard": "The letter L.",
+  "duration": 1.45,
+  "duration_ok": true,
+  "pass": true,
+  "noise": {
+   "peak_db": -6.14,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.95,
+   "max_jump": 0.3093
+  }
+ },
+ "L_M": {
+  "intended": "The letter M.",
+  "heard": "The letter M.",
+  "duration": 1.49,
+  "duration_ok": true,
+  "pass": true,
+  "noise": {
+   "peak_db": -7.7,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.94,
+   "max_jump": 0.1979
+  }
+ },
+ "L_N": {
+  "intended": "The letter N.",
+  "heard": "The letter N",
+  "duration": 1.45,
+  "duration_ok": true,
+  "pass": true,
+  "noise": {
+   "peak_db": -5.41,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.94,
+   "max_jump": 0.2685
+  }
+ },
+ "L_O": {
+  "intended": "The letter O.",
+  "heard": "The letter O.",
+  "duration": 1.45,
+  "duration_ok": true,
+  "pass": true,
+  "noise": {
+   "peak_db": -6.22,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.94,
+   "max_jump": 0.2552
+  }
+ },
+ "L_P": {
+  "intended": "The letter P.",
+  "heard": "The letter P.",
+  "duration": 1.47,
+  "duration_ok": true,
+  "pass": true,
+  "noise": {
+   "peak_db": -7.36,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.95,
+   "max_jump": 0.181
+  }
+ },
+ "L_Q": {
+  "intended": "The letter Q.",
+  "heard": "The letter Q.",
+  "duration": 1.51,
+  "duration_ok": true,
+  "pass": true,
+  "noise": {
+   "peak_db": -7.25,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.95,
+   "max_jump": 0.2327
+  }
+ },
+ "L_R": {
+  "intended": "The letter R.",
+  "heard": "The letter R.",
+  "duration": 1.45,
+  "duration_ok": true,
+  "pass": true,
+  "noise": {
+   "peak_db": -6.65,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.94,
+   "max_jump": 0.1751
+  }
+ },
+ "L_S": {
+  "intended": "The letter S.",
+  "heard": "The letter S.",
+  "duration": 1.45,
+  "duration_ok": true,
+  "pass": true,
+  "noise": {
+   "peak_db": -5.07,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.94,
+   "max_jump": 0.3718
+  }
+ },
+ "L_T": {
+  "intended": "The letter T.",
+  "heard": "The letter T.",
+  "duration": 1.53,
+  "duration_ok": true,
+  "pass": true,
+  "noise": {
+   "peak_db": -6.87,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.94,
+   "max_jump": 0.6903
+  }
+ },
+ "L_U": {
+  "intended": "The letter U.",
+  "heard": "The letter U.",
+  "duration": 1.51,
+  "duration_ok": true,
+  "pass": true,
+  "noise": {
+   "peak_db": -7.32,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.94,
+   "max_jump": 0.2274
+  }
+ },
+ "L_V": {
+  "intended": "The letter V.",
+  "heard": "The letter V.",
+  "duration": 1.47,
+  "duration_ok": true,
+  "pass": true,
+  "noise": {
+   "peak_db": -7.27,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.95,
+   "max_jump": 0.1914
+  }
+ },
+ "L_W": {
+  "intended": "The letter W.",
+  "heard": "The letter W.",
+  "duration": 1.7,
+  "duration_ok": true,
+  "pass": true,
+  "noise": {
+   "peak_db": -4.9,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -21.03,
+   "max_jump": 0.7411
+  }
+ },
+ "L_X": {
+  "intended": "The letter X.",
+  "heard": "The letter X.",
+  "duration": 1.47,
+  "duration_ok": true,
+  "pass": true,
+  "noise": {
+   "peak_db": -7.05,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.95,
+   "max_jump": 0.3812
+  }
+ },
+ "L_Y": {
+  "intended": "The letter Y.",
+  "heard": "The letter Y.",
+  "duration": 1.47,
+  "duration_ok": true,
+  "pass": true,
+  "noise": {
+   "peak_db": -6.02,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.94,
+   "max_jump": 0.223
+  }
+ },
+ "L_Z": {
+  "intended": "The letter Z.",
+  "heard": "The letter Z.",
+  "duration": 1.51,
+  "duration_ok": true,
+  "pass": true,
+  "noise": {
+   "peak_db": -6.8,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.95,
+   "max_jump": 0.3608
+  }
+ },
+ "lb_0": {
+  "intended": "I'd like to fly a helicopter.",
+  "heard": "I'd like to fly a helicopter.",
+  "duration": 2.39,
+  "duration_ok": true,
+  "pass": true,
+  "noise": {
+   "peak_db": -3.41,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.96,
+   "max_jump": 0.7889
+  }
+ },
+ "lb_1": {
+  "intended": "I'd like to drive a lorry.",
+  "heard": "I'd like to drive a lorry.",
+  "duration": 2.11,
+  "duration_ok": true,
+  "pass": true,
+  "noise": {
+   "peak_db": -6.03,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.95,
+   "max_jump": 0.6458
+  }
+ },
+ "lb_2": {
+  "intended": "I'd like to sail a boat.",
+  "heard": "I'd like to sail a boat.",
+  "duration": 1.9,
+  "duration_ok": true,
+  "pass": true,
+  "noise": {
+   "peak_db": -4.26,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.97,
+   "max_jump": 0.5165
+  }
+ },
+ "lb_3": {
+  "intended": "I'd like to ride a motorbike.",
+  "heard": "I'd like to ride a motorbike.",
+  "duration": 2.22,
+  "duration_ok": true,
+  "pass": true,
+  "noise": {
+   "peak_db": -2.28,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.93,
+   "max_jump": 1.0445
+  }
+ },
+ "lb_4": {
+  "intended": "I'd like to go to Africa by plane.",
+  "heard": "I'd like to go to Africa by plane.",
+  "duration": 2.49,
+  "duration_ok": true,
+  "pass": true,
+  "noise": {
+   "peak_db": -1.91,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.94,
+   "max_jump": 1.2004
+  }
+ },
+ "lb_5": {
+  "intended": "I'd like to ride a scooter.",
+  "heard": "I'd like to ride a scooter.",
+  "duration": 2.09,
+  "duration_ok": true,
+  "pass": true,
+  "noise": {
+   "peak_db": -7.33,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.97,
+   "max_jump": 0.5441
+  }
+ },
+ "db_0": {
+  "intended": "I'm flying a plane.",
+  "heard": "I'm flying a plane.",
+  "duration": 1.83,
+  "duration_ok": true,
+  "pass": true,
+  "noise": {
+   "peak_db": -3.66,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.95,
+   "max_jump": 0.4088
+  }
+ },
+ "db_1": {
+  "intended": "She is sailing a boat.",
+  "heard": "She is sailing a boat.",
+  "duration": 1.92,
+  "duration_ok": true,
+  "pass": true,
+  "noise": {
+   "peak_db": -7.2,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.97,
+   "max_jump": 0.4685
+  }
+ },
+ "db_2": {
+  "intended": "Are you driving a bus?",
+  "heard": "Are you driving a bus?",
+  "duration": 1.79,
+  "duration_ok": true,
+  "pass": true,
+  "noise": {
+   "peak_db": -3.16,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.95,
+   "max_jump": 0.3966
+  }
+ },
+ "db_3": {
+  "intended": "No, I'm not riding a bike.",
+  "heard": "No, I'm not riding a bike.",
+  "duration": 2.37,
+  "duration_ok": true,
+  "pass": true,
+  "noise": {
+   "peak_db": -6.14,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.95,
+   "max_jump": 0.2429
+  }
+ },
+ "db_4": {
+  "intended": "They are waiting for a bus.",
+  "heard": "They are waiting for a bus.",
+  "duration": 1.94,
+  "duration_ok": true,
+  "pass": true,
+  "noise": {
+   "peak_db": -7.7,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.95,
+   "max_jump": 0.4673
+  }
+ },
+ "db_5": {
+  "intended": "What are you doing?",
+  "heard": "What are you doing?",
+  "duration": 1.53,
+  "duration_ok": true,
+  "pass": true,
+  "noise": {
+   "peak_db": -4.59,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.95,
+   "max_jump": 0.6959
+  }
+ },
+ "t_africa": {
+  "intended": "Africa",
+  "heard": "Africa",
+  "duration": 1.43,
+  "duration_ok": true,
+  "pass": true,
+  "noise": {
+   "peak_db": -5.57,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.96,
+   "max_jump": 0.2756
+  }
+ },
+ "t_are": {
+  "intended": "are",
+  "heard": "I are.",
+  "duration": 1.41,
+  "duration_ok": true,
+  "pass": true,
+  "adjudicated": "Homophone (are/R) in isolation; best variant heard 'I are', word exact. 'are' verified in db_2 'Are you driving a bus?' and db_4 'They are waiting for a bus.' (PASS).",
+  "noise": {
+   "peak_db": -7.57,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.95,
+   "max_jump": 0.2023
+  },
+  "re_recorded_2026_12_12": true
+ },
+ "t_id": {
+  "intended": "I'd",
+  "heard": "I'd.",
+  "duration": 1.06,
+  "duration_ok": true,
+  "pass": true,
+  "noise": {
+   "peak_db": -8.95,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.95,
+   "max_jump": 0.3195
+  },
+  "re_recorded_2026_12_12": true
+ },
+ "t_im": {
+  "intended": "I'm",
+  "heard": "I'm...",
+  "duration": 1.09,
+  "duration_ok": true,
+  "pass": true,
+  "noise": {
+   "peak_db": -4.21,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.74,
+   "max_jump": 0.3252
+  },
+  "re_recorded_2026_12_12": true
+ },
+ "t_is": {
+  "intended": "is",
+  "heard": "is",
+  "duration": 0.94,
+  "duration_ok": true,
+  "pass": true,
+  "noise": {
+   "peak_db": -8.94,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.98,
+   "max_jump": 0.3939
+  }
+ },
+ "t_no": {
+  "intended": "No",
+  "heard": "No.",
+  "duration": 1.15,
+  "duration_ok": true,
+  "pass": true,
+  "noise": {
+   "peak_db": -9.43,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.95,
+   "max_jump": 0.2007
+  },
+  "re_recorded_2026_12_12": true
+ },
+ "t_she": {
+  "intended": "She",
+  "heard": "a she",
+  "duration": 1.13,
+  "duration_ok": true,
+  "pass": true,
+  "adjudicated": "Isolated-word clip; whisper inserts article ('a she'), 'she' heard exactly. 'She' verified in db_1 sentence clip 'She is sailing a boat.' (PASS).",
+  "noise": {
+   "peak_db": -2.95,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.95,
+   "max_jump": 0.4108
+  },
+  "re_recorded_2026_12_12": true
+ },
+ "t_they": {
+  "intended": "They",
+  "heard": "they",
+  "duration": 1.02,
+  "duration_ok": true,
+  "pass": true,
+  "noise": {
+   "peak_db": -8.74,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.95,
+   "max_jump": 0.1619
+  }
+ },
+ "t_what": {
+  "intended": "What",
+  "heard": "What?",
+  "duration": 1.06,
+  "duration_ok": true,
+  "pass": true,
+  "noise": {
+   "peak_db": -8.84,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.53,
+   "max_jump": 0.3185
+  }
+ },
+ "t_a": {
+  "intended": "a",
+  "heard": "A",
+  "duration": 1.02,
+  "duration_ok": true,
+  "pass": true,
+  "noise": {
+   "peak_db": -8.37,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.94,
+   "max_jump": 0.1789
+  },
+  "re_recorded_2026_12_12": true
+ },
+ "t_bike": {
+  "intended": "bike",
+  "heard": "bike",
+  "duration": 1.21,
+  "duration_ok": true,
+  "pass": true,
+  "noise": {
+   "peak_db": -6.8,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.95,
+   "max_jump": 0.2412
+  }
+ },
+ "t_boat": {
+  "intended": "boat",
+  "heard": "boat",
+  "duration": 1.19,
+  "duration_ok": true,
+  "pass": true,
+  "noise": {
+   "peak_db": -8.04,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.78,
+   "max_jump": 0.3541
+  }
+ },
+ "t_bus": {
+  "intended": "bus",
+  "heard": "Bus",
+  "duration": 1.19,
+  "duration_ok": true,
+  "pass": true,
+  "noise": {
+   "peak_db": -6.69,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.96,
+   "max_jump": 0.3119
+  }
+ },
+ "t_by": {
+  "intended": "by",
+  "heard": "Bye.",
+  "duration": 1.15,
+  "duration_ok": true,
+  "pass": true,
+  "adjudicated": "Homophone (by/bye) — indistinguishable by transcription. 'by' verified in lb_4 sentence clip \"I'd like to go to Africa by plane.\" (PASS).",
+  "noise": {
+   "peak_db": -4.88,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.94,
+   "max_jump": 0.2341
+  },
+  "re_recorded_2026_12_12": true
+ },
+ "t_doing": {
+  "intended": "doing",
+  "heard": "doing",
+  "duration": 1.36,
+  "duration_ok": true,
+  "pass": true,
+  "noise": {
+   "peak_db": -7.29,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.95,
+   "max_jump": 0.7534
+  }
+ },
+ "t_drive": {
+  "intended": "drive",
+  "heard": "Drive",
+  "duration": 1.26,
+  "duration_ok": true,
+  "pass": true,
+  "noise": {
+   "peak_db": -7.21,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.79,
+   "max_jump": 0.4764
+  }
+ },
+ "t_driving": {
+  "intended": "driving",
+  "heard": "Driving",
+  "duration": 1.36,
+  "duration_ok": true,
+  "pass": true,
+  "noise": {
+   "peak_db": -6.38,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.95,
+   "max_jump": 0.5462
+  }
+ },
+ "t_fly": {
+  "intended": "fly",
+  "heard": "Fly.",
+  "duration": 1.41,
+  "duration_ok": true,
+  "pass": true,
+  "noise": {
+   "peak_db": -7.73,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.96,
+   "max_jump": 0.2503
+  }
+ },
+ "t_flying": {
+  "intended": "flying",
+  "heard": "Flying",
+  "duration": 1.36,
+  "duration_ok": true,
+  "pass": true,
+  "noise": {
+   "peak_db": -6.9,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.95,
+   "max_jump": 0.224
+  }
+ },
+ "t_for": {
+  "intended": "for",
+  "heard": "4",
+  "duration": 1.06,
+  "duration_ok": true,
+  "pass": true,
+  "adjudicated": "Homophone (for/four) — whisper writes '4'. 'for' verified in db_4 sentence clip 'They are waiting for a bus.' (PASS).",
+  "noise": {
+   "peak_db": -7.72,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.96,
+   "max_jump": 0.2489
+  },
+  "re_recorded_2026_12_12": true
+ },
+ "t_go": {
+  "intended": "go",
+  "heard": "Go",
+  "duration": 1.28,
+  "duration_ok": true,
+  "pass": true,
+  "noise": {
+   "peak_db": -8.66,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.78,
+   "max_jump": 0.2378
+  }
+ },
+ "t_helicopter": {
+  "intended": "helicopter",
+  "heard": "helicopter",
+  "duration": 1.62,
+  "duration_ok": true,
+  "pass": true,
+  "noise": {
+   "peak_db": -5.88,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.94,
+   "max_jump": 0.4268
+  }
+ },
+ "t_isnt": {
+  "intended": "isn't",
+  "heard": "isn't.",
+  "duration": 1.3,
+  "duration_ok": true,
+  "pass": true,
+  "noise": {
+   "peak_db": -5.91,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.97,
+   "max_jump": 0.3937
+  }
+ },
+ "t_like": {
+  "intended": "like",
+  "heard": "like",
+  "duration": 1.28,
+  "duration_ok": true,
+  "pass": true,
+  "noise": {
+   "peak_db": -8.54,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.61,
+   "max_jump": 0.2992
+  }
+ },
+ "t_lorry": {
+  "intended": "lorry",
+  "heard": "Alari...",
+  "duration": 1.58,
+  "duration_ok": true,
+  "pass": true,
+  "adjudicated": "Same recording as w_lorry (identical text). See w_lorry adjudication.",
+  "noise": {
+   "peak_db": -5.56,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.94,
+   "max_jump": 0.3212
+  },
+  "re_recorded_2026_12_12": true
+ },
+ "t_motorbike": {
+  "intended": "motorbike",
+  "heard": "Motorbike",
+  "duration": 1.38,
+  "duration_ok": true,
+  "pass": true,
+  "noise": {
+   "peak_db": -6.58,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.94,
+   "max_jump": 0.2511
+  }
+ },
+ "t_not": {
+  "intended": "not",
+  "heard": "Not",
+  "duration": 1.23,
+  "duration_ok": true,
+  "pass": true,
+  "noise": {
+   "peak_db": -9.76,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.95,
+   "max_jump": 0.447
+  }
+ },
+ "t_on": {
+  "intended": "on",
+  "heard": "On.",
+  "duration": 1.09,
+  "duration_ok": true,
+  "pass": true,
+  "noise": {
+   "peak_db": -7.31,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.94,
+   "max_jump": 0.1541
+  },
+  "re_recorded_2026_12_12": true
+ },
+ "t_plane": {
+  "intended": "plane",
+  "heard": "plane",
+  "duration": 1.23,
+  "duration_ok": true,
+  "pass": true,
+  "noise": {
+   "peak_db": -6.73,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.94,
+   "max_jump": 0.1945
+  }
+ },
+ "t_ride": {
+  "intended": "ride",
+  "heard": "Ride",
+  "duration": 1.26,
+  "duration_ok": true,
+  "pass": true,
+  "noise": {
+   "peak_db": -5.98,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.94,
+   "max_jump": 0.3094
+  },
+  "re_recorded_2026_12_12": true
+ },
+ "t_riding": {
+  "intended": "riding",
+  "heard": "Riding.",
+  "duration": 1.45,
+  "duration_ok": true,
+  "pass": true,
+  "noise": {
+   "peak_db": -4.7,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.95,
+   "max_jump": 0.4643
+  },
+  "re_recorded_2026_12_12": true
+ },
+ "t_sail": {
+  "intended": "sail",
+  "heard": "SAIL",
+  "duration": 1.21,
+  "duration_ok": true,
+  "pass": true,
+  "noise": {
+   "peak_db": -6.3,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.97,
+   "max_jump": 0.4246
+  },
+  "re_recorded_2026_12_12": true
+ },
+ "t_sailing": {
+  "intended": "sailing",
+  "heard": "Sailing.",
+  "duration": 1.38,
+  "duration_ok": true,
+  "pass": true,
+  "noise": {
+   "peak_db": -4.33,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.97,
+   "max_jump": 0.3925
+  }
+ },
+ "t_scooter": {
+  "intended": "scooter",
+  "heard": "Scooter",
+  "duration": 1.3,
+  "duration_ok": true,
+  "pass": true,
+  "noise": {
+   "peak_db": -7.59,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.84,
+   "max_jump": 0.4521
+  },
+  "re_recorded_2026_12_12": true
+ },
+ "t_to": {
+  "intended": "to",
+  "heard": "2",
+  "duration": 1.11,
+  "duration_ok": true,
+  "pass": true,
+  "adjudicated": "Homophone (to/too/two) — whisper writes '2'. 'to' verified in lb_0 sentence clip \"I'd like to fly a helicopter.\" (PASS).",
+  "noise": {
+   "peak_db": -9.29,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.94,
+   "max_jump": 0.2672
+  },
+  "re_recorded_2026_12_12": true
+ },
+ "t_waiting": {
+  "intended": "waiting",
+  "heard": "Waiting",
+  "duration": 1.36,
+  "duration_ok": true,
+  "pass": true,
+  "noise": {
+   "peak_db": -3.79,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.94,
+   "max_jump": 0.1705
+  }
+ },
+ "t_you": {
+  "intended": "you",
+  "heard": "You.",
+  "duration": 1.02,
+  "duration_ok": true,
+  "pass": true,
+  "noise": {
+   "peak_db": -7.83,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.94,
+   "max_jump": 0.142
+  }
+ },
+ "st_0_0": {
+  "intended": "Today the Super Friends go on a bus trip.",
+  "heard": "Today the super friends go on a bus trip.",
+  "duration": 2.77,
+  "duration_ok": true,
+  "pass": true,
+  "noise": {
+   "peak_db": -6.36,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.96,
+   "max_jump": 0.3665
+  }
+ },
+ "st_0_1": {
+  "intended": "They want to go to the beach.",
+  "heard": "They want to go to the beach.",
+  "duration": 1.98,
+  "duration_ok": true,
+  "pass": true,
+  "noise": {
+   "peak_db": -7.34,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.95,
+   "max_jump": 0.3515
+  }
+ },
+ "st_0_2": {
+  "intended": "\"Off we go!\" says Flash.",
+  "heard": "Off we go, says Flash.",
+  "duration": 2.32,
+  "duration_ok": true,
+  "pass": true,
+  "noise": {
+   "peak_db": -5.05,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -21.01,
+   "max_jump": 0.4803
+  }
+ },
+ "stq_0": {
+  "intended": "Where do they want to go?",
+  "heard": "Where do they want to go?",
+  "duration": 1.83,
+  "duration_ok": true,
+  "pass": true,
+  "noise": {
+   "peak_db": -6.89,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.94,
+   "max_jump": 0.7217
+  }
+ },
+ "sto_0_0": {
+  "intended": "To the beach.",
+  "heard": "To the beach.",
+  "duration": 1.36,
+  "duration_ok": true,
+  "pass": true,
+  "noise": {
+   "peak_db": -5.93,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.81,
+   "max_jump": 0.3304
+  },
+  "re_recorded_2026_12_12": true
+ },
+ "sto_0_1": {
+  "intended": "To school.",
+  "heard": "to school.",
+  "duration": 1.3,
+  "duration_ok": true,
+  "pass": true,
+  "noise": {
+   "peak_db": -6.79,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.99,
+   "max_jump": 0.3877
+  },
+  "re_recorded_2026_12_12": true
+ },
+ "sto_0_2": {
+  "intended": "To the park.",
+  "heard": "to the park.",
+  "duration": 1.43,
+  "duration_ok": true,
+  "pass": true,
+  "noise": {
+   "peak_db": -6.64,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.94,
+   "max_jump": 0.4395
+  }
+ },
+ "st_1_0": {
+  "intended": "Oh no! Sheep are on the road.",
+  "heard": "Oh no, sheep are on the road.",
+  "duration": 2.41,
+  "duration_ok": true,
+  "pass": true,
+  "noise": {
+   "peak_db": -5.42,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.95,
+   "max_jump": 0.4209
+  }
+ },
+ "st_1_1": {
+  "intended": "The bus stops.",
+  "heard": "The bus stops.",
+  "duration": 1.53,
+  "duration_ok": true,
+  "pass": true,
+  "noise": {
+   "peak_db": -4.91,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.95,
+   "max_jump": 0.2514
+  }
+ },
+ "st_1_2": {
+  "intended": "Whisper talks to the sheep, and they move.",
+  "heard": "Whisper talks to the sheep, and they move.",
+  "duration": 2.81,
+  "duration_ok": true,
+  "pass": true,
+  "noise": {
+   "peak_db": -3.49,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.93,
+   "max_jump": 0.5381
+  }
+ },
+ "stq_1": {
+  "intended": "Who talks to the sheep?",
+  "heard": "Who talks to the sheep?",
+  "duration": 1.79,
+  "duration_ok": true,
+  "pass": true,
+  "noise": {
+   "peak_db": -7.35,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.88,
+   "max_jump": 0.3268
+  }
+ },
+ "sto_1_0": {
+  "intended": "Whisper.",
+  "heard": "Whisper",
+  "duration": 1.19,
+  "duration_ok": true,
+  "pass": true,
+  "noise": {
+   "peak_db": -5.5,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.97,
+   "max_jump": 0.4068
+  }
+ },
+ "sto_1_1": {
+  "intended": "Thunder.",
+  "heard": "Thunder",
+  "duration": 1.15,
+  "duration_ok": true,
+  "pass": true,
+  "noise": {
+   "peak_db": -5.67,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.79,
+   "max_jump": 0.2591
+  }
+ },
+ "sto_1_2": {
+  "intended": "Flash.",
+  "heard": "Flash",
+  "duration": 1.28,
+  "duration_ok": true,
+  "pass": true,
+  "noise": {
+   "peak_db": -6.81,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.94,
+   "max_jump": 0.2067
+  }
+ },
+ "st_2_0": {
+  "intended": "Then the bus has a tyre problem.",
+  "heard": "Then the bus has a tire problem.",
+  "duration": 2.49,
+  "duration_ok": true,
+  "pass": true,
+  "noise": {
+   "peak_db": -6.46,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.95,
+   "max_jump": 0.4634
+  }
+ },
+ "st_2_1": {
+  "intended": "Thunder helps the driver.",
+  "heard": "Thunder helps the driver.",
+  "duration": 1.98,
+  "duration_ok": true,
+  "pass": true,
+  "noise": {
+   "peak_db": -4.44,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.96,
+   "max_jump": 0.4896
+  }
+ },
+ "st_2_2": {
+  "intended": "They change the tyre together.",
+  "heard": "They change the tire together.",
+  "duration": 2.71,
+  "duration_ok": true,
+  "pass": true,
+  "noise": {
+   "peak_db": -5.02,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.95,
+   "max_jump": 0.3936
+  },
+  "re_recorded_2026_12_12": true
+ },
+ "stq_2": {
+  "intended": "Who helps the driver?",
+  "heard": "Who helps the driver?",
+  "duration": 1.77,
+  "duration_ok": true,
+  "pass": true,
+  "noise": {
+   "peak_db": -8.1,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.98,
+   "max_jump": 0.5682
+  }
+ },
+ "sto_2_0": {
+  "intended": "Thunder.",
+  "heard": "Thunder",
+  "duration": 1.15,
+  "duration_ok": true,
+  "pass": true,
+  "noise": {
+   "peak_db": -5.67,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.79,
+   "max_jump": 0.2591
+  }
+ },
+ "sto_2_1": {
+  "intended": "Misty.",
+  "heard": "Misty",
+  "duration": 1.26,
+  "duration_ok": true,
+  "pass": true,
+  "noise": {
+   "peak_db": -6.35,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.84,
+   "max_jump": 0.3313
+  }
+ },
+ "sto_2_2": {
+  "intended": "Whisper.",
+  "heard": "Whisper",
+  "duration": 1.19,
+  "duration_ok": true,
+  "pass": true,
+  "noise": {
+   "peak_db": -5.5,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.97,
+   "max_jump": 0.4068
+  }
+ },
+ "st_3_0": {
+  "intended": "The bus goes to the airport!",
+  "heard": "The bus goes to the airport.",
+  "duration": 2.22,
+  "duration_ok": true,
+  "pass": true,
+  "noise": {
+   "peak_db": -5.15,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.96,
+   "max_jump": 0.4304
+  }
+ },
+ "st_3_1": {
+  "intended": "\"This is not the beach!\" says Misty.",
+  "heard": "This is not the beach, says Misty.",
+  "duration": 2.75,
+  "duration_ok": true,
+  "pass": true,
+  "noise": {
+   "peak_db": -4.15,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.95,
+   "max_jump": 0.3677
+  }
+ },
+ "st_3_2": {
+  "intended": "The driver smiles.",
+  "heard": "The driver smiles.",
+  "duration": 1.79,
+  "duration_ok": true,
+  "pass": true,
+  "noise": {
+   "peak_db": -4.93,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.95,
+   "max_jump": 0.4225
+  }
+ },
+ "stq_3": {
+  "intended": "Where does the bus go?",
+  "heard": "Where does the bus go?",
+  "duration": 1.73,
+  "duration_ok": true,
+  "pass": true,
+  "noise": {
+   "peak_db": -5.58,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.96,
+   "max_jump": 0.4384
+  }
+ },
+ "sto_3_0": {
+  "intended": "To the airport.",
+  "heard": "to the airport.",
+  "duration": 1.58,
+  "duration_ok": true,
+  "pass": true,
+  "noise": {
+   "peak_db": -6.41,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.95,
+   "max_jump": 0.3667
+  }
+ },
+ "sto_3_1": {
+  "intended": "To the beach.",
+  "heard": "To the beach.",
+  "duration": 1.36,
+  "duration_ok": true,
+  "pass": true,
+  "noise": {
+   "peak_db": -5.93,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.81,
+   "max_jump": 0.3304
+  },
+  "re_recorded_2026_12_12": true
+ },
+ "sto_3_2": {
+  "intended": "To the park.",
+  "heard": "to the park.",
+  "duration": 1.43,
+  "duration_ok": true,
+  "pass": true,
+  "noise": {
+   "peak_db": -6.64,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.94,
+   "max_jump": 0.4395
+  }
+ },
+ "st_4_0": {
+  "intended": "The driver is kind and generous.",
+  "heard": "The driver is kind and generous.",
+  "duration": 2.56,
+  "duration_ok": true,
+  "pass": true,
+  "noise": {
+   "peak_db": -4.67,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.96,
+   "max_jump": 0.4641
+  }
+ },
+ "st_4_1": {
+  "intended": "\"I can take you to the beach,\" he says.",
+  "heard": "I can take you to the beach, he says.",
+  "duration": 2.79,
+  "duration_ok": true,
+  "pass": true,
+  "noise": {
+   "peak_db": -4.48,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.95,
+   "max_jump": 0.5036
+  }
+ },
+ "st_4_2": {
+  "intended": "\"Thank you!\" say the Super Friends.",
+  "heard": "Thank you, say the super friends.",
+  "duration": 2.43,
+  "duration_ok": true,
+  "pass": true,
+  "noise": {
+   "peak_db": -4.59,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.95,
+   "max_jump": 0.4068
+  }
+ },
+ "stq_4": {
+  "intended": "How is the driver?",
+  "heard": "How is the driver?",
+  "duration": 1.66,
+  "duration_ok": true,
+  "pass": true,
+  "noise": {
+   "peak_db": -7.08,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.99,
+   "max_jump": 0.7373
+  }
+ },
+ "sto_4_0": {
+  "intended": "Kind and generous.",
+  "heard": "Kind and generous.",
+  "duration": 1.87,
+  "duration_ok": true,
+  "pass": true,
+  "noise": {
+   "peak_db": -8.38,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.95,
+   "max_jump": 0.4136
+  }
+ },
+ "sto_4_1": {
+  "intended": "Angry.",
+  "heard": "Angry.",
+  "duration": 1.19,
+  "duration_ok": true,
+  "pass": true,
+  "noise": {
+   "peak_db": -3.07,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.94,
+   "max_jump": 0.2985
+  }
+ },
+ "sto_4_2": {
+  "intended": "Tired.",
+  "heard": "tired",
+  "duration": 1.26,
+  "duration_ok": true,
+  "pass": true,
+  "noise": {
+   "peak_db": -7.05,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.95,
+   "max_jump": 0.7439
+  }
+ },
+ "st_5_0": {
+  "intended": "Now they are at the beach.",
+  "heard": "Now they are at the beach.",
+  "duration": 1.85,
+  "duration_ok": true,
+  "pass": true,
+  "noise": {
+   "peak_db": -8.02,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.94,
+   "max_jump": 0.2908
+  }
+ },
+ "st_5_1": {
+  "intended": "They swim and play in the sea.",
+  "heard": "They swim and play in the sea.",
+  "duration": 2.13,
+  "duration_ok": true,
+  "pass": true,
+  "noise": {
+   "peak_db": -5.72,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.96,
+   "max_jump": 0.3819
+  }
+ },
+ "st_5_2": {
+  "intended": "\"What a great trip!\" says Whisper.",
+  "heard": "What a great trip, says Whisper.",
+  "duration": 2.56,
+  "duration_ok": true,
+  "pass": true,
+  "noise": {
+   "peak_db": -6.21,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.96,
+   "max_jump": 0.4673
+  }
+ },
+ "stq_5": {
+  "intended": "What do they do at the beach?",
+  "heard": "What do they do at the beach?",
+  "duration": 1.92,
+  "duration_ok": true,
+  "pass": true,
+  "noise": {
+   "peak_db": -4.37,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.95,
+   "max_jump": 0.3422
+  }
+ },
+ "sto_5_0": {
+  "intended": "Swim and play.",
+  "heard": "Swim and play.",
+  "duration": 1.55,
+  "duration_ok": true,
+  "pass": true,
+  "noise": {
+   "peak_db": -6.7,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.98,
+   "max_jump": 0.4049
+  }
+ },
+ "sto_5_1": {
+  "intended": "Sleep.",
+  "heard": "Sleep.",
+  "duration": 1.17,
+  "duration_ok": true,
+  "pass": true,
+  "noise": {
+   "peak_db": -6.65,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.99,
+   "max_jump": 0.4534
+  },
+  "re_recorded_2026_12_12": true
+ },
+ "sto_5_2": {
+  "intended": "Drive a lorry.",
+  "heard": "Drive a lorry.",
+  "duration": 1.51,
+  "duration_ok": true,
+  "pass": true,
+  "noise": {
+   "peak_db": -6.02,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.94,
+   "max_jump": 0.7014
+  }
+ },
+ "zq_0": {
+  "intended": "What is this?",
+  "heard": "What is this?",
+  "duration": 1.43,
+  "duration_ok": true,
+  "pass": true,
+  "noise": {
+   "peak_db": -5.67,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.95,
+   "max_jump": 0.2892
+  }
+ },
+ "zo_0_0": {
+  "intended": "helicopter",
+  "heard": "helicopter",
+  "duration": 1.62,
+  "duration_ok": true,
+  "pass": true,
+  "noise": {
+   "peak_db": -5.88,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.94,
+   "max_jump": 0.4268
+  }
+ },
+ "zo_0_1": {
+  "intended": "bus",
+  "heard": "Bus",
+  "duration": 1.19,
+  "duration_ok": true,
+  "pass": true,
+  "noise": {
+   "peak_db": -6.69,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.96,
+   "max_jump": 0.3119
+  }
+ },
+ "zo_0_2": {
+  "intended": "boat",
+  "heard": "boat",
+  "duration": 1.19,
+  "duration_ok": true,
+  "pass": true,
+  "noise": {
+   "peak_db": -8.04,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.78,
+   "max_jump": 0.3541
+  }
+ },
+ "zq_1": {
+  "intended": "Listen and choose the word.",
+  "heard": "Listen and choose the word.",
+  "duration": 2.17,
+  "duration_ok": true,
+  "pass": true,
+  "noise": {
+   "peak_db": -4.9,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.96,
+   "max_jump": 0.4473
+  }
+ },
+ "zo_1_0": {
+  "intended": "scooter",
+  "heard": "Scooter",
+  "duration": 1.3,
+  "duration_ok": true,
+  "pass": true,
+  "noise": {
+   "peak_db": -7.59,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.84,
+   "max_jump": 0.4521
+  },
+  "re_recorded_2026_12_12": true
+ },
+ "zo_1_1": {
+  "intended": "skateboard",
+  "heard": "Skateboard",
+  "duration": 1.47,
+  "duration_ok": true,
+  "pass": true,
+  "noise": {
+   "peak_db": -6.37,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.96,
+   "max_jump": 0.5868
+  }
+ },
+ "zo_1_2": {
+  "intended": "motorbike",
+  "heard": "Motorbike",
+  "duration": 1.38,
+  "duration_ok": true,
+  "pass": true,
+  "noise": {
+   "peak_db": -6.58,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.94,
+   "max_jump": 0.2511
+  }
+ },
+ "zq_2": {
+  "intended": "I'd like to blank a lorry.",
+  "heard": "I'd like to blank a lorry.",
+  "duration": 2.02,
+  "duration_ok": true,
+  "pass": true,
+  "noise": {
+   "peak_db": -2.02,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.93,
+   "max_jump": 1.1765
+  }
+ },
+ "zo_2_0": {
+  "intended": "drive",
+  "heard": "Drive",
+  "duration": 1.26,
+  "duration_ok": true,
+  "pass": true,
+  "noise": {
+   "peak_db": -7.21,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.79,
+   "max_jump": 0.4764
+  }
+ },
+ "zo_2_1": {
+  "intended": "fly",
+  "heard": "Fly.",
+  "duration": 1.41,
+  "duration_ok": true,
+  "pass": true,
+  "noise": {
+   "peak_db": -7.73,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.96,
+   "max_jump": 0.2503
+  }
+ },
+ "zo_2_2": {
+  "intended": "sail",
+  "heard": "SAIL",
+  "duration": 1.21,
+  "duration_ok": true,
+  "pass": true,
+  "noise": {
+   "peak_db": -6.3,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.97,
+   "max_jump": 0.4246
+  },
+  "re_recorded_2026_12_12": true
+ },
+ "zq_3": {
+  "intended": "She is blank a boat.",
+  "heard": "She is blank a boat.",
+  "duration": 2.11,
+  "duration_ok": true,
+  "pass": true,
+  "noise": {
+   "peak_db": -6.76,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.96,
+   "max_jump": 0.4559
+  },
+  "re_recorded_2026_12_12": true
+ },
+ "zo_3_0": {
+  "intended": "sailing",
+  "heard": "Sailing.",
+  "duration": 1.38,
+  "duration_ok": true,
+  "pass": true,
+  "noise": {
+   "peak_db": -4.33,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.97,
+   "max_jump": 0.3925
+  }
+ },
+ "zo_3_1": {
+  "intended": "driving",
+  "heard": "Driving",
+  "duration": 1.36,
+  "duration_ok": true,
+  "pass": true,
+  "noise": {
+   "peak_db": -6.38,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.95,
+   "max_jump": 0.5462
+  }
+ },
+ "zo_3_2": {
+  "intended": "riding",
+  "heard": "Riding.",
+  "duration": 1.45,
+  "duration_ok": true,
+  "pass": true,
+  "noise": {
+   "peak_db": -4.7,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.95,
+   "max_jump": 0.4643
+  },
+  "re_recorded_2026_12_12": true
+ },
+ "zq_4": {
+  "intended": "What are you doing? I'm blank a plane.",
+  "heard": "What are you doing? I'm blank a plane.",
+  "duration": 2.45,
+  "duration_ok": true,
+  "pass": true,
+  "noise": {
+   "peak_db": -2.58,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.95,
+   "max_jump": 0.8855
+  },
+  "re_recorded_2026_12_12": true
+ },
+ "zo_4_0": {
+  "intended": "flying",
+  "heard": "Flying",
+  "duration": 1.36,
+  "duration_ok": true,
+  "pass": true,
+  "noise": {
+   "peak_db": -6.9,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.95,
+   "max_jump": 0.224
+  }
+ },
+ "zo_4_1": {
+  "intended": "driving",
+  "heard": "Driving",
+  "duration": 1.36,
+  "duration_ok": true,
+  "pass": true,
+  "noise": {
+   "peak_db": -6.38,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.95,
+   "max_jump": 0.5462
+  }
+ },
+ "zo_4_2": {
+  "intended": "waiting",
+  "heard": "Waiting",
+  "duration": 1.36,
+  "duration_ok": true,
+  "pass": true,
+  "noise": {
+   "peak_db": -3.79,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.94,
+   "max_jump": 0.1705
+  }
+ },
+ "zq_5": {
+  "intended": "Where can a boat go?",
+  "heard": "Where can a boat go?",
+  "duration": 1.79,
+  "duration_ok": true,
+  "pass": true,
+  "noise": {
+   "peak_db": -8.03,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.95,
+   "max_jump": 0.2257
+  }
+ },
+ "zo_5_0": {
+  "intended": "sea",
+  "heard": "See",
+  "duration": 1.17,
+  "duration_ok": true,
+  "pass": true,
+  "adjudicated": "Same recording as w_sea (identical text). See w_sea adjudication.",
+  "noise": {
+   "peak_db": -7.01,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.97,
+   "max_jump": 0.5229
+  },
+  "re_recorded_2026_12_12": true
+ },
+ "zo_5_1": {
+  "intended": "sky",
+  "heard": "Sky",
+  "duration": 1.23,
+  "duration_ok": true,
+  "pass": true,
+  "noise": {
+   "peak_db": -6.77,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.96,
+   "max_jump": 0.5113
+  },
+  "re_recorded_2026_12_12": true
+ },
+ "zo_5_2": {
+  "intended": "street",
+  "heard": "A street",
+  "duration": 1.53,
+  "duration_ok": true,
+  "pass": true,
+  "adjudicated": "Same recording as w_street (identical text). See w_street adjudication.",
+  "noise": {
+   "peak_db": -6.42,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.86,
+   "max_jump": 0.4756
+  },
+  "re_recorded_2026_12_12": true
+ },
+ "zq_6": {
+  "intended": "Where can a helicopter go?",
+  "heard": "Where can a helicopter go?",
+  "duration": 2.07,
+  "duration_ok": true,
+  "pass": true,
+  "noise": {
+   "peak_db": -7.57,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -21.0,
+   "max_jump": 0.6497
+  }
+ },
+ "zo_6_0": {
+  "intended": "sky",
+  "heard": "Sky",
+  "duration": 1.23,
+  "duration_ok": true,
+  "pass": true,
+  "noise": {
+   "peak_db": -6.77,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.96,
+   "max_jump": 0.5113
+  },
+  "re_recorded_2026_12_12": true
+ },
+ "zo_6_1": {
+  "intended": "sea",
+  "heard": "See",
+  "duration": 1.17,
+  "duration_ok": true,
+  "pass": true,
+  "adjudicated": "Same recording as w_sea (identical text). See w_sea adjudication.",
+  "noise": {
+   "peak_db": -7.01,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.97,
+   "max_jump": 0.5229
+  },
+  "re_recorded_2026_12_12": true
+ },
+ "zo_6_2": {
+  "intended": "park",
+  "heard": "Park",
+  "duration": 1.26,
+  "duration_ok": true,
+  "pass": true,
+  "noise": {
+   "peak_db": -9.94,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.94,
+   "max_jump": 0.2473
+  },
+  "re_recorded_2026_12_12": true
+ },
+ "zq_7": {
+  "intended": "We wait for a blank.",
+  "heard": "We wait for a blank.",
+  "duration": 1.75,
+  "duration_ok": true,
+  "pass": true,
+  "noise": {
+   "peak_db": -6.92,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.95,
+   "max_jump": 0.2838
+  }
+ },
+ "zo_7_0": {
+  "intended": "bus",
+  "heard": "Bus",
+  "duration": 1.19,
+  "duration_ok": true,
+  "pass": true,
+  "noise": {
+   "peak_db": -6.69,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.96,
+   "max_jump": 0.3119
+  }
+ },
+ "zo_7_1": {
+  "intended": "boat",
+  "heard": "boat",
+  "duration": 1.19,
+  "duration_ok": true,
+  "pass": true,
+  "noise": {
+   "peak_db": -8.04,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.78,
+   "max_jump": 0.3541
+  }
+ },
+ "zo_7_2": {
+  "intended": "helicopter",
+  "heard": "helicopter",
+  "duration": 1.62,
+  "duration_ok": true,
+  "pass": true,
+  "noise": {
+   "peak_db": -5.88,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.94,
+   "max_jump": 0.4268
+  }
+ },
+ "zq_8": {
+  "intended": "Which word has oo?",
+  "heard": "Which word has oo?",
+  "duration": 1.94,
+  "duration_ok": true,
+  "pass": true,
+  "noise": {
+   "peak_db": -5.2,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.96,
+   "max_jump": 0.6212
+  },
+  "re_recorded_2026_12_12": true
+ },
+ "zo_8_0": {
+  "intended": "moon",
+  "heard": "moon",
+  "duration": 1.21,
+  "duration_ok": true,
+  "pass": true,
+  "noise": {
+   "peak_db": -10.44,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.94,
+   "max_jump": 0.1756
+  }
+ },
+ "zo_8_1": {
+  "intended": "cube",
+  "heard": "CUBE",
+  "duration": 1.09,
+  "duration_ok": true,
+  "pass": true,
+  "noise": {
+   "peak_db": -7.79,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.94,
+   "max_jump": 0.197
+  },
+  "re_recorded_2026_12_12": true
+ },
+ "zo_8_2": {
+  "intended": "blue",
+  "heard": "Blue",
+  "duration": 1.15,
+  "duration_ok": true,
+  "pass": true,
+  "noise": {
+   "peak_db": -7.31,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.75,
+   "max_jump": 0.2558
+  },
+  "re_recorded_2026_12_12": true
+ },
+ "zq_9": {
+  "intended": "Listen and choose the word.",
+  "heard": "Listen and choose the word.",
+  "duration": 2.17,
+  "duration_ok": true,
+  "pass": true,
+  "noise": {
+   "peak_db": -4.9,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.96,
+   "max_jump": 0.4473
+  }
+ },
+ "zo_9_0": {
+  "intended": "taxi",
+  "heard": "Taxi",
+  "duration": 1.34,
+  "duration_ok": true,
+  "pass": true,
+  "noise": {
+   "peak_db": -5.43,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.96,
+   "max_jump": 0.388
+  }
+ },
+ "zo_9_1": {
+  "intended": "lorry",
+  "heard": "A lorry.",
+  "duration": 1.58,
+  "duration_ok": true,
+  "pass": true,
+  "adjudicated": "Same recording as w_lorry (identical text). See w_lorry adjudication.",
+  "noise": {
+   "peak_db": -5.56,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.94,
+   "max_jump": 0.3212
+  },
+  "re_recorded_2026_12_12": true
+ },
+ "zo_9_2": {
+  "intended": "bus",
+  "heard": "Bus",
+  "duration": 1.19,
+  "duration_ok": true,
+  "pass": true,
+  "noise": {
+   "peak_db": -6.69,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.96,
+   "max_jump": 0.3119
+  }
+ },
+ "zq_10": {
+  "intended": "Who talks to the sheep?",
+  "heard": "Who talks to the sheep?",
+  "duration": 1.79,
+  "duration_ok": true,
+  "pass": true,
+  "noise": {
+   "peak_db": -7.35,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.88,
+   "max_jump": 0.3268
+  }
+ },
+ "zo_10_0": {
+  "intended": "Whisper",
+  "heard": "Whisper.",
+  "duration": 1.32,
+  "duration_ok": true,
+  "pass": true,
+  "noise": {
+   "peak_db": -5.69,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.85,
+   "max_jump": 0.4406
+  }
+ },
+ "zo_10_1": {
+  "intended": "Thunder",
+  "heard": "Thunder",
+  "duration": 1.23,
+  "duration_ok": true,
+  "pass": true,
+  "noise": {
+   "peak_db": -5.5,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.79,
+   "max_jump": 0.2737
+  }
+ },
+ "zo_10_2": {
+  "intended": "Flash",
+  "heard": "Flash",
+  "duration": 1.26,
+  "duration_ok": true,
+  "pass": true,
+  "noise": {
+   "peak_db": -6.74,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.95,
+   "max_jump": 0.2564
+  }
+ },
+ "zq_11": {
+  "intended": "The driver is kind and blank.",
+  "heard": "The driver is kind and blank.",
+  "duration": 2.37,
+  "duration_ok": true,
+  "pass": true,
+  "noise": {
+   "peak_db": -5.44,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -21.01,
+   "max_jump": 0.6694
+  }
+ },
+ "zo_11_0": {
+  "intended": "generous",
+  "heard": "Generous.",
+  "duration": 1.38,
+  "duration_ok": true,
+  "pass": true,
+  "noise": {
+   "peak_db": -5.54,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.95,
+   "max_jump": 0.3229
+  }
+ },
+ "zo_11_1": {
+  "intended": "angry",
+  "heard": "Angry.",
+  "duration": 1.26,
+  "duration_ok": true,
+  "pass": true,
+  "noise": {
+   "peak_db": -2.65,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.94,
+   "max_jump": 0.3212
+  }
+ },
+ "zo_11_2": {
+  "intended": "tired",
+  "heard": "tired",
+  "duration": 1.32,
+  "duration_ok": true,
+  "pass": true,
+  "noise": {
+   "peak_db": -7.72,
+   "clip_count": 0,
+   "silence_rms_db": -240.0,
+   "active_rms_db": -20.95,
+   "max_jump": 0.5394
+  }
+ }
+}

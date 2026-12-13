@@ -1,0 +1,1677 @@
+{
+ "total": 334,
+ "pass": 334,
+ "fail": 0,
+ "results": [
+  {
+   "check": "transport core 8 words",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "actions 6 words",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "places 6 words (street/park/sea/sky + beach/airport)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "category bus -> street is a places word",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "category lorry -> street is a places word",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "category taxi -> street is a places word",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "category motorbike -> street is a places word",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "category skateboard -> park is a places word",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "category scooter -> park is a places word",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "category boat -> sea is a places word",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "category helicopter -> sky is a places word",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "transport ids unique",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "transport example contains word: helicopter",
+   "pass": true,
+   "detail": "The helicopter is in the sky."
+  },
+  {
+   "check": "transport example contains word: boat",
+   "pass": true,
+   "detail": "The boat is on the sea."
+  },
+  {
+   "check": "transport example contains word: lorry",
+   "pass": true,
+   "detail": "The lorry is big."
+  },
+  {
+   "check": "transport example contains word: scooter",
+   "pass": true,
+   "detail": "I ride my scooter in the park."
+  },
+  {
+   "check": "transport example contains word: bus",
+   "pass": true,
+   "detail": "The bus is on the street."
+  },
+  {
+   "check": "transport example contains word: skateboard",
+   "pass": true,
+   "detail": "He rides a skateboard."
+  },
+  {
+   "check": "transport example contains word: taxi",
+   "pass": true,
+   "detail": "The taxi is yellow."
+  },
+  {
+   "check": "transport example contains word: motorbike",
+   "pass": true,
+   "detail": "She rides a motorbike."
+  },
+  {
+   "check": "actions ids unique",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "actions example contains word: fly",
+   "pass": true,
+   "detail": "I can fly a helicopter."
+  },
+  {
+   "check": "actions example contains word: sail",
+   "pass": true,
+   "detail": "We sail a boat on the sea."
+  },
+  {
+   "check": "actions example contains word: drive",
+   "pass": true,
+   "detail": "Dad can drive a lorry."
+  },
+  {
+   "check": "actions example contains word: ride",
+   "pass": true,
+   "detail": "I ride a bike in the park."
+  },
+  {
+   "check": "actions example contains word: wait",
+   "pass": true,
+   "detail": "We wait for a bus."
+  },
+  {
+   "check": "actions example contains word: go",
+   "pass": true,
+   "detail": "Off we go!"
+  },
+  {
+   "check": "places ids unique",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "places example contains word: street",
+   "pass": true,
+   "detail": "Cars and buses go on the street."
+  },
+  {
+   "check": "places example contains word: park",
+   "pass": true,
+   "detail": "Scooters go in the park."
+  },
+  {
+   "check": "places example contains word: sea",
+   "pass": true,
+   "detail": "Boats go on the sea."
+  },
+  {
+   "check": "places example contains word: sky",
+   "pass": true,
+   "detail": "Helicopters go in the sky."
+  },
+  {
+   "check": "places example contains word: beach",
+   "pass": true,
+   "detail": "We swim at the beach."
+  },
+  {
+   "check": "places example contains word: airport",
+   "pass": true,
+   "detail": "Planes are at the airport."
+  },
+  {
+   "check": "phonics ids unique",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "phonics example contains word: cube",
+   "pass": true,
+   "detail": "This is a cube."
+  },
+  {
+   "check": "phonics example contains word: tube",
+   "pass": true,
+   "detail": "The tube is long."
+  },
+  {
+   "check": "phonics example contains word: new",
+   "pass": true,
+   "detail": "I have a new scooter."
+  },
+  {
+   "check": "phonics example contains word: flew",
+   "pass": true,
+   "detail": "The bird flew away."
+  },
+  {
+   "check": "phonics example contains word: blue",
+   "pass": true,
+   "detail": "The sky is blue."
+  },
+  {
+   "check": "phonics example contains word: glue",
+   "pass": true,
+   "detail": "I use glue for my picture."
+  },
+  {
+   "check": "phonics example contains word: moon",
+   "pass": true,
+   "detail": "The moon is in the sky."
+  },
+  {
+   "check": "phonics example contains word: zoo",
+   "pass": true,
+   "detail": "We see lions at the zoo."
+  },
+  {
+   "check": "phonics example contains word: spoon",
+   "pass": true,
+   "detail": "I eat with a spoon."
+  },
+  {
+   "check": "phonics patterns are u_e/ew/ue/oo",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "phonics cube has u_e",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "phonics tube has u_e",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "phonics new has ew",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "phonics flew has ew",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "phonics blue has ue",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "phonics glue has ue",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "phonics moon has oo",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "phonics zoo has oo",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "phonics spoon has oo",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "spelling cube answer in options once",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "spelling cube options distinct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "spelling cube answer has u_e",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "spelling distractor 'cewb' is not a real word / wrong pattern",
+   "pass": true,
+   "detail": "cewb"
+  },
+  {
+   "check": "spelling distractor 'cueb' is not a real word / wrong pattern",
+   "pass": true,
+   "detail": "cueb"
+  },
+  {
+   "check": "spelling moon answer in options once",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "spelling moon options distinct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "spelling moon answer has oo",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "spelling distractor 'mewn' is not a real word / wrong pattern",
+   "pass": true,
+   "detail": "mewn"
+  },
+  {
+   "check": "spelling distractor 'muen' is not a real word / wrong pattern",
+   "pass": true,
+   "detail": "muen"
+  },
+  {
+   "check": "spelling blue answer in options once",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "spelling blue options distinct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "spelling blue answer has ue",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "spelling distractor 'bloo' is not a real word / wrong pattern",
+   "pass": true,
+   "detail": "bloo"
+  },
+  {
+   "check": "spelling distractor 'bluw' is not a real word / wrong pattern",
+   "pass": true,
+   "detail": "bluw"
+  },
+  {
+   "check": "spelling new answer in options once",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "spelling new options distinct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "spelling new answer has ew",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "spelling distractor 'noo' is not a real word / wrong pattern",
+   "pass": true,
+   "detail": "noo"
+  },
+  {
+   "check": "spelling distractor 'nue' is not a real word / wrong pattern",
+   "pass": true,
+   "detail": "nue"
+  },
+  {
+   "check": "spelling zoo answer in options once",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "spelling zoo options distinct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "spelling zoo answer has oo",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "spelling distractor 'zew' is not a real word / wrong pattern",
+   "pass": true,
+   "detail": "zew"
+  },
+  {
+   "check": "spelling distractor 'zue' is not a real word / wrong pattern",
+   "pass": true,
+   "detail": "zue"
+  },
+  {
+   "check": "spelling glue answer in options once",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "spelling glue options distinct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "spelling glue answer has ue",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "spelling distractor 'gloo' is not a real word / wrong pattern",
+   "pass": true,
+   "detail": "gloo"
+  },
+  {
+   "check": "spelling distractor 'glew' is not a real word / wrong pattern",
+   "pass": true,
+   "detail": "glew"
+  },
+  {
+   "check": "spelling flew answer in options once",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "spelling flew options distinct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "spelling flew answer has ew",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "spelling distractor 'floo' is not a real word / wrong pattern",
+   "pass": true,
+   "detail": "floo"
+  },
+  {
+   "check": "spelling distractor 'fleu' is not a real word / wrong pattern",
+   "pass": true,
+   "detail": "fleu"
+  },
+  {
+   "check": "like builder reconstructs: 'I'd like to fly a helicopter.'",
+   "pass": true,
+   "detail": "I'd like to fly a helicopter."
+  },
+  {
+   "check": "like builder starts I'd like to: 'I'd like to fly a helicopter.'",
+   "pass": true,
+   "detail": "[\"I'd\", 'like', 'to']"
+  },
+  {
+   "check": "like builder collocation fly + helicopter",
+   "pass": true,
+   "detail": "I'd like to fly a helicopter."
+  },
+  {
+   "check": "like builder distractor not in sentence: 'I'd like to fly a helicopter.'",
+   "pass": true,
+   "detail": "ride"
+  },
+  {
+   "check": "like builder reconstructs: 'I'd like to drive a lorry.'",
+   "pass": true,
+   "detail": "I'd like to drive a lorry."
+  },
+  {
+   "check": "like builder starts I'd like to: 'I'd like to drive a lorry.'",
+   "pass": true,
+   "detail": "[\"I'd\", 'like', 'to']"
+  },
+  {
+   "check": "like builder collocation drive + lorry",
+   "pass": true,
+   "detail": "I'd like to drive a lorry."
+  },
+  {
+   "check": "like builder distractor not in sentence: 'I'd like to drive a lorry.'",
+   "pass": true,
+   "detail": "fly"
+  },
+  {
+   "check": "like builder reconstructs: 'I'd like to sail a boat.'",
+   "pass": true,
+   "detail": "I'd like to sail a boat."
+  },
+  {
+   "check": "like builder starts I'd like to: 'I'd like to sail a boat.'",
+   "pass": true,
+   "detail": "[\"I'd\", 'like', 'to']"
+  },
+  {
+   "check": "like builder collocation sail + boat",
+   "pass": true,
+   "detail": "I'd like to sail a boat."
+  },
+  {
+   "check": "like builder distractor not in sentence: 'I'd like to sail a boat.'",
+   "pass": true,
+   "detail": "drive"
+  },
+  {
+   "check": "like builder reconstructs: 'I'd like to ride a motorbike.'",
+   "pass": true,
+   "detail": "I'd like to ride a motorbike."
+  },
+  {
+   "check": "like builder starts I'd like to: 'I'd like to ride a motorbike.'",
+   "pass": true,
+   "detail": "[\"I'd\", 'like', 'to']"
+  },
+  {
+   "check": "like builder collocation ride + motorbike",
+   "pass": true,
+   "detail": "I'd like to ride a motorbike."
+  },
+  {
+   "check": "like builder distractor not in sentence: 'I'd like to ride a motorbike.'",
+   "pass": true,
+   "detail": "sail"
+  },
+  {
+   "check": "like builder reconstructs: 'I'd like to go to Africa by plane.'",
+   "pass": true,
+   "detail": "I'd like to go to Africa by plane."
+  },
+  {
+   "check": "like builder starts I'd like to: 'I'd like to go to Africa by plane.'",
+   "pass": true,
+   "detail": "[\"I'd\", 'like', 'to']"
+  },
+  {
+   "check": "like builder go to Africa by plane",
+   "pass": true,
+   "detail": "[\"I'd\", 'like', 'to', 'go', 'to', 'Africa', 'by', 'plane', '.']"
+  },
+  {
+   "check": "like builder distractor not in sentence: 'I'd like to go to Africa by plane.'",
+   "pass": true,
+   "detail": "on"
+  },
+  {
+   "check": "like builder reconstructs: 'I'd like to ride a scooter.'",
+   "pass": true,
+   "detail": "I'd like to ride a scooter."
+  },
+  {
+   "check": "like builder starts I'd like to: 'I'd like to ride a scooter.'",
+   "pass": true,
+   "detail": "[\"I'd\", 'like', 'to']"
+  },
+  {
+   "check": "like builder collocation ride + scooter",
+   "pass": true,
+   "detail": "I'd like to ride a scooter."
+  },
+  {
+   "check": "like builder distractor not in sentence: 'I'd like to ride a scooter.'",
+   "pass": true,
+   "detail": "drive"
+  },
+  {
+   "check": "doing builder reconstructs: 'I'm flying a plane.'",
+   "pass": true,
+   "detail": "I'm flying a plane."
+  },
+  {
+   "check": "doing builder collocation flying + plane",
+   "pass": true,
+   "detail": "I'm flying a plane."
+  },
+  {
+   "check": "doing builder I'm form: 'I'm flying a plane.'",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "doing builder distractor not in sentence: 'I'm flying a plane.'",
+   "pass": true,
+   "detail": "driving"
+  },
+  {
+   "check": "doing builder reconstructs: 'She is sailing a boat.'",
+   "pass": true,
+   "detail": "She is sailing a boat."
+  },
+  {
+   "check": "doing builder collocation sailing + boat",
+   "pass": true,
+   "detail": "She is sailing a boat."
+  },
+  {
+   "check": "doing builder distractor not in sentence: 'She is sailing a boat.'",
+   "pass": true,
+   "detail": "riding"
+  },
+  {
+   "check": "doing builder reconstructs: 'Are you driving a bus?'",
+   "pass": true,
+   "detail": "Are you driving a bus?"
+  },
+  {
+   "check": "doing builder collocation driving + bus",
+   "pass": true,
+   "detail": "Are you driving a bus?"
+  },
+  {
+   "check": "doing builder Are you ...? form",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "doing builder distractor not in sentence: 'Are you driving a bus?'",
+   "pass": true,
+   "detail": "Is"
+  },
+  {
+   "check": "doing builder reconstructs: 'No, I'm not riding a bike.'",
+   "pass": true,
+   "detail": "No, I'm not riding a bike."
+  },
+  {
+   "check": "doing builder collocation riding + bike",
+   "pass": true,
+   "detail": "No, I'm not riding a bike."
+  },
+  {
+   "check": "doing builder I'm form: 'No, I'm not riding a bike.'",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "doing builder distractor not in sentence: 'No, I'm not riding a bike.'",
+   "pass": true,
+   "detail": "isn't"
+  },
+  {
+   "check": "doing builder reconstructs: 'They are waiting for a bus.'",
+   "pass": true,
+   "detail": "They are waiting for a bus."
+  },
+  {
+   "check": "doing builder wait for a bus: 'They are waiting for a bus.'",
+   "pass": true,
+   "detail": "They are waiting for a bus."
+  },
+  {
+   "check": "doing builder distractor not in sentence: 'They are waiting for a bus.'",
+   "pass": true,
+   "detail": "is"
+  },
+  {
+   "check": "doing builder reconstructs: 'What are you doing?'",
+   "pass": true,
+   "detail": "What are you doing?"
+  },
+  {
+   "check": "doing builder question form What are you doing?",
+   "pass": true,
+   "detail": "['What', 'are', 'you', 'doing', '?']"
+  },
+  {
+   "check": "doing builder distractor not in sentence: 'What are you doing?'",
+   "pass": true,
+   "detail": "is"
+  },
+  {
+   "check": "story scenes 6",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "story p1 answer in options once",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "story p1 options distinct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "story p1 answer_word in answer",
+   "pass": true,
+   "detail": "beach"
+  },
+  {
+   "check": "story p1 answer_word supported by page text",
+   "pass": true,
+   "detail": "beach"
+  },
+  {
+   "check": "story p2 answer in options once",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "story p2 options distinct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "story p2 answer_word in answer",
+   "pass": true,
+   "detail": "Whisper"
+  },
+  {
+   "check": "story p2 answer_word supported by page text",
+   "pass": true,
+   "detail": "Whisper"
+  },
+  {
+   "check": "story p3 answer in options once",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "story p3 options distinct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "story p3 answer_word in answer",
+   "pass": true,
+   "detail": "Thunder"
+  },
+  {
+   "check": "story p3 answer_word supported by page text",
+   "pass": true,
+   "detail": "Thunder"
+  },
+  {
+   "check": "story p4 answer in options once",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "story p4 options distinct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "story p4 answer_word in answer",
+   "pass": true,
+   "detail": "airport"
+  },
+  {
+   "check": "story p4 answer_word supported by page text",
+   "pass": true,
+   "detail": "airport"
+  },
+  {
+   "check": "story p5 answer in options once",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "story p5 options distinct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "story p5 answer_word in answer",
+   "pass": true,
+   "detail": "generous"
+  },
+  {
+   "check": "story p5 answer_word supported by page text",
+   "pass": true,
+   "detail": "generous"
+  },
+  {
+   "check": "story p6 answer in options once",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "story p6 options distinct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "story p6 answer_word in answer",
+   "pass": true,
+   "detail": "swim"
+  },
+  {
+   "check": "story p6 answer_word supported by page text",
+   "pass": true,
+   "detail": "swim"
+  },
+  {
+   "check": "story verified element present: bus trip",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "story verified element present: beach",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "story verified element present: sheep",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "story verified element present: whisper talks to the sheep",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "story verified element present: tyre",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "story verified element present: thunder helps the driver",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "story verified element present: airport",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "story verified element present: generous",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "vocabcheck target in options once: helicopter",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "vocabcheck options all from transport set: helicopter",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "vocabcheck audio speaks target word: helicopter",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "vocabcheck target in options once: scooter",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "vocabcheck options all from transport set: scooter",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "vocabcheck audio speaks target word: scooter",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "vocabcheck target in options once: fly",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "vocabcheck options all from actions set: fly",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "vocabcheck audio speaks target word: fly",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "vocabcheck target in options once: sea",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "vocabcheck options all from places set: sea",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "vocabcheck audio speaks target word: sea",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "vocabcheck target in options once: moon",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "vocabcheck options all from phonics set: moon",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "vocabcheck audio speaks target word: moon",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "vocabcheck target in options once: taxi",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "vocabcheck options all from transport set: taxi",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "vocabcheck audio speaks target word: taxi",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "listen target in options once: boat",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "listen options all from transport set: boat",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "listen audio speaks target word: boat",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "listen target in options once: skateboard",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "listen options all from transport set: skateboard",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "listen audio speaks target word: skateboard",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "listen target in options once: drive",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "listen options all from actions set: drive",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "listen audio speaks target word: drive",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "listen target in options once: airport",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "listen options all from places set: airport",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "listen audio speaks target word: airport",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "listen target in options once: blue",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "listen options all from phonics set: blue",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "listen audio speaks target word: blue",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "listen target in options once: motorbike",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "listen options all from transport set: motorbike",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "listen audio speaks target word: motorbike",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "scramble taxi word length>=4, letters only",
+   "pass": true,
+   "detail": "taxi"
+  },
+  {
+   "check": "scramble boat word length>=4, letters only",
+   "pass": true,
+   "detail": "boat"
+  },
+  {
+   "check": "scramble moon word length>=4, letters only",
+   "pass": true,
+   "detail": "moon"
+  },
+  {
+   "check": "scramble blue word length>=4, letters only",
+   "pass": true,
+   "detail": "blue"
+  },
+  {
+   "check": "scramble lorry word length>=4, letters only",
+   "pass": true,
+   "detail": "lorry"
+  },
+  {
+   "check": "scramble scooter word length>=4, letters only",
+   "pass": true,
+   "detail": "scooter"
+  },
+  {
+   "check": "memory set is 6 transport words",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "quiz q1 answer in options once",
+   "pass": true,
+   "detail": "helicopter"
+  },
+  {
+   "check": "quiz q1 answer_word in answer",
+   "pass": true,
+   "detail": "helicopter"
+  },
+  {
+   "check": "quiz q1 options distinct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "quiz q2 answer in options once",
+   "pass": true,
+   "detail": "scooter"
+  },
+  {
+   "check": "quiz q2 answer_word in answer",
+   "pass": true,
+   "detail": "scooter"
+  },
+  {
+   "check": "quiz q2 options distinct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "quiz q3 answer in options once",
+   "pass": true,
+   "detail": "drive"
+  },
+  {
+   "check": "quiz q3 answer_word in answer",
+   "pass": true,
+   "detail": "drive"
+  },
+  {
+   "check": "quiz q3 options distinct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "quiz q4 answer in options once",
+   "pass": true,
+   "detail": "sailing"
+  },
+  {
+   "check": "quiz q4 answer_word in answer",
+   "pass": true,
+   "detail": "sailing"
+  },
+  {
+   "check": "quiz q4 options distinct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "quiz q5 answer in options once",
+   "pass": true,
+   "detail": "flying"
+  },
+  {
+   "check": "quiz q5 answer_word in answer",
+   "pass": true,
+   "detail": "flying"
+  },
+  {
+   "check": "quiz q5 options distinct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "quiz q6 answer in options once",
+   "pass": true,
+   "detail": "sea"
+  },
+  {
+   "check": "quiz q6 answer_word in answer",
+   "pass": true,
+   "detail": "sea"
+  },
+  {
+   "check": "quiz q6 options distinct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "quiz q7 answer in options once",
+   "pass": true,
+   "detail": "sky"
+  },
+  {
+   "check": "quiz q7 answer_word in answer",
+   "pass": true,
+   "detail": "sky"
+  },
+  {
+   "check": "quiz q7 options distinct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "quiz q8 answer in options once",
+   "pass": true,
+   "detail": "bus"
+  },
+  {
+   "check": "quiz q8 answer_word in answer",
+   "pass": true,
+   "detail": "bus"
+  },
+  {
+   "check": "quiz q8 options distinct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "quiz q9 answer in options once",
+   "pass": true,
+   "detail": "moon"
+  },
+  {
+   "check": "quiz q9 answer_word in answer",
+   "pass": true,
+   "detail": "moon"
+  },
+  {
+   "check": "quiz q9 options distinct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "quiz q10 answer in options once",
+   "pass": true,
+   "detail": "taxi"
+  },
+  {
+   "check": "quiz q10 answer_word in answer",
+   "pass": true,
+   "detail": "taxi"
+  },
+  {
+   "check": "quiz q10 options distinct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "quiz q11 answer in options once",
+   "pass": true,
+   "detail": "Whisper"
+  },
+  {
+   "check": "quiz q11 answer_word in answer",
+   "pass": true,
+   "detail": "Whisper"
+  },
+  {
+   "check": "quiz q11 options distinct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "quiz q12 answer in options once",
+   "pass": true,
+   "detail": "generous"
+  },
+  {
+   "check": "quiz q12 answer_word in answer",
+   "pass": true,
+   "detail": "generous"
+  },
+  {
+   "check": "quiz q12 options distinct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "quiz q1 pic is helicopter, answer helicopter",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "quiz q2 audio scooter, answer scooter",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "quiz q3 drive a lorry (only drive collocates)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "quiz q4 sailing a boat",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "quiz q5 flying a plane",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "quiz q6 boat -> sea (verified category)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "quiz q7 helicopter -> sky (verified category)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "quiz q8 wait for a bus",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "quiz q9 only moon has oo",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "quiz q10 audio taxi, answer taxi",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "quiz q11 Whisper talks to sheep in story",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "quiz q12 driver generous in story",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "mode star totals 6+14+6+15+12=53",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "workshop rounds 5 like + 4 doing + 5 spelling = 14",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "builder pools >= play counts",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "vocab check 6, story 6, scramble 6, listen 6, quiz 12",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists w_helicopter",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists x_helicopter",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists w_scooter",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists x_scooter",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists w_fly",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists x_fly",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists w_sea",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists x_sea",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists w_moon",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists x_moon",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists w_taxi",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists x_taxi",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists w_boat",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists x_boat",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists w_skateboard",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists x_skateboard",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists w_drive",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists x_drive",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists w_airport",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists x_airport",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists w_blue",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists x_blue",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists w_motorbike",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists x_motorbike",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists w_taxi",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists w_boat",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists w_moon",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists w_blue",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists w_lorry",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists w_scooter",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists w_helicopter",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists w_boat",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists w_lorry",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists w_bus",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists w_taxi",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists w_motorbike",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists w_cube",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists w_moon",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists w_blue",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists w_new",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists w_zoo",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists w_glue",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists w_flew",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clips exist w_/x_ helicopter",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clips exist w_/x_ boat",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clips exist w_/x_ lorry",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clips exist w_/x_ scooter",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clips exist w_/x_ bus",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clips exist w_/x_ skateboard",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clips exist w_/x_ taxi",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clips exist w_/x_ motorbike",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clips exist w_/x_ fly",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clips exist w_/x_ sail",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clips exist w_/x_ drive",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clips exist w_/x_ ride",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clips exist w_/x_ wait",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clips exist w_/x_ go",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clips exist w_/x_ street",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clips exist w_/x_ park",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clips exist w_/x_ sea",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clips exist w_/x_ sky",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clips exist w_/x_ beach",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clips exist w_/x_ airport",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clips exist w_/x_ cube",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clips exist w_/x_ tube",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clips exist w_/x_ new",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clips exist w_/x_ flew",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clips exist w_/x_ blue",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clips exist w_/x_ glue",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clips exist w_/x_ moon",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clips exist w_/x_ zoo",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clips exist w_/x_ spoon",
+   "pass": true,
+   "detail": ""
+  }
+ ]
+}
