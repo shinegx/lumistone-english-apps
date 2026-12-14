@@ -1,0 +1,487 @@
+{
+ "p_a": {
+  "text": "Most of us know about hurricanes, droughts, and floods. But from time to time, nature delivers a weather event that is really unusual.",
+  "speed": 0.8,
+  "gain_db": 1.14
+ },
+ "s_a1": {
+  "text": "Most of us know about hurricanes, droughts, and floods.",
+  "speed": 0.85,
+  "gain_db": 0.99
+ },
+ "s_a2": {
+  "text": "But from time to time, nature delivers a weather event that is really unusual.",
+  "speed": 0.85,
+  "gain_db": 1.54
+ },
+ "p_b": {
+  "text": "One day in two thousand five, people in a small town in Serbia saw an unusual sight. It was raining frogs! Without any warning, they found their streets filling with the little jumping creatures. There were thousands of them, one person told a local newspaper. I thought perhaps a plane carrying frogs had exploded, said another. Scientists believe a tornado passed over a lake and sucked up the frogs. It then dropped them on the town, far away.",
+  "speed": 0.8,
+  "gain_db": 1.18
+ },
+ "s_b1": {
+  "text": "One day in two thousand five, people in a small town in Serbia saw an unusual sight.",
+  "speed": 0.85,
+  "gain_db": 1.31
+ },
+ "s_b2": {
+  "text": "It was raining frogs!",
+  "speed": 0.85,
+  "gain_db": 0.98
+ },
+ "s_b3": {
+  "text": "Without any warning, they found their streets filling with the little jumping creatures.",
+  "speed": 0.85,
+  "gain_db": 0.89
+ },
+ "s_b4": {
+  "text": "There were thousands of them, one person told a local newspaper.",
+  "speed": 0.85,
+  "gain_db": 0.95
+ },
+ "s_b5": {
+  "text": "I thought perhaps a plane carrying frogs had exploded, said another.",
+  "speed": 0.85,
+  "gain_db": 0.68
+ },
+ "s_b6": {
+  "text": "Scientists believe a tornado passed over a lake and sucked up the frogs.",
+  "speed": 0.85,
+  "gain_db": 0.96
+ },
+ "s_b7": {
+  "text": "It then dropped them on the town, far away.",
+  "speed": 0.85,
+  "gain_db": 0.95
+ },
+ "p_c": {
+  "text": "As if tornadoes aren't dangerous enough, some can actually be made of fire. When a wildfire reaches very high temperatures, it causes the air to heat up and then rise. Cooler air moves quickly to replace the hot air. This creates strong winds, which suck up the fire. When this happens—like it did in two thousand fourteen, in Denver, United States—a fire tornado is created. A tornado like this can become fifteen meters wide and grow as tall as a forty-story building.",
+  "speed": 0.8,
+  "gain_db": 0.62
+ },
+ "s_c1": {
+  "text": "As if tornadoes aren't dangerous enough, some can actually be made of fire.",
+  "speed": 0.85,
+  "gain_db": -0.75
+ },
+ "s_c2": {
+  "text": "When a wildfire reaches very high temperatures, it causes the air to heat up and then rise.",
+  "speed": 0.85,
+  "gain_db": 1.39
+ },
+ "s_c3": {
+  "text": "Cooler air moves quickly to replace the hot air.",
+  "speed": 0.85,
+  "gain_db": 0.54
+ },
+ "s_c4": {
+  "text": "This creates strong winds, which suck up the fire.",
+  "speed": 0.85,
+  "gain_db": 0.72
+ },
+ "s_c5": {
+  "text": "When this happens—like it did in two thousand fourteen, in Denver, United States—a fire tornado is created.",
+  "speed": 0.85,
+  "gain_db": 0.52
+ },
+ "s_c6": {
+  "text": "A tornado like this can become fifteen meters wide and grow as tall as a forty-story building.",
+  "speed": 0.85,
+  "gain_db": 0.86
+ },
+ "p_d": {
+  "text": "In nineteen forty-two, hundreds of thousand-year-old skeletons were found under the ice of Lake Roopkund in the Himalayas. Many had holes in their skulls—but they weren't hurt in any other way. For years, the cause of their deaths was a mystery. Today, scientists think they were killed by giant hailstones. Hailstones are balls of ice that form when raindrops turn into ice. The ice pieces increase in size until the wind cannot hold them up. This results in hailstones falling to the ground, often at speeds of over one hundred sixty kilometers an hour. For the unlucky people at Lake Roopkund, there was nowhere to run.",
+  "speed": 0.8,
+  "gain_db": -0.35
+ },
+ "s_d1": {
+  "text": "In nineteen forty-two, hundreds of thousand-year-old skeletons were found under the ice of Lake Roopkund in the Himalayas.",
+  "speed": 0.85,
+  "gain_db": 0.99
+ },
+ "s_d2": {
+  "text": "Many had holes in their skulls—but they weren't hurt in any other way.",
+  "speed": 0.85,
+  "gain_db": 1.01
+ },
+ "s_d3": {
+  "text": "For years, the cause of their deaths was a mystery.",
+  "speed": 0.85,
+  "gain_db": 0.86
+ },
+ "s_d4": {
+  "text": "Today, scientists think they were killed by giant hailstones.",
+  "speed": 0.85,
+  "gain_db": 1.22
+ },
+ "s_d5": {
+  "text": "Hailstones are balls of ice that form when raindrops turn into ice.",
+  "speed": 0.85,
+  "gain_db": 1.25
+ },
+ "s_d6": {
+  "text": "The ice pieces increase in size until the wind cannot hold them up.",
+  "speed": 0.85,
+  "gain_db": 1.03
+ },
+ "s_d7": {
+  "text": "This results in hailstones falling to the ground, often at speeds of over one hundred sixty kilometers an hour.",
+  "speed": 0.85,
+  "gain_db": 1.4
+ },
+ "s_d8": {
+  "text": "For the unlucky people at Lake Roopkund, there was nowhere to run.",
+  "speed": 0.85,
+  "gain_db": 0.7
+ },
+ "w_actually": {
+  "text": "actually",
+  "speed": 0.85,
+  "gain_db": -0.29
+ },
+ "w_believe": {
+  "text": "believe",
+  "speed": 0.85,
+  "gain_db": -0.41
+ },
+ "w_cause": {
+  "text": "cause",
+  "speed": 0.85,
+  "gain_db": -1.09
+ },
+ "w_cool": {
+  "text": "cool",
+  "speed": 0.85,
+  "gain_db": -0.81
+ },
+ "w_create": {
+  "text": "create",
+  "speed": 0.85,
+  "gain_db": -1.01
+ },
+ "w_creature": {
+  "text": "creature",
+  "speed": 0.85,
+  "gain_db": -0.19
+ },
+ "w_dangerous": {
+  "text": "dangerous",
+  "speed": 0.85,
+  "gain_db": -0.7
+ },
+ "w_death": {
+  "text": "death",
+  "speed": 0.85,
+  "gain_db": -1.0
+ },
+ "w_deliver": {
+  "text": "deliver",
+  "speed": 0.85,
+  "gain_db": -0.89
+ },
+ "w_drop": {
+  "text": "drop",
+  "speed": 0.85,
+  "gain_db": -1.46
+ },
+ "w_drought": {
+  "text": "drought",
+  "speed": 0.85,
+  "gain_db": -1.01
+ },
+ "w_explode": {
+  "text": "explode",
+  "speed": 0.85,
+  "gain_db": -0.25
+ },
+ "w_flood": {
+  "text": "flood",
+  "speed": 0.85,
+  "gain_db": -0.7
+ },
+ "w_form": {
+  "text": "form",
+  "speed": 0.85,
+  "gain_db": -1.69
+ },
+ "w_giant": {
+  "text": "giant",
+  "speed": 0.85,
+  "gain_db": -0.56
+ },
+ "w_hailstone": {
+  "text": "hailstone",
+  "speed": 0.85,
+  "gain_db": -0.61
+ },
+ "w_hole": {
+  "text": "hole",
+  "speed": 0.85,
+  "gain_db": -1.46
+ },
+ "w_hurricane": {
+  "text": "hurricane",
+  "speed": 0.85,
+  "gain_db": -0.57
+ },
+ "w_hurt": {
+  "text": "hurt",
+  "speed": 0.85,
+  "gain_db": -1.53
+ },
+ "w_ice": {
+  "text": "ice",
+  "speed": 0.85,
+  "gain_db": -0.67
+ },
+ "w_increase": {
+  "text": "increase",
+  "speed": 0.85,
+  "gain_db": -0.87
+ },
+ "w_kill": {
+  "text": "kill",
+  "speed": 0.85,
+  "gain_db": -0.88
+ },
+ "w_local": {
+  "text": "local",
+  "speed": 0.85,
+  "gain_db": -0.99
+ },
+ "w_meter": {
+  "text": "meter",
+  "speed": 0.85,
+  "gain_db": -1.41
+ },
+ "w_mystery": {
+  "text": "mystery",
+  "speed": 0.85,
+  "gain_db": -1.63
+ },
+ "w_perhaps": {
+  "text": "perhaps",
+  "speed": 0.85,
+  "gain_db": -0.58
+ },
+ "w_piece": {
+  "text": "piece",
+  "speed": 0.85,
+  "gain_db": 0.03
+ },
+ "w_plane": {
+  "text": "plane",
+  "speed": 0.85,
+  "gain_db": -0.69
+ },
+ "w_raindrop": {
+  "text": "raindrop",
+  "speed": 0.85,
+  "gain_db": -1.14
+ },
+ "w_replace": {
+  "text": "replace",
+  "speed": 0.85,
+  "gain_db": -0.56
+ },
+ "w_result_in": {
+  "text": "result in",
+  "speed": 0.85,
+  "gain_db": -1.29
+ },
+ "w_rise": {
+  "text": "rise",
+  "speed": 0.85,
+  "gain_db": -0.27
+ },
+ "w_scientist": {
+  "text": "scientist",
+  "speed": 0.85,
+  "gain_db": -0.29
+ },
+ "w_sight": {
+  "text": "sight",
+  "speed": 0.85,
+  "gain_db": -1.15
+ },
+ "w_size": {
+  "text": "size",
+  "speed": 0.85,
+  "gain_db": -0.26
+ },
+ "w_skeleton": {
+  "text": "skeleton",
+  "speed": 0.85,
+  "gain_db": -0.5
+ },
+ "w_skull": {
+  "text": "skull",
+  "speed": 0.85,
+  "gain_db": -0.37
+ },
+ "w_speed": {
+  "text": "speed",
+  "speed": 0.85,
+  "gain_db": -0.18
+ },
+ "w_story": {
+  "text": "story",
+  "speed": 0.85,
+  "gain_db": -1.06
+ },
+ "w_suck_up": {
+  "text": "suck up",
+  "speed": 0.85,
+  "gain_db": -0.95
+ },
+ "w_temperature": {
+  "text": "temperature",
+  "speed": 0.85,
+  "gain_db": -0.17
+ },
+ "w_thousand": {
+  "text": "thousand",
+  "speed": 0.85,
+  "gain_db": -0.29
+ },
+ "w_tornado": {
+  "text": "tornado",
+  "speed": 0.85,
+  "gain_db": -0.5
+ },
+ "w_unlucky": {
+  "text": "unlucky",
+  "speed": 0.85,
+  "gain_db": -1.0
+ },
+ "w_unusual": {
+  "text": "unusual",
+  "speed": 0.85,
+  "gain_db": -0.71
+ },
+ "w_warning": {
+  "text": "warning",
+  "speed": 0.85,
+  "gain_db": -1.55
+ },
+ "w_wide": {
+  "text": "wide",
+  "speed": 0.85,
+  "gain_db": -0.94
+ },
+ "w_wildfire": {
+  "text": "wildfire",
+  "speed": 0.85,
+  "gain_db": 0.16
+ },
+ "x_actually": {
+  "text": "Some tornadoes can actually be made of fire.",
+  "speed": 0.85,
+  "gain_db": 0.16
+ },
+ "x_deliver": {
+  "text": "Nature delivers a really unusual weather event.",
+  "speed": 0.85,
+  "gain_db": 2.17
+ },
+ "x_drop": {
+  "text": "The tornado dropped the frogs on the town.",
+  "speed": 0.85,
+  "gain_db": 0.84
+ },
+ "x_explode": {
+  "text": "He thought a plane had exploded.",
+  "speed": 0.85,
+  "gain_db": 0.27
+ },
+ "x_increase": {
+  "text": "The ice pieces increase in size.",
+  "speed": 0.85,
+  "gain_db": 0.38
+ },
+ "x_local": {
+  "text": "One person told a local newspaper.",
+  "speed": 0.85,
+  "gain_db": 0.86
+ },
+ "x_unusual": {
+  "text": "It was a really unusual sight.",
+  "speed": 0.85,
+  "gain_db": 1.73
+ },
+ "x_warning": {
+  "text": "The frogs came without any warning.",
+  "speed": 0.85,
+  "gain_db": 1.27
+ },
+ "x_tornado": {
+  "text": "A tornado passed over a lake.",
+  "speed": 0.85,
+  "gain_db": 0.76
+ },
+ "x_hailstone": {
+  "text": "Giant hailstones can kill people.",
+  "speed": 0.85,
+  "gain_db": 1.34
+ },
+ "x_skeleton": {
+  "text": "Hundreds of skeletons were found under the ice.",
+  "speed": 0.85,
+  "gain_db": 1.15
+ },
+ "x_skull": {
+  "text": "Many had holes in their skulls.",
+  "speed": 0.85,
+  "gain_db": 1.25
+ },
+ "x_mystery": {
+  "text": "For years, the cause was a mystery.",
+  "speed": 0.85,
+  "gain_db": 0.74
+ },
+ "x_giant": {
+  "text": "The hailstones were giant balls of ice.",
+  "speed": 0.85,
+  "gain_db": 1.52
+ },
+ "x_creature": {
+  "text": "The streets were filling with little jumping creatures.",
+  "speed": 0.85,
+  "gain_db": 1.39
+ },
+ "x_suck_up": {
+  "text": "Strong winds suck up the fire.",
+  "speed": 0.85,
+  "gain_db": 0.55
+ },
+ "x_wildfire": {
+  "text": "A wildfire can create a fire tornado.",
+  "speed": 0.85,
+  "gain_db": 1.07
+ },
+ "x_dangerous": {
+  "text": "Tornadoes are very dangerous.",
+  "speed": 0.85,
+  "gain_db": 1.35
+ },
+ "title": {
+  "text": "Reading Explorer Foundations. Unit 10 B. When Weird Weather Strikes.",
+  "speed": 0.85,
+  "gain_db": 0.77
+ },
+ "fb_yes": {
+  "text": "Yes! That's right!",
+  "speed": 0.85,
+  "gain_db": 0.26
+ },
+ "fb_try": {
+  "text": "Try again!",
+  "speed": 0.85,
+  "gain_db": -0.03
+ },
+ "fb_done": {
+  "text": "Great job! You did it!",
+  "speed": 0.85,
+  "gain_db": 0.48
+ }
+}

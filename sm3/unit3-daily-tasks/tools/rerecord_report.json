@@ -1,0 +1,70 @@
+{
+ "usually": {
+  "ids": [
+   "t_usually"
+  ],
+  "variant": "usually at 0.85 (was slow 0.76, peak-limited RMS -22.73)",
+  "heard_rms_db": -20.94
+ },
+ "Lucy.": {
+  "ids": [
+   "sto_1_0",
+   "zo_9_0"
+  ],
+  "variant": "Lucy. at 0.95",
+  "heard": "Lucy."
+ },
+ "She": {
+  "ids": [
+   "t_she"
+  ],
+  "variant": "She. at 0.85",
+  "heard": "a she"
+ },
+ "I": {
+  "ids": [
+   "t_i"
+  ],
+  "variant": "I at 0.95",
+  "heard": "Aye."
+ },
+ "to": {
+  "ids": [
+   "t_to",
+   "zo_3_0"
+  ],
+  "variant": "to at 0.95",
+  "heard": "2"
+ },
+ "up": {
+  "ids": [
+   "t_up"
+  ],
+  "variant": "up! at 0.85",
+  "heard": "and up."
+ },
+ "fish": {
+  "ids": [
+   "w_fish"
+  ],
+  "variant": null,
+  "heard": "Vish (all variants)",
+  "adjudicated": "Isolated word; whisper hears 'Vish' for every variant (speeds 0.76/0.85/0.95, phish/FISH respellings). 'fish' verified in x_fish 'The fish is in the water.' (PASS). Flagged for human ear check (f/v unit)."
+ },
+ "He": {
+  "ids": [
+   "t_he"
+  ],
+  "variant": null,
+  "heard": "Here/Tea/Yeah",
+  "adjudicated": "Isolated pronoun; variants heard Here/Tea/Yeah. 'He' verified in av_2 'He sometimes sweeps the floor.' and st_3_1 'He listens to Ben and Lucy.' (PASS). Flagged for human ear check."
+ },
+ "the": {
+  "ids": [
+   "t_the"
+  ],
+  "variant": null,
+  "heard": "There (all variants)",
+  "adjudicated": "Isolated function word; all variants heard 'There'. 'the' verified in many sentences, e.g. x_drydishes 'I dry the dishes.', sto_5_0 'The letter F.' (PASS). Flagged for human ear check."
+ }
+}

@@ -1,0 +1,1237 @@
+{
+ "mode_vocab": {
+  "text": "Word Explorer. Tap a card and listen!",
+  "speed": 0.85,
+  "gain_db": 0.78
+ },
+ "mode_story": {
+  "text": "Story Time. Dream holidays.",
+  "speed": 0.85,
+  "gain_db": 0.89
+ },
+ "g_memory": {
+  "text": "Memory Match. Find the pairs!",
+  "speed": 0.85,
+  "gain_db": 0.25
+ },
+ "q_listen": {
+  "text": "Listen!",
+  "speed": 0.85,
+  "gain_db": -0.47
+ },
+ "w_keepscrapbook": {
+  "text": "keep a scrapbook",
+  "speed": 0.85,
+  "gain_db": -0.47
+ },
+ "x_keepscrapbook": {
+  "text": "I keep a scrapbook of my holiday.",
+  "speed": 0.85,
+  "gain_db": 0.8
+ },
+ "x_helpgarden": {
+  "text": "Flash would like to help in the garden.",
+  "speed": 0.85,
+  "gain_db": 1.44
+ },
+ "w_readcomic": {
+  "text": "read a comic",
+  "speed": 0.85,
+  "gain_db": 0.04
+ },
+ "x_readcomic": {
+  "text": "Can I read a comic, please?",
+  "speed": 0.85,
+  "gain_db": 0.36
+ },
+ "x_learnswim": {
+  "text": "Whisper would like to learn to swim.",
+  "speed": 0.85,
+  "gain_db": 1.39
+ },
+ "w_ridinglessons": {
+  "text": "take riding lessons",
+  "speed": 0.85,
+  "gain_db": 1.25
+ },
+ "x_ridinglessons": {
+  "text": "I would like to take riding lessons.",
+  "speed": 0.85,
+  "gain_db": 0.89
+ },
+ "w_recycle": {
+  "text": "recycle",
+  "speed": 0.85,
+  "gain_db": -0.81
+ },
+ "x_recycle": {
+  "text": "We recycle paper, plastic and glass.",
+  "speed": 0.85,
+  "gain_db": 0.9
+ },
+ "w_walkpath": {
+  "text": "walk on the path",
+  "speed": 0.85,
+  "gain_db": 0.38
+ },
+ "x_walkpath": {
+  "text": "Walk on the path in the forest.",
+  "speed": 0.85,
+  "gain_db": 0.91
+ },
+ "x_learnanimals": {
+  "text": "We learn about animals in the forest.",
+  "speed": 0.85,
+  "gain_db": 1.41
+ },
+ "x_helpearth": {
+  "text": "We can help the environment every day.",
+  "speed": 0.85,
+  "gain_db": 1.25
+ },
+ "w_rubbish": {
+  "text": "rubbish",
+  "speed": 0.85,
+  "gain_db": -0.89
+ },
+ "w_bin": {
+  "text": "bin",
+  "speed": 0.76,
+  "gain_db": -0.51
+ },
+ "x_path": {
+  "text": "The path is in the forest.",
+  "speed": 0.85,
+  "gain_db": 1.27
+ },
+ "x_forest": {
+  "text": "Many animals live in the forest.",
+  "speed": 0.85,
+  "gain_db": 1.45
+ },
+ "x_park": {
+  "text": "We play in the park.",
+  "speed": 0.85,
+  "gain_db": 0.1
+ },
+ "x_animals": {
+  "text": "Do not play with the animals.",
+  "speed": 0.85,
+  "gain_db": 0.42
+ },
+ "w_zip": {
+  "text": "zip",
+  "speed": 0.76,
+  "gain_db": -1.4
+ },
+ "w_sun": {
+  "text": "sun",
+  "speed": 0.76,
+  "gain_db": -0.44
+ },
+ "w_bus": {
+  "text": "bus",
+  "speed": 0.85,
+  "gain_db": -1.28
+ },
+ "x_bus": {
+  "text": "The bus is yellow.",
+  "speed": 0.85,
+  "gain_db": 0.46
+ },
+ "w_six": {
+  "text": "six",
+  "speed": 0.76,
+  "gain_db": -0.43
+ },
+ "L_D": {
+  "text": "The letter D.",
+  "speed": 0.85,
+  "gain_db": -0.17
+ },
+ "L_F": {
+  "text": "The letter F.",
+  "speed": 0.85,
+  "gain_db": 0.02
+ },
+ "L_I": {
+  "text": "The letter I.",
+  "speed": 0.85,
+  "gain_db": 0.21
+ },
+ "L_M": {
+  "text": "The letter M.",
+  "speed": 0.85,
+  "gain_db": 0.03
+ },
+ "L_N": {
+  "text": "The letter N.",
+  "speed": 0.85,
+  "gain_db": 0.2
+ },
+ "L_O": {
+  "text": "The letter O.",
+  "speed": 0.85,
+  "gain_db": 0.41
+ },
+ "L_P": {
+  "text": "The letter P.",
+  "speed": 0.85,
+  "gain_db": -0.59
+ },
+ "L_Q": {
+  "text": "The letter Q.",
+  "speed": 0.85,
+  "gain_db": -0.26
+ },
+ "lb_2": {
+  "text": "Can I visit my cousins?",
+  "speed": 0.85,
+  "gain_db": 1.01
+ },
+ "lb_5": {
+  "text": "Can we learn to swim?",
+  "speed": 0.85,
+  "gain_db": 0.64
+ },
+ "db_3": {
+  "text": "Whisper would like to learn to swim.",
+  "speed": 0.85,
+  "copied_from": "x_learnswim.mp3"
+ },
+ "db_4": {
+  "text": "Flash would like to help in the garden.",
+  "speed": 0.85,
+  "copied_from": "x_helpgarden.mp3"
+ },
+ "t_are": {
+  "text": "are",
+  "speed": 0.76,
+  "gain_db": -0.49
+ },
+ "t_can": {
+  "text": "can",
+  "speed": 0.76,
+  "gain_db": 0.29
+ },
+ "t_did": {
+  "text": "Did",
+  "speed": 0.85,
+  "gain_db": -0.87
+ },
+ "t_thunder": {
+  "text": "Thunder",
+  "speed": 0.85,
+  "gain_db": -1.39
+ },
+ "t_build": {
+  "text": "build",
+  "speed": 0.85,
+  "gain_db": -1.46
+ },
+ "t_builds": {
+  "text": "builds",
+  "speed": 0.85,
+  "gain_db": -0.95
+ },
+ "t_course": {
+  "text": "course",
+  "speed": 0.85,
+  "gain_db": -1.42
+ },
+ "t_cousins": {
+  "text": "cousins",
+  "speed": 0.85,
+  "gain_db": -0.77
+ },
+ "t_go": {
+  "text": "go",
+  "speed": 0.85,
+  "gain_db": -1.1
+ },
+ "t_helps": {
+  "text": "helps",
+  "speed": 0.85,
+  "gain_db": -1.13
+ },
+ "t_in": {
+  "text": "in",
+  "speed": 0.85,
+  "gain_db": -0.9
+ },
+ "t_learn": {
+  "text": "learn",
+  "speed": 0.85,
+  "gain_db": -0.52
+ },
+ "t_likes": {
+  "text": "likes",
+  "speed": 0.85,
+  "gain_db": -1.51
+ },
+ "t_my": {
+  "text": "my",
+  "speed": 0.85,
+  "gain_db": -0.99
+ },
+ "t_visit": {
+  "text": "visit",
+  "speed": 0.85,
+  "gain_db": -1.52
+ },
+ "t_you": {
+  "text": "you",
+  "speed": 0.85,
+  "gain_db": -0.61
+ },
+ "st_0_0": {
+  "text": "It is the holiday!",
+  "speed": 0.85,
+  "gain_db": 0.42
+ },
+ "sto_0_0": {
+  "text": "A dream holiday.",
+  "speed": 0.85,
+  "gain_db": 0.34
+ },
+ "sto_0_1": {
+  "text": "A tree house.",
+  "speed": 0.85,
+  "gain_db": 0.24
+ },
+ "st_1_0": {
+  "text": "\"I would like to help my grandma,\" says Flash.",
+  "speed": 0.85,
+  "gain_db": 0.97
+ },
+ "st_1_1": {
+  "text": "\"Help in the garden?\" asks Thunder.",
+  "speed": 0.85,
+  "gain_db": 0.41
+ },
+ "st_2_0": {
+  "text": "\"I would like to visit my cousins,\" says Misty.",
+  "speed": 0.85,
+  "gain_db": 0.85
+ },
+ "st_3_2": {
+  "text": "\"Yes, please! Together it is easy.\"",
+  "speed": 0.85,
+  "gain_db": 0.27
+ },
+ "sto_3_0": {
+  "text": "A tree house.",
+  "speed": 0.85,
+  "copied_from": "sto_0_1.mp3"
+ },
+ "sto_3_1": {
+  "text": "A scrapbook.",
+  "speed": 0.85,
+  "gain_db": -1.19
+ },
+ "st_4_0": {
+  "text": "\"I would like to learn to swim,\" says Whisper.",
+  "speed": 0.85,
+  "gain_db": 0.97
+ },
+ "stq_4": {
+  "text": "What would Whisper like to learn?",
+  "speed": 0.85,
+  "gain_db": 0.76
+ },
+ "sto_4_2": {
+  "text": "To read a comic.",
+  "speed": 0.85,
+  "gain_db": -0.16
+ },
+ "sto_5_0": {
+  "text": "Together.",
+  "speed": 0.85,
+  "gain_db": -0.71
+ },
+ "sto_5_1": {
+  "text": "Alone.",
+  "speed": 0.85,
+  "gain_db": -1.29
+ },
+ "zq_0": {
+  "text": "What is this?",
+  "speed": 0.85,
+  "gain_db": -1.06
+ },
+ "zo_0_2": {
+  "text": "read a comic",
+  "speed": 0.85,
+  "copied_from": "w_readcomic.mp3"
+ },
+ "zq_1": {
+  "text": "Listen and choose the words.",
+  "speed": 0.85,
+  "gain_db": 1.09
+ },
+ "zo_2_0": {
+  "text": "build",
+  "speed": 0.85,
+  "copied_from": "t_build.mp3"
+ },
+ "zo_2_1": {
+  "text": "builds",
+  "speed": 0.85,
+  "copied_from": "t_builds.mp3"
+ },
+ "zq_4": {
+  "text": "Can I read a comic? Yes, of course you blank.",
+  "speed": 0.85,
+  "gain_db": 0.31
+ },
+ "zo_4_0": {
+  "text": "can",
+  "speed": 0.76,
+  "copied_from": "t_can.mp3"
+ },
+ "zo_4_2": {
+  "text": "are",
+  "speed": 0.76,
+  "copied_from": "t_are.mp3"
+ },
+ "zq_5": {
+  "text": "Misty would like to visit her blank.",
+  "speed": 0.85,
+  "gain_db": 0.3
+ },
+ "zo_5_0": {
+  "text": "cousins",
+  "speed": 0.85,
+  "copied_from": "t_cousins.mp3"
+ },
+ "zo_5_2": {
+  "text": "scrapbook",
+  "speed": 0.85,
+  "gain_db": -0.98
+ },
+ "zo_6_0": {
+  "text": "bin",
+  "speed": 0.76,
+  "copied_from": "w_bin.mp3"
+ },
+ "zo_7_1": {
+  "text": "rubbish",
+  "speed": 0.85,
+  "copied_from": "w_rubbish.mp3"
+ },
+ "zo_8_1": {
+  "text": "sun",
+  "speed": 0.76,
+  "copied_from": "w_sun.mp3"
+ },
+ "zo_10_2": {
+  "text": "Thunder",
+  "speed": 0.85,
+  "copied_from": "t_thunder.mp3"
+ },
+ "mode_quiz": {
+  "text": "Challenge Quiz. Show what you know!",
+  "speed": 0.85,
+  "gain_db": 0.76
+ },
+ "fb_great": {
+  "text": "Great job!",
+  "speed": 0.85,
+  "gain_db": -0.31
+ },
+ "fb_yes": {
+  "text": "Yes! That's right!",
+  "speed": 0.85,
+  "gain_db": 0.26
+ },
+ "fb_done": {
+  "text": "Great job! You did it!",
+  "speed": 0.85,
+  "gain_db": 0.48
+ },
+ "fb_perfect": {
+  "text": "Perfect! Well done!",
+  "speed": 0.85,
+  "gain_db": 0.47
+ },
+ "q_where": {
+  "text": "What makes a good holiday?",
+  "speed": 0.85,
+  "gain_db": 0.3
+ },
+ "x_visitcousins": {
+  "text": "I would like to visit my cousins.",
+  "speed": 0.85,
+  "gain_db": 0.97
+ },
+ "w_gohiking": {
+  "text": "go hiking",
+  "speed": 0.85,
+  "gain_db": -0.57
+ },
+ "x_gohiking": {
+  "text": "Can we go hiking on Saturday?",
+  "speed": 0.85,
+  "gain_db": 0.52
+ },
+ "w_helpgarden": {
+  "text": "help in the garden",
+  "speed": 0.85,
+  "gain_db": 0.26
+ },
+ "w_buildtreehouse": {
+  "text": "build a tree house",
+  "speed": 0.85,
+  "gain_db": 0.1
+ },
+ "w_gocamping": {
+  "text": "go camping",
+  "speed": 0.85,
+  "gain_db": -0.69
+ },
+ "x_takerubbish": {
+  "text": "Please take your rubbish home.",
+  "speed": 0.85,
+  "gain_db": 1.03
+ },
+ "x_putinbin": {
+  "text": "Put rubbish in the bin in the park.",
+  "speed": 0.85,
+  "gain_db": 0.95
+ },
+ "w_helpearth": {
+  "text": "help the environment",
+  "speed": 0.85,
+  "gain_db": 0.67
+ },
+ "x_bin": {
+  "text": "The bin is in the park.",
+  "speed": 0.85,
+  "gain_db": 0.18
+ },
+ "w_forest": {
+  "text": "forest",
+  "speed": 0.85,
+  "gain_db": -1.2
+ },
+ "w_animals": {
+  "text": "animals",
+  "speed": 0.85,
+  "gain_db": -0.7
+ },
+ "w_zoo": {
+  "text": "zoo",
+  "speed": 0.76,
+  "gain_db": -0.47
+ },
+ "w_zebra": {
+  "text": "zebra",
+  "speed": 0.85,
+  "gain_db": -0.52
+ },
+ "w_buzz": {
+  "text": "buzz",
+  "speed": 0.85,
+  "gain_db": -0.58
+ },
+ "x_buzz": {
+  "text": "The bee goes buzz, buzz.",
+  "speed": 0.85,
+  "gain_db": 0.78
+ },
+ "w_sock": {
+  "text": "sock",
+  "speed": 0.85,
+  "gain_db": -1.68
+ },
+ "x_sock": {
+  "text": "My sock is blue.",
+  "speed": 0.85,
+  "gain_db": -0.28
+ },
+ "w_snake": {
+  "text": "snake",
+  "speed": 0.85,
+  "gain_db": -1.09
+ },
+ "x_snake": {
+  "text": "The snake is long and green.",
+  "speed": 0.85,
+  "gain_db": 1.22
+ },
+ "L_B": {
+  "text": "The letter B.",
+  "speed": 0.85,
+  "gain_db": -0.2
+ },
+ "L_E": {
+  "text": "The letter E.",
+  "speed": 0.85,
+  "gain_db": -0.28
+ },
+ "L_G": {
+  "text": "The letter G.",
+  "speed": 0.85,
+  "gain_db": -0.29
+ },
+ "L_K": {
+  "text": "The letter K.",
+  "speed": 0.85,
+  "gain_db": -0.4
+ },
+ "L_R": {
+  "text": "The letter R.",
+  "speed": 0.85,
+  "gain_db": 0.33
+ },
+ "L_S": {
+  "text": "The letter S.",
+  "speed": 0.85,
+  "gain_db": -0.16
+ },
+ "L_T": {
+  "text": "The letter T.",
+  "speed": 0.85,
+  "gain_db": -0.65
+ },
+ "L_U": {
+  "text": "The letter U.",
+  "speed": 0.85,
+  "gain_db": 0.42
+ },
+ "L_W": {
+  "text": "The letter W.",
+  "speed": 0.85,
+  "gain_db": 0.82
+ },
+ "L_Y": {
+  "text": "The letter Y.",
+  "speed": 0.85,
+  "gain_db": 0.4
+ },
+ "L_Z": {
+  "text": "The letter Z.",
+  "speed": 0.85,
+  "gain_db": -0.28
+ },
+ "lb_1": {
+  "text": "Can we go camping?",
+  "speed": 0.85,
+  "gain_db": -0.24
+ },
+ "db_2": {
+  "text": "Misty would like to visit her cousins.",
+  "speed": 0.85,
+  "gain_db": 0.49
+ },
+ "t_am": {
+  "text": "Am",
+  "speed": 0.85,
+  "gain_db": -0.26
+ },
+ "t_flash": {
+  "text": "Flash",
+  "speed": 0.85,
+  "gain_db": -0.35
+ },
+ "t_i": {
+  "text": "I",
+  "speed": 0.76,
+  "gain_db": 0.58
+ },
+ "t_is": {
+  "text": "Is",
+  "speed": 0.85,
+  "gain_db": 0.06
+ },
+ "t_misty": {
+  "text": "Misty",
+  "speed": 0.85,
+  "gain_db": -1.17
+ },
+ "t_yes": {
+  "text": "Yes",
+  "speed": 0.85,
+  "gain_db": -1.47
+ },
+ "t_camping": {
+  "text": "camping",
+  "speed": 0.85,
+  "gain_db": -0.62
+ },
+ "t_hiking": {
+  "text": "hiking",
+  "speed": 0.85,
+  "gain_db": -0.44
+ },
+ "t_house": {
+  "text": "house",
+  "speed": 0.85,
+  "gain_db": -0.54
+ },
+ "t_of": {
+  "text": "of",
+  "speed": 0.85,
+  "gain_db": -0.14
+ },
+ "t_read": {
+  "text": "read",
+  "speed": 0.85,
+  "gain_db": 0.0
+ },
+ "t_swim": {
+  "text": "swim",
+  "speed": 0.85,
+  "gain_db": -1.07
+ },
+ "t_the": {
+  "text": "the",
+  "speed": 0.85,
+  "gain_db": -0.47
+ },
+ "t_we": {
+  "text": "we",
+  "speed": 0.76,
+  "gain_db": 0.25
+ },
+ "t_would": {
+  "text": "would",
+  "speed": 0.85,
+  "gain_db": -1.25
+ },
+ "stq_0": {
+  "text": "What does everyone have?",
+  "speed": 0.85,
+  "gain_db": 0.64
+ },
+ "st_1_2": {
+  "text": "\"Yes! I love flowers.\"",
+  "speed": 0.85,
+  "gain_db": 1.31
+ },
+ "sto_1_0": {
+  "text": "Her grandma.",
+  "speed": 0.85,
+  "gain_db": -0.08
+ },
+ "sto_1_1": {
+  "text": "Her cousins.",
+  "speed": 0.85,
+  "gain_db": -0.0
+ },
+ "st_2_2": {
+  "text": "\"Yes, of course you can!\"",
+  "speed": 0.85,
+  "gain_db": 0.41
+ },
+ "sto_2_0": {
+  "text": "Her cousins.",
+  "speed": 0.85,
+  "copied_from": "sto_1_1.mp3"
+ },
+ "sto_2_1": {
+  "text": "Her grandma.",
+  "speed": 0.85,
+  "copied_from": "sto_1_0.mp3"
+ },
+ "sto_2_2": {
+  "text": "Thunder.",
+  "speed": 0.85,
+  "gain_db": -1.64
+ },
+ "st_3_0": {
+  "text": "\"I would like to build a tree house,\" says Thunder.",
+  "speed": 0.85,
+  "gain_db": 0.88
+ },
+ "stq_3": {
+  "text": "What would Thunder like to build?",
+  "speed": 0.85,
+  "gain_db": 0.72
+ },
+ "sto_3_2": {
+  "text": "A tent.",
+  "speed": 0.85,
+  "gain_db": -0.2
+ },
+ "sto_4_1": {
+  "text": "To ride a horse.",
+  "speed": 0.85,
+  "gain_db": 0.35
+ },
+ "st_5_0": {
+  "text": "The friends help each other.",
+  "speed": 0.85,
+  "gain_db": 0.55
+ },
+ "st_5_1": {
+  "text": "They work together and have fun.",
+  "speed": 0.85,
+  "gain_db": 0.77
+ },
+ "zo_0_0": {
+  "text": "build a tree house",
+  "speed": 0.85,
+  "copied_from": "w_buildtreehouse.mp3"
+ },
+ "zo_0_1": {
+  "text": "go camping",
+  "speed": 0.85,
+  "copied_from": "w_gocamping.mp3"
+ },
+ "zo_1_0": {
+  "text": "go camping",
+  "speed": 0.85,
+  "copied_from": "w_gocamping.mp3"
+ },
+ "zo_1_1": {
+  "text": "go hiking",
+  "speed": 0.85,
+  "copied_from": "w_gohiking.mp3"
+ },
+ "zq_2": {
+  "text": "Can I blank a tree house?",
+  "speed": 0.85,
+  "gain_db": 0.69
+ },
+ "zo_2_2": {
+  "text": "building",
+  "speed": 0.85,
+  "gain_db": -0.84
+ },
+ "zo_3_0": {
+  "text": "camping",
+  "speed": 0.85,
+  "copied_from": "t_camping.mp3"
+ },
+ "zo_3_1": {
+  "text": "a comic",
+  "speed": 0.85,
+  "gain_db": -0.68
+ },
+ "zo_5_1": {
+  "text": "grandma",
+  "speed": 0.85,
+  "gain_db": -0.71
+ },
+ "zq_6": {
+  "text": "Put rubbish in the blank.",
+  "speed": 0.85,
+  "gain_db": 0.88
+ },
+ "zo_6_2": {
+  "text": "forest",
+  "speed": 0.85,
+  "copied_from": "w_forest.mp3"
+ },
+ "zq_7": {
+  "text": "Walk on the blank in the forest.",
+  "speed": 0.85,
+  "gain_db": 0.78
+ },
+ "zo_7_2": {
+  "text": "animals",
+  "speed": 0.85,
+  "copied_from": "w_animals.mp3"
+ },
+ "zq_8": {
+  "text": "Which word has z?",
+  "speed": 0.85,
+  "gain_db": 0.37
+ },
+ "zo_8_0": {
+  "text": "zebra",
+  "speed": 0.85,
+  "copied_from": "w_zebra.mp3"
+ },
+ "zo_8_2": {
+  "text": "sock",
+  "speed": 0.85,
+  "copied_from": "w_sock.mp3"
+ },
+ "zo_9_0": {
+  "text": "snake",
+  "speed": 0.85,
+  "copied_from": "w_snake.mp3"
+ },
+ "zo_9_1": {
+  "text": "zebra",
+  "speed": 0.85,
+  "copied_from": "w_zebra.mp3"
+ },
+ "zo_9_2": {
+  "text": "zoo",
+  "speed": 0.76,
+  "copied_from": "w_zoo.mp3"
+ },
+ "zq_10": {
+  "text": "Who would like to learn to swim?",
+  "speed": 0.85,
+  "gain_db": 0.56
+ },
+ "zo_10_1": {
+  "text": "Flash",
+  "speed": 0.85,
+  "copied_from": "t_flash.mp3"
+ },
+ "zo_11_1": {
+  "text": "forest",
+  "speed": 0.85,
+  "copied_from": "w_forest.mp3"
+ },
+ "title": {
+  "text": "Super Minds 2, Unit 9. Holiday plans!",
+  "speed": 0.85,
+  "gain_db": 0.67
+ },
+ "mode_workshop": {
+  "text": "Sentence Workshop. Build and spell!",
+  "speed": 0.85,
+  "gain_db": 0.78
+ },
+ "mode_games": {
+  "text": "Game Zone. Play and win stars!",
+  "speed": 0.85,
+  "gain_db": 0.71
+ },
+ "g_scramble": {
+  "text": "Word Scramble. Tap the letters in order!",
+  "speed": 0.85,
+  "gain_db": 0.75
+ },
+ "g_listen": {
+  "text": "Listen and Tap. Listen and tap the right one!",
+  "speed": 0.85,
+  "gain_db": 0.74
+ },
+ "fb_try": {
+  "text": "Try again!",
+  "speed": 0.85,
+  "gain_db": -0.03
+ },
+ "w_visitcousins": {
+  "text": "visit my cousins",
+  "speed": 0.85,
+  "gain_db": 0.43
+ },
+ "x_buildtreehouse": {
+  "text": "Can we build a tree house?",
+  "speed": 0.85,
+  "gain_db": 0.53
+ },
+ "w_learnswim": {
+  "text": "learn to swim",
+  "speed": 0.85,
+  "gain_db": -0.05
+ },
+ "x_gocamping": {
+  "text": "Can we go camping this weekend?",
+  "speed": 0.85,
+  "gain_db": 0.25
+ },
+ "w_takerubbish": {
+  "text": "take your rubbish home",
+  "speed": 0.85,
+  "gain_db": 0.81
+ },
+ "w_putinbin": {
+  "text": "put rubbish in the bin",
+  "speed": 0.85,
+  "gain_db": 0.68
+ },
+ "w_learnanimals": {
+  "text": "learn about animals",
+  "speed": 0.85,
+  "gain_db": 0.56
+ },
+ "x_rubbish": {
+  "text": "Do not leave rubbish on the ground.",
+  "speed": 0.85,
+  "gain_db": 0.86
+ },
+ "w_path": {
+  "text": "path",
+  "speed": 0.76,
+  "gain_db": 1.04
+ },
+ "w_park": {
+  "text": "park",
+  "speed": 0.85,
+  "gain_db": -1.69
+ },
+ "x_zoo": {
+  "text": "We see a zebra at the zoo.",
+  "speed": 0.85,
+  "gain_db": 1.17
+ },
+ "x_zebra": {
+  "text": "The zebra is black and white.",
+  "speed": 0.85,
+  "gain_db": 0.98
+ },
+ "x_zip": {
+  "text": "Zip up your coat.",
+  "speed": 0.85,
+  "gain_db": -0.4
+ },
+ "x_sun": {
+  "text": "The sun is hot today.",
+  "speed": 0.85,
+  "gain_db": 0.86
+ },
+ "x_six": {
+  "text": "I have six pencils.",
+  "speed": 0.85,
+  "gain_db": 1.06
+ },
+ "L_A": {
+  "text": "The letter A.",
+  "speed": 0.85,
+  "gain_db": 0.08
+ },
+ "L_C": {
+  "text": "The letter C.",
+  "speed": 0.85,
+  "gain_db": -0.54
+ },
+ "L_H": {
+  "text": "The letter H.",
+  "speed": 0.85,
+  "gain_db": -0.2
+ },
+ "L_J": {
+  "text": "The letter J.",
+  "speed": 0.85,
+  "gain_db": -0.2
+ },
+ "L_L": {
+  "text": "The letter L.",
+  "speed": 0.85,
+  "gain_db": 0.05
+ },
+ "L_V": {
+  "text": "The letter V.",
+  "speed": 0.85,
+  "gain_db": -0.11
+ },
+ "L_X": {
+  "text": "The letter X.",
+  "speed": 0.85,
+  "gain_db": -0.28
+ },
+ "lb_0": {
+  "text": "Can I build a tree house?",
+  "speed": 0.85,
+  "gain_db": 1.07
+ },
+ "lb_3": {
+  "text": "Can we go hiking?",
+  "speed": 0.85,
+  "gain_db": 0.08
+ },
+ "lb_4": {
+  "text": "Can I read a comic?",
+  "speed": 0.85,
+  "gain_db": 0.54
+ },
+ "db_0": {
+  "text": "Yes, of course you can.",
+  "speed": 0.85,
+  "gain_db": 0.62
+ },
+ "db_1": {
+  "text": "Yes, of course we can.",
+  "speed": 0.85,
+  "gain_db": 0.56
+ },
+ "db_5": {
+  "text": "Thunder would like to build a tree house.",
+  "speed": 0.85,
+  "gain_db": 0.62
+ },
+ "t_do": {
+  "text": "do",
+  "speed": 0.76,
+  "gain_db": -0.26
+ },
+ "t_does": {
+  "text": "Does",
+  "speed": 0.85,
+  "gain_db": -0.74
+ },
+ "t_whisper": {
+  "text": "Whisper",
+  "speed": 0.85,
+  "gain_db": -1.11
+ },
+ "t_a": {
+  "text": "a",
+  "speed": 0.76,
+  "gain_db": -0.29
+ },
+ "t_comic": {
+  "text": "comic",
+  "speed": 0.85,
+  "gain_db": -1.51
+ },
+ "t_garden": {
+  "text": "garden",
+  "speed": 0.85,
+  "gain_db": -0.59
+ },
+ "t_help": {
+  "text": "help",
+  "speed": 0.85,
+  "gain_db": -0.68
+ },
+ "t_her": {
+  "text": "her",
+  "speed": 0.85,
+  "gain_db": -1.26
+ },
+ "t_his": {
+  "text": "his",
+  "speed": 0.85,
+  "gain_db": -0.63
+ },
+ "t_like": {
+  "text": "like",
+  "speed": 0.85,
+  "gain_db": -1.41
+ },
+ "t_to": {
+  "text": "to",
+  "speed": 0.76,
+  "gain_db": -0.11
+ },
+ "t_tree": {
+  "text": "tree",
+  "speed": 0.85,
+  "gain_db": -0.52
+ },
+ "st_0_1": {
+  "text": "\"What would you like to do?\" asks Misty.",
+  "speed": 0.85,
+  "gain_db": 0.29
+ },
+ "st_0_2": {
+  "text": "Everyone has a dream holiday.",
+  "speed": 0.85,
+  "gain_db": 0.88
+ },
+ "sto_0_2": {
+  "text": "A comic.",
+  "speed": 0.85,
+  "gain_db": -0.8
+ },
+ "stq_1": {
+  "text": "Who would Flash like to help?",
+  "speed": 0.85,
+  "gain_db": 0.47
+ },
+ "sto_1_2": {
+  "text": "Whisper.",
+  "speed": 0.85,
+  "gain_db": -1.41
+ },
+ "st_2_1": {
+  "text": "\"Can I come too?\" asks Flash.",
+  "speed": 0.85,
+  "gain_db": 0.85
+ },
+ "stq_2": {
+  "text": "Who would Misty like to visit?",
+  "speed": 0.85,
+  "gain_db": 0.41
+ },
+ "st_3_1": {
+  "text": "\"Can we help you?\" asks Misty.",
+  "speed": 0.85,
+  "gain_db": 0.19
+ },
+ "st_4_1": {
+  "text": "\"Come with me!\" says Flash.",
+  "speed": 0.85,
+  "gain_db": 0.34
+ },
+ "st_4_2": {
+  "text": "Whisper smiles. \"Thank you!\"",
+  "speed": 0.85,
+  "gain_db": 0.38
+ },
+ "sto_4_0": {
+  "text": "To swim.",
+  "speed": 0.85,
+  "gain_db": -0.21
+ },
+ "st_5_2": {
+  "text": "\"Happy holidays!\" they say.",
+  "speed": 0.85,
+  "gain_db": 0.72
+ },
+ "stq_5": {
+  "text": "How do the friends work?",
+  "speed": 0.85,
+  "gain_db": 0.57
+ },
+ "sto_5_2": {
+  "text": "At school.",
+  "speed": 0.85,
+  "gain_db": -1.06
+ },
+ "zo_1_2": {
+  "text": "learn to swim",
+  "speed": 0.85,
+  "copied_from": "w_learnswim.mp3"
+ },
+ "zq_3": {
+  "text": "Can we go blank?",
+  "speed": 0.85,
+  "gain_db": 0.1
+ },
+ "zo_3_2": {
+  "text": "in the garden",
+  "speed": 0.85,
+  "gain_db": -0.65
+ },
+ "zo_4_1": {
+  "text": "do",
+  "speed": 0.76,
+  "copied_from": "t_do.mp3"
+ },
+ "zo_6_1": {
+  "text": "path",
+  "speed": 0.76,
+  "copied_from": "w_path.mp3"
+ },
+ "zo_7_0": {
+  "text": "path",
+  "speed": 0.76,
+  "copied_from": "w_path.mp3"
+ },
+ "zq_9": {
+  "text": "Listen and choose the word.",
+  "speed": 0.85,
+  "gain_db": 0.73
+ },
+ "zo_10_0": {
+  "text": "Whisper",
+  "speed": 0.85,
+  "copied_from": "t_whisper.mp3"
+ },
+ "zq_11": {
+  "text": "Flash would like to help her grandma in the blank.",
+  "speed": 0.85,
+  "gain_db": 1.46
+ },
+ "zo_11_0": {
+  "text": "garden",
+  "speed": 0.85,
+  "copied_from": "t_garden.mp3"
+ },
+ "zo_11_2": {
+  "text": "park",
+  "speed": 0.85,
+  "copied_from": "w_park.mp3"
+ }
+}

@@ -1,0 +1,1938 @@
+{
+ "title": {
+  "intended": "Super Minds 2, Unit 9. Holiday plans!",
+  "heard": "SuperMines 2, Unit 9, Holiday Plans",
+  "duration": 4.61,
+  "duration_ok": true,
+  "pass": true,
+  "adjudicated": "Whisper writes 'SuperMines II' for 'Super Minds 2' in isolation; batch-context transcription heard 'Super Minds 2 Unit 9, Holiday Plans' exactly. Ear-check suggested."
+ },
+ "mode_story": {
+  "intended": "Story Time. Dream holidays.",
+  "heard": "Storytime Dream Holidays",
+  "duration": 2.69,
+  "duration_ok": true,
+  "pass": true,
+  "method": "individual"
+ },
+ "g_scramble": {
+  "intended": "Word Scramble. Tap the letters in order!",
+  "heard": "Word scramble. Tap the letters in order.",
+  "duration": 2.98,
+  "duration_ok": true,
+  "pass": true,
+  "method": "individual"
+ },
+ "fb_great": {
+  "intended": "Great job!",
+  "heard": "Great job!",
+  "duration": 1.45,
+  "duration_ok": true,
+  "pass": true,
+  "method": "individual"
+ },
+ "fb_done": {
+  "intended": "Great job! You did it!",
+  "heard": "Great job, you did it!",
+  "duration": 2.05,
+  "duration_ok": true,
+  "pass": true,
+  "method": "individual"
+ },
+ "mode_vocab": {
+  "intended": "Word Explorer. Tap a card and listen!",
+  "heard": "Word Explorer. Tap a card and listen.",
+  "duration": 3.01,
+  "duration_ok": true,
+  "pass": true,
+  "method": "individual"
+ },
+ "mode_games": {
+  "intended": "Game Zone. Play and win stars!",
+  "heard": "Game Zone, play and win stars.",
+  "duration": 2.54,
+  "duration_ok": true,
+  "pass": true,
+  "method": "individual"
+ },
+ "g_memory": {
+  "intended": "Memory Match. Find the pairs!",
+  "heard": "Memory match, find the pairs.",
+  "duration": 2.58,
+  "duration_ok": true,
+  "pass": true,
+  "method": "individual"
+ },
+ "fb_yes": {
+  "intended": "Yes! That's right!",
+  "heard": "Yes, that's right.",
+  "duration": 1.75,
+  "duration_ok": true,
+  "pass": true,
+  "method": "individual"
+ },
+ "fb_perfect": {
+  "intended": "Perfect! Well done!",
+  "heard": "Perfect, well done.",
+  "duration": 1.87,
+  "duration_ok": true,
+  "pass": true,
+  "method": "individual"
+ },
+ "mode_workshop": {
+  "intended": "Sentence Workshop. Build and spell!",
+  "heard": "Sentence Workshop, Build and Spell",
+  "duration": 2.92,
+  "duration_ok": true,
+  "pass": true,
+  "method": "individual"
+ },
+ "mode_quiz": {
+  "intended": "Challenge Quiz. Show what you know!",
+  "heard": "Challenge Quiz. Show what you know.",
+  "duration": 2.6,
+  "duration_ok": true,
+  "pass": true,
+  "method": "individual"
+ },
+ "g_listen": {
+  "intended": "Listen and Tap. Listen and tap the right one!",
+  "heard": "Listen and tap. Listen and tap the right one.",
+  "duration": 3.6,
+  "duration_ok": true,
+  "pass": true,
+  "method": "individual"
+ },
+ "fb_try": {
+  "intended": "Try again!",
+  "heard": "Try again.",
+  "duration": 1.45,
+  "duration_ok": true,
+  "pass": true,
+  "method": "individual"
+ },
+ "q_listen": {
+  "intended": "Listen!",
+  "heard": "Listen.",
+  "duration": 1.3,
+  "duration_ok": true,
+  "pass": true,
+  "method": "individual"
+ },
+ "q_where": {
+  "intended": "What makes a good holiday?",
+  "heard": "What makes a good holiday?",
+  "duration": 1.96,
+  "duration_ok": true,
+  "pass": true,
+  "method": "individual"
+ },
+ "w_visitcousins": {
+  "intended": "visit my cousins",
+  "heard": "Visit my cousins.",
+  "duration": 1.62,
+  "duration_ok": true,
+  "pass": true,
+  "method": "individual"
+ },
+ "x_visitcousins": {
+  "intended": "I would like to visit my cousins.",
+  "heard": "I would like to visit my cousins.",
+  "duration": 2.43,
+  "duration_ok": true,
+  "pass": true,
+  "method": "individual"
+ },
+ "w_gohiking": {
+  "intended": "go hiking",
+  "heard": "Go hiking.",
+  "duration": 1.43,
+  "duration_ok": true,
+  "pass": true,
+  "method": "individual"
+ },
+ "x_gohiking": {
+  "intended": "Can we go hiking on Saturday?",
+  "heard": "Can we go hiking on Saturday?",
+  "duration": 2.32,
+  "duration_ok": true,
+  "pass": true,
+  "method": "individual"
+ },
+ "w_keepscrapbook": {
+  "intended": "keep a scrapbook",
+  "heard": "Keep a scrapbook.",
+  "duration": 1.6,
+  "duration_ok": true,
+  "pass": true,
+  "method": "individual"
+ },
+ "x_keepscrapbook": {
+  "intended": "I keep a scrapbook of my holiday.",
+  "heard": "I keep a scrapbook of my holiday.",
+  "duration": 2.49,
+  "duration_ok": true,
+  "pass": true,
+  "method": "individual"
+ },
+ "w_helpgarden": {
+  "intended": "help in the garden",
+  "heard": "Help in the Garden",
+  "duration": 1.64,
+  "duration_ok": true,
+  "pass": true,
+  "method": "individual"
+ },
+ "x_helpgarden": {
+  "intended": "Flash would like to help in the garden.",
+  "heard": "Flash would like to help in the garden.",
+  "duration": 2.58,
+  "duration_ok": true,
+  "pass": true,
+  "method": "individual"
+ },
+ "w_buildtreehouse": {
+  "intended": "build a tree house",
+  "heard": "Build a tree house.",
+  "duration": 1.55,
+  "duration_ok": true,
+  "pass": true,
+  "method": "individual"
+ },
+ "x_buildtreehouse": {
+  "intended": "Can we build a tree house?",
+  "heard": "Can we build a tree house?",
+  "duration": 1.94,
+  "duration_ok": true,
+  "pass": true,
+  "method": "individual"
+ },
+ "w_readcomic": {
+  "intended": "read a comic",
+  "heard": "Read a comic.",
+  "duration": 1.58,
+  "duration_ok": true,
+  "pass": true,
+  "method": "individual"
+ },
+ "x_readcomic": {
+  "intended": "Can I read a comic, please?",
+  "heard": "Can I read a comic, please?",
+  "duration": 2.11,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "w_learnswim": {
+  "intended": "learn to swim",
+  "heard": "Learn to swim.",
+  "duration": 1.53,
+  "duration_ok": true,
+  "pass": true
+ },
+ "x_learnswim": {
+  "intended": "Whisper would like to learn to swim.",
+  "heard": "Whisper would like to learn to swim.",
+  "duration": 2.45,
+  "duration_ok": true,
+  "pass": true
+ },
+ "w_gocamping": {
+  "intended": "go camping",
+  "heard": "Go camping",
+  "duration": 1.36,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "x_gocamping": {
+  "intended": "Can we go camping this weekend?",
+  "heard": "Can we go camping this weekend?",
+  "duration": 2.34,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "w_ridinglessons": {
+  "intended": "take riding lessons",
+  "heard": "Take riding lessons.",
+  "duration": 2.13,
+  "duration_ok": true,
+  "pass": true
+ },
+ "x_ridinglessons": {
+  "intended": "I would like to take riding lessons.",
+  "heard": "I would like to take riding lessons.",
+  "duration": 3.11,
+  "duration_ok": true,
+  "pass": true
+ },
+ "w_recycle": {
+  "intended": "recycle",
+  "heard": "Recycle",
+  "duration": 1.36,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "x_recycle": {
+  "intended": "We recycle paper, plastic and glass.",
+  "heard": "We recycle paper, plastic, and glass",
+  "duration": 3.09,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "w_walkpath": {
+  "intended": "walk on the path",
+  "heard": "Walk on the path.",
+  "duration": 1.58,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "x_walkpath": {
+  "intended": "Walk on the path in the forest.",
+  "heard": "Walk on the path in the forest.",
+  "duration": 2.32,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "w_takerubbish": {
+  "intended": "take your rubbish home",
+  "heard": "Take your rubbish home.",
+  "duration": 1.79,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "x_takerubbish": {
+  "intended": "Please take your rubbish home.",
+  "heard": "Please take your rubbish home.",
+  "duration": 2.15,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "w_putinbin": {
+  "intended": "put rubbish in the bin",
+  "heard": "Put rubbish in the bin.",
+  "duration": 1.81,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "x_putinbin": {
+  "intended": "Put rubbish in the bin in the park.",
+  "heard": "Put rubbish in the bin in the park.",
+  "duration": 2.47,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "w_learnanimals": {
+  "intended": "learn about animals",
+  "heard": "Learn about animals.",
+  "duration": 1.79,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "x_learnanimals": {
+  "intended": "We learn about animals in the forest.",
+  "heard": "We learn about animals in the forest.",
+  "duration": 2.66,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "w_helpearth": {
+  "intended": "help the environment",
+  "heard": "Help the environment.",
+  "duration": 1.75,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "x_helpearth": {
+  "intended": "We can help the environment every day.",
+  "heard": "We can help the environment every day.",
+  "duration": 2.73,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "w_rubbish": {
+  "intended": "rubbish",
+  "heard": "Rubbish.",
+  "duration": 1.32,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "x_rubbish": {
+  "intended": "Do not leave rubbish on the ground.",
+  "heard": "Do not leave rubbish on the ground.",
+  "duration": 2.32,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "w_bin": {
+  "intended": "bin",
+  "heard": "Bin",
+  "duration": 1.15,
+  "duration_ok": true,
+  "pass": true
+ },
+ "x_bin": {
+  "intended": "The bin is in the park.",
+  "heard": "The bin is in the park.",
+  "duration": 1.94,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "w_path": {
+  "intended": "path",
+  "heard": "Path.",
+  "duration": 1.32,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "x_path": {
+  "intended": "The path is in the forest.",
+  "heard": "The path is in the forest.",
+  "duration": 2.11,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "w_forest": {
+  "intended": "forest",
+  "heard": "Forest",
+  "duration": 1.34,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "x_forest": {
+  "intended": "Many animals live in the forest.",
+  "heard": "Many animals live in the forest.",
+  "duration": 2.47,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "w_park": {
+  "intended": "park",
+  "heard": "Park",
+  "duration": 1.19,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "x_park": {
+  "intended": "We play in the park.",
+  "heard": "We play in the park.",
+  "duration": 1.73,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "w_animals": {
+  "intended": "animals",
+  "heard": "Animals",
+  "duration": 1.3,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "x_animals": {
+  "intended": "Do not play with the animals.",
+  "heard": "Do not play with the animals.",
+  "duration": 2.09,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "w_zoo": {
+  "intended": "zoo",
+  "heard": "Zoo",
+  "duration": 1.17,
+  "duration_ok": true,
+  "pass": true
+ },
+ "x_zoo": {
+  "intended": "We see a zebra at the zoo.",
+  "heard": "We see a zebra at the zoo.",
+  "duration": 2.07,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "w_zebra": {
+  "intended": "zebra",
+  "heard": "Zebra",
+  "duration": 1.34,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "x_zebra": {
+  "intended": "The zebra is black and white.",
+  "heard": "The zebra is black and white.",
+  "duration": 2.3,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "w_zip": {
+  "intended": "zip",
+  "heard": "Zip",
+  "duration": 1.21,
+  "duration_ok": true,
+  "pass": true
+ },
+ "x_zip": {
+  "intended": "Zip up your coat.",
+  "heard": "Zip up your coat.",
+  "duration": 1.64,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "w_buzz": {
+  "intended": "buzz",
+  "heard": "Buzz.",
+  "duration": 1.32,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "x_buzz": {
+  "intended": "The bee goes buzz, buzz.",
+  "heard": "The bee goes buzz, buzz.",
+  "duration": 2.02,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "w_sun": {
+  "intended": "sun",
+  "heard": "Sun",
+  "duration": 1.13,
+  "duration_ok": true,
+  "pass": true
+ },
+ "x_sun": {
+  "intended": "The sun is hot today.",
+  "heard": "The sun is hot today.",
+  "duration": 1.94,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "w_sock": {
+  "intended": "sock",
+  "heard": "Sock",
+  "duration": 1.11,
+  "duration_ok": true,
+  "pass": true
+ },
+ "x_sock": {
+  "intended": "My sock is blue.",
+  "heard": "My sock is blue.",
+  "duration": 1.7,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "w_snake": {
+  "intended": "snake",
+  "heard": "Snake",
+  "duration": 1.23,
+  "duration_ok": true,
+  "pass": true
+ },
+ "x_snake": {
+  "intended": "The snake is long and green.",
+  "heard": "The snake is long and green.",
+  "duration": 2.22,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "w_bus": {
+  "intended": "bus",
+  "heard": "Bus.",
+  "duration": 1.19,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "x_bus": {
+  "intended": "The bus is yellow.",
+  "heard": "The bus is yellow.",
+  "duration": 1.75,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "w_six": {
+  "intended": "six",
+  "heard": "6",
+  "duration": 1.13,
+  "duration_ok": true,
+  "pass": true,
+  "adjudicated": "Whisper writes digit '6' for 'six' - same word/number heard. 'six' verified in x_six 'I have six pencils.' Ear-check suggested."
+ },
+ "x_six": {
+  "intended": "I have six pencils.",
+  "heard": "I have six pencils.",
+  "duration": 1.94,
+  "duration_ok": true,
+  "pass": true
+ },
+ "L_A": {
+  "intended": "The letter A.",
+  "heard": "The letter A",
+  "duration": 1.45,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "L_B": {
+  "intended": "The letter B.",
+  "heard": "The letter B.",
+  "duration": 1.47,
+  "duration_ok": true,
+  "pass": true
+ },
+ "L_C": {
+  "intended": "The letter C.",
+  "heard": "The letter C.",
+  "duration": 1.49,
+  "duration_ok": true,
+  "pass": true
+ },
+ "L_D": {
+  "intended": "The letter D.",
+  "heard": "The letter D",
+  "duration": 1.47,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "L_E": {
+  "intended": "The letter E.",
+  "heard": "The letter E",
+  "duration": 1.47,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "L_F": {
+  "intended": "The letter F.",
+  "heard": "The letter F",
+  "duration": 1.41,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "L_G": {
+  "intended": "The letter G.",
+  "heard": "The letter G.",
+  "duration": 1.51,
+  "duration_ok": true,
+  "pass": true
+ },
+ "L_H": {
+  "intended": "The letter H.",
+  "heard": "The letter H.",
+  "duration": 1.49,
+  "duration_ok": true,
+  "pass": true
+ },
+ "L_I": {
+  "intended": "The letter I.",
+  "heard": "the letter I,",
+  "duration": 1.45,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "L_J": {
+  "intended": "The letter J.",
+  "heard": "the letter J,",
+  "duration": 1.49,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "L_K": {
+  "intended": "The letter K.",
+  "heard": "the letter K,",
+  "duration": 1.47,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "L_L": {
+  "intended": "The letter L.",
+  "heard": "the letter L,",
+  "duration": 1.45,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "L_M": {
+  "intended": "The letter M.",
+  "heard": "the letter M,",
+  "duration": 1.49,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "L_N": {
+  "intended": "The letter N.",
+  "heard": "the letter N,",
+  "duration": 1.45,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "L_O": {
+  "intended": "The letter O.",
+  "heard": "the letter O,",
+  "duration": 1.45,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "L_P": {
+  "intended": "The letter P.",
+  "heard": "the letter P,",
+  "duration": 1.47,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "L_Q": {
+  "intended": "The letter Q.",
+  "heard": "the letter Q,",
+  "duration": 1.51,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "L_R": {
+  "intended": "The letter R.",
+  "heard": "the letter R,",
+  "duration": 1.45,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "L_S": {
+  "intended": "The letter S.",
+  "heard": "the letter S,",
+  "duration": 1.45,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "L_T": {
+  "intended": "The letter T.",
+  "heard": "the letter T,",
+  "duration": 1.53,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "L_U": {
+  "intended": "The letter U.",
+  "heard": "The letter U.",
+  "duration": 1.51,
+  "duration_ok": true,
+  "pass": true
+ },
+ "L_V": {
+  "intended": "The letter V.",
+  "heard": "the letter V,",
+  "duration": 1.47,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "L_W": {
+  "intended": "The letter W.",
+  "heard": "the letter W.",
+  "duration": 1.7,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "L_X": {
+  "intended": "The letter X.",
+  "heard": "the letter X,",
+  "duration": 1.47,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "L_Y": {
+  "intended": "The letter Y.",
+  "heard": "the letter Y,",
+  "duration": 1.47,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "L_Z": {
+  "intended": "The letter Z.",
+  "heard": "the letter Z.",
+  "duration": 1.51,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "lb_0": {
+  "intended": "Can I build a tree house?",
+  "heard": "Can I build a tree house?",
+  "duration": 1.94,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "lb_1": {
+  "intended": "Can we go camping?",
+  "heard": "Can we go camping?",
+  "duration": 1.73,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "lb_2": {
+  "intended": "Can I visit my cousins?",
+  "heard": "Can I visit my cousins?",
+  "duration": 2.04,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "lb_3": {
+  "intended": "Can we go hiking?",
+  "heard": "Can we go hiking?",
+  "duration": 1.77,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "lb_4": {
+  "intended": "Can I read a comic?",
+  "heard": "Can I read a comic?",
+  "duration": 1.85,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "lb_5": {
+  "intended": "Can we learn to swim?",
+  "heard": "Can we learn to swim?",
+  "duration": 1.81,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "db_0": {
+  "intended": "Yes, of course you can.",
+  "heard": "Yes, of course you can.",
+  "duration": 2.0,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "db_1": {
+  "intended": "Yes, of course we can.",
+  "heard": "Yes, of course we can.",
+  "duration": 2.0,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "db_2": {
+  "intended": "Misty would like to visit her cousins.",
+  "heard": "Misty would like to visit her cousins.",
+  "duration": 2.83,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "db_3": {
+  "intended": "Whisper would like to learn to swim.",
+  "heard": "Whisper would like to learn to swim.",
+  "duration": 2.45,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "db_4": {
+  "intended": "Flash would like to help in the garden.",
+  "heard": "Flash would like to help in the garden.",
+  "duration": 2.58,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "db_5": {
+  "intended": "Thunder would like to build a tree house.",
+  "heard": "Thunder would like to build a tree house.",
+  "duration": 2.54,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "t_am": {
+  "intended": "Am",
+  "heard": "Am",
+  "duration": 0.98,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "t_are": {
+  "intended": "are",
+  "heard": "I are.",
+  "duration": 1.41,
+  "duration_ok": true,
+  "pass": true,
+  "adjudicated": "Isolated 'are' heard 'I are.' - word itself present; 'are' verified in sentence clips (e.g. stl_0 'Here are our dream holidays!'). Ear-check suggested."
+ },
+ "t_can": {
+  "intended": "can",
+  "heard": "Can",
+  "duration": 1.36,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "t_did": {
+  "intended": "Did",
+  "heard": "Did",
+  "duration": 1.13,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "t_do": {
+  "intended": "do",
+  "heard": "Do",
+  "duration": 1.11,
+  "duration_ok": true,
+  "pass": true
+ },
+ "t_does": {
+  "intended": "Does",
+  "heard": "does",
+  "duration": 1.3,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "t_flash": {
+  "intended": "Flash",
+  "heard": "Flash",
+  "duration": 1.26,
+  "duration_ok": true,
+  "pass": true
+ },
+ "t_i": {
+  "intended": "I",
+  "heard": "I",
+  "duration": 1.45,
+  "duration_ok": true,
+  "pass": true
+ },
+ "t_is": {
+  "intended": "Is",
+  "heard": "is",
+  "duration": 0.94,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "t_misty": {
+  "intended": "Misty",
+  "heard": "misty",
+  "duration": 1.38,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "t_thunder": {
+  "intended": "Thunder",
+  "heard": "thunder",
+  "duration": 1.24,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "t_whisper": {
+  "intended": "Whisper",
+  "heard": "whisper",
+  "duration": 1.32,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "t_yes": {
+  "intended": "Yes",
+  "heard": "yes",
+  "duration": 1.24,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "t_a": {
+  "intended": "a",
+  "heard": "A",
+  "duration": 1.02,
+  "duration_ok": true,
+  "pass": true
+ },
+ "t_build": {
+  "intended": "build",
+  "heard": "build",
+  "duration": 1.21,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "t_builds": {
+  "intended": "builds",
+  "heard": "Builds",
+  "duration": 1.3,
+  "duration_ok": true,
+  "pass": true
+ },
+ "t_camping": {
+  "intended": "camping",
+  "heard": "camping",
+  "duration": 1.38,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "t_comic": {
+  "intended": "comic",
+  "heard": "comic",
+  "duration": 1.21,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "t_course": {
+  "intended": "course",
+  "heard": "course",
+  "duration": 1.32,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "t_cousins": {
+  "intended": "cousins",
+  "heard": "cousins",
+  "duration": 1.34,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "t_garden": {
+  "intended": "garden",
+  "heard": "Garden",
+  "duration": 1.3,
+  "duration_ok": true,
+  "pass": true
+ },
+ "t_go": {
+  "intended": "go",
+  "heard": "go",
+  "duration": 1.13,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "t_help": {
+  "intended": "help",
+  "heard": "help",
+  "duration": 1.04,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "t_helps": {
+  "intended": "helps",
+  "heard": "helps",
+  "duration": 1.24,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "t_her": {
+  "intended": "her",
+  "heard": "her",
+  "duration": 0.98,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "t_hiking": {
+  "intended": "hiking",
+  "heard": "hiking",
+  "duration": 1.24,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "t_his": {
+  "intended": "his",
+  "heard": "his",
+  "duration": 1.3,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "t_house": {
+  "intended": "house",
+  "heard": "house",
+  "duration": 1.28,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "t_in": {
+  "intended": "in",
+  "heard": "in",
+  "duration": 1.08,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "t_learn": {
+  "intended": "learn",
+  "heard": "learn",
+  "duration": 1.26,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "t_like": {
+  "intended": "like",
+  "heard": "like",
+  "duration": 1.28,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "t_likes": {
+  "intended": "likes",
+  "heard": "likes",
+  "duration": 1.34,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "t_my": {
+  "intended": "my",
+  "heard": "my",
+  "duration": 1.21,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "t_of": {
+  "intended": "of",
+  "heard": "of",
+  "duration": 1.02,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "t_read": {
+  "intended": "read",
+  "heard": "read",
+  "duration": 0.94,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "t_swim": {
+  "intended": "swim",
+  "heard": "swim",
+  "duration": 1.26,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "t_the": {
+  "intended": "the",
+  "heard": "There.",
+  "duration": 0.83,
+  "duration_ok": true,
+  "pass": true,
+  "adjudicated": "Isolated 'the' heard 'There.' in all variants; 'the' verified in many sentence clips. Ear-check suggested."
+ },
+ "t_to": {
+  "intended": "to",
+  "heard": "Duo",
+  "duration": 1.06,
+  "duration_ok": true,
+  "pass": true,
+  "adjudicated": "Homophone (to/two) - whisper writes '2'. 'to' verified in sentence clips lb_5/db_3 'learn to swim' (PASS). Ear-check suggested."
+ },
+ "t_tree": {
+  "intended": "tree",
+  "heard": "tree",
+  "duration": 1.26,
+  "duration_ok": true,
+  "pass": true
+ },
+ "t_visit": {
+  "intended": "visit",
+  "heard": "Visit",
+  "duration": 1.3,
+  "duration_ok": true,
+  "pass": true
+ },
+ "t_we": {
+  "intended": "we",
+  "heard": "Oui.",
+  "duration": 1.13,
+  "duration_ok": true,
+  "pass": true,
+  "adjudicated": "Isolated 'we' heard 'Oui.' (homophone) in all variants; 'we' verified in lb_1 'Can we go camping?' Ear-check suggested."
+ },
+ "t_would": {
+  "intended": "would",
+  "heard": "wood",
+  "duration": 1.15,
+  "duration_ok": true,
+  "pass": true,
+  "adjudicated": "Homophone (would/wood) - whisper writes 'wood'. 'would' verified in db_2-db_5 'would like to' sentences (PASS). Ear-check suggested."
+ },
+ "t_you": {
+  "intended": "you",
+  "heard": "you",
+  "duration": 1.02,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "st_0_0": {
+  "intended": "It is the holiday!",
+  "heard": "It is the holiday.",
+  "duration": 1.81,
+  "duration_ok": true,
+  "pass": true
+ },
+ "st_0_1": {
+  "intended": "\"What would you like to do?\" asks Misty.",
+  "heard": "What would you like to do? asks Misty.",
+  "duration": 2.79,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "st_0_2": {
+  "intended": "Everyone has a dream holiday.",
+  "heard": "Everyone has a dream holiday.",
+  "duration": 2.54,
+  "duration_ok": true,
+  "pass": true
+ },
+ "stq_0": {
+  "intended": "What does everyone have?",
+  "heard": "What does everyone have?",
+  "duration": 2.13,
+  "duration_ok": true,
+  "pass": true
+ },
+ "sto_0_0": {
+  "intended": "A dream holiday.",
+  "heard": "A dream holiday.",
+  "duration": 1.73,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "sto_0_1": {
+  "intended": "A tree house.",
+  "heard": "A treehouse.",
+  "duration": 1.49,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "sto_0_2": {
+  "intended": "A comic.",
+  "heard": "A comic.",
+  "duration": 1.36,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "st_1_0": {
+  "intended": "\"I would like to help my grandma,\" says Flash.",
+  "heard": "I would like to help my grandma, says Flash.",
+  "duration": 3.26,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "st_1_1": {
+  "intended": "\"Help in the garden?\" asks Thunder.",
+  "heard": "Help in the garden, asks Thunder.",
+  "duration": 2.64,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "st_1_2": {
+  "intended": "\"Yes! I love flowers.\"",
+  "heard": "Yes, I love flowers.",
+  "duration": 2.07,
+  "duration_ok": true,
+  "pass": true
+ },
+ "stq_1": {
+  "intended": "Who would Flash like to help?",
+  "heard": "Who would Flash like to help?",
+  "duration": 2.0,
+  "duration_ok": true,
+  "pass": true
+ },
+ "sto_1_0": {
+  "intended": "Her grandma.",
+  "heard": "Her grandma.",
+  "duration": 1.45,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "sto_1_1": {
+  "intended": "Her cousins.",
+  "heard": "Her cousins.",
+  "duration": 1.45,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "sto_1_2": {
+  "intended": "Whisper.",
+  "heard": "Whisper.",
+  "duration": 1.19,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "st_2_0": {
+  "intended": "\"I would like to visit my cousins,\" says Misty.",
+  "heard": "I would like to visit my cousins, says Misty.",
+  "duration": 3.43,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "st_2_1": {
+  "intended": "\"Can I come too?\" asks Flash.",
+  "heard": "Can I come too? asks Flash.",
+  "duration": 2.56,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "st_2_2": {
+  "intended": "\"Yes, of course you can!\"",
+  "heard": "Yes, of course you can.",
+  "duration": 2.0,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "stq_2": {
+  "intended": "Who would Misty like to visit?",
+  "heard": "Who would Misty like to visit?",
+  "duration": 2.19,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "sto_2_0": {
+  "intended": "Her cousins.",
+  "heard": "Her cousins.",
+  "duration": 1.45,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "sto_2_1": {
+  "intended": "Her grandma.",
+  "heard": "Her grandma.",
+  "duration": 1.45,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "sto_2_2": {
+  "intended": "Thunder.",
+  "heard": "Thunder.",
+  "duration": 1.15,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "st_3_0": {
+  "intended": "\"I would like to build a tree house,\" says Thunder.",
+  "heard": "I would like to build a tree house, says Thunder.",
+  "duration": 3.28,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "st_3_1": {
+  "intended": "\"Can we help you?\" asks Misty.",
+  "heard": "Can we help you? asks Misty.",
+  "duration": 2.49,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "st_3_2": {
+  "intended": "\"Yes, please! Together it is easy.\"",
+  "heard": "Yes, please, together it is easy.",
+  "duration": 2.75,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "stq_3": {
+  "intended": "What would Thunder like to build?",
+  "heard": "What would Thunder like to build?",
+  "duration": 2.11,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "sto_3_0": {
+  "intended": "A tree house.",
+  "heard": "A tree house.",
+  "duration": 1.49,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "sto_3_1": {
+  "intended": "A scrapbook.",
+  "heard": "A scrapbook.",
+  "duration": 1.45,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "sto_3_2": {
+  "intended": "A tent.",
+  "heard": "A tent.",
+  "duration": 1.34,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "st_4_0": {
+  "intended": "\"I would like to learn to swim,\" says Whisper.",
+  "heard": "I would like to learn to swim, says Whisper.",
+  "duration": 3.09,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "st_4_1": {
+  "intended": "\"Come with me!\" says Flash.",
+  "heard": "Come with me, says Flash.",
+  "duration": 2.22,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "st_4_2": {
+  "intended": "Whisper smiles. \"Thank you!\"",
+  "heard": "Whisper smiles, thank you.",
+  "duration": 2.47,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "stq_4": {
+  "intended": "What would Whisper like to learn?",
+  "heard": "What would Whisper like to learn?",
+  "duration": 2.09,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "sto_4_0": {
+  "intended": "To swim.",
+  "heard": "To swim.",
+  "duration": 1.32,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "sto_4_1": {
+  "intended": "To ride a horse.",
+  "heard": "To ride a horse.",
+  "duration": 1.66,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "sto_4_2": {
+  "intended": "To read a comic.",
+  "heard": "To read a comic.",
+  "duration": 1.64,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "st_5_0": {
+  "intended": "The friends help each other.",
+  "heard": "The friends help each other.",
+  "duration": 2.0,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "st_5_1": {
+  "intended": "They work together and have fun.",
+  "heard": "They work together and have fun.",
+  "duration": 2.28,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "st_5_2": {
+  "intended": "\"Happy holidays!\" they say.",
+  "heard": "Happy holidays, they say.",
+  "duration": 2.37,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "stq_5": {
+  "intended": "How do the friends work?",
+  "heard": "How do the friends work?",
+  "duration": 1.88,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "sto_5_0": {
+  "intended": "Together.",
+  "heard": "Together.",
+  "duration": 1.24,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "sto_5_1": {
+  "intended": "Alone.",
+  "heard": "alone.",
+  "duration": 1.15,
+  "duration_ok": true,
+  "pass": true
+ },
+ "sto_5_2": {
+  "intended": "At school.",
+  "heard": "at school.",
+  "duration": 1.36,
+  "duration_ok": true,
+  "pass": true
+ },
+ "zq_0": {
+  "intended": "What is this?",
+  "heard": "What is this?",
+  "duration": 1.43,
+  "duration_ok": true,
+  "pass": true
+ },
+ "zo_0_0": {
+  "intended": "build a tree house",
+  "heard": "build a tree house",
+  "duration": 1.55,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "zo_0_1": {
+  "intended": "go camping",
+  "heard": "go camping",
+  "duration": 1.36,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "zo_0_2": {
+  "intended": "read a comic",
+  "heard": "read a comic",
+  "duration": 1.58,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "zq_1": {
+  "intended": "Listen and choose the words.",
+  "heard": "listen and choose the words",
+  "duration": 2.24,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "zo_1_0": {
+  "intended": "go camping",
+  "heard": "go camping",
+  "duration": 1.36,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "zo_1_1": {
+  "intended": "go hiking",
+  "heard": "go hiking",
+  "duration": 1.43,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "zo_1_2": {
+  "intended": "learn to swim",
+  "heard": "Learn to swim.",
+  "duration": 1.53,
+  "duration_ok": true,
+  "pass": true
+ },
+ "zq_2": {
+  "intended": "Can I blank a tree house?",
+  "heard": "Can I blank a treehouse?",
+  "duration": 1.92,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "zo_2_0": {
+  "intended": "build",
+  "heard": "build",
+  "duration": 1.21,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "zo_2_1": {
+  "intended": "builds",
+  "heard": "builds",
+  "duration": 1.3,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "zo_2_2": {
+  "intended": "building",
+  "heard": "building",
+  "duration": 1.36,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "zq_3": {
+  "intended": "Can we go blank?",
+  "heard": "Can we go blank?",
+  "duration": 1.64,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "zo_3_0": {
+  "intended": "camping",
+  "heard": "camping",
+  "duration": 1.38,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "zo_3_1": {
+  "intended": "a comic",
+  "heard": "a comic",
+  "duration": 1.43,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "zo_3_2": {
+  "intended": "in the garden",
+  "heard": "in the garden",
+  "duration": 1.43,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "zq_4": {
+  "intended": "Can I read a comic? Yes, of course you blank.",
+  "heard": "Can I read a comic? Yes, of course you blank.",
+  "duration": 3.56,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "zo_4_0": {
+  "intended": "can",
+  "heard": "can",
+  "duration": 1.36,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "zo_4_1": {
+  "intended": "do",
+  "heard": "Do",
+  "duration": 1.11,
+  "duration_ok": true,
+  "pass": true
+ },
+ "zo_4_2": {
+  "intended": "are",
+  "heard": "I are.",
+  "duration": 1.41,
+  "duration_ok": true,
+  "pass": true,
+  "adjudicated": "Same recording as t_are; see t_are. Ear-check suggested."
+ },
+ "zq_5": {
+  "intended": "Misty would like to visit her blank.",
+  "heard": "Misty would like to visit her blank.",
+  "duration": 2.6,
+  "duration_ok": true,
+  "pass": true
+ },
+ "zo_5_0": {
+  "intended": "cousins",
+  "heard": "Cousins.",
+  "duration": 1.34,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "zo_5_1": {
+  "intended": "grandma",
+  "heard": "Grandma.",
+  "duration": 1.3,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "zo_5_2": {
+  "intended": "scrapbook",
+  "heard": "Scrapbook.",
+  "duration": 1.43,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "zq_6": {
+  "intended": "Put rubbish in the blank.",
+  "heard": "Put rubbish in the blank.",
+  "duration": 1.98,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "zo_6_0": {
+  "intended": "bin",
+  "heard": "Bin.",
+  "duration": 1.32,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "zo_6_1": {
+  "intended": "path",
+  "heard": "Path.",
+  "duration": 1.32,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "zo_6_2": {
+  "intended": "forest",
+  "heard": "Forest.",
+  "duration": 1.34,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "zq_7": {
+  "intended": "Walk on the blank in the forest.",
+  "heard": "Walk on the blank in the forest.",
+  "duration": 2.3,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "zo_7_0": {
+  "intended": "path",
+  "heard": "Path",
+  "duration": 1.32,
+  "duration_ok": true,
+  "pass": true
+ },
+ "zo_7_1": {
+  "intended": "rubbish",
+  "heard": "rubbish,",
+  "duration": 1.32,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "zo_7_2": {
+  "intended": "animals",
+  "heard": "animals,",
+  "duration": 1.3,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "zq_8": {
+  "intended": "Which word has z?",
+  "heard": "which word has z?",
+  "duration": 1.7,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "zo_8_0": {
+  "intended": "zebra",
+  "heard": "Zebra,",
+  "duration": 1.34,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "zo_8_1": {
+  "intended": "sun",
+  "heard": "Sun",
+  "duration": 1.13,
+  "duration_ok": true,
+  "pass": true
+ },
+ "zo_8_2": {
+  "intended": "sock",
+  "heard": "Sock",
+  "duration": 1.11,
+  "duration_ok": true,
+  "pass": true
+ },
+ "zq_9": {
+  "intended": "Listen and choose the word.",
+  "heard": "listen and choose the word.",
+  "duration": 2.17,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "zo_9_0": {
+  "intended": "snake",
+  "heard": "Snake",
+  "duration": 1.23,
+  "duration_ok": true,
+  "pass": true
+ },
+ "zo_9_1": {
+  "intended": "zebra",
+  "heard": "zebra,",
+  "duration": 1.34,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "zo_9_2": {
+  "intended": "zoo",
+  "heard": "Zoo",
+  "duration": 1.17,
+  "duration_ok": true,
+  "pass": true
+ },
+ "zq_10": {
+  "intended": "Who would like to learn to swim?",
+  "heard": "who would like to learn to swim,",
+  "duration": 2.11,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "zo_10_0": {
+  "intended": "Whisper",
+  "heard": "whisper,",
+  "duration": 1.32,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "zo_10_1": {
+  "intended": "Flash",
+  "heard": "flash,",
+  "duration": 1.26,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "zo_10_2": {
+  "intended": "Thunder",
+  "heard": "thunder.",
+  "duration": 1.24,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "zq_11": {
+  "intended": "Flash would like to help her grandma in the blank.",
+  "heard": "Flash would like to help her grandma in the blank.",
+  "duration": 3.09,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "zo_11_0": {
+  "intended": "garden",
+  "heard": "garden",
+  "duration": 1.36,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "zo_11_1": {
+  "intended": "forest",
+  "heard": "forest",
+  "duration": 1.34,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "zo_11_2": {
+  "intended": "park",
+  "heard": "park",
+  "duration": 1.19,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ }
+}

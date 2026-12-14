@@ -1,0 +1,513 @@
+{
+ "scanning_evidence": [
+  {
+   "where": "vocmeaning-0",
+   "evidence": "a dead man partly frozen in the ice",
+   "found": true
+  },
+  {
+   "where": "vocmeaning-1",
+   "evidence": "Carbon dating indicated that the man died over 5,300 years ago",
+   "found": true
+  },
+  {
+   "where": "vocmeaning-2",
+   "evidence": "enabled scientists to know exactly where in Italy he lived",
+   "found": true
+  },
+  {
+   "where": "vocmeaning-3",
+   "evidence": "he fled up there and walked around in the snow",
+   "found": true
+  },
+  {
+   "where": "vocmeaning-4",
+   "evidence": "Ötzi was cruelly murdered",
+   "found": true
+  },
+  {
+   "where": "vocmeaning-5",
+   "evidence": "a small dark shape beneath Ötzi's left shoulder",
+   "found": true
+  },
+  {
+   "where": "vocmeaning-6",
+   "evidence": "It isn't likely",
+   "found": true
+  },
+  {
+   "where": "vocmeaning-7",
+   "evidence": "More likely, he was attacked while resting",
+   "found": true
+  },
+  {
+   "where": "readq-1",
+   "evidence": "Examinations of his teeth and skull tell us that he was not a young man",
+   "found": true
+  },
+  {
+   "where": "readq-2",
+   "evidence": "where in Italy he lived—a village down in the valley",
+   "found": true
+  },
+  {
+   "where": "readq-3",
+   "evidence": "a small dark shape beneath Ötzi's left shoulder",
+   "found": true
+  },
+  {
+   "where": "readq-4",
+   "evidence": "discovered the blood of four other people on Ötzi's clothes",
+   "found": true
+  },
+  {
+   "where": "readq-5",
+   "evidence": "these ideas were highly debatable",
+   "found": true
+  },
+  {
+   "where": "readq-6",
+   "evidence": "he had a big meal of bread and goat meat",
+   "found": true
+  },
+  {
+   "where": "readq-7",
+   "evidence": "a big meal of bread and goat meat",
+   "found": true
+  },
+  {
+   "where": "skillfact-0",
+   "evidence": "Carbon dating indicated that the man died over 5,300 years ago",
+   "found": true
+  },
+  {
+   "where": "skillfact-1",
+   "evidence": "He may have been a local leader",
+   "found": true
+  },
+  {
+   "where": "skillfact-2",
+   "evidence": "an X-ray of the body showed a small dark shape beneath Ötzi's left shoulder",
+   "found": true
+  },
+  {
+   "where": "skillfact-3",
+   "evidence": "Perhaps Ötzi was being chased when he died",
+   "found": true
+  },
+  {
+   "where": "skillfact-4",
+   "evidence": "More likely, he was attacked while resting",
+   "found": true
+  },
+  {
+   "where": "skillsignal-0",
+   "evidence": "Perhaps Ötzi was being chased",
+   "found": true
+  },
+  {
+   "where": "skillsignal-1",
+   "evidence": "He may have been a local leader",
+   "found": true
+  },
+  {
+   "where": "skillsignal-2",
+   "evidence": "discovered the blood of four other people on Ötzi's clothes",
+   "found": true
+  },
+  {
+   "where": "skillsignal-3",
+   "evidence": "probably died of exposure",
+   "found": true
+  },
+  {
+   "where": "selfq-0",
+   "evidence": "In 1991, high in the mountains of Europe",
+   "found": true
+  },
+  {
+   "where": "selfq-1",
+   "evidence": "died over 5,300 years ago",
+   "found": true
+  },
+  {
+   "where": "selfq-2",
+   "evidence": "for the Ötztal Alps where he was found",
+   "found": true
+  },
+  {
+   "where": "selfq-3",
+   "evidence": "His knife was made of stone",
+   "found": true
+  },
+  {
+   "where": "selfq-4",
+   "evidence": "he carried a copper ax",
+   "found": true
+  },
+  {
+   "where": "selfq-5",
+   "evidence": "He may have been a local leader",
+   "found": true
+  },
+  {
+   "where": "selfq-6",
+   "evidence": "Some said he was a lost shepherd",
+   "found": true
+  },
+  {
+   "where": "selfq-7",
+   "evidence": "beneath Ötzi's left shoulder",
+   "found": true
+  },
+  {
+   "where": "selfq-8",
+   "evidence": "the blood of four other people",
+   "found": true
+  },
+  {
+   "where": "selfq-9",
+   "evidence": "a big meal of bread and goat meat",
+   "found": true
+  },
+  {
+   "where": "selfq-10",
+   "evidence": "he was attacked while resting",
+   "found": true
+  }
+ ],
+ "answer_words": [
+  {
+   "where": "mainidea-A",
+   "answer": "Hikers found a frozen man who had died over 5,300 years ago.",
+   "in_options": true
+  },
+  {
+   "where": "mainidea-B",
+   "answer": "Clues from his body and things suggest Ötzi was an important, wealthy man, maybe a local leader.",
+   "in_options": true
+  },
+  {
+   "where": "mainidea-C",
+   "answer": "People had different theories about why Ötzi died in the icy mountains.",
+   "in_options": true
+  },
+  {
+   "where": "mainidea-D",
+   "answer": "Small scientific discoveries changed how we understand Ötzi's story.",
+   "in_options": true
+  },
+  {
+   "where": "mainidea-E",
+   "answer": "An X-ray in 2001 showed Ötzi was murdered with an arrow from behind.",
+   "in_options": true
+  },
+  {
+   "where": "mainidea-F",
+   "answer": "Four people's blood was on his clothes, but a fight at his death isn't likely.",
+   "in_options": true
+  },
+  {
+   "where": "mainidea-G",
+   "answer": "Ötzi was probably attacked while resting after a big meal, and research continues.",
+   "in_options": true
+  },
+  {
+   "where": "vocmeaning-0",
+   "answer": "frozen",
+   "in_options": true
+  },
+  {
+   "where": "vocmeaning-1",
+   "answer": "indicated",
+   "in_options": true
+  },
+  {
+   "where": "vocmeaning-2",
+   "answer": "enabled",
+   "in_options": true
+  },
+  {
+   "where": "vocmeaning-3",
+   "answer": "fled",
+   "in_options": true
+  },
+  {
+   "where": "vocmeaning-4",
+   "answer": "cruelly",
+   "in_options": true
+  },
+  {
+   "where": "vocmeaning-5",
+   "answer": "beneath",
+   "in_options": true
+  },
+  {
+   "where": "vocmeaning-6",
+   "answer": "likely",
+   "in_options": true
+  },
+  {
+   "where": "vocmeaning-7",
+   "answer": "likely",
+   "in_options": true
+  },
+  {
+   "where": "vocfill-0",
+   "answer": "chased",
+   "in_options": true
+  },
+  {
+   "where": "vocfill-1",
+   "answer": "attacked",
+   "in_options": true
+  },
+  {
+   "where": "vocfill-2",
+   "answer": "leader",
+   "in_options": true
+  },
+  {
+   "where": "vocfill-3",
+   "answer": "shocking",
+   "in_options": true
+  },
+  {
+   "where": "vocfill-4",
+   "answer": "valuable",
+   "in_options": true
+  },
+  {
+   "where": "vocfill-5",
+   "answer": "wealthy",
+   "in_options": true
+  },
+  {
+   "where": "vocfill-6",
+   "answer": "theory",
+   "in_options": true
+  },
+  {
+   "where": "vocfill-7",
+   "answer": "shepherd",
+   "in_options": true
+  },
+  {
+   "where": "readq-0",
+   "answer": "Who Ötzi was and how scientists learned he was murdered.",
+   "in_options": true
+  },
+  {
+   "where": "readq-1",
+   "answer": "From examinations of his teeth and skull.",
+   "in_options": true
+  },
+  {
+   "where": "readq-2",
+   "answer": "In a village down in the valley in Italy.",
+   "in_options": true
+  },
+  {
+   "where": "readq-3",
+   "answer": "A small dark shape beneath his left shoulder.",
+   "in_options": true
+  },
+  {
+   "where": "readq-4",
+   "answer": "The blood of four other people.",
+   "in_options": true
+  },
+  {
+   "where": "readq-5",
+   "answer": "open to disagreement",
+   "in_options": true
+  },
+  {
+   "where": "readq-6",
+   "answer": "He had just eaten a big meal.",
+   "in_options": true
+  },
+  {
+   "where": "readq-7",
+   "answer": "Bread and goat meat.",
+   "in_options": true
+  },
+  {
+   "where": "skillfact-0",
+   "answer": "Fact 事实",
+   "in_options": true
+  },
+  {
+   "where": "skillfact-1",
+   "answer": "Speculation 推浜",
+   "in_options": true
+  },
+  {
+   "where": "skillfact-2",
+   "answer": "Fact 事实",
+   "in_options": true
+  },
+  {
+   "where": "skillfact-3",
+   "answer": "Speculation 推浜",
+   "in_options": true
+  },
+  {
+   "where": "skillfact-4",
+   "answer": "Speculation 推浜",
+   "in_options": true
+  },
+  {
+   "where": "skillsignal-0",
+   "answer": "perhaps",
+   "in_options": true
+  },
+  {
+   "where": "skillsignal-1",
+   "answer": "may have been",
+   "in_options": true
+  },
+  {
+   "where": "skillsignal-2",
+   "answer": "The blood of four other people was on his clothes.",
+   "in_options": true
+  },
+  {
+   "where": "skillsignal-3",
+   "answer": "probably",
+   "in_options": true
+  },
+  {
+   "where": "selfq-0",
+   "answer": "1991",
+   "in_options": true
+  },
+  {
+   "where": "selfq-1",
+   "answer": "5,300",
+   "in_options": true
+  },
+  {
+   "where": "selfq-2",
+   "answer": "Ötztal",
+   "in_options": true
+  },
+  {
+   "where": "selfq-3",
+   "answer": "stone",
+   "in_options": true
+  },
+  {
+   "where": "selfq-4",
+   "answer": "ax",
+   "in_options": true
+  },
+  {
+   "where": "selfq-5",
+   "answer": "leader",
+   "in_options": true
+  },
+  {
+   "where": "selfq-6",
+   "answer": "shepherd",
+   "in_options": true
+  },
+  {
+   "where": "selfq-7",
+   "answer": "shoulder",
+   "in_options": true
+  },
+  {
+   "where": "selfq-8",
+   "answer": "four",
+   "in_options": true
+  },
+  {
+   "where": "selfq-9",
+   "answer": "meal",
+   "in_options": true
+  },
+  {
+   "where": "selfq-10",
+   "answer": "resting",
+   "in_options": true
+  },
+  {
+   "where": "chunks-a5",
+   "answer": "Kept in perfect condition by the ice, he",
+   "in_options": true
+  },
+  {
+   "where": "chunks-b9",
+   "answer": "And the food he ate and carried enabled ",
+   "in_options": true
+  },
+  {
+   "where": "chunks-b6",
+   "answer": "This was a valuable tool in Ötzi's time ",
+   "in_options": true
+  },
+  {
+   "where": "chunks-d2",
+   "answer": "“[Once], the story was that he fled up t",
+   "in_options": true
+  },
+  {
+   "where": "chunks-e3",
+   "answer": "It was the stone head of an arrow that h",
+   "in_options": true
+  },
+  {
+   "where": "chunks-f3",
+   "answer": "It isn't likely, as Ötzi's other injurie",
+   "in_options": true
+  },
+  {
+   "where": "chunks-g8",
+   "answer": "Today, the research continues, proving s",
+   "in_options": true
+  }
+ ],
+ "numbers": [
+  {
+   "label": "Other people's blood found on Ötzi's clothes",
+   "value": 4
+  },
+  {
+   "label": "Year hikers found Ötzi in the ice",
+   "value": 1991
+  },
+  {
+   "label": "Year an X-ray showed the arrow head",
+   "value": 2001
+  },
+  {
+   "label": "Year scientists examined his last meal again",
+   "value": 2010
+  },
+  {
+   "label": "Years ago Ötzi died (over ___)",
+   "value": 5300
+  }
+ ],
+ "star_breakdown": {
+  "main_idea": 7,
+  "voc_meaning": 8,
+  "voc_fill": 8,
+  "voc_match": 6,
+  "chunks": 7,
+  "read_q": 8,
+  "numbers": 5,
+  "number_rank": 1,
+  "skill_fact": 5,
+  "skill_signal": 4,
+  "self_q": 11
+ },
+ "star_total": 70,
+ "stored_answer_position_counts_mod3": {
+  "0": 25,
+  "1": 21,
+  "2": 5
+ },
+ "fingerprint": "39/39 sentences match fingerprint (word count + first/last word)"
+}

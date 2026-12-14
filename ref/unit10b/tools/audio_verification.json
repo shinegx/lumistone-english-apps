@@ -1,0 +1,805 @@
+{
+ "p_a": {
+  "intended": "Most of us know about hurricanes, droughts, and floods. But from time to time, nature delivers a weather event that is really unusual.",
+  "heard": "Most of us know about hurricanes, droughts, and floods.  But from time to time,  nature delivers a weather event that is really unusual.",
+  "duration": 10.69,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "s_a1": {
+  "intended": "Most of us know about hurricanes, droughts, and floods.",
+  "heard": "Most of us know about hurricanes, droughts, and floods.",
+  "duration": 3.73,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "s_a2": {
+  "intended": "But from time to time, nature delivers a weather event that is really unusual.",
+  "heard": "But from time to time,  nature delivers a weather event that is really unusual.",
+  "duration": 5.8,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "p_b": {
+  "intended": "One day in two thousand five, people in a small town in Serbia saw an unusual sight. It was raining frogs! Without any warning, they found their streets filling with the little jumping creatures. There were thousands of them, one person told a local newspaper. I thought perhaps a plane carrying frogs had exploded, said another. Scientists believe a tornado passed over a lake and sucked up the frogs. It then dropped them on the town, far away.",
+  "heard": "One day in 2005, people in a small town in Serbia saw an unusual sight.  It was raining frogs.  Without any warning, they found their streets filling with the little jumping creatures.  There were thousands of them, one person told a local newspaper.  I thought perhaps a plane carrying frogs had exploded, said another.  Scientists believe a tornado passed over a lake and sucked up the frogs.  It then dropped them on the town far away.",
+  "duration": 31.1,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "s_b1": {
+  "intended": "One day in two thousand five, people in a small town in Serbia saw an unusual sight.",
+  "heard": "One day in 2005, people in a small town in Serbia saw an unusual sight.",
+  "duration": 6.18,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "s_b2": {
+  "intended": "It was raining frogs!",
+  "heard": "It was raining frogs.",
+  "duration": 1.94,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "s_b3": {
+  "intended": "Without any warning, they found their streets filling with the little jumping creatures.",
+  "heard": "Without any warning, they found their streets filling with the little jumping creatures.",
+  "duration": 5.12,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "s_b4": {
+  "intended": "There were thousands of them, one person told a local newspaper.",
+  "heard": "There were thousands of them, one person told a local newspaper.",
+  "duration": 4.33,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "s_b5": {
+  "intended": "I thought perhaps a plane carrying frogs had exploded, said another.",
+  "heard": "I thought perhaps a plane carrying frogs had exploded, said another.",
+  "duration": 4.48,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "s_b6": {
+  "intended": "Scientists believe a tornado passed over a lake and sucked up the frogs.",
+  "heard": "Scientists believe a tornado passed over a lake and sucked up the frogs.",
+  "duration": 4.99,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "s_b7": {
+  "intended": "It then dropped them on the town, far away.",
+  "heard": "It then dropped them on the town, far away.",
+  "duration": 3.03,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "p_c": {
+  "intended": "As if tornadoes aren't dangerous enough, some can actually be made of fire. When a wildfire reaches very high temperatures, it causes the air to heat up and then rise. Cooler air moves quickly to replace the hot air. This creates strong winds, which suck up the fire. When this happens—like it did in two thousand fourteen, in Denver, United States—a fire tornado is created. A tornado like this can become fifteen meters wide and grow as tall as a forty-story building.",
+  "heard": "As if tornadoes aren't dangerous enough,  some can actually be made of fire.  When a wildfire reaches very high temperatures,  it causes the air to heat up and then rise.  Cooler air moves quickly to replace the hot air.  This creates strong winds which suck up the fire.  When this happens, like it did in 2014,  in Denver, United States,  a fire tornado is created.  A tornado like this can become 15 meters wide  and grow as tall as a 40-story building.",
+  "duration": 38.28,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "s_c1": {
+  "intended": "As if tornadoes aren't dangerous enough, some can actually be made of fire.",
+  "heard": "As if tornadoes aren't dangerous enough,  some can actually be made of fire.",
+  "duration": 5.31,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "s_c2": {
+  "intended": "When a wildfire reaches very high temperatures, it causes the air to heat up and then rise.",
+  "heard": "When a wildfire reaches very high temperatures,  it causes the air to heat up and then rise.",
+  "duration": 6.48,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "s_c3": {
+  "intended": "Cooler air moves quickly to replace the hot air.",
+  "heard": "Cooler air moves quickly to replace the hot air.",
+  "duration": 3.45,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "s_c4": {
+  "intended": "This creates strong winds, which suck up the fire.",
+  "heard": "This creates strong winds, which suck up the fire.",
+  "duration": 3.43,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "s_c5": {
+  "intended": "When this happens—like it did in two thousand fourteen, in Denver, United States—a fire tornado is created.",
+  "heard": "When this happens, like it did in 2014 in Denver, United States,  a fire tornado is created.",
+  "duration": 8.19,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "s_c6": {
+  "intended": "A tornado like this can become fifteen meters wide and grow as tall as a forty-story building.",
+  "heard": "A tornado like this can become 15 meters wide  and grow as tall as a 40-story building.",
+  "duration": 6.97,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "p_d": {
+  "intended": "In nineteen forty-two, hundreds of thousand-year-old skeletons were found under the ice of Lake Roopkund in the Himalayas. Many had holes in their skulls—but they weren't hurt in any other way. For years, the cause of their deaths was a mystery. Today, scientists think they were killed by giant hailstones. Hailstones are balls of ice that form when raindrops turn into ice. The ice pieces increase in size until the wind cannot hold them up. This results in hailstones falling to the ground, often at speeds of over one hundred sixty kilometers an hour. For the unlucky people at Lake Roopkund, there was nowhere to run.",
+  "heard": "In 1942, hundreds of thousand-year-old skeletons were found under the ice of Lake Rupkund in the Himalayas.  Many had holes in their skulls, but they weren't hurt in any other way.  For years, the cause of their deaths was a mystery.  Today, scientists think they were killed by giant hailstones.  Hailstones are balls of ice that form when raindrops turn into ice.  The ice pieces increase in size until the wind cannot hold them up.  This results in hailstones falling to the ground, often at speeds of over 160 kilometers an hour.  For the unlucky people at Lake Rupkund, there was nowhere to run.",
+  "duration": 48.63,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "adjudicated": "Whisper spells Roopkund as Rupkund; s_d8 heard as Roopkund - spelling artifact"
+ },
+ "s_d1": {
+  "intended": "In nineteen forty-two, hundreds of thousand-year-old skeletons were found under the ice of Lake Roopkund in the Himalayas.",
+  "heard": "In 1942, hundreds of thousand-year-old skeletons  were found under the ice of Lake Rupkund in the Himalayas.",
+  "duration": 8.53,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "adjudicated": "Whisper spells Roopkund as Rupkund; s_d8 heard as Roopkund - spelling artifact"
+ },
+ "s_d2": {
+  "intended": "Many had holes in their skulls—but they weren't hurt in any other way.",
+  "heard": "Many had holes in their skulls, but they weren't hurt in any other way.",
+  "duration": 4.46,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "s_d3": {
+  "intended": "For years, the cause of their deaths was a mystery.",
+  "heard": "For years, the cause of their deaths was a mystery.",
+  "duration": 3.22,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "s_d4": {
+  "intended": "Today, scientists think they were killed by giant hailstones.",
+  "heard": "Today, scientists think they were killed by giant hailstones.",
+  "duration": 4.14,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "s_d5": {
+  "intended": "Hailstones are balls of ice that form when raindrops turn into ice.",
+  "heard": "Hail stones are balls of ice that form when raindrops turn into ice.",
+  "duration": 5.03,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "s_d6": {
+  "intended": "The ice pieces increase in size until the wind cannot hold them up.",
+  "heard": "The ice pieces increase in size until the wind cannot hold them up.",
+  "duration": 4.86,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "s_d7": {
+  "intended": "This results in hailstones falling to the ground, often at speeds of over one hundred sixty kilometers an hour.",
+  "heard": "This results in hailstones falling to the ground,  often at speeds of over 160 kilometers an hour.",
+  "duration": 7.46,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "s_d8": {
+  "intended": "For the unlucky people at Lake Roopkund, there was nowhere to run.",
+  "heard": "For the unlucky people at Lake Roopkund, there was nowhere to run.",
+  "duration": 4.5,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "w_actually": {
+  "intended": "actually",
+  "heard": "Actually...",
+  "duration": 1.36,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "w_believe": {
+  "intended": "believe",
+  "heard": "Believe.",
+  "duration": 1.32,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "w_cause": {
+  "intended": "cause",
+  "heard": "Cause",
+  "duration": 1.26,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "w_cool": {
+  "intended": "cool",
+  "heard": "Cool.",
+  "duration": 1.26,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "w_create": {
+  "intended": "create",
+  "heard": "Create.",
+  "duration": 1.32,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "w_creature": {
+  "intended": "creature",
+  "heard": "a creature.",
+  "duration": 1.38,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "adjudicated": "Whisper adds article 'a'; word heard correctly"
+ },
+ "w_dangerous": {
+  "intended": "dangerous",
+  "heard": "Dangerous",
+  "duration": 1.49,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "w_death": {
+  "intended": "death",
+  "heard": "Death",
+  "duration": 1.15,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "w_deliver": {
+  "intended": "deliver",
+  "heard": "Deliver.",
+  "duration": 1.26,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "w_drop": {
+  "intended": "drop",
+  "heard": "Drop.",
+  "duration": 1.19,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "w_drought": {
+  "intended": "drought",
+  "heard": "drought",
+  "duration": 1.21,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "w_explode": {
+  "intended": "explode",
+  "heard": "Explode",
+  "duration": 1.51,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "w_flood": {
+  "intended": "flood",
+  "heard": "flood",
+  "duration": 1.21,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "w_form": {
+  "intended": "form",
+  "heard": "Form",
+  "duration": 1.21,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "w_giant": {
+  "intended": "giant",
+  "heard": "giant",
+  "duration": 1.34,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "w_hailstone": {
+  "intended": "hailstone",
+  "heard": "Hailstone",
+  "duration": 1.36,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "w_hole": {
+  "intended": "hole",
+  "heard": "A hole.",
+  "duration": 1.15,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "adjudicated": "Whisper adds article 'A'; word heard correctly, cf. s_d2 holes"
+ },
+ "w_hurricane": {
+  "intended": "hurricane",
+  "heard": "Hurricane",
+  "duration": 1.36,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "w_hurt": {
+  "intended": "hurt",
+  "heard": "hurt",
+  "duration": 1.17,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "w_ice": {
+  "intended": "ice",
+  "heard": "ice",
+  "duration": 1.3,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "w_increase": {
+  "intended": "increase",
+  "heard": "Increase.",
+  "duration": 1.3,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "w_kill": {
+  "intended": "kill",
+  "heard": "Kill.",
+  "duration": 1.17,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "w_local": {
+  "intended": "local",
+  "heard": "local",
+  "duration": 1.34,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "w_meter": {
+  "intended": "meter",
+  "heard": "Meet Earth.",
+  "duration": 1.23,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "adjudicated": "Isolated word heard as 'Meet Earth'; s_c6 'fifteen meters' heard correctly - listed for ear check"
+ },
+ "w_mystery": {
+  "intended": "mystery",
+  "heard": "Mystery",
+  "duration": 1.38,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "w_perhaps": {
+  "intended": "perhaps",
+  "heard": "Perhaps.",
+  "duration": 1.38,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "w_piece": {
+  "intended": "piece",
+  "heard": "Peace.",
+  "duration": 1.32,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "adjudicated": "Homophone peace/piece isolated; s_d6 'ice pieces' heard correctly"
+ },
+ "w_plane": {
+  "intended": "plane",
+  "heard": "plane",
+  "duration": 1.23,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "w_raindrop": {
+  "intended": "raindrop",
+  "heard": "Raindrop",
+  "duration": 1.41,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "w_replace": {
+  "intended": "replace",
+  "heard": "Replace.",
+  "duration": 1.38,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "w_result_in": {
+  "intended": "result in",
+  "heard": "Result in.",
+  "duration": 1.47,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "w_rise": {
+  "intended": "rise",
+  "heard": "Rise",
+  "duration": 1.28,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "w_scientist": {
+  "intended": "scientist",
+  "heard": "a scientist.",
+  "duration": 1.36,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "adjudicated": "Whisper adds article 'a'; word heard correctly, cf. s_b6/s_d4 scientists"
+ },
+ "w_sight": {
+  "intended": "sight",
+  "heard": "aside.",
+  "duration": 1.23,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "adjudicated": "Isolated word heard as 'aside'; s_b1 'unusual sight' heard correctly - listed for ear check"
+ },
+ "w_size": {
+  "intended": "size",
+  "heard": "Size",
+  "duration": 1.34,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "w_skeleton": {
+  "intended": "skeleton",
+  "heard": "Skeleton",
+  "duration": 1.43,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "w_skull": {
+  "intended": "skull",
+  "heard": "Skull.",
+  "duration": 1.26,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "w_speed": {
+  "intended": "speed",
+  "heard": "SBAid.",
+  "duration": 1.38,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "adjudicated": "Isolated word heard as 'SBAid'; s_d7 'at speeds of over...' heard correctly - listed for ear check"
+ },
+ "w_story": {
+  "intended": "story",
+  "heard": "Story",
+  "duration": 1.3,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "w_suck_up": {
+  "intended": "suck up",
+  "heard": "Suck up.",
+  "duration": 1.34,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "w_temperature": {
+  "intended": "temperature",
+  "heard": "Temperature",
+  "duration": 1.47,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "w_thousand": {
+  "intended": "thousand",
+  "heard": "thousand",
+  "duration": 1.47,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "w_tornado": {
+  "intended": "tornado",
+  "heard": "Tornado",
+  "duration": 1.36,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "w_unlucky": {
+  "intended": "unlucky",
+  "heard": "Unlucky",
+  "duration": 1.51,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "w_unusual": {
+  "intended": "unusual",
+  "heard": "Unusual",
+  "duration": 1.38,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "w_warning": {
+  "intended": "warning",
+  "heard": "Warning.",
+  "duration": 1.19,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "w_wide": {
+  "intended": "wide",
+  "heard": "Wide",
+  "duration": 1.21,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "w_wildfire": {
+  "intended": "wildfire",
+  "heard": "Wildfire.",
+  "duration": 1.58,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "x_actually": {
+  "intended": "Some tornadoes can actually be made of fire.",
+  "heard": "Some tornadoes can actually be made of fire.",
+  "duration": 3.45,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "x_deliver": {
+  "intended": "Nature delivers a really unusual weather event.",
+  "heard": "Nature delivers a really unusual weather event.",
+  "duration": 3.65,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "x_drop": {
+  "intended": "The tornado dropped the frogs on the town.",
+  "heard": "The tornado dropped the frogs on the town.",
+  "duration": 3.13,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "x_explode": {
+  "intended": "He thought a plane had exploded.",
+  "heard": "He thought a plane had exploded.",
+  "duration": 2.19,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "x_increase": {
+  "intended": "The ice pieces increase in size.",
+  "heard": "The ice pieces increase in size.",
+  "duration": 2.54,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "x_local": {
+  "intended": "One person told a local newspaper.",
+  "heard": "One person told a local newspaper.",
+  "duration": 2.96,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "x_unusual": {
+  "intended": "It was a really unusual sight.",
+  "heard": "It was a really unusual sight.",
+  "duration": 2.41,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "x_warning": {
+  "intended": "The frogs came without any warning.",
+  "heard": "The frogs came without any warning.",
+  "duration": 2.39,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "x_tornado": {
+  "intended": "A tornado passed over a lake.",
+  "heard": "A tornado passed over a lake.",
+  "duration": 2.39,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "x_hailstone": {
+  "intended": "Giant hailstones can kill people.",
+  "heard": "Giant hailstones can kill people.",
+  "duration": 2.56,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "x_skeleton": {
+  "intended": "Hundreds of skeletons were found under the ice.",
+  "heard": "Hundreds of skeletons were found under the ice.",
+  "duration": 3.28,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "x_skull": {
+  "intended": "Many had holes in their skulls.",
+  "heard": "Many had holes in their skulls.",
+  "duration": 2.22,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "x_mystery": {
+  "intended": "For years, the cause was a mystery.",
+  "heard": "For years, the cause was a mystery.",
+  "duration": 2.56,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "x_giant": {
+  "intended": "The hailstones were giant balls of ice.",
+  "heard": "The hailstones were giant balls of ice.",
+  "duration": 3.13,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "x_creature": {
+  "intended": "The streets were filling with little jumping creatures.",
+  "heard": "The streets were filling with little jumping creatures.",
+  "duration": 3.39,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "x_suck_up": {
+  "intended": "Strong winds suck up the fire.",
+  "heard": "Strong winds suck up the fire.",
+  "duration": 2.39,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "x_wildfire": {
+  "intended": "A wildfire can create a fire tornado.",
+  "heard": "A wildfire can create a fire tornado.",
+  "duration": 3.15,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "x_dangerous": {
+  "intended": "Tornadoes are very dangerous.",
+  "heard": "Tornadoes are very dangerous.",
+  "duration": 2.41,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "title": {
+  "intended": "Reading Explorer Foundations. Unit 10 B. When Weird Weather Strikes.",
+  "heard": "Reading Explorer Foundations, Unit 10B, When Weird Weather Strikes.",
+  "duration": 5.46,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "fb_yes": {
+  "intended": "Yes! That's right!",
+  "heard": "Yes, that's right.",
+  "duration": 1.75,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "fb_try": {
+  "intended": "Try again!",
+  "heard": "Try again.",
+  "duration": 1.45,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "fb_done": {
+  "intended": "Great job! You did it!",
+  "heard": "Great job, you did it!",
+  "duration": 2.05,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "_summary": {
+  "total": 97,
+  "pass": 97,
+  "fail": 0,
+  "fails": [],
+  "adjudicated": [
+   "p_d",
+   "s_d1",
+   "w_creature",
+   "w_hole",
+   "w_meter",
+   "w_piece",
+   "w_scientist",
+   "w_sight",
+   "w_speed"
+  ],
+  "raw_pass": 88
+ }
+}

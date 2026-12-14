@@ -1,0 +1,1358 @@
+{
+ "title": {
+  "text": "Super Minds 3, Unit 3. Daily tasks. What's it like to work at night?",
+  "tts_text": "Super Minds 3, Unit 3. Daily tasks. What's it like to work at night?",
+  "speed": 0.85,
+  "gain_db": 0.35
+ },
+ "mode_vocab": {
+  "text": "Word Explorer. Tap a card and listen!",
+  "tts_text": "Word Explorer. Tap a card and listen!",
+  "speed": 0.85,
+  "gain_db": 0.78
+ },
+ "mode_workshop": {
+  "text": "Sentence Workshop. Build and spell!",
+  "tts_text": "Sentence Workshop. Build and spell!",
+  "speed": 0.85,
+  "gain_db": 0.78
+ },
+ "mode_story": {
+  "text": "Story Time. Tidying up.",
+  "tts_text": "Story Time. Tidying up.",
+  "speed": 0.85,
+  "gain_db": 0.89
+ },
+ "mode_games": {
+  "text": "Game Zone. Play and win stars!",
+  "tts_text": "Game Zone. Play and win stars!",
+  "speed": 0.85,
+  "gain_db": 0.71
+ },
+ "mode_quiz": {
+  "text": "Challenge Quiz. Show what you know!",
+  "tts_text": "Challenge Quiz. Show what you know!",
+  "speed": 0.85,
+  "gain_db": 0.76
+ },
+ "g_scramble": {
+  "text": "Word Scramble. Tap the letters in order!",
+  "tts_text": "Word Scramble. Tap the letters in order!",
+  "speed": 0.85,
+  "gain_db": 0.75
+ },
+ "g_memory": {
+  "text": "Memory Match. Find the pairs!",
+  "tts_text": "Memory Match. Find the pairs!",
+  "speed": 0.85,
+  "gain_db": 0.25
+ },
+ "g_listen": {
+  "text": "Listen and Tap. Listen and tap the right one!",
+  "tts_text": "Listen and Tap. Listen and tap the right one!",
+  "speed": 0.85,
+  "gain_db": 0.74
+ },
+ "fb_yes": {
+  "text": "Yes! That's right!",
+  "tts_text": "Yes! That's right!",
+  "speed": 0.85,
+  "gain_db": 0.26
+ },
+ "fb_try": {
+  "text": "Try again!",
+  "tts_text": "Try again!",
+  "speed": 0.85,
+  "gain_db": -0.03
+ },
+ "fb_done": {
+  "text": "Great job! You did it!",
+  "tts_text": "Great job! You did it!",
+  "speed": 0.85,
+  "gain_db": 0.48
+ },
+ "fb_perfect": {
+  "text": "Perfect! Well done!",
+  "tts_text": "Perfect! Well done!",
+  "speed": 0.85,
+  "gain_db": 0.47
+ },
+ "q_big": {
+  "text": "What's it like to work at night?",
+  "tts_text": "What's it like to work at night?",
+  "speed": 0.85,
+  "gain_db": 0.52
+ },
+ "w_tidyup": {
+  "text": "tidy up",
+  "tts_text": "tidy up",
+  "speed": 0.85,
+  "gain_db": -0.53
+ },
+ "x_tidyup": {
+  "text": "I tidy up my room.",
+  "tts_text": "I tidy up my room.",
+  "speed": 0.85,
+  "gain_db": 0.55
+ },
+ "w_shopping": {
+  "text": "do the shopping",
+  "tts_text": "do the shopping",
+  "speed": 0.85,
+  "gain_db": -0.37
+ },
+ "x_shopping": {
+  "text": "We do the shopping on Saturday.",
+  "tts_text": "We do the shopping on Saturday.",
+  "speed": 0.85,
+  "gain_db": 1.22
+ },
+ "w_dogwalk": {
+  "text": "take the dog for a walk",
+  "tts_text": "take the dog for a walk",
+  "speed": 0.85,
+  "gain_db": 1.03
+ },
+ "x_dogwalk": {
+  "text": "I take the dog for a walk.",
+  "tts_text": "I take the dog for a walk.",
+  "speed": 0.85,
+  "gain_db": 0.74
+ },
+ "w_sweep": {
+  "text": "sweep",
+  "tts_text": "sweep",
+  "speed": 0.85,
+  "gain_db": -1.19
+ },
+ "x_sweep": {
+  "text": "I sweep the floor.",
+  "tts_text": "I sweep the floor.",
+  "speed": 0.85,
+  "gain_db": 0.09
+ },
+ "w_cook": {
+  "text": "cook",
+  "tts_text": "cook",
+  "speed": 0.85,
+  "gain_db": -1.72
+ },
+ "x_cook": {
+  "text": "Dad can cook dinner.",
+  "tts_text": "Dad can cook dinner.",
+  "speed": 0.85,
+  "gain_db": 0.17
+ },
+ "w_drydishes": {
+  "text": "dry the dishes",
+  "tts_text": "dry the dishes",
+  "speed": 0.85,
+  "gain_db": 0.32
+ },
+ "x_drydishes": {
+  "text": "I dry the dishes.",
+  "tts_text": "I dry the dishes.",
+  "speed": 0.85,
+  "gain_db": 0.7
+ },
+ "w_washup": {
+  "text": "wash up",
+  "tts_text": "wash up",
+  "speed": 0.85,
+  "gain_db": -1.35
+ },
+ "x_washup": {
+  "text": "We wash up after dinner.",
+  "tts_text": "We wash up after dinner.",
+  "speed": 0.85,
+  "gain_db": 0.94
+ },
+ "w_feeddog": {
+  "text": "feed the dog",
+  "tts_text": "feed the dog",
+  "speed": 0.85,
+  "gain_db": 0.31
+ },
+ "x_feeddog": {
+  "text": "I feed the dog.",
+  "tts_text": "I feed the dog.",
+  "speed": 0.85,
+  "gain_db": 0.63
+ },
+ "w_time800": {
+  "text": "eight o'clock",
+  "tts_text": "eight o'clock",
+  "speed": 0.85,
+  "gain_db": -0.42
+ },
+ "x_time800": {
+  "text": "It's eight o'clock.",
+  "tts_text": "It's eight o'clock.",
+  "speed": 0.85,
+  "gain_db": -0.23
+ },
+ "w_time815": {
+  "text": "quarter past eight",
+  "tts_text": "quarter past eight",
+  "speed": 0.85,
+  "gain_db": -0.03
+ },
+ "x_time815": {
+  "text": "It's quarter past eight.",
+  "tts_text": "It's quarter past eight.",
+  "speed": 0.85,
+  "gain_db": 0.37
+ },
+ "w_time830": {
+  "text": "half past eight",
+  "tts_text": "half past eight",
+  "speed": 0.85,
+  "gain_db": 0.63
+ },
+ "x_time830": {
+  "text": "It's half past eight.",
+  "tts_text": "It's half past eight.",
+  "speed": 0.85,
+  "gain_db": 0.45
+ },
+ "w_time845": {
+  "text": "quarter to nine",
+  "tts_text": "quarter to nine",
+  "speed": 0.85,
+  "gain_db": -0.4
+ },
+ "x_time845": {
+  "text": "It's quarter to nine.",
+  "tts_text": "It's quarter to nine.",
+  "speed": 0.85,
+  "gain_db": 0.14
+ },
+ "w_time915": {
+  "text": "quarter past nine",
+  "tts_text": "quarter past nine",
+  "speed": 0.85,
+  "gain_db": 0.4
+ },
+ "x_time915": {
+  "text": "It's quarter past nine.",
+  "tts_text": "It's quarter past nine.",
+  "speed": 0.85,
+  "gain_db": 0.53
+ },
+ "w_time1030": {
+  "text": "half past ten",
+  "tts_text": "half past ten",
+  "speed": 0.85,
+  "gain_db": 0.78
+ },
+ "x_time1030": {
+  "text": "It's half past ten.",
+  "tts_text": "It's half past ten.",
+  "speed": 0.85,
+  "gain_db": 0.72
+ },
+ "w_getup": {
+  "text": "get up",
+  "tts_text": "get up",
+  "speed": 0.85,
+  "gain_db": -1.48
+ },
+ "x_getup": {
+  "text": "I get up at seven.",
+  "tts_text": "I get up at seven.",
+  "speed": 0.85,
+  "gain_db": 0.21
+ },
+ "w_breakfast": {
+  "text": "have breakfast",
+  "tts_text": "have breakfast",
+  "speed": 0.85,
+  "gain_db": 0.22
+ },
+ "x_breakfast": {
+  "text": "I have breakfast at home.",
+  "tts_text": "I have breakfast at home.",
+  "speed": 0.85,
+  "gain_db": 0.78
+ },
+ "w_school": {
+  "text": "go to school",
+  "tts_text": "go to school",
+  "speed": 0.85,
+  "gain_db": -0.53
+ },
+ "x_school": {
+  "text": "I go to school by bus.",
+  "tts_text": "I go to school by bus.",
+  "speed": 0.85,
+  "gain_db": 0.77
+ },
+ "w_homework": {
+  "text": "do my homework",
+  "tts_text": "do my homework",
+  "speed": 0.85,
+  "gain_db": -0.27
+ },
+ "x_homework": {
+  "text": "I do my homework after school.",
+  "tts_text": "I do my homework after school.",
+  "speed": 0.85,
+  "gain_db": 0.62
+ },
+ "w_shower": {
+  "text": "have a shower",
+  "tts_text": "have a shower",
+  "speed": 0.85,
+  "gain_db": 0.17
+ },
+ "x_shower": {
+  "text": "I have a shower at night.",
+  "tts_text": "I have a shower at night.",
+  "speed": 0.85,
+  "gain_db": 1.33
+ },
+ "w_bed": {
+  "text": "go to bed",
+  "tts_text": "go to bed",
+  "speed": 0.85,
+  "gain_db": -0.53
+ },
+ "x_bed": {
+  "text": "I go to bed at nine.",
+  "tts_text": "I go to bed at nine.",
+  "speed": 0.85,
+  "gain_db": 1.35
+ },
+ "w_fan": {
+  "text": "fan",
+  "tts_text": "fan",
+  "speed": 0.85,
+  "gain_db": -0.18
+ },
+ "x_fan": {
+  "text": "The fan is on the table.",
+  "tts_text": "The fan is on the table.",
+  "speed": 0.85,
+  "gain_db": 1.32
+ },
+ "w_fish": {
+  "text": "fish",
+  "tts_text": "fish",
+  "speed": 0.85,
+  "gain_db": -0.74
+ },
+ "x_fish": {
+  "text": "The fish is in the water.",
+  "tts_text": "The fish is in the water.",
+  "speed": 0.85,
+  "gain_db": 1.1
+ },
+ "w_leaf": {
+  "text": "leaf",
+  "tts_text": "leaf",
+  "speed": 0.85,
+  "gain_db": -0.82
+ },
+ "x_leaf": {
+  "text": "The leaf is green.",
+  "tts_text": "The leaf is green.",
+  "speed": 0.85,
+  "gain_db": 0.48
+ },
+ "w_roof": {
+  "text": "roof",
+  "tts_text": "roof",
+  "speed": 0.85,
+  "gain_db": -0.69
+ },
+ "x_roof": {
+  "text": "The cat is on the roof.",
+  "tts_text": "The cat is on the roof.",
+  "speed": 0.85,
+  "gain_db": 0.98
+ },
+ "w_van": {
+  "text": "van",
+  "tts_text": "van",
+  "speed": 0.85,
+  "gain_db": -0.45
+ },
+ "x_van": {
+  "text": "The van is blue.",
+  "tts_text": "The van is blue.",
+  "speed": 0.85,
+  "gain_db": 0.16
+ },
+ "w_vet": {
+  "text": "vet",
+  "tts_text": "vet",
+  "speed": 0.85,
+  "gain_db": -1.74
+ },
+ "x_vet": {
+  "text": "The vet helps the dog.",
+  "tts_text": "The vet helps the dog.",
+  "speed": 0.85,
+  "gain_db": 0.44
+ },
+ "w_seven": {
+  "text": "seven",
+  "tts_text": "seven",
+  "speed": 0.85,
+  "gain_db": -0.57
+ },
+ "x_seven": {
+  "text": "I get up at seven.",
+  "tts_text": "I get up at seven.",
+  "speed": 0.85,
+  "copied_from": "x_getup.mp3"
+ },
+ "w_river": {
+  "text": "river",
+  "tts_text": "river",
+  "speed": 0.85,
+  "gain_db": -1.32
+ },
+ "x_river": {
+  "text": "The river is long.",
+  "tts_text": "The river is long.",
+  "speed": 0.85,
+  "gain_db": 0.23
+ },
+ "L_A": {
+  "text": "The letter A.",
+  "tts_text": "The letter A.",
+  "speed": 0.85,
+  "gain_db": 0.08
+ },
+ "L_B": {
+  "text": "The letter B.",
+  "tts_text": "The letter B.",
+  "speed": 0.85,
+  "gain_db": -0.2
+ },
+ "L_C": {
+  "text": "The letter C.",
+  "tts_text": "The letter C.",
+  "speed": 0.85,
+  "gain_db": -0.54
+ },
+ "L_D": {
+  "text": "The letter D.",
+  "tts_text": "The letter D.",
+  "speed": 0.85,
+  "gain_db": -0.17
+ },
+ "L_E": {
+  "text": "The letter E.",
+  "tts_text": "The letter E.",
+  "speed": 0.85,
+  "gain_db": -0.28
+ },
+ "L_F": {
+  "text": "The letter F.",
+  "tts_text": "The letter F.",
+  "speed": 0.85,
+  "gain_db": 0.02
+ },
+ "L_G": {
+  "text": "The letter G.",
+  "tts_text": "The letter G.",
+  "speed": 0.85,
+  "gain_db": -0.29
+ },
+ "L_H": {
+  "text": "The letter H.",
+  "tts_text": "The letter H.",
+  "speed": 0.85,
+  "gain_db": -0.2
+ },
+ "L_I": {
+  "text": "The letter I.",
+  "tts_text": "The letter I.",
+  "speed": 0.85,
+  "gain_db": 0.21
+ },
+ "L_J": {
+  "text": "The letter J.",
+  "tts_text": "The letter J.",
+  "speed": 0.85,
+  "gain_db": -0.2
+ },
+ "L_K": {
+  "text": "The letter K.",
+  "tts_text": "The letter K.",
+  "speed": 0.85,
+  "gain_db": -0.4
+ },
+ "L_L": {
+  "text": "The letter L.",
+  "tts_text": "The letter L.",
+  "speed": 0.85,
+  "gain_db": 0.05
+ },
+ "L_M": {
+  "text": "The letter M.",
+  "tts_text": "The letter M.",
+  "speed": 0.85,
+  "gain_db": 0.03
+ },
+ "L_N": {
+  "text": "The letter N.",
+  "tts_text": "The letter N.",
+  "speed": 0.85,
+  "gain_db": 0.2
+ },
+ "L_O": {
+  "text": "The letter O.",
+  "tts_text": "The letter O.",
+  "speed": 0.85,
+  "gain_db": 0.41
+ },
+ "L_P": {
+  "text": "The letter P.",
+  "tts_text": "The letter P.",
+  "speed": 0.85,
+  "gain_db": -0.59
+ },
+ "L_Q": {
+  "text": "The letter Q.",
+  "tts_text": "The letter Q.",
+  "speed": 0.85,
+  "gain_db": -0.26
+ },
+ "L_R": {
+  "text": "The letter R.",
+  "tts_text": "The letter R.",
+  "speed": 0.85,
+  "gain_db": 0.33
+ },
+ "L_S": {
+  "text": "The letter S.",
+  "tts_text": "The letter S.",
+  "speed": 0.85,
+  "gain_db": -0.16
+ },
+ "L_T": {
+  "text": "The letter T.",
+  "tts_text": "The letter T.",
+  "speed": 0.85,
+  "gain_db": -0.65
+ },
+ "L_U": {
+  "text": "The letter U.",
+  "tts_text": "The letter U.",
+  "speed": 0.85,
+  "gain_db": 0.42
+ },
+ "L_V": {
+  "text": "The letter V.",
+  "tts_text": "The letter V.",
+  "speed": 0.85,
+  "gain_db": -0.11
+ },
+ "L_W": {
+  "text": "The letter W.",
+  "tts_text": "The letter W.",
+  "speed": 0.85,
+  "gain_db": 0.82
+ },
+ "L_X": {
+  "text": "The letter X.",
+  "tts_text": "The letter X.",
+  "speed": 0.85,
+  "gain_db": -0.28
+ },
+ "L_Y": {
+  "text": "The letter Y.",
+  "tts_text": "The letter Y.",
+  "speed": 0.85,
+  "gain_db": 0.4
+ },
+ "L_Z": {
+  "text": "The letter Z.",
+  "tts_text": "The letter Z.",
+  "speed": 0.85,
+  "gain_db": -0.28
+ },
+ "tm_0": {
+  "text": "It's eight o'clock.",
+  "tts_text": "It's eight o'clock.",
+  "speed": 0.85,
+  "copied_from": "x_time800.mp3"
+ },
+ "tm_1": {
+  "text": "It's half past eight.",
+  "tts_text": "It's half past eight.",
+  "speed": 0.85,
+  "copied_from": "x_time830.mp3"
+ },
+ "tm_2": {
+  "text": "It's quarter past eight.",
+  "tts_text": "It's quarter past eight.",
+  "speed": 0.85,
+  "copied_from": "x_time815.mp3"
+ },
+ "tm_3": {
+  "text": "It's quarter to nine.",
+  "tts_text": "It's quarter to nine.",
+  "speed": 0.85,
+  "copied_from": "x_time845.mp3"
+ },
+ "tm_4": {
+  "text": "It's quarter past nine.",
+  "tts_text": "It's quarter past nine.",
+  "speed": 0.85,
+  "copied_from": "x_time915.mp3"
+ },
+ "tm_5": {
+  "text": "It's half past ten.",
+  "tts_text": "It's half past ten.",
+  "speed": 0.85,
+  "copied_from": "x_time1030.mp3"
+ },
+ "av_0": {
+  "text": "I always tidy up.",
+  "tts_text": "I always tidy up.",
+  "speed": 0.85,
+  "gain_db": 0.42
+ },
+ "av_1": {
+  "text": "She usually cooks dinner.",
+  "tts_text": "She usually cooks dinner.",
+  "speed": 0.85,
+  "gain_db": 0.8
+ },
+ "av_2": {
+  "text": "He sometimes sweeps the floor.",
+  "tts_text": "He sometimes sweeps the floor.",
+  "speed": 0.85,
+  "gain_db": 0.9
+ },
+ "av_3": {
+  "text": "Dad usually does the shopping.",
+  "tts_text": "Dad usually does the shopping.",
+  "speed": 0.85,
+  "gain_db": 0.96
+ },
+ "av_4": {
+  "text": "Lucy always feeds the dog.",
+  "tts_text": "Lucy always feeds the dog.",
+  "speed": 0.85,
+  "gain_db": 1.11
+ },
+ "t_dad": {
+  "text": "Dad",
+  "tts_text": "Dad",
+  "speed": 0.85,
+  "gain_db": -0.23
+ },
+ "t_he": {
+  "text": "He",
+  "tts_text": "He",
+  "speed": 0.85,
+  "gain_db": -0.39
+ },
+ "t_i": {
+  "text": "I",
+  "tts_text": "I",
+  "speed": 0.85,
+  "gain_db": -0.24
+ },
+ "t_its": {
+  "text": "It's",
+  "tts_text": "It's",
+  "speed": 0.85,
+  "gain_db": -0.91
+ },
+ "t_lucy": {
+  "text": "Lucy",
+  "tts_text": "Lucy",
+  "speed": 0.85,
+  "gain_db": -0.62
+ },
+ "t_she": {
+  "text": "She",
+  "tts_text": "She",
+  "speed": 0.85,
+  "gain_db": -0.05
+ },
+ "t_always": {
+  "text": "always",
+  "tts_text": "always",
+  "speed": 0.76,
+  "gain_db": -0.95
+ },
+ "t_cooks": {
+  "text": "cooks",
+  "tts_text": "cooks",
+  "speed": 0.76,
+  "gain_db": -0.75
+ },
+ "t_dinner": {
+  "text": "dinner",
+  "tts_text": "dinner",
+  "speed": 0.85,
+  "gain_db": -1.05
+ },
+ "t_does": {
+  "text": "does",
+  "tts_text": "does",
+  "speed": 0.76,
+  "gain_db": -0.23
+ },
+ "t_dog": {
+  "text": "dog",
+  "tts_text": "dog",
+  "speed": 0.85,
+  "gain_db": -0.84
+ },
+ "t_eight": {
+  "text": "eight",
+  "tts_text": "eight",
+  "speed": 0.85,
+  "gain_db": -1.28
+ },
+ "t_feeds": {
+  "text": "feeds",
+  "tts_text": "feeds",
+  "speed": 0.76,
+  "gain_db": 0.93
+ },
+ "t_floor": {
+  "text": "floor",
+  "tts_text": "floor",
+  "speed": 0.85,
+  "gain_db": -0.83
+ },
+ "t_half": {
+  "text": "half",
+  "tts_text": "half",
+  "speed": 0.76,
+  "gain_db": 0.79
+ },
+ "t_never": {
+  "text": "never",
+  "tts_text": "never",
+  "speed": 0.76,
+  "gain_db": -0.3
+ },
+ "t_nine": {
+  "text": "nine",
+  "tts_text": "nine",
+  "speed": 0.85,
+  "gain_db": -0.45
+ },
+ "t_oclock": {
+  "text": "o'clock",
+  "tts_text": "o'clock",
+  "speed": 0.85,
+  "gain_db": -1.0
+ },
+ "t_past": {
+  "text": "past",
+  "tts_text": "past",
+  "speed": 0.76,
+  "gain_db": 1.08
+ },
+ "t_quarter": {
+  "text": "quarter",
+  "tts_text": "quarter",
+  "speed": 0.76,
+  "gain_db": -0.24
+ },
+ "t_shopping": {
+  "text": "shopping",
+  "tts_text": "shopping",
+  "speed": 0.85,
+  "gain_db": -0.77
+ },
+ "t_sometimes": {
+  "text": "sometimes",
+  "tts_text": "sometimes",
+  "speed": 0.76,
+  "gain_db": 0.52
+ },
+ "t_sweeps": {
+  "text": "sweeps",
+  "tts_text": "sweeps",
+  "speed": 0.76,
+  "gain_db": -0.36
+ },
+ "t_ten": {
+  "text": "ten",
+  "tts_text": "ten",
+  "speed": 0.85,
+  "gain_db": -1.01
+ },
+ "t_the": {
+  "text": "the",
+  "tts_text": "the",
+  "speed": 0.85,
+  "gain_db": -0.47
+ },
+ "t_tidy": {
+  "text": "tidy",
+  "tts_text": "tidy",
+  "speed": 0.85,
+  "gain_db": -1.16
+ },
+ "t_to": {
+  "text": "to",
+  "tts_text": "to",
+  "speed": 0.76,
+  "gain_db": -0.11
+ },
+ "t_up": {
+  "text": "up",
+  "tts_text": "up",
+  "speed": 0.85,
+  "gain_db": -1.33
+ },
+ "t_usually": {
+  "text": "usually",
+  "tts_text": "usually",
+  "speed": 0.76,
+  "gain_db": -1.62
+ },
+ "st_0_0": {
+  "text": "Ben and Lucy are in the village.",
+  "tts_text": "Ben and Lucy are in the village.",
+  "speed": 0.85,
+  "gain_db": 1.14
+ },
+ "st_0_1": {
+  "text": "There is a letter in the village.",
+  "tts_text": "There is a letter in the village.",
+  "speed": 0.85,
+  "gain_db": 1.62
+ },
+ "st_0_2": {
+  "text": "\"Let's look for it!\" says Lucy.",
+  "tts_text": "\"Let's look for it!\" says Lucy.",
+  "speed": 0.85,
+  "gain_db": 0.53
+ },
+ "stq_0": {
+  "text": "Where are Ben and Lucy?",
+  "tts_text": "Where are Ben and Lucy?",
+  "speed": 0.85,
+  "gain_db": 0.86
+ },
+ "sto_0_0": {
+  "text": "In the village.",
+  "tts_text": "In the village.",
+  "speed": 0.85,
+  "gain_db": -0.62
+ },
+ "sto_0_1": {
+  "text": "At school.",
+  "tts_text": "At school.",
+  "speed": 0.85,
+  "gain_db": -1.06
+ },
+ "sto_0_2": {
+  "text": "In a hut.",
+  "tts_text": "In a hut.",
+  "speed": 0.85,
+  "gain_db": -1.46
+ },
+ "st_1_0": {
+  "text": "Lucy tidies up the rubbish.",
+  "tts_text": "Lucy tidies up the rubbish.",
+  "speed": 0.85,
+  "gain_db": 0.9
+ },
+ "st_1_1": {
+  "text": "She looks in the rubbish bin first.",
+  "tts_text": "She looks in the rubbish bin first.",
+  "speed": 0.85,
+  "gain_db": 1.04
+ },
+ "st_1_2": {
+  "text": "Ben looks under the table.",
+  "tts_text": "Ben looks under the table.",
+  "speed": 0.85,
+  "gain_db": 0.85
+ },
+ "stq_1": {
+  "text": "Who tidies up the rubbish?",
+  "tts_text": "Who tidies up the rubbish?",
+  "speed": 0.85,
+  "gain_db": 0.55
+ },
+ "sto_1_0": {
+  "text": "Lucy.",
+  "tts_text": "Lucy.",
+  "speed": 0.85,
+  "gain_db": -0.77
+ },
+ "sto_1_1": {
+  "text": "Ben.",
+  "tts_text": "Ben.",
+  "speed": 0.85,
+  "gain_db": -0.6
+ },
+ "sto_1_2": {
+  "text": "Zelda.",
+  "tts_text": "Zelda.",
+  "speed": 0.85,
+  "gain_db": -1.11
+ },
+ "st_2_0": {
+  "text": "It's quarter past nine.",
+  "tts_text": "It's quarter past nine.",
+  "speed": 0.85,
+  "copied_from": "x_time915.mp3"
+ },
+ "st_2_1": {
+  "text": "Ben is tired.",
+  "tts_text": "Ben is tired.",
+  "speed": 0.85,
+  "gain_db": 0.08
+ },
+ "st_2_2": {
+  "text": "\"Let's look in the morning,\" he says.",
+  "tts_text": "\"Let's look in the morning,\" he says.",
+  "speed": 0.85,
+  "gain_db": 0.41
+ },
+ "stq_2": {
+  "text": "What time is it?",
+  "tts_text": "What time is it?",
+  "speed": 0.85,
+  "gain_db": -0.6
+ },
+ "sto_2_0": {
+  "text": "It's quarter past nine.",
+  "tts_text": "It's quarter past nine.",
+  "speed": 0.85,
+  "copied_from": "x_time915.mp3"
+ },
+ "sto_2_1": {
+  "text": "It's half past ten.",
+  "tts_text": "It's half past ten.",
+  "speed": 0.85,
+  "copied_from": "x_time1030.mp3"
+ },
+ "sto_2_2": {
+  "text": "It's eight o'clock.",
+  "tts_text": "It's eight o'clock.",
+  "speed": 0.85,
+  "copied_from": "x_time800.mp3"
+ },
+ "st_3_0": {
+  "text": "Horax is hiding behind the bush.",
+  "tts_text": "Horax is hiding behind the bush.",
+  "speed": 0.85,
+  "gain_db": 1.12
+ },
+ "st_3_1": {
+  "text": "He listens to Ben and Lucy.",
+  "tts_text": "He listens to Ben and Lucy.",
+  "speed": 0.85,
+  "gain_db": 1.09
+ },
+ "st_3_2": {
+  "text": "Zelda doesn't like the village.",
+  "tts_text": "Zelda doesn't like the village.",
+  "speed": 0.85,
+  "gain_db": 1.06
+ },
+ "stq_3": {
+  "text": "Where is Horax hiding?",
+  "tts_text": "Where is Horax hiding?",
+  "speed": 0.85,
+  "gain_db": 0.8
+ },
+ "sto_3_0": {
+  "text": "Behind the bush.",
+  "tts_text": "Behind the bush.",
+  "speed": 0.85,
+  "gain_db": 0.34
+ },
+ "sto_3_1": {
+  "text": "Under the table.",
+  "tts_text": "Under the table.",
+  "speed": 0.85,
+  "gain_db": -0.32
+ },
+ "sto_3_2": {
+  "text": "In the rubbish bin.",
+  "tts_text": "In the rubbish bin.",
+  "speed": 0.85,
+  "gain_db": -0.41
+ },
+ "st_4_0": {
+  "text": "Horax and Zelda look after dark.",
+  "tts_text": "Horax and Zelda look after dark.",
+  "speed": 0.85,
+  "gain_db": 0.7
+ },
+ "st_4_1": {
+  "text": "They don't find the letter.",
+  "tts_text": "They don't find the letter.",
+  "speed": 0.85,
+  "gain_db": 0.69
+ },
+ "st_4_2": {
+  "text": "At half past ten, they go home.",
+  "tts_text": "At half past ten, they go home.",
+  "speed": 0.85,
+  "gain_db": 1.25
+ },
+ "stq_4": {
+  "text": "What time do Horax and Zelda go home?",
+  "tts_text": "What time do Horax and Zelda go home?",
+  "speed": 0.85,
+  "gain_db": 1.35
+ },
+ "sto_4_0": {
+  "text": "At half past ten.",
+  "tts_text": "At half past ten.",
+  "speed": 0.85,
+  "gain_db": 1.18
+ },
+ "sto_4_1": {
+  "text": "At quarter past nine.",
+  "tts_text": "At quarter past nine.",
+  "speed": 0.85,
+  "gain_db": 0.95
+ },
+ "sto_4_2": {
+  "text": "At eight o'clock.",
+  "tts_text": "At eight o'clock.",
+  "speed": 0.85,
+  "gain_db": 0.41
+ },
+ "st_5_0": {
+  "text": "Ben turns the table over.",
+  "tts_text": "Ben turns the table over.",
+  "speed": 0.85,
+  "gain_db": 0.86
+ },
+ "st_5_1": {
+  "text": "Lucy finds the letter on the table.",
+  "tts_text": "Lucy finds the letter on the table.",
+  "speed": 0.85,
+  "gain_db": 1.27
+ },
+ "st_5_2": {
+  "text": "It's the letter F!",
+  "tts_text": "It's the letter F!",
+  "speed": 0.85,
+  "gain_db": 0.22
+ },
+ "stq_5": {
+  "text": "What letter does Lucy find?",
+  "tts_text": "What letter does Lucy find?",
+  "speed": 0.85,
+  "gain_db": 0.8
+ },
+ "sto_5_0": {
+  "text": "The letter F.",
+  "tts_text": "The letter F.",
+  "speed": 0.85,
+  "copied_from": "L_F.mp3"
+ },
+ "sto_5_1": {
+  "text": "The letter I.",
+  "tts_text": "The letter I.",
+  "speed": 0.85,
+  "copied_from": "L_I.mp3"
+ },
+ "sto_5_2": {
+  "text": "The letter M.",
+  "tts_text": "The letter M.",
+  "speed": 0.85,
+  "copied_from": "L_M.mp3"
+ },
+ "zq_0": {
+  "text": "What is this?",
+  "tts_text": "What is this?",
+  "speed": 0.85,
+  "gain_db": -1.06
+ },
+ "zo_0_0": {
+  "text": "sweep",
+  "tts_text": "sweep",
+  "speed": 0.85,
+  "copied_from": "w_sweep.mp3"
+ },
+ "zo_0_1": {
+  "text": "cook",
+  "tts_text": "cook",
+  "speed": 0.85,
+  "copied_from": "w_cook.mp3"
+ },
+ "zo_0_2": {
+  "text": "wash up",
+  "tts_text": "wash up",
+  "speed": 0.85,
+  "copied_from": "w_washup.mp3"
+ },
+ "zq_1": {
+  "text": "Listen and choose the words.",
+  "tts_text": "Listen and choose the words.",
+  "speed": 0.85,
+  "gain_db": 1.09
+ },
+ "zo_1_0": {
+  "text": "feed the dog",
+  "tts_text": "feed the dog",
+  "speed": 0.85,
+  "copied_from": "w_feeddog.mp3"
+ },
+ "zo_1_1": {
+  "text": "take the dog for a walk",
+  "tts_text": "take the dog for a walk",
+  "speed": 0.85,
+  "copied_from": "w_dogwalk.mp3"
+ },
+ "zo_1_2": {
+  "text": "tidy up",
+  "tts_text": "tidy up",
+  "speed": 0.85,
+  "copied_from": "w_tidyup.mp3"
+ },
+ "zq_2": {
+  "text": "What time is it?",
+  "tts_text": "What time is it?",
+  "speed": 0.85,
+  "copied_from": "stq_2.mp3"
+ },
+ "zo_2_0": {
+  "text": "It's half past eight.",
+  "tts_text": "It's half past eight.",
+  "speed": 0.85,
+  "copied_from": "x_time830.mp3"
+ },
+ "zo_2_1": {
+  "text": "It's quarter past eight.",
+  "tts_text": "It's quarter past eight.",
+  "speed": 0.85,
+  "copied_from": "x_time815.mp3"
+ },
+ "zo_2_2": {
+  "text": "It's eight o'clock.",
+  "tts_text": "It's eight o'clock.",
+  "speed": 0.85,
+  "copied_from": "x_time800.mp3"
+ },
+ "zq_3": {
+  "text": "It's quarter blank nine.",
+  "tts_text": "It's quarter blank nine.",
+  "speed": 0.85,
+  "gain_db": 0.32
+ },
+ "zo_3_0": {
+  "text": "to",
+  "tts_text": "to",
+  "speed": 0.76,
+  "copied_from": "t_to.mp3"
+ },
+ "zo_3_1": {
+  "text": "past",
+  "tts_text": "past",
+  "speed": 0.76,
+  "copied_from": "t_past.mp3"
+ },
+ "zo_3_2": {
+  "text": "half",
+  "tts_text": "half",
+  "speed": 0.76,
+  "copied_from": "t_half.mp3"
+ },
+ "zq_4": {
+  "text": "I tidy up every day. I blank tidy up.",
+  "tts_text": "I tidy up every day. I blank tidy up.",
+  "speed": 0.85,
+  "gain_db": 0.7
+ },
+ "zo_4_0": {
+  "text": "always",
+  "tts_text": "always",
+  "speed": 0.76,
+  "copied_from": "t_always.mp3"
+ },
+ "zo_4_1": {
+  "text": "never",
+  "tts_text": "never",
+  "speed": 0.76,
+  "copied_from": "t_never.mp3"
+ },
+ "zo_4_2": {
+  "text": "sometimes",
+  "tts_text": "sometimes",
+  "speed": 0.76,
+  "copied_from": "t_sometimes.mp3"
+ },
+ "zq_5": {
+  "text": "She never blank up late.",
+  "tts_text": "She never blank up late.",
+  "speed": 0.85,
+  "gain_db": 0.32
+ },
+ "zo_5_0": {
+  "text": "washes",
+  "tts_text": "washes",
+  "speed": 0.85,
+  "gain_db": -0.49
+ },
+ "zo_5_1": {
+  "text": "wash",
+  "tts_text": "wash",
+  "speed": 0.85,
+  "gain_db": -1.59
+ },
+ "zo_5_2": {
+  "text": "washing",
+  "tts_text": "washing",
+  "speed": 0.85,
+  "gain_db": -0.75
+ },
+ "zq_6": {
+  "text": "Dad usually blank the shopping.",
+  "tts_text": "Dad usually blank the shopping.",
+  "speed": 0.85,
+  "gain_db": 1.11
+ },
+ "zo_6_0": {
+  "text": "does",
+  "tts_text": "does",
+  "speed": 0.76,
+  "copied_from": "t_does.mp3"
+ },
+ "zo_6_1": {
+  "text": "do",
+  "tts_text": "do",
+  "speed": 0.85,
+  "gain_db": -0.9
+ },
+ "zo_6_2": {
+  "text": "doing",
+  "tts_text": "doing",
+  "speed": 0.85,
+  "gain_db": -0.51
+ },
+ "zq_7": {
+  "text": "Which word has v /v/?",
+  "tts_text": "Which word has the letter v sound?",
+  "speed": 0.85,
+  "gain_db": 1.3
+ },
+ "zo_7_0": {
+  "text": "van",
+  "tts_text": "van",
+  "speed": 0.85,
+  "copied_from": "w_van.mp3"
+ },
+ "zo_7_1": {
+  "text": "fan",
+  "tts_text": "fan",
+  "speed": 0.85,
+  "copied_from": "w_fan.mp3"
+ },
+ "zo_7_2": {
+  "text": "leaf",
+  "tts_text": "leaf",
+  "speed": 0.85,
+  "copied_from": "w_leaf.mp3"
+ },
+ "zq_8": {
+  "text": "Listen and choose the word.",
+  "tts_text": "Listen and choose the word.",
+  "speed": 0.85,
+  "gain_db": 0.73
+ },
+ "zo_8_0": {
+  "text": "river",
+  "tts_text": "river",
+  "speed": 0.85,
+  "copied_from": "w_river.mp3"
+ },
+ "zo_8_1": {
+  "text": "leaf",
+  "tts_text": "leaf",
+  "speed": 0.85,
+  "copied_from": "w_leaf.mp3"
+ },
+ "zo_8_2": {
+  "text": "roof",
+  "tts_text": "roof",
+  "speed": 0.85,
+  "copied_from": "w_roof.mp3"
+ },
+ "zq_9": {
+  "text": "Who tidies up the rubbish?",
+  "tts_text": "Who tidies up the rubbish?",
+  "speed": 0.85,
+  "copied_from": "stq_1.mp3"
+ },
+ "zo_9_0": {
+  "text": "Lucy.",
+  "tts_text": "Lucy.",
+  "speed": 0.85,
+  "copied_from": "sto_1_0.mp3"
+ },
+ "zo_9_1": {
+  "text": "Ben.",
+  "tts_text": "Ben.",
+  "speed": 0.85,
+  "copied_from": "sto_1_1.mp3"
+ },
+ "zo_9_2": {
+  "text": "Zelda.",
+  "tts_text": "Zelda.",
+  "speed": 0.85,
+  "copied_from": "sto_1_2.mp3"
+ },
+ "zq_10": {
+  "text": "What time is it?",
+  "tts_text": "What time is it?",
+  "speed": 0.85,
+  "copied_from": "stq_2.mp3"
+ },
+ "zo_10_0": {
+  "text": "It's quarter to nine.",
+  "tts_text": "It's quarter to nine.",
+  "speed": 0.85,
+  "copied_from": "x_time845.mp3"
+ },
+ "zo_10_1": {
+  "text": "It's quarter past nine.",
+  "tts_text": "It's quarter past nine.",
+  "speed": 0.85,
+  "copied_from": "x_time915.mp3"
+ },
+ "zo_10_2": {
+  "text": "It's half past eight.",
+  "tts_text": "It's half past eight.",
+  "speed": 0.85,
+  "copied_from": "x_time830.mp3"
+ },
+ "zq_11": {
+  "text": "What letter does Lucy find?",
+  "tts_text": "What letter does Lucy find?",
+  "speed": 0.85,
+  "copied_from": "stq_5.mp3"
+ },
+ "zo_11_0": {
+  "text": "The letter F.",
+  "tts_text": "The letter F.",
+  "speed": 0.85,
+  "copied_from": "L_F.mp3"
+ },
+ "zo_11_1": {
+  "text": "The letter I.",
+  "tts_text": "The letter I.",
+  "speed": 0.85,
+  "copied_from": "L_I.mp3"
+ },
+ "zo_11_2": {
+  "text": "The letter M.",
+  "tts_text": "The letter M.",
+  "speed": 0.85,
+  "copied_from": "L_M.mp3"
+ }
+}

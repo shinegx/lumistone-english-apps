@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Reading Explorer Foundations · Unit 10B — When Weird Weather Strikes</title>
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:-apple-system,'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif;background:#fdf6ec;color:#33302b}
+header{background:linear-gradient(135deg,#f2c48d,#e8875a);color:#4a2c14;padding:18px 16px 12px;text-align:center;position:relative}
+header h1{margin:0;font-size:20px;padding:0 44px}header p{margin:4px 0 0;font-size:14px}
+.logo{position:absolute;top:10px;right:12px;width:46px;height:46px}
+.stars{font-size:15px;font-weight:700;margin-top:6px}
+nav{display:flex;flex-wrap:wrap;gap:6px;justify-content:center;padding:10px;background:#fff;position:sticky;top:0;z-index:5;box-shadow:0 1px 6px rgba(0,0,0,.08)}
+nav button{border:2px solid #c96f2e;background:#fdf0e2;border-radius:999px;padding:7px 12px;font-size:14px;cursor:pointer}
+nav button.on{background:#c96f2e;color:#fff;font-weight:700}
+main{max-width:760px;margin:0 auto;padding:14px}
+section.mode{display:none}section.mode.on{display:block}
+.card,.para{background:#fff;border-radius:16px;padding:16px;margin:12px 0;box-shadow:0 2px 10px rgba(0,0,0,.06)}
+.para-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:8px}
+.para-tag{background:#c96f2e;color:#fff;border-radius:8px;padding:3px 10px;font-weight:700;font-size:13px}
+.play-para,.speak,.act{background:#c96f2e;color:#fff;border:0;border-radius:999px;padding:8px 14px;font-size:14px;cursor:pointer}
+.speak{padding:6px 12px;font-size:13px;margin-top:6px}
+.ptext{font-size:18px;line-height:1.75}
+.sent{cursor:pointer;border-radius:6px;padding:1px 2px}.sent:hover{background:#fff3cd}.sent.playing{background:#d3f9d8}
+button.w{background:#ffe9a8;border:0;border-bottom:2px solid #ffb703;border-radius:4px;font:inherit;cursor:pointer;padding:0 3px;color:#7a4a00}
+.check{margin-top:12px;border-top:1px dashed #ddd;padding-top:10px}
+.q{font-weight:700;margin:14px 0 8px;font-size:16px}
+.opt{display:block;width:100%;text-align:left;background:#fdf6ec;border:2px solid #e8b06a;border-radius:12px;padding:11px 13px;margin:6px 0;font-size:16px;cursor:pointer}
+.opt.right{background:#d3f9d8;border-color:#2b8a3e}.opt.wrong{background:#ffe3e3;border-color:#e63946}
+.fb{font-weight:700;margin-top:6px;min-height:20px}
+.wordgrid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.wcard{background:#fff;border:2px solid #f0d3ae;border-radius:14px;padding:12px}
+.wcard b{font-size:18px}.gloss{font-size:14px;margin:4px 0}.fam{font-size:12px;color:#666}.ex{font-size:13px;color:#555;margin-top:4px}
+.chip{display:inline-block;background:#e7f5ff;border:2px solid #4dabf7;border-radius:999px;padding:8px 13px;margin:4px;font-size:15px;cursor:pointer}
+.chip.used{opacity:.35;pointer-events:none}.chip.sel{background:#4dabf7;color:#fff}
+.slot{min-height:44px;border:2px dashed #e8b06a;border-radius:12px;padding:8px;margin:8px 0;font-size:16px;background:#fffdf7}
+.tier{background:#fff;border-left:5px solid #e8875a;border-radius:10px;padding:10px 14px;margin:10px 0}
+.tier p{margin:4px 0;font-size:15px}
+.info{width:100%;height:auto;background:#fffdf7;border-radius:12px}
+#popup{position:fixed;left:50%;bottom:18px;transform:translateX(-50%);background:#fff;border:2px solid #e8875a;border-radius:16px;padding:14px 18px;box-shadow:0 8px 30px rgba(0,0,0,.2);display:none;z-index:50;max-width:92vw}
+#popup b{font-size:20px}#popup .close{float:right;border:0;background:none;font-size:18px;cursor:pointer}
+footer{text-align:center;padding:22px 10px 30px;color:#8a6d4b;font-size:14px}
+.timer{font-weight:800;color:#c0392b;font-size:18px}
+h2{font-size:20px}h3{font-size:17px;margin-top:22px}
+</style></head><body>
+<header><svg class="logo" viewBox="0 0 100 100" aria-label="小光石"><polygon points="50,6 88,38 50,94 12,38" fill="#f5a623"/><polygon points="50,6 88,38 50,38" fill="#ffd98a"/><polygon points="50,6 50,38 12,38" fill="#f7c65c"/><circle cx="41" cy="52" r="3.4" fill="#5b3a00"/><circle cx="59" cy="52" r="3.4" fill="#5b3a00"/><path d="M42 63 Q50 70 58 63" stroke="#5b3a00" stroke-width="3" fill="none" stroke-linecap="round"/><circle cx="34" cy="60" r="4" fill="#ffb3a0" opacity=".8"/><circle cx="66" cy="60" r="4" fill="#ffb3a0" opacity=".8"/></svg><h1>🐸 When Weird Weather Strikes</h1>
+<p>Reading Explorer Foundations · Unit 10B · Forces of Nature</p><p>LumiStone 光石语言学苑</p>
+<div class="stars">⭐ <span id="starCount">0</span> / 70</div>
+<button class="speak" data-audio="title">🔊 听标题</button></header>
+<div id="diag" style="background:#fff3cd;color:#7a4a00;text-align:center;padding:8px;font-size:14px">正在加载训练程序…如果长时间停在这里，请截图发给老师。</div>
+<nav id="nav">
+<button class="on" onclick="showMode('m-read',this)">课文精读</button>
+<button onclick="showMode('m-vocab',this)">词汇工坊</button>
+<button onclick="showMode('m-rebuild',this)">拆句训练</button>
+<button onclick="showMode('m-comp',this)">阅读理解</button>
+<button onclick="showMode('m-skill',this)">技能攻略</button>
+<button onclick="showMode('m-check',this)">分层自查</button>
+</nav>
+<main>
+<section class="mode on" id="m-read"><h2>课文精读</h2>
+<p>点句子听朗读，点黄色生词看意思，每段听完做一道主旨题。</p>
+<div class="card"><b>图片说明</b><p>A giant cloud of dust, called a haboob, covers the city of Phoenix, Arizona, USA. The wall of dust is 1,500 meters tall and 160 kilometers long.（一团巨大的尘云——哈布沙尘暴——笼罩着美国亚利桑那州凤凰城，尘墙高 1,500 米、长 160 公里。）</p><p>A tornado of fire is formed by strong winds in a forest fire.（森林火灾中的强风形成了火龙卷。）</p><p>Some hailstones can be as large as tennis balls.（有些冰雹可以大到网球那么大。）</p></div>
+<div class="para"><div class="para-head"><span class="para-tag">Paragraph A</span>
+<button class="play-para" data-audio="p_a">▶ 整段跟读</button></div>
+<p class="ptext"><span class="sent" data-audio="s_a1">Most of us know about <button class="w" data-lemma="hurricane" data-gloss="n. 飓风" data-fam="">hurricanes,</button> <button class="w" data-lemma="drought" data-gloss="n. 干旱" data-fam="">droughts,</button> and <button class="w" data-lemma="flood" data-gloss="n. 洪水" data-fam="">floods.</button></span> <span class="sent" data-audio="s_a2">But from time to time, nature <button class="w" data-lemma="deliver" data-gloss="v. 送来；带来" data-fam="deliver a weather event 带来一种天气现象">delivers</button> a weather event that is really <button class="w" data-lemma="unusual" data-gloss="adj. 不寻常的" data-fam="反义词 usual 平常的；同义词 strange / weird">unusual.</button></span></p><div class="check" data-check="A"></div></div><div class="para"><div class="para-head"><span class="para-tag">Paragraph B</span>
+<button class="play-para" data-audio="p_b">▶ 整段跟读</button></div>
+<p class="ptext"><span class="sent" data-audio="s_b1">One day in 2005, people in a small town in Serbia saw an <button class="w" data-lemma="unusual" data-gloss="adj. 不寻常的" data-fam="反义词 usual 平常的；同义词 strange / weird">unusual</button> <button class="w" data-lemma="sight" data-gloss="n. 景象" data-fam="an unusual sight 一幅不寻常的景象">sight.</button></span> <span class="sent" data-audio="s_b2">It was raining frogs!</span> <span class="sent" data-audio="s_b3">Without any <button class="w" data-lemma="warning" data-gloss="n. 警告；预兆" data-fam="without any warning 毫无预兆地">warning,</button> they found their streets filling with the little jumping <button class="w" data-lemma="creature" data-gloss="n. 生物；动物" data-fam="little jumping creatures 跳来跳去的小生物">creatures.</button></span> <span class="sent" data-audio="s_b4">“There were <button class="w" data-lemma="thousand" data-gloss="n. 千" data-fam="thousands of 数以千计的">thousands</button> of them,” one person told a <button class="w" data-lemma="local" data-gloss="adj. 当地的" data-fam="a local newspaper 当地报纸">local</button> newspaper.</span> <span class="sent" data-audio="s_b5">“I thought <button class="w" data-lemma="perhaps" data-gloss="adv. 也许" data-fam="= maybe">perhaps</button> a <button class="w" data-lemma="plane" data-gloss="n. 飞机" data-fam="= airplane">plane</button> carrying frogs had exploded,” said another.</span> <span class="sent" data-audio="s_b6"><button class="w" data-lemma="scientist" data-gloss="n. 科学家" data-fam="science n. 科学">Scientists</button> <button class="w" data-lemma="believe" data-gloss="v. 相信；认为" data-fam="">believe</button> a <button class="w" data-lemma="tornado" data-gloss="n. 龙卷风" data-fam="tornadoes 龙卷风（复数）">tornado</button> passed over a lake and <button class="w" data-lemma="suck up" data-gloss="吸起；卷起" data-fam="suck up the frogs 把青蛙吸起来">sucked</button> up the frogs.</span> <span class="sent" data-audio="s_b7">It then <button class="w" data-lemma="drop" data-gloss="v. 掉落；使落下" data-fam="drop them on the town 把它们丢到镇上">dropped</button> them on the town, far away.</span></p><div class="check" data-check="B"></div></div><div class="para"><div class="para-head"><span class="para-tag">Paragraph C</span>
+<button class="play-para" data-audio="p_c">▶ 整段跟读</button></div>
+<p class="ptext"><span class="sent" data-audio="s_c1">As if <button class="w" data-lemma="tornado" data-gloss="n. 龙卷风" data-fam="">tornadoes</button> aren&#x27;t <button class="w" data-lemma="dangerous" data-gloss="adj. 危险的" data-fam="danger n. 危险">dangerous</button> enough, some can <button class="w" data-lemma="actually" data-gloss="adv. 实际上；竟然" data-fam="">actually</button> be made of fire.</span> <span class="sent" data-audio="s_c2">When a <button class="w" data-lemma="wildfire" data-gloss="n. 野火；森林大火" data-fam="wild + fire">wildfire</button> reaches very high <button class="w" data-lemma="temperature" data-gloss="n. 温度；气温" data-fam="very high temperatures 很高的温度">temperatures,</button> it <button class="w" data-lemma="cause" data-gloss="v. 导致；使发生" data-fam="cause the air to rise 使空气上升">causes</button> the air to heat up and then <button class="w" data-lemma="rise" data-gloss="v. 上升" data-fam="rise–rose–risen">rise.</button></span> <span class="sent" data-audio="s_c3"><button class="w" data-lemma="cool" data-gloss="adj. 较凉的" data-fam="cool–cooler–coolest">Cooler</button> air moves quickly to <button class="w" data-lemma="replace" data-gloss="v. 代替；取代" data-fam="replace the hot air 取代热空气">replace</button> the hot air.</span> <span class="sent" data-audio="s_c4">This <button class="w" data-lemma="create" data-gloss="v. 造成；产生" data-fam="create strong winds 形成强风">creates</button> strong winds, which <button class="w" data-lemma="suck up" data-gloss="吸起；卷起" data-fam="suck up the fire 把火吸起来">suck</button> up the fire.</span> <span class="sent" data-audio="s_c5">When this happens—like it did in 2014, in Denver, United States—a fire <button class="w" data-lemma="tornado" data-gloss="n. 龙卷风" data-fam="tornadoes 龙卷风（复数）">tornado</button> is <button class="w" data-lemma="create" data-gloss="v. 造成；产生" data-fam="a fire tornado is created 火龙卷形成了">created.</button></span> <span class="sent" data-audio="s_c6">A <button class="w" data-lemma="tornado" data-gloss="n. 龙卷风" data-fam="tornadoes 龙卷风（复数）">tornado</button> like this can become 15 <button class="w" data-lemma="meter" data-gloss="n. 米" data-fam="15 meters wide 15 米宽">meters</button> <button class="w" data-lemma="wide" data-gloss="adj. 宽的" data-fam="15 meters wide 15 米宽">wide</button> and grow as tall as a 40-story building.</span></p><div class="check" data-check="C"></div></div><div class="para"><div class="para-head"><span class="para-tag">Paragraph D</span>
+<button class="play-para" data-audio="p_d">▶ 整段跟读</button></div>
+<p class="ptext"><span class="sent" data-audio="s_d1">In 1942, hundreds of thousand-year-old <button class="w" data-lemma="skeleton" data-gloss="n. 骨架；骸骨" data-fam="">skeletons</button> were found under the <button class="w" data-lemma="ice" data-gloss="n. 冰" data-fam="under the ice 在冰层下">ice</button> of Lake Roopkund in the Himalayas.</span> <span class="sent" data-audio="s_d2">Many had <button class="w" data-lemma="hole" data-gloss="n. 洞；孔" data-fam="holes in their skulls 头骨上的洞">holes</button> in their skulls—but they weren&#x27;t <button class="w" data-lemma="hurt" data-gloss="v. 受伤；伤害" data-fam="weren&#x27;t hurt 没有受伤">hurt</button> in any other way.</span> <span class="sent" data-audio="s_d3">For years, the cause of their <button class="w" data-lemma="death" data-gloss="n. 死亡" data-fam="the cause of their deaths 他们的死因">deaths</button> was a <button class="w" data-lemma="mystery" data-gloss="n. 谜；奥秘" data-fam="was a mystery 是个谜">mystery.</button></span> <span class="sent" data-audio="s_d4">Today, <button class="w" data-lemma="scientist" data-gloss="n. 科学家" data-fam="science n. 科学">scientists</button> think they were <button class="w" data-lemma="kill" data-gloss="v. 杀死；使丧生" data-fam="were killed by 被……杀死">killed</button> by <button class="w" data-lemma="giant" data-gloss="adj. 巨大的" data-fam="giant hailstones 巨大的冰雹">giant</button> <button class="w" data-lemma="hailstone" data-gloss="n. 冰雹" data-fam="hail + stone">hailstones.</button></span> <span class="sent" data-audio="s_d5"><button class="w" data-lemma="hailstone" data-gloss="n. 冰雹" data-fam="hail + stone">Hailstones</button> are balls of <button class="w" data-lemma="ice" data-gloss="n. 冰" data-fam="under the ice 在冰层下">ice</button> that <button class="w" data-lemma="form" data-gloss="v. 形成" data-fam="form when raindrops turn into ice">form</button> when <button class="w" data-lemma="raindrop" data-gloss="n. 雨滴" data-fam="rain + drop">raindrops</button> turn into <button class="w" data-lemma="ice" data-gloss="n. 冰" data-fam="under the ice 在冰层下">ice.</button></span> <span class="sent" data-audio="s_d6">The <button class="w" data-lemma="ice" data-gloss="n. 冰" data-fam="under the ice 在冰层下">ice</button> <button class="w" data-lemma="piece" data-gloss="n. 块；片" data-fam="ice pieces 冰块">pieces</button> <button class="w" data-lemma="increase" data-gloss="v. 增加；变大" data-fam="increase in size 体积变大">increase</button> in <button class="w" data-lemma="size" data-gloss="n. 大小；尺寸" data-fam="in size 在体积上">size</button> until the wind cannot hold them up.</span> <span class="sent" data-audio="s_d7">This <button class="w" data-lemma="result in" data-gloss="导致；造成" data-fam="result in hailstones falling 导致冰雹落下">results</button> in <button class="w" data-lemma="hailstone" data-gloss="n. 冰雹" data-fam="hail + stone">hailstones</button> falling to the ground, often at <button class="w" data-lemma="speed" data-gloss="n. 速度" data-fam="at speeds of over 160 kilometers an hour">speeds</button> of over 160 kilometers an hour.</span> <span class="sent" data-audio="s_d8">For the <button class="w" data-lemma="unlucky" data-gloss="adj. 不幸的" data-fam="反义词 lucky 幸运的">unlucky</button> people at Lake Roopkund, there was nowhere to run.</span></p><div class="check" data-check="D"></div></div></section>
+
+<section class="mode" id="m-vocab"><h2>词汇工坊</h2><h3>生词卡片</h3>
+<div class="wordgrid"><div class="wcard"><b>actually</b><div class="gloss">adv. 实际上；竟然</div><div class="ex">Some tornadoes can actually be made of fire.</div><button class="speak" data-audio="w_actually">🔊 单词</button> <button class="speak" data-audio="x_actually">🔊 例句</button></div><div class="wcard"><b>deliver</b><div class="gloss">v. 送来；带来</div><div class="fam">deliver an event 带来一个事件</div><div class="ex">Nature delivers a really unusual weather event.</div><button class="speak" data-audio="w_deliver">🔊 单词</button> <button class="speak" data-audio="x_deliver">🔊 例句</button></div><div class="wcard"><b>drop</b><div class="gloss">v. 掉落；使落下</div><div class="fam">drop on the town 落到镇上</div><div class="ex">The tornado dropped the frogs on the town.</div><button class="speak" data-audio="w_drop">🔊 单词</button> <button class="speak" data-audio="x_drop">🔊 例句</button></div><div class="wcard"><b>explode</b><div class="gloss">v. 爆炸</div><div class="fam">explosion 爆炸（名词）</div><div class="ex">He thought a plane had exploded.</div><button class="speak" data-audio="w_explode">🔊 单词</button> <button class="speak" data-audio="x_explode">🔊 例句</button></div><div class="wcard"><b>increase</b><div class="gloss">v. 增加；变大</div><div class="fam">increase in size 体积变大</div><div class="ex">The ice pieces increase in size.</div><button class="speak" data-audio="w_increase">🔊 单词</button> <button class="speak" data-audio="x_increase">🔊 例句</button></div><div class="wcard"><b>local</b><div class="gloss">adj. 当地的</div><div class="fam">a local newspaper 当地报纸</div><div class="ex">One person told a local newspaper.</div><button class="speak" data-audio="w_local">🔊 单词</button> <button class="speak" data-audio="x_local">🔊 例句</button></div><div class="wcard"><b>unusual</b><div class="gloss">adj. 不寻常的</div><div class="fam">同义词 strange / weird</div><div class="ex">It was a really unusual sight.</div><button class="speak" data-audio="w_unusual">🔊 单词</button> <button class="speak" data-audio="x_unusual">🔊 例句</button></div><div class="wcard"><b>warning</b><div class="gloss">n. 警告；预兆</div><div class="fam">without any warning 毫无预兆</div><div class="ex">The frogs came without any warning.</div><button class="speak" data-audio="w_warning">🔊 单词</button> <button class="speak" data-audio="x_warning">🔊 例句</button></div><div class="wcard"><b>tornado</b><div class="gloss">n. 龙卷风</div><div class="ex">A tornado passed over a lake.</div><button class="speak" data-audio="w_tornado">🔊 单词</button> <button class="speak" data-audio="x_tornado">🔊 例句</button></div><div class="wcard"><b>hailstone</b><div class="gloss">n. 冰雹</div><div class="fam">hail + stone</div><div class="ex">Giant hailstones can kill people.</div><button class="speak" data-audio="w_hailstone">🔊 单词</button> <button class="speak" data-audio="x_hailstone">🔊 例句</button></div><div class="wcard"><b>skeleton</b><div class="gloss">n. 骨架；骸骨</div><div class="ex">Hundreds of skeletons were found under the ice.</div><button class="speak" data-audio="w_skeleton">🔊 单词</button> <button class="speak" data-audio="x_skeleton">🔊 例句</button></div><div class="wcard"><b>skull</b><div class="gloss">n. 头骨</div><div class="ex">Many had holes in their skulls.</div><button class="speak" data-audio="w_skull">🔊 单词</button> <button class="speak" data-audio="x_skull">🔊 例句</button></div><div class="wcard"><b>mystery</b><div class="gloss">n. 谜；奥秘</div><div class="ex">For years, the cause was a mystery.</div><button class="speak" data-audio="w_mystery">🔊 单词</button> <button class="speak" data-audio="x_mystery">🔊 例句</button></div><div class="wcard"><b>giant</b><div class="gloss">adj. 巨大的</div><div class="fam">giant hailstones 巨大的冰雹</div><div class="ex">The hailstones were giant balls of ice.</div><button class="speak" data-audio="w_giant">🔊 单词</button> <button class="speak" data-audio="x_giant">🔊 例句</button></div><div class="wcard"><b>creature</b><div class="gloss">n. 生物；动物</div><div class="ex">The streets were filling with little jumping creatures.</div><button class="speak" data-audio="w_creature">🔊 单词</button> <button class="speak" data-audio="x_creature">🔊 例句</button></div><div class="wcard"><b>suck up</b><div class="gloss">吸起；卷起</div><div class="fam">suck up the fire 把火吸起来</div><div class="ex">Strong winds suck up the fire.</div><button class="speak" data-audio="w_suck_up">🔊 单词</button> <button class="speak" data-audio="x_suck_up">🔊 例句</button></div><div class="wcard"><b>wildfire</b><div class="gloss">n. 野火；森林大火</div><div class="fam">wild + fire</div><div class="ex">A wildfire can create a fire tornado.</div><button class="speak" data-audio="w_wildfire">🔊 单词</button> <button class="speak" data-audio="x_wildfire">🔊 例句</button></div><div class="wcard"><b>dangerous</b><div class="gloss">adj. 危险的</div><div class="fam">danger 危险（名词）</div><div class="ex">Tornadoes are very dangerous.</div><button class="speak" data-audio="w_dangerous">🔊 单词</button> <button class="speak" data-audio="x_dangerous">🔊 例句</button></div></div>
+<h3>练习 1：选词填空</h3><div id="vocab1"></div>
+<h3>练习 2：词库填空</h3><div id="vocab2"></div>
+<h3>练习 3：配对（词 ↔ 英文解释）</h3><p>先点左边的词，再点右边的解释。</p><div id="match"></div>
+</section>
+
+<section class="mode" id="m-rebuild"><h2>拆句训练</h2>
+<p>点语块，按正确顺序拼成课文原句。</p><div id="rebuild"></div></section>
+
+<section class="mode" id="m-comp"><h2>阅读理解</h2><div id="reading"></div>
+<h3>🔢 数字侦探：课文里的数字</h3><div id="numbers"></div>
+<h3>⏳ 时间排序挑战</h3><p>按时间先后顺序，依次点击四件事。</p><div id="order"></div></section>
+
+<section class="mode" id="m-skill"><h2>技能攻略：Understanding Cause and Effect（理解因果关系）</h2>
+<div class="card"><p><b>Cause（原因）</b>是让事情发生的动作，<b>Effect（结果）</b>是它带来的后果。找因果先盯信号词：<b>cause、create、result in、make</b>；没有信号词时问自己两句：哪件事先发生？它改变了后面那件事吗？</p></div>
+<div class="card"><svg viewBox="0 0 700 345" class="info" role="img" aria-label="Understanding cause and effect chart">
+<text x="4" y="20" font-size="16" font-weight="700" fill="#4a2c14">Understanding Cause and Effect — Why It Happened, What Happened</text><rect x="4" y="26" width="692" height="62" rx="12" fill="#1971c2" opacity="0.12"/><text x="16" y="52" font-size="17" font-weight="700" fill="#1971c2">Cause</text><text x="170" y="52" font-size="15" fill="#555">a tornado passes over a lake</text><text x="16" y="76" font-size="15" fill="#333">Effect: frogs are sucked up, then dropped on a town</text><rect x="4" y="98" width="692" height="62" rx="12" fill="#e8590c" opacity="0.12"/><text x="16" y="124" font-size="17" font-weight="700" fill="#e8590c">Cause</text><text x="170" y="124" font-size="15" fill="#555">a wildfire heats the air; cooler air moves in</text><text x="16" y="148" font-size="15" fill="#333">Effect: strong winds suck up the fire — a fire tornado</text><rect x="4" y="170" width="692" height="62" rx="12" fill="#862e9c" opacity="0.12"/><text x="16" y="196" font-size="17" font-weight="700" fill="#862e9c">Cause</text><text x="170" y="196" font-size="15" fill="#555">ice pieces increase in size; wind cannot hold them</text><text x="16" y="220" font-size="15" fill="#333">Effect: hailstones fall at over 160 km an hour</text><rect x="4" y="242" width="692" height="62" rx="12" fill="#2b8a3e" opacity="0.12"/><text x="16" y="268" font-size="17" font-weight="700" fill="#2b8a3e">Signal words</text><text x="170" y="268" font-size="15" fill="#555">cause · create · result in · make</text><text x="16" y="292" font-size="15" fill="#333">Ask: Which event happened first? Did it change the next?</text></svg></div>
+<div class="card"><svg viewBox="0 0 700 300" class="info" role="img" aria-label="Weird weather facts">
+<text x="4" y="20" font-size="16" font-weight="700" fill="#4a2c14">Three Weird Weather Events</text>
+<text x="16" y="70" font-size="16" fill="#1971c2" font-weight="700">Frog rain</text><text x="170" y="70" font-size="15" fill="#333">Serbia, 2005 — thousands of frogs, no warning</text>
+<text x="16" y="120" font-size="16" fill="#e8590c" font-weight="700">Fire tornado</text><text x="170" y="120" font-size="15" fill="#333">Denver, 2014 — 15 meters wide, 40 stories tall</text>
+<text x="16" y="170" font-size="16" fill="#862e9c" font-weight="700">Giant hail</text><text x="170" y="170" font-size="15" fill="#333">Lake Roopkund — skeletons found in 1942</text>
+<text x="16" y="220" font-size="16" fill="#2b8a3e" font-weight="700">Hail speed</text><text x="170" y="220" font-size="15" fill="#333">over 160 kilometers an hour</text>
+<text x="16" y="270" font-size="15" fill="#666">Cause → Effect: look for cause, create, result in</text></svg></div>
+<h3>因果侦探练习</h3><div id="skill"></div>
+<h3>⚡ 10 秒速读挑战</h3>
+<div class="card"><b>速读卡：Weird Weather Numbers</b><p>Frog rain: Serbia, 2005 · Fire tornado: 15 meters wide · Hail: over 160 kilometers an hour</p></div>
+<div id="speed"></div></section>
+
+<section class="mode" id="m-check"><h2>分层自查</h2><h3>知识点分层</h3><div class="tier"><b>必须掌握（目标词）</b><p>actually · deliver · drop · explode · increase · local · unusual · warning</p></div><div class="tier"><b>中考高频</b><p>cause · create · result in · dangerous · mystery · giant · replace · believe</p></div><div class="tier"><b>先认识，不强求</b><p>hailstone · skeleton · skull · wildfire · creature · suck up</p></div>
+<h3>句型宝库</h3><div class="tier"><b>causes the air to heat up and then rise</b><p>cause + 宾语 + to do：导致……（因果信号词 cause）</p></div><div class="tier"><b>This creates strong winds</b><p>create：造成、产生（因果信号词）</p></div><div class="tier"><b>This results in hailstones falling</b><p>result in + doing：导致……（因果信号词）</p></div><div class="tier"><b>from time to time</b><p>不时；偶尔</p></div><div class="tier"><b>without any warning</b><p>毫无预兆地</p></div><div class="tier"><b>sucked up the frogs / suck up the fire</b><p>suck up：吸起、卷起</p></div><div class="tier"><b>increase in size until the wind cannot hold them up</b><p>until：直到……为止；in size 体积上</p></div><div class="tier"><b>as tall as a 40-story building</b><p>as … as：和……一样；40-story 40 层的</p></div><div class="tier"><b>As if tornadoes aren't dangerous enough</b><p>as if … not enough：好像……还不够似的</p></div>
+<h3>终极自查（12 题）</h3><div id="final"></div></section>
+</main>
+<div id="popup"><button class="close" onclick="document.getElementById('popup').style.display='none'">✕</button>
+<b id="popWord"></b><div id="popGloss"></div><div id="popFam" class="fam"></div><div id="popEx" class="ex"></div>
+<button class="speak" id="popAudio">🔊 发音</button></div>
+<footer>LumiStone语言学苑出品<br>语言之中，遇见文化根脉 · Where Language Meets Heritage</footer>
+<script>
+const DATA={"mainIdea": [{"q": "Paragraph A is mainly about ___ .", "opts": [{"t": "nature sometimes delivers a really unusual weather event", "ok": 1}, {"t": "hurricanes are the most dangerous weather"}, {"t": "people should read local newspapers"}, {"t": "scientists study Lake Roopkund"}], "note": ""}, {"q": "What does paragraph B mainly tell us?", "opts": [{"t": "Frogs rained down on a small town in Serbia", "ok": 1}, {"t": "A plane exploded over Serbia"}, {"t": "Tornadoes are made of fire"}, {"t": "Hailstones killed hundreds of people"}], "note": ""}, {"q": "Paragraph C is mainly about ___ .", "opts": [{"t": "how a wildfire can create a tornado of fire", "ok": 1}, {"t": "why Denver is a dangerous city"}, {"t": "how to stop a wildfire"}, {"t": "why cool air is dangerous"}], "note": ""}, {"q": "What is the main idea of paragraph D?", "opts": [{"t": "Giant hailstones probably killed the people at Lake Roopkund", "ok": 1}, {"t": "Skeletons were found in the Himalayas in 1942"}, {"t": "Ice can form on a lake"}, {"t": "People should run from hailstones"}], "note": ""}], "cards": [["actually", "adv. 实际上；竟然", ""], ["deliver", "v. 送来；带来", "deliver an event 带来一个事件"], ["drop", "v. 掉落；使落下", "drop on the town 落到镇上"], ["explode", "v. 爆炸", "explosion 爆炸（名词）"], ["increase", "v. 增加；变大", "increase in size 体积变大"], ["local", "adj. 当地的", "a local newspaper 当地报纸"], ["unusual", "adj. 不寻常的", "同义词 strange / weird"], ["warning", "n. 警告；预兆", "without any warning 毫无预兆"], ["tornado", "n. 龙卷风", ""], ["hailstone", "n. 冰雹", "hail + stone"], ["skeleton", "n. 骨架；骸骨", ""], ["skull", "n. 头骨", ""], ["mystery", "n. 谜；奥秘", ""], ["giant", "adj. 巨大的", "giant hailstones 巨大的冰雹"], ["creature", "n. 生物；动物", ""], ["suck up", "吸起；卷起", "suck up the fire 把火吸起来"], ["wildfire", "n. 野火；森林大火", "wild + fire"], ["dangerous", "adj. 危险的", "danger 危险（名词）"]], "vocab1": [{"q": "Some tornadoes can ___ be made of fire. It is really true.", "opts": [{"t": "actually", "ok": 1}, {"t": "locally"}, {"t": "usually"}, {"t": "perhaps"}], "note": ""}, {"q": "From time to time, nature ___ a really unusual weather event.", "opts": [{"t": "delivers", "ok": 1}, {"t": "explodes"}, {"t": "increases"}, {"t": "warns"}], "note": ""}, {"q": "The tornado ___ the frogs on the town, far away.", "opts": [{"t": "dropped", "ok": 1}, {"t": "delivered"}, {"t": "exploded"}, {"t": "increased"}], "note": ""}, {"q": "“I thought a plane carrying frogs had ___ ,” said one person.", "opts": [{"t": "exploded", "ok": 1}, {"t": "dropped"}, {"t": "delivered"}, {"t": "increased"}], "note": ""}, {"q": "The ice pieces ___ in size until the wind cannot hold them up.", "opts": [{"t": "increase", "ok": 1}, {"t": "explode"}, {"t": "drop"}, {"t": "deliver"}], "note": ""}, {"q": "One person told a ___ newspaper about the frogs.", "opts": [{"t": "local", "ok": 1}, {"t": "giant"}, {"t": "dangerous"}, {"t": "unlucky"}], "note": ""}, {"q": "People in Serbia saw an ___ sight: it was raining frogs!", "opts": [{"t": "unusual", "ok": 1}, {"t": "ordinary"}, {"t": "normal"}, {"t": "usual"}], "note": ""}, {"q": "Without any ___ , their streets filled with frogs.", "opts": [{"t": "warning", "ok": 1}, {"t": "mystery"}, {"t": "sight"}, {"t": "creature"}], "note": ""}], "vocab2": [{"q": "A ___ passed over a lake and sucked up the frogs.", "opts": [{"t": "tornado", "ok": 1}, {"t": "hailstone"}, {"t": "wildfire"}, {"t": "skeleton"}], "note": ""}, {"q": "Scientists think giant ___ killed the people at Lake Roopkund.", "opts": [{"t": "hailstones", "ok": 1}, {"t": "tornadoes"}, {"t": "creatures"}, {"t": "warnings"}], "note": ""}, {"q": "Hundreds of ___ were found under the ice in 1942.", "opts": [{"t": "skeletons", "ok": 1}, {"t": "hailstones"}, {"t": "tornadoes"}, {"t": "newspapers"}], "note": ""}, {"q": "For years, the cause of their deaths was a ___ .", "opts": [{"t": "mystery", "ok": 1}, {"t": "warning"}, {"t": "sight"}, {"t": "creature"}], "note": ""}, {"q": "When a ___ reaches very high temperatures, a fire tornado can form.", "opts": [{"t": "wildfire", "ok": 1}, {"t": "hailstone"}, {"t": "skeleton"}, {"t": "lake"}], "note": ""}, {"q": "The strong winds ___ the fire and create a fire tornado.", "opts": [{"t": "suck up", "ok": 1}, {"t": "drop on"}, {"t": "run from"}, {"t": "fill with"}], "note": ""}], "match": [["actually", "really; in fact"], ["explode", "to burst suddenly into pieces"], ["increase", "to become bigger or more"], ["local", "nearby; of the place where you live"], ["unusual", "not normal; strange"], ["warning", "a sign or message that danger is coming"]], "rebuild": [[["But from time to time,", "nature delivers a weather event", "that is really unusual."], "from time to time：不时；偶尔"], [["Without any warning,", "they found their streets filling", "with the little jumping creatures."], "without any warning：毫无预兆地"], [["Scientists believe a tornado", "passed over a lake", "and sucked up the frogs."], "suck up：吸起、卷起"], [["When a wildfire reaches very high temperatures,", "it causes the air", "to heat up and then rise."], "cause sth. to do：导致……做"], [["Cooler air moves quickly", "to replace", "the hot air."], "replace：代替、取代"], [["The ice pieces increase in size", "until the wind", "cannot hold them up."], "until：直到……为止"], [["This results in hailstones", "falling to the ground,", "often at speeds of over 160 kilometers an hour."], "result in：导致、造成"]], "reading": [{"q": "Where did it rain frogs in 2005?", "opts": [{"t": "In a small town in Serbia", "ok": 1}, {"t": "In Denver, United States"}, {"t": "At Lake Roopkund"}, {"t": "In the Himalayas"}], "note": ""}, {"q": "What filled the streets of the Serbian town?", "opts": [{"t": "Little jumping creatures", "ok": 1}, {"t": "Balls of ice"}, {"t": "Burning plants"}, {"t": "Holes and skulls"}], "note": ""}, {"q": "What did one person think had happened to a plane?", "opts": [{"t": "It had exploded", "ok": 1}, {"t": "It had dropped ice"}, {"t": "It had landed on a lake"}, {"t": "It had delivered newspapers"}], "note": ""}, {"q": "According to scientists, where did the frogs come from?", "opts": [{"t": "A lake the tornado passed over", "ok": 1}, {"t": "A local newspaper office"}, {"t": "A 40-story building"}, {"t": "The ice of Lake Roopkund"}], "note": ""}, {"q": "What moves in to replace the hot air above a wildfire?", "opts": [{"t": "Cooler air", "ok": 1}, {"t": "Rain"}, {"t": "Frogs"}, {"t": "Hailstones"}], "note": ""}, {"q": "In which city did a fire tornado happen in 2014?", "opts": [{"t": "Denver", "ok": 1}, {"t": "A town in Serbia"}, {"t": "Kyoto"}, {"t": "A city in the Himalayas"}], "note": ""}, {"q": "How wide can a fire tornado become?", "opts": [{"t": "15 meters wide", "ok": 1}, {"t": "40 meters wide"}, {"t": "160 meters wide"}, {"t": "1,500 meters wide"}], "note": ""}, {"q": "Where were the skeletons found in 1942?", "opts": [{"t": "Under the ice of Lake Roopkund", "ok": 1}, {"t": "In a small town in Serbia"}, {"t": "In Denver, United States"}, {"t": "Under a 40-story building"}], "note": ""}, {"q": "What was strange about the skeletons?", "opts": [{"t": "Many had holes in their skulls but no other injuries", "ok": 1}, {"t": "They were made of ice"}, {"t": "They were only a few years old"}, {"t": "They were found in a newspaper"}], "note": ""}, {"q": "When do hailstones form?", "opts": [{"t": "When raindrops turn into ice", "ok": 1}, {"t": "When a tornado passes over a lake"}, {"t": "When cooler air replaces hot air"}, {"t": "When a wildfire reaches high temperatures"}], "note": ""}], "numbers": [{"q": "2005 — What happened in this year?", "opts": [{"t": "It rained frogs in a small town in Serbia", "ok": 1}, {"t": "A fire tornado formed in Denver"}, {"t": "Skeletons were found at Lake Roopkund"}, {"t": "Hailstones fell at 160 kilometers an hour"}], "note": ""}, {"q": "2014 — What is true about this year?", "opts": [{"t": "A fire tornado was created in Denver", "ok": 1}, {"t": "Frogs rained down in Serbia"}, {"t": "Hundreds of skeletons were found"}, {"t": "A plane exploded over a lake"}], "note": ""}, {"q": "15 — What does this number tell us?", "opts": [{"t": "A fire tornado can become 15 meters wide", "ok": 1}, {"t": "Hailstones fall 15 meters an hour"}, {"t": "15 frogs fell on the town"}, {"t": "The skeletons were 15 years old"}], "note": ""}, {"q": "40 — What does this number describe?", "opts": [{"t": "A fire tornado can grow as tall as a 40-story building", "ok": 1}, {"t": "40 people died at Lake Roopkund"}, {"t": "The ice was 40 meters thick"}, {"t": "40 tornadoes hit Denver"}], "note": ""}, {"q": "1942 — What happened in this year?", "opts": [{"t": "Hundreds of skeletons were found under the ice of Lake Roopkund", "ok": 1}, {"t": "It rained frogs in Serbia"}, {"t": "A fire tornado formed in Denver"}, {"t": "Scientists solved the mystery of the deaths"}], "note": ""}, {"q": "160 — What does this number mean?", "opts": [{"t": "Hailstones often fall at speeds of over 160 kilometers an hour", "ok": 1}, {"t": "The hailstones were 160 meters wide"}, {"t": "160 frogs fell on the town"}, {"t": "The lake is 160 kilometers long"}], "note": ""}], "order": ["People at Lake Roopkund are killed by giant hailstones (about a thousand years ago)", "Hundreds of skeletons are found under the ice of Lake Roopkund (1942)", "Frogs rain down on a small town in Serbia (2005)", "A fire tornado is created in Denver (2014)"], "skill": [{"q": "“A tornado passed over a lake and sucked up the frogs.” The cause is ___ .", "opts": [{"t": "the tornado passing over the lake", "ok": 1}, {"t": "the frogs raining on the town"}, {"t": "the local newspaper report"}, {"t": "the streets filling with creatures"}], "note": ""}, {"q": "“It causes the air to heat up and then rise.” Which word signals a cause–effect link?", "opts": [{"t": "causes", "ok": 1}, {"t": "when"}, {"t": "very"}, {"t": "then"}], "note": ""}, {"q": "“This creates strong winds, which suck up the fire.” The effect of the cooler air moving in is ___ .", "opts": [{"t": "strong winds are created", "ok": 1}, {"t": "the wildfire reaches high temperatures"}, {"t": "the air heats up and rises"}, {"t": "a plane explodes"}], "note": ""}, {"q": "“This results in hailstones falling to the ground.” The cause here is ___ .", "opts": [{"t": "the ice pieces growing too big for the wind to hold up", "ok": 1}, {"t": "the hailstones hitting the ground"}, {"t": "the people having nowhere to run"}, {"t": "the skeletons being found in 1942"}], "note": ""}, {"q": "Which sentence shows an effect first, then its cause?", "opts": [{"t": "It was raining frogs because a tornado had sucked them up from a lake.", "ok": 1}, {"t": "A tornado sucked up frogs, so it rained frogs."}, {"t": "The ice grew too big, so hailstones fell."}, {"t": "Cooler air moved in, so strong winds formed."}], "note": ""}], "speed": [{"q": "Where did it rain frogs?", "opts": [{"t": "A small town in Serbia", "ok": 1}, {"t": "Denver"}, {"t": "Lake Roopkund"}, {"t": "The Himalayas"}], "note": ""}, {"q": "How wide can a fire tornado become?", "opts": [{"t": "15 meters", "ok": 1}, {"t": "40 meters"}, {"t": "160 meters"}, {"t": "1,500 meters"}], "note": ""}, {"q": "How fast do hailstones often fall?", "opts": [{"t": "Over 160 kilometers an hour", "ok": 1}, {"t": "15 kilometers an hour"}, {"t": "40 kilometers an hour"}, {"t": "Over 1,500 kilometers an hour"}], "note": ""}], "final": [{"q": "Nature sometimes ___ a really unusual weather event.", "opts": [{"t": "delivers", "ok": 1}, {"t": "explodes"}, {"t": "increases"}, {"t": "warns"}], "note": ""}, {"q": "It was raining frogs in a small town in ___ .", "opts": [{"t": "Serbia", "ok": 1}, {"t": "Denver"}, {"t": "the Himalayas"}, {"t": "Lake Roopkund"}], "note": ""}, {"q": "Without any ___ , the streets filled with frogs.", "opts": [{"t": "warning", "ok": 1}, {"t": "mystery"}, {"t": "sight"}, {"t": "size"}], "note": ""}, {"q": "A tornado ___ the frogs from a lake.", "opts": [{"t": "sucked up", "ok": 1}, {"t": "dropped on"}, {"t": "ran from"}, {"t": "filled with"}], "note": ""}, {"q": "Some tornadoes can ___ be made of fire.", "opts": [{"t": "actually", "ok": 1}, {"t": "locally"}, {"t": "usually"}, {"t": "perhaps"}], "note": ""}, {"q": "Cooler air moves in to ___ the hot air.", "opts": [{"t": "replace", "ok": 1}, {"t": "explode"}, {"t": "deliver"}, {"t": "increase"}], "note": ""}, {"q": "A fire tornado can grow as tall as a ___ building.", "opts": [{"t": "40-story", "ok": 1}, {"t": "15-story"}, {"t": "160-story"}, {"t": "1942-story"}], "note": ""}, {"q": "The skeletons were found under the ___ of Lake Roopkund.", "opts": [{"t": "ice", "ok": 1}, {"t": "fire"}, {"t": "streets"}, {"t": "newspaper"}], "note": ""}, {"q": "Many skeletons had holes in their ___ .", "opts": [{"t": "skulls", "ok": 1}, {"t": "creatures"}, {"t": "warnings"}, {"t": "sizes"}], "note": ""}, {"q": "The ice pieces ___ in size until the wind cannot hold them up.", "opts": [{"t": "increase", "ok": 1}, {"t": "explode"}, {"t": "drop"}, {"t": "deliver"}], "note": ""}, {"q": "Hailstones often fall at speeds of over ___ kilometers an hour.", "opts": [{"t": "160", "ok": 1}, {"t": "15"}, {"t": "40"}, {"t": "1,942"}], "note": ""}, {"q": "“This results in hailstones falling” — results in means ___ .", "opts": [{"t": "causes / leads to", "ok": 1}, {"t": "happens before"}, {"t": "is the same as"}, {"t": "is a mystery"}], "note": ""}], "examples": {"actually": "Some tornadoes can actually be made of fire.", "deliver": "Nature delivers a really unusual weather event.", "drop": "The tornado dropped the frogs on the town.", "explode": "He thought a plane had exploded.", "increase": "The ice pieces increase in size.", "local": "One person told a local newspaper.", "unusual": "It was a really unusual sight.", "warning": "The frogs came without any warning.", "tornado": "A tornado passed over a lake.", "hailstone": "Giant hailstones can kill people.", "skeleton": "Hundreds of skeletons were found under the ice.", "skull": "Many had holes in their skulls.", "mystery": "For years, the cause was a mystery.", "giant": "The hailstones were giant balls of ice.", "creature": "The streets were filling with little jumping creatures.", "suck up": "Strong winds suck up the fire.", "wildfire": "A wildfire can create a fire tornado.", "dangerous": "Tornadoes are very dangerous."}};
+window.__posLog=[];  /* QC: correct-option position per render */
+function shuffle(a){a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]];}return a;}
+const KEY='ref10b_stars';
+let stars=new Set(JSON.parse(localStorage.getItem(KEY)||'[]'));
+function award(id){if(!stars.has(id)){stars.add(id);localStorage.setItem(KEY,JSON.stringify([...stars]));document.getElementById('starCount').textContent=stars.size;}}
+document.getElementById('starCount').textContent=stars.size;
+let curAudio=null;
+function play(name){if(curAudio)curAudio.pause();curAudio=new Audio('assets/audio/'+name+'.mp3');curAudio.play().catch(()=>{});}
+document.addEventListener('click',e=>{
+  const s=e.target.closest('[data-audio]');
+  if(s&&!e.target.closest('button.w')){play(s.dataset.audio);
+    if(s.classList.contains('sent')){document.querySelectorAll('.sent.playing').forEach(x=>x.classList.remove('playing'));s.classList.add('playing');}}
+  const w=e.target.closest('button.w');
+  if(w){const p=document.getElementById('popup');p.style.display='block';
+    document.getElementById('popWord').textContent=w.dataset.lemma;
+    document.getElementById('popGloss').textContent=w.dataset.gloss;
+    document.getElementById('popFam').textContent=w.dataset.fam||'';
+    const ex=DATA.examples[w.dataset.lemma];
+    document.getElementById('popEx').textContent=ex||'';
+    document.getElementById('popAudio').onclick=()=>play('w_'+w.dataset.lemma.replace(/ /g,'_'));
+    play('w_'+w.dataset.lemma.replace(/ /g,'_'));}
+});
+window.showMode=function(id,btn){document.querySelectorAll('section.mode').forEach(s=>s.classList.remove('on'));
+  document.querySelectorAll('nav button').forEach(x=>x.classList.remove('on'));
+  document.getElementById(id).classList.add('on');if(btn)btn.classList.add('on');window.scrollTo(0,0);};
+window.addEventListener('error',function(e){var d=document.getElementById('diag');
+  if(d){d.style.display='block';d.style.background='#ffe3e3';d.textContent='程序出错：'+e.message+' 请截图发给老师。';}});
+/* ---- generic choice renderer: options shuffled EVERY render ---- */
+function renderChoice(box,q,starId,onDone){
+  const opts=shuffle(q.opts);
+  window.__posLog.push(opts.findIndex(o=>o.ok));
+  const wrap=document.createElement('div');
+  const qt=document.createElement('div');qt.className='q';qt.textContent=q.q;wrap.appendChild(qt);
+  const fb=document.createElement('div');fb.className='fb';
+  let done=false;
+  opts.forEach(o=>{const b=document.createElement('button');b.className='opt';b.textContent=o.t;
+    b.onclick=()=>{if(done)return;
+      if(o.ok){done=true;b.classList.add('right');fb.textContent='✅ 答对了！'+(q.note||'');play('fb_yes');award(starId);if(onDone)onDone(true);}
+      else{b.classList.add('wrong');fb.textContent='❌ 再想想';play('fb_try');}};
+    wrap.appendChild(b);});
+  wrap.appendChild(fb);box.appendChild(wrap);return wrap;
+}
+function renderQuiz(boxId,qs,prefix,shuffleQs=true){
+  const box=document.getElementById(boxId);
+  const order=shuffleQs?shuffle(qs.map((q,i)=>[q,i])):qs.map((q,i)=>[q,i]);
+  order.forEach(([q,i])=>renderChoice(box,q,prefix+i));
+}
+document.querySelectorAll('[data-check]').forEach((el,i)=>renderChoice(el,DATA.mainIdea[i],'mi'+i));
+renderQuiz('vocab1',DATA.vocab1,'v1_');
+renderQuiz('vocab2',DATA.vocab2,'v2_');
+renderQuiz('reading',DATA.reading,'r_');
+renderQuiz('numbers',DATA.numbers,'n_');
+renderQuiz('skill',DATA.skill,'sk_',false);
+renderQuiz('final',DATA.final,'f_');
+
+/* matching: definitions shuffled */
+(function(){
+  const box=document.getElementById('match');
+  const defs=shuffle(DATA.match.map((m,i)=>({d:m[1],i})));
+  window.__posLog.push(-1);
+  let sel=null;const solved=new Set();
+  const wrow=document.createElement('div'),drow=document.createElement('div');
+  DATA.match.forEach((m,i)=>{const c=document.createElement('button');c.className='chip';c.textContent=m[0];
+    c.onclick=()=>{if(solved.has(i))return;sel=i;wrow.querySelectorAll('.chip').forEach(x=>x.classList.remove('sel'));c.classList.add('sel');};
+    wrow.appendChild(c);});
+  defs.forEach(o=>{const b=document.createElement('button');b.className='opt';b.textContent=o.d;
+    b.onclick=()=>{if(sel===null||solved.has(o.i))return;
+      if(sel===o.i){solved.add(o.i);b.classList.add('right');award('m_'+o.i);play('fb_yes');
+        wrow.children[o.i].classList.add('used');sel=null;}
+      else{b.classList.add('wrong');play('fb_try');setTimeout(()=>b.classList.remove('wrong'),700);}};
+    drow.appendChild(b);});
+  box.appendChild(wrow);box.appendChild(drow);
+})();
+
+/* sentence rebuild: chips shuffled */
+(function(){
+  const box=document.getElementById('rebuild');
+  DATA.rebuild.forEach((item,idx)=>{
+    const [chunks,note]=item;
+    const wrap=document.createElement('div');wrap.className='card';
+    wrap.innerHTML='<div class="q">第 '+(idx+1)+' 句</div>';
+    const slot=document.createElement('div');slot.className='slot';
+    const pool=document.createElement('div');const fb=document.createElement('div');fb.className='fb';
+    let picked=[];
+    shuffle(chunks).forEach(c=>{const b=document.createElement('button');b.className='chip';b.textContent=c;
+      b.onclick=()=>{picked.push(c);b.classList.add('used');slot.textContent=picked.join(' ');
+        if(picked.length===chunks.length){
+          if(picked.join('|')===chunks.join('|')){fb.textContent='✅ 拼对了！'+note;play('fb_yes');award('rb'+idx);}
+          else{fb.textContent='❌ 顺序不对，已重置，再试一次';play('fb_try');
+            picked=[];slot.textContent='';pool.querySelectorAll('.chip').forEach(x=>x.classList.remove('used'));}}};
+      pool.appendChild(b);});
+    const reset=document.createElement('button');reset.className='act';reset.textContent='重来';
+    reset.onclick=()=>{picked=[];slot.textContent='';pool.querySelectorAll('.chip').forEach(x=>x.classList.remove('used'));};
+    wrap.appendChild(slot);wrap.appendChild(pool);wrap.appendChild(reset);wrap.appendChild(fb);
+    box.appendChild(wrap);
+  });
+})();
+
+/* ordering challenge: events shuffled */
+(function(){
+  const box=document.getElementById('order');
+  const fb=document.createElement('div');fb.className='fb';
+  let next=0;
+  shuffle(DATA.order.map((t,i)=>({t,i}))).forEach(o=>{
+    const b=document.createElement('button');b.className='opt';b.textContent=o.t;
+    b.onclick=()=>{if(o.i===next){b.classList.add('right');next++;
+        if(next===DATA.order.length){fb.textContent='✅ 顺序全对！';play('fb_done');
+          award('ord1');award('ord2');award('ord3');}}
+      else{b.classList.add('wrong');fb.textContent='❌ 顺序不对，从头再来';play('fb_try');
+        next=0;box.querySelectorAll('.opt').forEach(x=>x.classList.remove('right','wrong'));}};
+    box.appendChild(b);});
+  box.appendChild(fb);
+})();
+
+/* speed challenge: 10s timer, options shuffled */
+(function(){
+  const box=document.getElementById('speed');
+  DATA.speed.forEach((q,i)=>{
+    const start=document.createElement('button');start.className='act';
+    start.textContent='开始第 '+(i+1)+' 题（10 秒）';
+    const holder=document.createElement('div');
+    start.onclick=()=>{start.remove();
+      const t=document.createElement('div');t.className='timer';let left=10;t.textContent='⏱ '+left;
+      holder.appendChild(t);
+      const iv=setInterval(()=>{left--;t.textContent='⏱ '+left;
+        if(left<=0){clearInterval(iv);t.textContent='⏱ 时间到！再点一次重来';
+          holder.querySelectorAll('.opt').forEach(b=>b.disabled=true);}},1000);
+      renderChoice(holder,q,'sp'+i,()=>clearInterval(iv));};
+    box.appendChild(start);box.appendChild(holder);
+  });
+})();
+var _d=document.getElementById('diag');if(_d)_d.style.display='none';
+</script></body></html>

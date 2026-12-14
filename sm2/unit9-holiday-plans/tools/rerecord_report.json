@@ -1,0 +1,177 @@
+{
+ "sto_5_1": {
+  "text": "Alone.",
+  "variant": "00_3.mp3",
+  "tts_text": "Alone.",
+  "speed": 1.0,
+  "heard": "alone"
+ },
+ "t_i": {
+  "text": "I",
+  "variant": "01_3.mp3",
+  "tts_text": "I!",
+  "speed": 0.85,
+  "heard": "I"
+ },
+ "title": {
+  "text": "Super Minds 2, Unit 9. Holiday plans!",
+  "variant": "03_1.mp3",
+  "tts_text": "Super Minds 2, Unit 9. Holiday plans!",
+  "speed": 0.92,
+  "heard": "Super Minds 2 Unit 9, Holiday Plans"
+ },
+ "t_are": {
+  "text": "are",
+  "variant": "06_0.mp3",
+  "tts_text": "are",
+  "speed": 0.7,
+  "heard": "are"
+ },
+ "zo_4_2": {
+  "text": "are",
+  "variant": "06_0.mp3",
+  "tts_text": "are",
+  "speed": 0.7,
+  "heard": "are"
+ },
+ "w_bin": {
+  "text": "bin",
+  "variant": "07_2.mp3",
+  "tts_text": "bin.",
+  "speed": 0.85,
+  "heard": "bin"
+ },
+ "t_do": {
+  "text": "do",
+  "variant": "08_2.mp3",
+  "tts_text": "do.",
+  "speed": 0.85,
+  "heard": "do"
+ },
+ "zo_4_1": {
+  "text": "do",
+  "variant": "08_2.mp3",
+  "tts_text": "do.",
+  "speed": 0.85,
+  "heard": "do"
+ },
+ "t_garden": {
+  "text": "garden",
+  "variant": "09_2.mp3",
+  "tts_text": "garden.",
+  "speed": 0.85,
+  "heard": "garden"
+ },
+ "zo_8_2": {
+  "text": "sock",
+  "variant": "12_2.mp3",
+  "tts_text": "sock.",
+  "speed": 0.85,
+  "heard": "sock"
+ },
+ "t_the": {
+  "text": "the",
+  "variant": "15_1.mp3",
+  "tts_text": "the",
+  "speed": 0.92,
+  "heard": "the"
+ },
+ "t_tree": {
+  "text": "tree",
+  "variant": "17_2.mp3",
+  "tts_text": "tree.",
+  "speed": 0.85,
+  "heard": "tree"
+ },
+ "t_we": {
+  "text": "we",
+  "variant": "18_2.mp3",
+  "tts_text": "we.",
+  "speed": 0.85,
+  "heard": "we"
+ },
+ "w_zoo": {
+  "text": "zoo",
+  "variant": "20_2.mp3",
+  "tts_text": "zoo.",
+  "speed": 0.85,
+  "heard": "zoo"
+ },
+ "zo_9_2": {
+  "text": "zoo",
+  "variant": "20_2.mp3",
+  "tts_text": "zoo.",
+  "speed": 0.85,
+  "heard": "zoo"
+ },
+ "stq_0": {
+  "text": "What does everyone have?",
+  "variant": "04_2.mp3",
+  "tts_text": "What does everyone have?",
+  "speed": 0.76,
+  "heard": "What does everyone have?"
+ },
+ "t_a": {
+  "text": "a",
+  "variant": "05_1.mp3",
+  "tts_text": "a",
+  "speed": 0.92,
+  "heard": "A"
+ },
+ "w_snake": {
+  "text": "snake",
+  "variant": "11_1.mp3",
+  "tts_text": "snake",
+  "speed": 0.92,
+  "heard": "Snake"
+ },
+ "zo_9_0": {
+  "text": "snake",
+  "variant": "11_1.mp3",
+  "tts_text": "snake",
+  "speed": 0.92,
+  "heard": "Snake"
+ },
+ "w_sun": {
+  "text": "sun",
+  "variant": "13_1.mp3",
+  "tts_text": "sun",
+  "speed": 0.92,
+  "heard": "Sun"
+ },
+ "zo_8_1": {
+  "text": "sun",
+  "variant": "13_1.mp3",
+  "tts_text": "sun",
+  "speed": 0.92,
+  "heard": "Sun"
+ },
+ "w_sock": {
+  "text": "sock",
+  "variant": "12_2.mp3",
+  "tts_text": "sock.",
+  "speed": 0.85,
+  "heard": "sock"
+ },
+ "w_ridinglessons": {
+  "text": "take riding lessons",
+  "variant": "r02",
+  "tts_text": "take ride-ing lessons",
+  "speed": 0.76,
+  "heard": "Take riding lessons."
+ },
+ "x_ridinglessons": {
+  "text": "I would like to take riding lessons.",
+  "variant": "r10",
+  "tts_text": "I would like to take ride-ing lessons.",
+  "speed": 0.76,
+  "heard": "I would like to take riding lessons."
+ },
+ "w_six": {
+  "text": "six",
+  "variant": "10_1",
+  "tts_text": "six",
+  "speed": 0.92,
+  "heard": "6"
+ }
+}

@@ -1,0 +1,1602 @@
+{
+ "total": 319,
+ "pass": 319,
+ "fail": 0,
+ "results": [
+  {
+   "check": "holiday core 9 phrases",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "environment actions 6",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "environment words 6",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "recycle paper plastic glass in example",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "walk on path in forest example",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "put rubbish in bin in park example",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "transport ids unique",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "transport example contains word: visit my cousins",
+   "pass": true,
+   "detail": "I would like to visit my cousins."
+  },
+  {
+   "check": "transport example contains word: go hiking",
+   "pass": true,
+   "detail": "Can we go hiking on Saturday?"
+  },
+  {
+   "check": "transport example contains word: keep a scrapbook",
+   "pass": true,
+   "detail": "I keep a scrapbook of my holiday."
+  },
+  {
+   "check": "transport example contains word: help in the garden",
+   "pass": true,
+   "detail": "Flash would like to help in the garden."
+  },
+  {
+   "check": "transport example contains word: build a tree house",
+   "pass": true,
+   "detail": "Can we build a tree house?"
+  },
+  {
+   "check": "transport example contains word: read a comic",
+   "pass": true,
+   "detail": "Can I read a comic, please?"
+  },
+  {
+   "check": "transport example contains word: learn to swim",
+   "pass": true,
+   "detail": "Whisper would like to learn to swim."
+  },
+  {
+   "check": "transport example contains word: go camping",
+   "pass": true,
+   "detail": "Can we go camping this weekend?"
+  },
+  {
+   "check": "transport example contains word: take riding lessons",
+   "pass": true,
+   "detail": "I would like to take riding lessons."
+  },
+  {
+   "check": "actions ids unique",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "actions example contains word: recycle",
+   "pass": true,
+   "detail": "We recycle paper, plastic and glass."
+  },
+  {
+   "check": "actions example contains word: walk on the path",
+   "pass": true,
+   "detail": "Walk on the path in the forest."
+  },
+  {
+   "check": "actions example contains word: take your rubbish home",
+   "pass": true,
+   "detail": "Please take your rubbish home."
+  },
+  {
+   "check": "actions example contains word: put rubbish in the bin",
+   "pass": true,
+   "detail": "Put rubbish in the bin in the park."
+  },
+  {
+   "check": "actions example contains word: learn about animals",
+   "pass": true,
+   "detail": "We learn about animals in the forest."
+  },
+  {
+   "check": "actions example contains word: help the environment",
+   "pass": true,
+   "detail": "We can help the environment every day."
+  },
+  {
+   "check": "places ids unique",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "places example contains word: rubbish",
+   "pass": true,
+   "detail": "Do not leave rubbish on the ground."
+  },
+  {
+   "check": "places example contains word: bin",
+   "pass": true,
+   "detail": "The bin is in the park."
+  },
+  {
+   "check": "places example contains word: path",
+   "pass": true,
+   "detail": "The path is in the forest."
+  },
+  {
+   "check": "places example contains word: forest",
+   "pass": true,
+   "detail": "Many animals live in the forest."
+  },
+  {
+   "check": "places example contains word: park",
+   "pass": true,
+   "detail": "We play in the park."
+  },
+  {
+   "check": "places example contains word: animals",
+   "pass": true,
+   "detail": "Do not play with the animals."
+  },
+  {
+   "check": "phonics ids unique",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "phonics example contains word: zoo",
+   "pass": true,
+   "detail": "We see a zebra at the zoo."
+  },
+  {
+   "check": "phonics example contains word: zebra",
+   "pass": true,
+   "detail": "The zebra is black and white."
+  },
+  {
+   "check": "phonics example contains word: zip",
+   "pass": true,
+   "detail": "Zip up your coat."
+  },
+  {
+   "check": "phonics example contains word: buzz",
+   "pass": true,
+   "detail": "The bee goes buzz, buzz."
+  },
+  {
+   "check": "phonics example contains word: sun",
+   "pass": true,
+   "detail": "The sun is hot today."
+  },
+  {
+   "check": "phonics example contains word: sock",
+   "pass": true,
+   "detail": "My sock is blue."
+  },
+  {
+   "check": "phonics example contains word: snake",
+   "pass": true,
+   "detail": "The snake is long and green."
+  },
+  {
+   "check": "phonics example contains word: bus",
+   "pass": true,
+   "detail": "The bus is yellow."
+  },
+  {
+   "check": "phonics example contains word: six",
+   "pass": true,
+   "detail": "I have six pencils."
+  },
+  {
+   "check": "phonics patterns are s/z",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "phonics zoo has z",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "phonics zebra has z",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "phonics zip has z",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "phonics buzz has z",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "phonics sun has s",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "phonics sock has s",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "phonics snake has s",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "phonics bus has s",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "phonics six has s",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "spelling zebra answer in options once",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "spelling zebra options distinct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "spelling zebra answer has z",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "spelling distractor 'sebra' is not the answer word",
+   "pass": true,
+   "detail": "sebra"
+  },
+  {
+   "check": "spelling distractor 'zibra' is not the answer word",
+   "pass": true,
+   "detail": "zibra"
+  },
+  {
+   "check": "spelling zip answer in options once",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "spelling zip options distinct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "spelling zip answer has z",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "spelling distractor 'sip' is not the answer word",
+   "pass": true,
+   "detail": "sip"
+  },
+  {
+   "check": "spelling distractor 'zib' is not the answer word",
+   "pass": true,
+   "detail": "zib"
+  },
+  {
+   "check": "spelling buzz answer in options once",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "spelling buzz options distinct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "spelling buzz answer has z",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "spelling distractor 'bus' is not the answer word",
+   "pass": true,
+   "detail": "bus"
+  },
+  {
+   "check": "spelling distractor 'buze' is not the answer word",
+   "pass": true,
+   "detail": "buze"
+  },
+  {
+   "check": "spelling sock answer in options once",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "spelling sock options distinct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "spelling sock answer has s",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "spelling distractor 'zock' is not the answer word",
+   "pass": true,
+   "detail": "zock"
+  },
+  {
+   "check": "spelling distractor 'sok' is not the answer word",
+   "pass": true,
+   "detail": "sok"
+  },
+  {
+   "check": "spelling snake answer in options once",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "spelling snake options distinct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "spelling snake answer has s",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "spelling distractor 'znake' is not the answer word",
+   "pass": true,
+   "detail": "znake"
+  },
+  {
+   "check": "spelling distractor 'snaik' is not the answer word",
+   "pass": true,
+   "detail": "snaik"
+  },
+  {
+   "check": "spelling sun answer in options once",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "spelling sun options distinct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "spelling sun answer has s",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "spelling distractor 'zun' is not the answer word",
+   "pass": true,
+   "detail": "zun"
+  },
+  {
+   "check": "spelling distractor 'sunn' is not the answer word",
+   "pass": true,
+   "detail": "sunn"
+  },
+  {
+   "check": "spelling zoo answer in options once",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "spelling zoo options distinct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "spelling zoo answer has z",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "spelling distractor 'soo' is not the answer word",
+   "pass": true,
+   "detail": "soo"
+  },
+  {
+   "check": "spelling distractor 'zoe' is not the answer word",
+   "pass": true,
+   "detail": "zoe"
+  },
+  {
+   "check": "like builder reconstructs: 'Can I build a tree house?'",
+   "pass": true,
+   "detail": "Can I build a tree house?"
+  },
+  {
+   "check": "can builder starts Can I/we: 'Can I build a tree house?'",
+   "pass": true,
+   "detail": "Can I build a tree house?"
+  },
+  {
+   "check": "like builder distractor not in sentence: 'Can I build a tree house?'",
+   "pass": true,
+   "detail": "Do"
+  },
+  {
+   "check": "like builder reconstructs: 'Can we go camping?'",
+   "pass": true,
+   "detail": "Can we go camping?"
+  },
+  {
+   "check": "can builder starts Can I/we: 'Can we go camping?'",
+   "pass": true,
+   "detail": "Can we go camping?"
+  },
+  {
+   "check": "like builder distractor not in sentence: 'Can we go camping?'",
+   "pass": true,
+   "detail": "Are"
+  },
+  {
+   "check": "like builder reconstructs: 'Can I visit my cousins?'",
+   "pass": true,
+   "detail": "Can I visit my cousins?"
+  },
+  {
+   "check": "can builder starts Can I/we: 'Can I visit my cousins?'",
+   "pass": true,
+   "detail": "Can I visit my cousins?"
+  },
+  {
+   "check": "like builder distractor not in sentence: 'Can I visit my cousins?'",
+   "pass": true,
+   "detail": "Does"
+  },
+  {
+   "check": "like builder reconstructs: 'Can we go hiking?'",
+   "pass": true,
+   "detail": "Can we go hiking?"
+  },
+  {
+   "check": "can builder starts Can I/we: 'Can we go hiking?'",
+   "pass": true,
+   "detail": "Can we go hiking?"
+  },
+  {
+   "check": "like builder distractor not in sentence: 'Can we go hiking?'",
+   "pass": true,
+   "detail": "Is"
+  },
+  {
+   "check": "like builder reconstructs: 'Can I read a comic?'",
+   "pass": true,
+   "detail": "Can I read a comic?"
+  },
+  {
+   "check": "can builder starts Can I/we: 'Can I read a comic?'",
+   "pass": true,
+   "detail": "Can I read a comic?"
+  },
+  {
+   "check": "like builder distractor not in sentence: 'Can I read a comic?'",
+   "pass": true,
+   "detail": "Am"
+  },
+  {
+   "check": "like builder reconstructs: 'Can we learn to swim?'",
+   "pass": true,
+   "detail": "Can we learn to swim?"
+  },
+  {
+   "check": "can builder starts Can I/we: 'Can we learn to swim?'",
+   "pass": true,
+   "detail": "Can we learn to swim?"
+  },
+  {
+   "check": "like builder distractor not in sentence: 'Can we learn to swim?'",
+   "pass": true,
+   "detail": "Did"
+  },
+  {
+   "check": "doing builder reconstructs: 'Yes, of course you can.'",
+   "pass": true,
+   "detail": "Yes, of course you can."
+  },
+  {
+   "check": "answer/would-like builder form: 'Yes, of course you can.'",
+   "pass": true,
+   "detail": "Yes, of course you can."
+  },
+  {
+   "check": "doing builder distractor not in sentence: 'Yes, of course you can.'",
+   "pass": true,
+   "detail": "do"
+  },
+  {
+   "check": "doing builder reconstructs: 'Yes, of course we can.'",
+   "pass": true,
+   "detail": "Yes, of course we can."
+  },
+  {
+   "check": "answer/would-like builder form: 'Yes, of course we can.'",
+   "pass": true,
+   "detail": "Yes, of course we can."
+  },
+  {
+   "check": "doing builder distractor not in sentence: 'Yes, of course we can.'",
+   "pass": true,
+   "detail": "are"
+  },
+  {
+   "check": "doing builder reconstructs: 'Misty would like to visit her cousins.'",
+   "pass": true,
+   "detail": "Misty would like to visit her cousins."
+  },
+  {
+   "check": "answer/would-like builder form: 'Misty would like to visit her cousins.'",
+   "pass": true,
+   "detail": "Misty would like to visit her cousins."
+  },
+  {
+   "check": "doing builder distractor not in sentence: 'Misty would like to visit her cousins.'",
+   "pass": true,
+   "detail": "his"
+  },
+  {
+   "check": "doing builder reconstructs: 'Whisper would like to learn to swim.'",
+   "pass": true,
+   "detail": "Whisper would like to learn to swim."
+  },
+  {
+   "check": "answer/would-like builder form: 'Whisper would like to learn to swim.'",
+   "pass": true,
+   "detail": "Whisper would like to learn to swim."
+  },
+  {
+   "check": "doing builder distractor not in sentence: 'Whisper would like to learn to swim.'",
+   "pass": true,
+   "detail": "likes"
+  },
+  {
+   "check": "doing builder reconstructs: 'Flash would like to help in the garden.'",
+   "pass": true,
+   "detail": "Flash would like to help in the garden."
+  },
+  {
+   "check": "answer/would-like builder form: 'Flash would like to help in the garden.'",
+   "pass": true,
+   "detail": "Flash would like to help in the garden."
+  },
+  {
+   "check": "doing builder distractor not in sentence: 'Flash would like to help in the garden.'",
+   "pass": true,
+   "detail": "helps"
+  },
+  {
+   "check": "doing builder reconstructs: 'Thunder would like to build a tree house.'",
+   "pass": true,
+   "detail": "Thunder would like to build a tree house."
+  },
+  {
+   "check": "answer/would-like builder form: 'Thunder would like to build a tree house.'",
+   "pass": true,
+   "detail": "Thunder would like to build a tree house."
+  },
+  {
+   "check": "doing builder distractor not in sentence: 'Thunder would like to build a tree house.'",
+   "pass": true,
+   "detail": "builds"
+  },
+  {
+   "check": "story scenes 6",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "story p1 answer in options once",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "story p1 options distinct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "story p1 answer_word in answer",
+   "pass": true,
+   "detail": "dream holiday"
+  },
+  {
+   "check": "story p1 answer_word supported by page text",
+   "pass": true,
+   "detail": "dream holiday"
+  },
+  {
+   "check": "story p2 answer in options once",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "story p2 options distinct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "story p2 answer_word in answer",
+   "pass": true,
+   "detail": "grandma"
+  },
+  {
+   "check": "story p2 answer_word supported by page text",
+   "pass": true,
+   "detail": "grandma"
+  },
+  {
+   "check": "story p3 answer in options once",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "story p3 options distinct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "story p3 answer_word in answer",
+   "pass": true,
+   "detail": "cousins"
+  },
+  {
+   "check": "story p3 answer_word supported by page text",
+   "pass": true,
+   "detail": "cousins"
+  },
+  {
+   "check": "story p4 answer in options once",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "story p4 options distinct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "story p4 answer_word in answer",
+   "pass": true,
+   "detail": "tree house"
+  },
+  {
+   "check": "story p4 answer_word supported by page text",
+   "pass": true,
+   "detail": "tree house"
+  },
+  {
+   "check": "story p5 answer in options once",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "story p5 options distinct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "story p5 answer_word in answer",
+   "pass": true,
+   "detail": "swim"
+  },
+  {
+   "check": "story p5 answer_word supported by page text",
+   "pass": true,
+   "detail": "swim"
+  },
+  {
+   "check": "story p6 answer in options once",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "story p6 options distinct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "story p6 answer_word in answer",
+   "pass": true,
+   "detail": "together"
+  },
+  {
+   "check": "story p6 answer_word supported by page text",
+   "pass": true,
+   "detail": "together"
+  },
+  {
+   "check": "story verified element present: help my grandma",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "story verified element present: visit my cousins",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "story verified element present: build a tree house",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "story verified element present: learn to swim",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "story verified element present: together",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "vocabcheck target in options once: gocamping",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "vocabcheck options all from transport set: gocamping",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "vocabcheck audio speaks target word: gocamping",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "vocabcheck target in options once: buildtreehouse",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "vocabcheck options all from transport set: buildtreehouse",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "vocabcheck audio speaks target word: buildtreehouse",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "vocabcheck target in options once: recycle",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "vocabcheck options all from actions set: recycle",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "vocabcheck audio speaks target word: recycle",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "vocabcheck target in options once: forest",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "vocabcheck options all from places set: forest",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "vocabcheck audio speaks target word: forest",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "vocabcheck target in options once: zebra",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "vocabcheck options all from phonics set: zebra",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "vocabcheck audio speaks target word: zebra",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "vocabcheck target in options once: ridinglessons",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "vocabcheck options all from transport set: ridinglessons",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "vocabcheck audio speaks target word: ridinglessons",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "listen target in options once: gohiking",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "listen options all from transport set: gohiking",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "listen audio speaks target word: gohiking",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "listen target in options once: keepscrapbook",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "listen options all from transport set: keepscrapbook",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "listen audio speaks target word: keepscrapbook",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "listen target in options once: walkpath",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "listen options all from actions set: walkpath",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "listen audio speaks target word: walkpath",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "listen target in options once: bin",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "listen options all from places set: bin",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "listen audio speaks target word: bin",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "listen target in options once: snake",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "listen options all from phonics set: snake",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "listen audio speaks target word: snake",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "listen target in options once: helpgarden",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "listen options all from transport set: helpgarden",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "listen audio speaks target word: helpgarden",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "scramble zebra word length>=4, letters only",
+   "pass": true,
+   "detail": "zebra"
+  },
+  {
+   "check": "scramble snake word length>=4, letters only",
+   "pass": true,
+   "detail": "snake"
+  },
+  {
+   "check": "scramble forest word length>=4, letters only",
+   "pass": true,
+   "detail": "forest"
+  },
+  {
+   "check": "scramble rubbish word length>=4, letters only",
+   "pass": true,
+   "detail": "rubbish"
+  },
+  {
+   "check": "scramble animals word length>=4, letters only",
+   "pass": true,
+   "detail": "animals"
+  },
+  {
+   "check": "scramble sock word length>=4, letters only",
+   "pass": true,
+   "detail": "sock"
+  },
+  {
+   "check": "memory set is 6 holiday phrases",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "quiz q1 answer in options once",
+   "pass": true,
+   "detail": "build a tree house"
+  },
+  {
+   "check": "quiz q1 answer_word in answer",
+   "pass": true,
+   "detail": "tree house"
+  },
+  {
+   "check": "quiz q1 options distinct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "quiz q2 answer in options once",
+   "pass": true,
+   "detail": "go camping"
+  },
+  {
+   "check": "quiz q2 answer_word in answer",
+   "pass": true,
+   "detail": "camping"
+  },
+  {
+   "check": "quiz q2 options distinct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "quiz q3 answer in options once",
+   "pass": true,
+   "detail": "build"
+  },
+  {
+   "check": "quiz q3 answer_word in answer",
+   "pass": true,
+   "detail": "build"
+  },
+  {
+   "check": "quiz q3 options distinct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "quiz q4 answer in options once",
+   "pass": true,
+   "detail": "camping"
+  },
+  {
+   "check": "quiz q4 answer_word in answer",
+   "pass": true,
+   "detail": "camping"
+  },
+  {
+   "check": "quiz q4 options distinct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "quiz q5 answer in options once",
+   "pass": true,
+   "detail": "can"
+  },
+  {
+   "check": "quiz q5 answer_word in answer",
+   "pass": true,
+   "detail": "can"
+  },
+  {
+   "check": "quiz q5 options distinct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "quiz q6 answer in options once",
+   "pass": true,
+   "detail": "cousins"
+  },
+  {
+   "check": "quiz q6 answer_word in answer",
+   "pass": true,
+   "detail": "cousins"
+  },
+  {
+   "check": "quiz q6 options distinct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "quiz q7 answer in options once",
+   "pass": true,
+   "detail": "bin"
+  },
+  {
+   "check": "quiz q7 answer_word in answer",
+   "pass": true,
+   "detail": "bin"
+  },
+  {
+   "check": "quiz q7 options distinct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "quiz q8 answer in options once",
+   "pass": true,
+   "detail": "path"
+  },
+  {
+   "check": "quiz q8 answer_word in answer",
+   "pass": true,
+   "detail": "path"
+  },
+  {
+   "check": "quiz q8 options distinct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "quiz q9 answer in options once",
+   "pass": true,
+   "detail": "zebra"
+  },
+  {
+   "check": "quiz q9 answer_word in answer",
+   "pass": true,
+   "detail": "zebra"
+  },
+  {
+   "check": "quiz q9 options distinct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "quiz q10 answer in options once",
+   "pass": true,
+   "detail": "snake"
+  },
+  {
+   "check": "quiz q10 answer_word in answer",
+   "pass": true,
+   "detail": "snake"
+  },
+  {
+   "check": "quiz q10 options distinct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "quiz q11 answer in options once",
+   "pass": true,
+   "detail": "Whisper"
+  },
+  {
+   "check": "quiz q11 answer_word in answer",
+   "pass": true,
+   "detail": "Whisper"
+  },
+  {
+   "check": "quiz q11 options distinct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "quiz q12 answer in options once",
+   "pass": true,
+   "detail": "garden"
+  },
+  {
+   "check": "quiz q12 answer_word in answer",
+   "pass": true,
+   "detail": "garden"
+  },
+  {
+   "check": "quiz q12 options distinct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "quiz q1 pic tree house, answer build a tree house",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "quiz q2 audio go camping, answer go camping",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "quiz q3 can + base verb build (only base form)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "quiz q4 go camping (only go-able option)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "quiz q5 Yes of course you can",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "quiz q6 Misty visit cousins (story)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "quiz q7 rubbish in bin",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "quiz q8 walk on path",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "quiz q9 only zebra has z",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "quiz q10 audio snake, answer snake",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "quiz q11 Whisper learn to swim in story",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "quiz q12 Flash grandma garden in story",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "mode star totals 6+14+6+15+12=53",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "workshop rounds 5 like + 4 doing + 5 spelling = 14",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "builder pools >= play counts",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "vocab check 6, story 6, scramble 6, listen 6, quiz 12",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists w_gocamping",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists x_gocamping",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists w_buildtreehouse",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists x_buildtreehouse",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists w_recycle",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists x_recycle",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists w_forest",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists x_forest",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists w_zebra",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists x_zebra",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists w_ridinglessons",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists x_ridinglessons",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists w_gohiking",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists x_gohiking",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists w_keepscrapbook",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists x_keepscrapbook",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists w_walkpath",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists x_walkpath",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists w_bin",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists x_bin",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists w_snake",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists x_snake",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists w_helpgarden",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists x_helpgarden",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists w_zebra",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists w_snake",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists w_forest",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists w_rubbish",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists w_animals",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists w_sock",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists w_visitcousins",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists w_gohiking",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists w_buildtreehouse",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists w_readcomic",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists w_gocamping",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists w_learnswim",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists w_zebra",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists w_zip",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists w_buzz",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists w_sock",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists w_snake",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists w_sun",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists w_zoo",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clips exist w_/x_ visitcousins",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clips exist w_/x_ gohiking",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clips exist w_/x_ keepscrapbook",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clips exist w_/x_ helpgarden",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clips exist w_/x_ buildtreehouse",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clips exist w_/x_ readcomic",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clips exist w_/x_ learnswim",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clips exist w_/x_ gocamping",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clips exist w_/x_ ridinglessons",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clips exist w_/x_ recycle",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clips exist w_/x_ walkpath",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clips exist w_/x_ takerubbish",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clips exist w_/x_ putinbin",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clips exist w_/x_ learnanimals",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clips exist w_/x_ helpearth",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clips exist w_/x_ rubbish",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clips exist w_/x_ bin",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clips exist w_/x_ path",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clips exist w_/x_ forest",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clips exist w_/x_ park",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clips exist w_/x_ animals",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clips exist w_/x_ zoo",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clips exist w_/x_ zebra",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clips exist w_/x_ zip",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clips exist w_/x_ buzz",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clips exist w_/x_ sun",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clips exist w_/x_ sock",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clips exist w_/x_ snake",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clips exist w_/x_ bus",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clips exist w_/x_ six",
+   "pass": true,
+   "detail": ""
+  }
+ ]
+}

@@ -1,0 +1,400 @@
+{
+ "_summary": {
+  "clips": 97,
+  "active_rms_min": -21.0,
+  "active_rms_max": -20.62,
+  "spread_db": 0.38,
+  "word_rms_spread_db": 0.38,
+  "peak_max_db": -1.81
+ },
+ "clips": {
+  "fb_done": {
+   "active_rms_db": -20.95,
+   "peak_db": -6.82
+  },
+  "fb_try": {
+   "active_rms_db": -20.94,
+   "peak_db": -6.71
+  },
+  "fb_yes": {
+   "active_rms_db": -20.96,
+   "peak_db": -6.07
+  },
+  "p_a": {
+   "active_rms_db": -20.95,
+   "peak_db": -4.67
+  },
+  "p_b": {
+   "active_rms_db": -20.96,
+   "peak_db": -3.17
+  },
+  "p_c": {
+   "active_rms_db": -20.93,
+   "peak_db": -1.92
+  },
+  "p_d": {
+   "active_rms_db": -20.93,
+   "peak_db": -1.84
+  },
+  "s_a1": {
+   "active_rms_db": -20.94,
+   "peak_db": -4.93
+  },
+  "s_a2": {
+   "active_rms_db": -20.99,
+   "peak_db": -4.79
+  },
+  "s_b1": {
+   "active_rms_db": -20.96,
+   "peak_db": -5.54
+  },
+  "s_b2": {
+   "active_rms_db": -20.95,
+   "peak_db": -6.05
+  },
+  "s_b3": {
+   "active_rms_db": -20.95,
+   "peak_db": -3.1
+  },
+  "s_b4": {
+   "active_rms_db": -20.96,
+   "peak_db": -4.7
+  },
+  "s_b5": {
+   "active_rms_db": -20.92,
+   "peak_db": -1.94
+  },
+  "s_b6": {
+   "active_rms_db": -20.95,
+   "peak_db": -4.87
+  },
+  "s_b7": {
+   "active_rms_db": -20.95,
+   "peak_db": -3.36
+  },
+  "s_c1": {
+   "active_rms_db": -20.88,
+   "peak_db": -1.81
+  },
+  "s_c2": {
+   "active_rms_db": -20.95,
+   "peak_db": -6.19
+  },
+  "s_c3": {
+   "active_rms_db": -20.97,
+   "peak_db": -5.46
+  },
+  "s_c4": {
+   "active_rms_db": -20.96,
+   "peak_db": -4.78
+  },
+  "s_c5": {
+   "active_rms_db": -20.95,
+   "peak_db": -4.37
+  },
+  "s_c6": {
+   "active_rms_db": -20.95,
+   "peak_db": -2.63
+  },
+  "s_d1": {
+   "active_rms_db": -20.95,
+   "peak_db": -2.87
+  },
+  "s_d2": {
+   "active_rms_db": -20.96,
+   "peak_db": -5.56
+  },
+  "s_d3": {
+   "active_rms_db": -20.95,
+   "peak_db": -5.94
+  },
+  "s_d4": {
+   "active_rms_db": -20.98,
+   "peak_db": -2.02
+  },
+  "s_d5": {
+   "active_rms_db": -20.96,
+   "peak_db": -4.89
+  },
+  "s_d6": {
+   "active_rms_db": -21.0,
+   "peak_db": -2.7
+  },
+  "s_d7": {
+   "active_rms_db": -20.96,
+   "peak_db": -3.26
+  },
+  "s_d8": {
+   "active_rms_db": -20.96,
+   "peak_db": -3.52
+  },
+  "title": {
+   "active_rms_db": -20.95,
+   "peak_db": -5.68
+  },
+  "w_actually": {
+   "active_rms_db": -20.94,
+   "peak_db": -5.55
+  },
+  "w_believe": {
+   "active_rms_db": -20.95,
+   "peak_db": -3.31
+  },
+  "w_cause": {
+   "active_rms_db": -20.97,
+   "peak_db": -8.67
+  },
+  "w_cool": {
+   "active_rms_db": -20.94,
+   "peak_db": -8.16
+  },
+  "w_create": {
+   "active_rms_db": -20.8,
+   "peak_db": -6.71
+  },
+  "w_creature": {
+   "active_rms_db": -20.95,
+   "peak_db": -7.09
+  },
+  "w_dangerous": {
+   "active_rms_db": -20.84,
+   "peak_db": -6.41
+  },
+  "w_death": {
+   "active_rms_db": -20.92,
+   "peak_db": -6.28
+  },
+  "w_deliver": {
+   "active_rms_db": -20.95,
+   "peak_db": -5.72
+  },
+  "w_drop": {
+   "active_rms_db": -20.76,
+   "peak_db": -8.02
+  },
+  "w_drought": {
+   "active_rms_db": -20.95,
+   "peak_db": -8.8
+  },
+  "w_explode": {
+   "active_rms_db": -20.97,
+   "peak_db": -5.48
+  },
+  "w_flood": {
+   "active_rms_db": -20.62,
+   "peak_db": -7.23
+  },
+  "w_form": {
+   "active_rms_db": -20.63,
+   "peak_db": -6.42
+  },
+  "w_giant": {
+   "active_rms_db": -20.94,
+   "peak_db": -7.76
+  },
+  "w_hailstone": {
+   "active_rms_db": -20.96,
+   "peak_db": -6.67
+  },
+  "w_hole": {
+   "active_rms_db": -20.94,
+   "peak_db": -8.79
+  },
+  "w_hurricane": {
+   "active_rms_db": -20.94,
+   "peak_db": -6.94
+  },
+  "w_hurt": {
+   "active_rms_db": -20.95,
+   "peak_db": -7.78
+  },
+  "w_ice": {
+   "active_rms_db": -20.95,
+   "peak_db": -9.13
+  },
+  "w_increase": {
+   "active_rms_db": -20.95,
+   "peak_db": -6.51
+  },
+  "w_kill": {
+   "active_rms_db": -20.94,
+   "peak_db": -8.68
+  },
+  "w_local": {
+   "active_rms_db": -20.95,
+   "peak_db": -8.71
+  },
+  "w_meter": {
+   "active_rms_db": -20.64,
+   "peak_db": -7.04
+  },
+  "w_mystery": {
+   "active_rms_db": -20.94,
+   "peak_db": -6.35
+  },
+  "w_perhaps": {
+   "active_rms_db": -20.81,
+   "peak_db": -7.35
+  },
+  "w_piece": {
+   "active_rms_db": -20.96,
+   "peak_db": -8.82
+  },
+  "w_plane": {
+   "active_rms_db": -20.94,
+   "peak_db": -6.73
+  },
+  "w_raindrop": {
+   "active_rms_db": -20.95,
+   "peak_db": -7.74
+  },
+  "w_replace": {
+   "active_rms_db": -20.95,
+   "peak_db": -6.28
+  },
+  "w_result_in": {
+   "active_rms_db": -20.97,
+   "peak_db": -5.74
+  },
+  "w_rise": {
+   "active_rms_db": -20.95,
+   "peak_db": -5.55
+  },
+  "w_scientist": {
+   "active_rms_db": -20.96,
+   "peak_db": -4.25
+  },
+  "w_sight": {
+   "active_rms_db": -20.97,
+   "peak_db": -7.04
+  },
+  "w_size": {
+   "active_rms_db": -20.96,
+   "peak_db": -5.85
+  },
+  "w_skeleton": {
+   "active_rms_db": -20.84,
+   "peak_db": -6.0
+  },
+  "w_skull": {
+   "active_rms_db": -20.97,
+   "peak_db": -5.4
+  },
+  "w_speed": {
+   "active_rms_db": -21.0,
+   "peak_db": -6.23
+  },
+  "w_story": {
+   "active_rms_db": -20.96,
+   "peak_db": -7.85
+  },
+  "w_suck_up": {
+   "active_rms_db": -20.98,
+   "peak_db": -6.37
+  },
+  "w_temperature": {
+   "active_rms_db": -20.95,
+   "peak_db": -4.35
+  },
+  "w_thousand": {
+   "active_rms_db": -20.84,
+   "peak_db": -7.17
+  },
+  "w_tornado": {
+   "active_rms_db": -20.95,
+   "peak_db": -6.59
+  },
+  "w_unlucky": {
+   "active_rms_db": -20.95,
+   "peak_db": -6.05
+  },
+  "w_unusual": {
+   "active_rms_db": -20.94,
+   "peak_db": -7.69
+  },
+  "w_warning": {
+   "active_rms_db": -20.95,
+   "peak_db": -7.44
+  },
+  "w_wide": {
+   "active_rms_db": -20.95,
+   "peak_db": -8.56
+  },
+  "w_wildfire": {
+   "active_rms_db": -20.95,
+   "peak_db": -5.2
+  },
+  "x_actually": {
+   "active_rms_db": -20.95,
+   "peak_db": -1.85
+  },
+  "x_creature": {
+   "active_rms_db": -20.99,
+   "peak_db": -4.09
+  },
+  "x_dangerous": {
+   "active_rms_db": -20.95,
+   "peak_db": -2.78
+  },
+  "x_deliver": {
+   "active_rms_db": -20.96,
+   "peak_db": -5.09
+  },
+  "x_drop": {
+   "active_rms_db": -20.95,
+   "peak_db": -5.04
+  },
+  "x_explode": {
+   "active_rms_db": -20.9,
+   "peak_db": -6.97
+  },
+  "x_giant": {
+   "active_rms_db": -20.95,
+   "peak_db": -6.0
+  },
+  "x_hailstone": {
+   "active_rms_db": -20.96,
+   "peak_db": -3.88
+  },
+  "x_increase": {
+   "active_rms_db": -20.95,
+   "peak_db": -1.83
+  },
+  "x_local": {
+   "active_rms_db": -20.97,
+   "peak_db": -3.89
+  },
+  "x_mystery": {
+   "active_rms_db": -20.9,
+   "peak_db": -6.57
+  },
+  "x_skeleton": {
+   "active_rms_db": -20.95,
+   "peak_db": -3.86
+  },
+  "x_skull": {
+   "active_rms_db": -20.95,
+   "peak_db": -5.41
+  },
+  "x_suck_up": {
+   "active_rms_db": -20.95,
+   "peak_db": -6.28
+  },
+  "x_tornado": {
+   "active_rms_db": -20.95,
+   "peak_db": -5.35
+  },
+  "x_unusual": {
+   "active_rms_db": -20.95,
+   "peak_db": -3.58
+  },
+  "x_warning": {
+   "active_rms_db": -20.96,
+   "peak_db": -6.02
+  },
+  "x_wildfire": {
+   "active_rms_db": -20.95,
+   "peak_db": -2.04
+  }
+ }
+}

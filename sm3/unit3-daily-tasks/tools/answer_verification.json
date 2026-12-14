@@ -1,0 +1,1762 @@
+{
+ "total": 351,
+ "pass": 351,
+ "fail": 0,
+ "results": [
+  {
+   "check": "tasks core 8 phrases",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "time 6 clock phrases",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "my-day 6 expansion phrases",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "tasks ids unique",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "tasks example contains word/phrase: tidy up",
+   "pass": true,
+   "detail": "I tidy up my room."
+  },
+  {
+   "check": "tasks icon key present: tidy up",
+   "pass": true,
+   "detail": "tk_tidyup"
+  },
+  {
+   "check": "tasks example contains word/phrase: do the shopping",
+   "pass": true,
+   "detail": "We do the shopping on Saturday."
+  },
+  {
+   "check": "tasks icon key present: do the shopping",
+   "pass": true,
+   "detail": "tk_shopping"
+  },
+  {
+   "check": "tasks example contains word/phrase: take the dog for a walk",
+   "pass": true,
+   "detail": "I take the dog for a walk."
+  },
+  {
+   "check": "tasks icon key present: take the dog for a walk",
+   "pass": true,
+   "detail": "tk_dogwalk"
+  },
+  {
+   "check": "tasks example contains word/phrase: sweep",
+   "pass": true,
+   "detail": "I sweep the floor."
+  },
+  {
+   "check": "tasks icon key present: sweep",
+   "pass": true,
+   "detail": "tk_sweep"
+  },
+  {
+   "check": "tasks example contains word/phrase: cook",
+   "pass": true,
+   "detail": "Dad can cook dinner."
+  },
+  {
+   "check": "tasks icon key present: cook",
+   "pass": true,
+   "detail": "tk_cook"
+  },
+  {
+   "check": "tasks example contains word/phrase: dry the dishes",
+   "pass": true,
+   "detail": "I dry the dishes."
+  },
+  {
+   "check": "tasks icon key present: dry the dishes",
+   "pass": true,
+   "detail": "tk_drydishes"
+  },
+  {
+   "check": "tasks example contains word/phrase: wash up",
+   "pass": true,
+   "detail": "We wash up after dinner."
+  },
+  {
+   "check": "tasks icon key present: wash up",
+   "pass": true,
+   "detail": "tk_washup"
+  },
+  {
+   "check": "tasks example contains word/phrase: feed the dog",
+   "pass": true,
+   "detail": "I feed the dog."
+  },
+  {
+   "check": "tasks icon key present: feed the dog",
+   "pass": true,
+   "detail": "tk_feeddog"
+  },
+  {
+   "check": "time ids unique",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "time example contains word/phrase: eight o'clock",
+   "pass": true,
+   "detail": "It's eight o'clock."
+  },
+  {
+   "check": "time icon key present: eight o'clock",
+   "pass": true,
+   "detail": "ck_800"
+  },
+  {
+   "check": "time example contains word/phrase: quarter past eight",
+   "pass": true,
+   "detail": "It's quarter past eight."
+  },
+  {
+   "check": "time icon key present: quarter past eight",
+   "pass": true,
+   "detail": "ck_815"
+  },
+  {
+   "check": "time example contains word/phrase: half past eight",
+   "pass": true,
+   "detail": "It's half past eight."
+  },
+  {
+   "check": "time icon key present: half past eight",
+   "pass": true,
+   "detail": "ck_830"
+  },
+  {
+   "check": "time example contains word/phrase: quarter to nine",
+   "pass": true,
+   "detail": "It's quarter to nine."
+  },
+  {
+   "check": "time icon key present: quarter to nine",
+   "pass": true,
+   "detail": "ck_845"
+  },
+  {
+   "check": "time example contains word/phrase: quarter past nine",
+   "pass": true,
+   "detail": "It's quarter past nine."
+  },
+  {
+   "check": "time icon key present: quarter past nine",
+   "pass": true,
+   "detail": "ck_915"
+  },
+  {
+   "check": "time example contains word/phrase: half past ten",
+   "pass": true,
+   "detail": "It's half past ten."
+  },
+  {
+   "check": "time icon key present: half past ten",
+   "pass": true,
+   "detail": "ck_1030"
+  },
+  {
+   "check": "actions ids unique",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "actions example contains word/phrase: get up",
+   "pass": true,
+   "detail": "I get up at seven."
+  },
+  {
+   "check": "actions icon key present: get up",
+   "pass": true,
+   "detail": "act_getup"
+  },
+  {
+   "check": "actions example contains word/phrase: have breakfast",
+   "pass": true,
+   "detail": "I have breakfast at home."
+  },
+  {
+   "check": "actions icon key present: have breakfast",
+   "pass": true,
+   "detail": "act_breakfast"
+  },
+  {
+   "check": "actions example contains word/phrase: go to school",
+   "pass": true,
+   "detail": "I go to school by bus."
+  },
+  {
+   "check": "actions icon key present: go to school",
+   "pass": true,
+   "detail": "act_school"
+  },
+  {
+   "check": "actions example contains word/phrase: do my homework",
+   "pass": true,
+   "detail": "I do my homework after school."
+  },
+  {
+   "check": "actions icon key present: do my homework",
+   "pass": true,
+   "detail": "act_homework"
+  },
+  {
+   "check": "actions example contains word/phrase: have a shower",
+   "pass": true,
+   "detail": "I have a shower at night."
+  },
+  {
+   "check": "actions icon key present: have a shower",
+   "pass": true,
+   "detail": "act_shower"
+  },
+  {
+   "check": "actions example contains word/phrase: go to bed",
+   "pass": true,
+   "detail": "I go to bed at nine."
+  },
+  {
+   "check": "actions icon key present: go to bed",
+   "pass": true,
+   "detail": "act_bed"
+  },
+  {
+   "check": "phonics ids unique",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "phonics example contains word/phrase: fan",
+   "pass": true,
+   "detail": "The fan is on the table."
+  },
+  {
+   "check": "phonics icon key present: fan",
+   "pass": true,
+   "detail": "ph_fan"
+  },
+  {
+   "check": "phonics example contains word/phrase: fish",
+   "pass": true,
+   "detail": "The fish is in the water."
+  },
+  {
+   "check": "phonics icon key present: fish",
+   "pass": true,
+   "detail": "ph_fish"
+  },
+  {
+   "check": "phonics example contains word/phrase: leaf",
+   "pass": true,
+   "detail": "The leaf is green."
+  },
+  {
+   "check": "phonics icon key present: leaf",
+   "pass": true,
+   "detail": "ph_leaf"
+  },
+  {
+   "check": "phonics example contains word/phrase: roof",
+   "pass": true,
+   "detail": "The cat is on the roof."
+  },
+  {
+   "check": "phonics icon key present: roof",
+   "pass": true,
+   "detail": "ph_roof"
+  },
+  {
+   "check": "phonics example contains word/phrase: van",
+   "pass": true,
+   "detail": "The van is blue."
+  },
+  {
+   "check": "phonics icon key present: van",
+   "pass": true,
+   "detail": "ph_van"
+  },
+  {
+   "check": "phonics example contains word/phrase: vet",
+   "pass": true,
+   "detail": "The vet helps the dog."
+  },
+  {
+   "check": "phonics icon key present: vet",
+   "pass": true,
+   "detail": "ph_vet"
+  },
+  {
+   "check": "phonics example contains word/phrase: seven",
+   "pass": true,
+   "detail": "I get up at seven."
+  },
+  {
+   "check": "phonics icon key present: seven",
+   "pass": true,
+   "detail": "ph_seven"
+  },
+  {
+   "check": "phonics example contains word/phrase: river",
+   "pass": true,
+   "detail": "The river is long."
+  },
+  {
+   "check": "phonics icon key present: river",
+   "pass": true,
+   "detail": "ph_river"
+  },
+  {
+   "check": "phonics 8 words = 4 f + 4 v",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "phonics fan pattern f /f/",
+   "pass": true,
+   "detail": "f /f/"
+  },
+  {
+   "check": "phonics fan contains letter f",
+   "pass": true,
+   "detail": "fan"
+  },
+  {
+   "check": "phonics fish pattern f /f/",
+   "pass": true,
+   "detail": "f /f/"
+  },
+  {
+   "check": "phonics fish contains letter f",
+   "pass": true,
+   "detail": "fish"
+  },
+  {
+   "check": "phonics leaf pattern f /f/",
+   "pass": true,
+   "detail": "f /f/"
+  },
+  {
+   "check": "phonics leaf contains letter f",
+   "pass": true,
+   "detail": "leaf"
+  },
+  {
+   "check": "phonics roof pattern f /f/",
+   "pass": true,
+   "detail": "f /f/"
+  },
+  {
+   "check": "phonics roof contains letter f",
+   "pass": true,
+   "detail": "roof"
+  },
+  {
+   "check": "phonics van pattern v /v/",
+   "pass": true,
+   "detail": "v /v/"
+  },
+  {
+   "check": "phonics van contains letter v",
+   "pass": true,
+   "detail": "van"
+  },
+  {
+   "check": "phonics vet pattern v /v/",
+   "pass": true,
+   "detail": "v /v/"
+  },
+  {
+   "check": "phonics vet contains letter v",
+   "pass": true,
+   "detail": "vet"
+  },
+  {
+   "check": "phonics seven pattern v /v/",
+   "pass": true,
+   "detail": "v /v/"
+  },
+  {
+   "check": "phonics seven contains letter v",
+   "pass": true,
+   "detail": "seven"
+  },
+  {
+   "check": "phonics river pattern v /v/",
+   "pass": true,
+   "detail": "v /v/"
+  },
+  {
+   "check": "phonics river contains letter v",
+   "pass": true,
+   "detail": "river"
+  },
+  {
+   "check": "spelling fan answer in options once",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "spelling fan options distinct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "spelling fan pattern label correct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "spelling fan rule names the answer word",
+   "pass": true,
+   "detail": "fan — f /f/, like fish and leaf."
+  },
+  {
+   "check": "spelling distractor 'van' not same-sound/inappropriate",
+   "pass": true,
+   "detail": "van"
+  },
+  {
+   "check": "spelling distractor 'fen' not same-sound/inappropriate",
+   "pass": true,
+   "detail": "fen"
+  },
+  {
+   "check": "spelling fish answer in options once",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "spelling fish options distinct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "spelling fish pattern label correct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "spelling fish rule names the answer word",
+   "pass": true,
+   "detail": "fish — f /f/, like fan and roof."
+  },
+  {
+   "check": "spelling distractor 'vish' not same-sound/inappropriate",
+   "pass": true,
+   "detail": "vish"
+  },
+  {
+   "check": "spelling distractor 'fesh' not same-sound/inappropriate",
+   "pass": true,
+   "detail": "fesh"
+  },
+  {
+   "check": "spelling leaf answer in options once",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "spelling leaf options distinct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "spelling leaf pattern label correct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "spelling leaf rule names the answer word",
+   "pass": true,
+   "detail": "leaf — f /f/ at the end, like roof."
+  },
+  {
+   "check": "spelling distractor 'leav' not same-sound/inappropriate",
+   "pass": true,
+   "detail": "leav"
+  },
+  {
+   "check": "spelling distractor 'leef' not same-sound/inappropriate",
+   "pass": true,
+   "detail": "leef"
+  },
+  {
+   "check": "spelling roof answer in options once",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "spelling roof options distinct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "spelling roof pattern label correct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "spelling roof rule names the answer word",
+   "pass": true,
+   "detail": "roof — f /f/ at the end, like leaf."
+  },
+  {
+   "check": "spelling distractor 'roov' not same-sound/inappropriate",
+   "pass": true,
+   "detail": "roov"
+  },
+  {
+   "check": "spelling distractor 'ruff' not same-sound/inappropriate",
+   "pass": true,
+   "detail": "ruff"
+  },
+  {
+   "check": "spelling van answer in options once",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "spelling van options distinct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "spelling van pattern label correct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "spelling van rule names the answer word",
+   "pass": true,
+   "detail": "van — v /v/, like vet and river."
+  },
+  {
+   "check": "spelling distractor 'fan' not same-sound/inappropriate",
+   "pass": true,
+   "detail": "fan"
+  },
+  {
+   "check": "spelling distractor 'vun' not same-sound/inappropriate",
+   "pass": true,
+   "detail": "vun"
+  },
+  {
+   "check": "spelling vet answer in options once",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "spelling vet options distinct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "spelling vet pattern label correct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "spelling vet rule names the answer word",
+   "pass": true,
+   "detail": "vet — v /v/, like van and seven."
+  },
+  {
+   "check": "spelling distractor 'fet' not same-sound/inappropriate",
+   "pass": true,
+   "detail": "fet"
+  },
+  {
+   "check": "spelling distractor 'vit' not same-sound/inappropriate",
+   "pass": true,
+   "detail": "vit"
+  },
+  {
+   "check": "spelling seven answer in options once",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "spelling seven options distinct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "spelling seven pattern label correct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "spelling seven rule names the answer word",
+   "pass": true,
+   "detail": "seven — v /v/ in the middle, like river."
+  },
+  {
+   "check": "spelling distractor 'sefen' not same-sound/inappropriate",
+   "pass": true,
+   "detail": "sefen"
+  },
+  {
+   "check": "spelling distractor 'sevun' not same-sound/inappropriate",
+   "pass": true,
+   "detail": "sevun"
+  },
+  {
+   "check": "spelling river answer in options once",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "spelling river options distinct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "spelling river pattern label correct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "spelling river rule names the answer word",
+   "pass": true,
+   "detail": "river — v /v/ in the middle, like seven."
+  },
+  {
+   "check": "spelling distractor 'rifer' not same-sound/inappropriate",
+   "pass": true,
+   "detail": "rifer"
+  },
+  {
+   "check": "spelling distractor 'rivver' not same-sound/inappropriate",
+   "pass": true,
+   "detail": "rivver"
+  },
+  {
+   "check": "time builder reconstructs: 'It's eight o'clock.'",
+   "pass": true,
+   "detail": "It's eight o'clock."
+  },
+  {
+   "check": "time builder pic clock matches phrase: 'It's eight o'clock.'",
+   "pass": true,
+   "detail": "ck_800"
+  },
+  {
+   "check": "time builder distractor not in sentence: 'It's eight o'clock.'",
+   "pass": true,
+   "detail": "half"
+  },
+  {
+   "check": "time builder reconstructs: 'It's half past eight.'",
+   "pass": true,
+   "detail": "It's half past eight."
+  },
+  {
+   "check": "time builder pic clock matches phrase: 'It's half past eight.'",
+   "pass": true,
+   "detail": "ck_830"
+  },
+  {
+   "check": "time builder distractor not in sentence: 'It's half past eight.'",
+   "pass": true,
+   "detail": "quarter"
+  },
+  {
+   "check": "time builder reconstructs: 'It's quarter past eight.'",
+   "pass": true,
+   "detail": "It's quarter past eight."
+  },
+  {
+   "check": "time builder pic clock matches phrase: 'It's quarter past eight.'",
+   "pass": true,
+   "detail": "ck_815"
+  },
+  {
+   "check": "time builder distractor not in sentence: 'It's quarter past eight.'",
+   "pass": true,
+   "detail": "to"
+  },
+  {
+   "check": "time builder reconstructs: 'It's quarter to nine.'",
+   "pass": true,
+   "detail": "It's quarter to nine."
+  },
+  {
+   "check": "time builder pic clock matches phrase: 'It's quarter to nine.'",
+   "pass": true,
+   "detail": "ck_845"
+  },
+  {
+   "check": "time builder distractor not in sentence: 'It's quarter to nine.'",
+   "pass": true,
+   "detail": "past"
+  },
+  {
+   "check": "time builder reconstructs: 'It's quarter past nine.'",
+   "pass": true,
+   "detail": "It's quarter past nine."
+  },
+  {
+   "check": "time builder pic clock matches phrase: 'It's quarter past nine.'",
+   "pass": true,
+   "detail": "ck_915"
+  },
+  {
+   "check": "time builder distractor not in sentence: 'It's quarter past nine.'",
+   "pass": true,
+   "detail": "half"
+  },
+  {
+   "check": "time builder reconstructs: 'It's half past ten.'",
+   "pass": true,
+   "detail": "It's half past ten."
+  },
+  {
+   "check": "time builder pic clock matches phrase: 'It's half past ten.'",
+   "pass": true,
+   "detail": "ck_1030"
+  },
+  {
+   "check": "time builder distractor not in sentence: 'It's half past ten.'",
+   "pass": true,
+   "detail": "quarter"
+  },
+  {
+   "check": "adverb builder reconstructs: 'I always tidy up.'",
+   "pass": true,
+   "detail": "I always tidy up."
+  },
+  {
+   "check": "adverb builder exactly one adverb '['always']': 'I always tidy up.'",
+   "pass": true,
+   "detail": "['always']"
+  },
+  {
+   "check": "adverb builder adverb before main verb: 'I always tidy up.'",
+   "pass": true,
+   "detail": "['i', 'always', 'tidy', 'up', '.']"
+  },
+  {
+   "check": "adverb builder distractor is another adverb not in sentence: 'I always tidy up.'",
+   "pass": true,
+   "detail": "never"
+  },
+  {
+   "check": "adverb builder pic matches task: 'I always tidy up.'",
+   "pass": true,
+   "detail": "tk_tidyup"
+  },
+  {
+   "check": "adverb builder reconstructs: 'She usually cooks dinner.'",
+   "pass": true,
+   "detail": "She usually cooks dinner."
+  },
+  {
+   "check": "adverb builder exactly one adverb '['usually']': 'She usually cooks dinner.'",
+   "pass": true,
+   "detail": "['usually']"
+  },
+  {
+   "check": "adverb builder adverb before main verb: 'She usually cooks dinner.'",
+   "pass": true,
+   "detail": "['she', 'usually', 'cooks', 'dinner', '.']"
+  },
+  {
+   "check": "adverb builder distractor is another adverb not in sentence: 'She usually cooks dinner.'",
+   "pass": true,
+   "detail": "sometimes"
+  },
+  {
+   "check": "adverb builder pic matches task: 'She usually cooks dinner.'",
+   "pass": true,
+   "detail": "tk_cook"
+  },
+  {
+   "check": "adverb builder reconstructs: 'He sometimes sweeps the floor.'",
+   "pass": true,
+   "detail": "He sometimes sweeps the floor."
+  },
+  {
+   "check": "adverb builder exactly one adverb '['sometimes']': 'He sometimes sweeps the floor.'",
+   "pass": true,
+   "detail": "['sometimes']"
+  },
+  {
+   "check": "adverb builder adverb before main verb: 'He sometimes sweeps the floor.'",
+   "pass": true,
+   "detail": "['he', 'sometimes', 'sweeps', 'the', 'floor', '.']"
+  },
+  {
+   "check": "adverb builder distractor is another adverb not in sentence: 'He sometimes sweeps the floor.'",
+   "pass": true,
+   "detail": "always"
+  },
+  {
+   "check": "adverb builder pic matches task: 'He sometimes sweeps the floor.'",
+   "pass": true,
+   "detail": "tk_sweep"
+  },
+  {
+   "check": "adverb builder reconstructs: 'Dad usually does the shopping.'",
+   "pass": true,
+   "detail": "Dad usually does the shopping."
+  },
+  {
+   "check": "adverb builder exactly one adverb '['usually']': 'Dad usually does the shopping.'",
+   "pass": true,
+   "detail": "['usually']"
+  },
+  {
+   "check": "adverb builder adverb before main verb: 'Dad usually does the shopping.'",
+   "pass": true,
+   "detail": "['dad', 'usually', 'does', 'the', 'shopping', '.']"
+  },
+  {
+   "check": "adverb builder distractor is another adverb not in sentence: 'Dad usually does the shopping.'",
+   "pass": true,
+   "detail": "never"
+  },
+  {
+   "check": "adverb builder pic matches task: 'Dad usually does the shopping.'",
+   "pass": true,
+   "detail": "tk_shopping"
+  },
+  {
+   "check": "adverb builder reconstructs: 'Lucy always feeds the dog.'",
+   "pass": true,
+   "detail": "Lucy always feeds the dog."
+  },
+  {
+   "check": "adverb builder exactly one adverb '['always']': 'Lucy always feeds the dog.'",
+   "pass": true,
+   "detail": "['always']"
+  },
+  {
+   "check": "adverb builder adverb before main verb: 'Lucy always feeds the dog.'",
+   "pass": true,
+   "detail": "['lucy', 'always', 'feeds', 'the', 'dog', '.']"
+  },
+  {
+   "check": "adverb builder distractor is another adverb not in sentence: 'Lucy always feeds the dog.'",
+   "pass": true,
+   "detail": "sometimes"
+  },
+  {
+   "check": "adverb builder pic matches task: 'Lucy always feeds the dog.'",
+   "pass": true,
+   "detail": "tk_feeddog"
+  },
+  {
+   "check": "adverb builders cover always/usually/sometimes",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "story scenes 6",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "story p1 answer in options once",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "story p1 options distinct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "story p1 answer_word in answer",
+   "pass": true,
+   "detail": "village"
+  },
+  {
+   "check": "story p1 answer_word supported by page text",
+   "pass": true,
+   "detail": "village"
+  },
+  {
+   "check": "story p1 3 lines + question present",
+   "pass": true,
+   "detail": "Where are Ben and Lucy?"
+  },
+  {
+   "check": "story p2 answer in options once",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "story p2 options distinct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "story p2 answer_word in answer",
+   "pass": true,
+   "detail": "Lucy"
+  },
+  {
+   "check": "story p2 answer_word supported by page text",
+   "pass": true,
+   "detail": "Lucy"
+  },
+  {
+   "check": "story p2 3 lines + question present",
+   "pass": true,
+   "detail": "Who tidies up the rubbish?"
+  },
+  {
+   "check": "story p3 answer in options once",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "story p3 options distinct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "story p3 answer_word in answer",
+   "pass": true,
+   "detail": "quarter past nine"
+  },
+  {
+   "check": "story p3 answer_word supported by page text",
+   "pass": true,
+   "detail": "quarter past nine"
+  },
+  {
+   "check": "story p3 3 lines + question present",
+   "pass": true,
+   "detail": "What time is it?"
+  },
+  {
+   "check": "story p4 answer in options once",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "story p4 options distinct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "story p4 answer_word in answer",
+   "pass": true,
+   "detail": "bush"
+  },
+  {
+   "check": "story p4 answer_word supported by page text",
+   "pass": true,
+   "detail": "bush"
+  },
+  {
+   "check": "story p4 3 lines + question present",
+   "pass": true,
+   "detail": "Where is Horax hiding?"
+  },
+  {
+   "check": "story p5 answer in options once",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "story p5 options distinct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "story p5 answer_word in answer",
+   "pass": true,
+   "detail": "half past ten"
+  },
+  {
+   "check": "story p5 answer_word supported by page text",
+   "pass": true,
+   "detail": "half past ten"
+  },
+  {
+   "check": "story p5 3 lines + question present",
+   "pass": true,
+   "detail": "What time do Horax and Zelda go home?"
+  },
+  {
+   "check": "story p6 answer in options once",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "story p6 options distinct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "story p6 answer_word in answer",
+   "pass": true,
+   "detail": "letter F"
+  },
+  {
+   "check": "story p6 answer_word supported by page text",
+   "pass": true,
+   "detail": "letter F"
+  },
+  {
+   "check": "story p6 3 lines + question present",
+   "pass": true,
+   "detail": "What letter does Lucy find?"
+  },
+  {
+   "check": "story verified element present: in the village",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "story verified element present: letter in the village",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "story verified element present: tidies up the rubbish",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "story verified element present: rubbish bin first",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "story verified element present: under the table",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "story verified element present: quarter past nine",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "story verified element present: ben is tired",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "story verified element present: look in the morning",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "story verified element present: hiding behind the bush",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "story verified element present: zelda doesn't like the village",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "story verified element present: look after dark",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "story verified element present: don't find the letter",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "story verified element present: half past ten",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "story verified element present: turns the table over",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "story verified element present: finds the letter on the table",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "story verified element present: letter f",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "vocabcheck target in options once: sweep",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "vocabcheck options all from tasks category: sweep",
+   "pass": true,
+   "detail": "['sweep', 'cook', 'washup', 'tidyup']"
+  },
+  {
+   "check": "vocabcheck audio speaks target word: sweep",
+   "pass": true,
+   "detail": "sweep"
+  },
+  {
+   "check": "vocabcheck target in options once: dogwalk",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "vocabcheck options all from tasks category: dogwalk",
+   "pass": true,
+   "detail": "['dogwalk', 'feeddog', 'shopping', 'drydishes']"
+  },
+  {
+   "check": "vocabcheck audio speaks target word: dogwalk",
+   "pass": true,
+   "detail": "take the dog for a walk"
+  },
+  {
+   "check": "vocabcheck target in options once: time830",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "vocabcheck options all from time category: time830",
+   "pass": true,
+   "detail": "['time830', 'time800', 'time815', 'time845']"
+  },
+  {
+   "check": "vocabcheck audio speaks target word: time830",
+   "pass": true,
+   "detail": "half past eight"
+  },
+  {
+   "check": "vocabcheck target in options once: feeddog",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "vocabcheck options all from tasks category: feeddog",
+   "pass": true,
+   "detail": "['feeddog', 'dogwalk', 'tidyup', 'cook']"
+  },
+  {
+   "check": "vocabcheck audio speaks target word: feeddog",
+   "pass": true,
+   "detail": "feed the dog"
+  },
+  {
+   "check": "vocabcheck target in options once: fan",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "vocabcheck options all from phonics category: fan",
+   "pass": true,
+   "detail": "['fan', 'van', 'leaf', 'river']"
+  },
+  {
+   "check": "vocabcheck audio speaks target word: fan",
+   "pass": true,
+   "detail": "fan"
+  },
+  {
+   "check": "vocabcheck target in options once: time845",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "vocabcheck options all from time category: time845",
+   "pass": true,
+   "detail": "['time845', 'time915', 'time1030', 'time800']"
+  },
+  {
+   "check": "vocabcheck audio speaks target word: time845",
+   "pass": true,
+   "detail": "quarter to nine"
+  },
+  {
+   "check": "listen target in options once: cook",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "listen options all from tasks category: cook",
+   "pass": true,
+   "detail": "['cook', 'sweep', 'tidyup', 'washup']"
+  },
+  {
+   "check": "listen audio speaks target word: cook",
+   "pass": true,
+   "detail": "cook"
+  },
+  {
+   "check": "listen target in options once: washup",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "listen options all from tasks category: washup",
+   "pass": true,
+   "detail": "['washup', 'drydishes', 'cook', 'shopping']"
+  },
+  {
+   "check": "listen audio speaks target word: washup",
+   "pass": true,
+   "detail": "wash up"
+  },
+  {
+   "check": "listen target in options once: time815",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "listen options all from time category: time815",
+   "pass": true,
+   "detail": "['time815', 'time845', 'time830', 'time915']"
+  },
+  {
+   "check": "listen audio speaks target word: time815",
+   "pass": true,
+   "detail": "quarter past eight"
+  },
+  {
+   "check": "listen target in options once: van",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "listen options all from phonics category: van",
+   "pass": true,
+   "detail": "['van', 'fan', 'vet', 'fish']"
+  },
+  {
+   "check": "listen audio speaks target word: van",
+   "pass": true,
+   "detail": "van"
+  },
+  {
+   "check": "listen target in options once: drydishes",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "listen options all from tasks category: drydishes",
+   "pass": true,
+   "detail": "['drydishes', 'washup', 'feeddog', 'tidyup']"
+  },
+  {
+   "check": "listen audio speaks target word: drydishes",
+   "pass": true,
+   "detail": "dry the dishes"
+  },
+  {
+   "check": "listen target in options once: shopping",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "listen options all from tasks category: shopping",
+   "pass": true,
+   "detail": "['shopping', 'dogwalk', 'cook', 'sweep']"
+  },
+  {
+   "check": "listen audio speaks target word: shopping",
+   "pass": true,
+   "detail": "do the shopping"
+  },
+  {
+   "check": "scramble sweep word length>=4, letters only",
+   "pass": true,
+   "detail": "sweep"
+  },
+  {
+   "check": "scramble cook word length>=4, letters only",
+   "pass": true,
+   "detail": "cook"
+  },
+  {
+   "check": "scramble river word length>=4, letters only",
+   "pass": true,
+   "detail": "river"
+  },
+  {
+   "check": "scramble seven word length>=4, letters only",
+   "pass": true,
+   "detail": "seven"
+  },
+  {
+   "check": "scramble leaf word length>=4, letters only",
+   "pass": true,
+   "detail": "leaf"
+  },
+  {
+   "check": "scramble roof word length>=4, letters only",
+   "pass": true,
+   "detail": "roof"
+  },
+  {
+   "check": "memory set is 6 task phrases",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "quiz q1 answer in options once",
+   "pass": true,
+   "detail": "sweep"
+  },
+  {
+   "check": "quiz q1 answer_word in answer",
+   "pass": true,
+   "detail": "sweep"
+  },
+  {
+   "check": "quiz q1 options distinct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "quiz q2 answer in options once",
+   "pass": true,
+   "detail": "feed the dog"
+  },
+  {
+   "check": "quiz q2 answer_word in answer",
+   "pass": true,
+   "detail": "feed the dog"
+  },
+  {
+   "check": "quiz q2 options distinct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "quiz q3 answer in options once",
+   "pass": true,
+   "detail": "It's half past eight."
+  },
+  {
+   "check": "quiz q3 answer_word in answer",
+   "pass": true,
+   "detail": "half past eight"
+  },
+  {
+   "check": "quiz q3 options distinct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "quiz q4 answer in options once",
+   "pass": true,
+   "detail": "to"
+  },
+  {
+   "check": "quiz q4 answer_word in answer",
+   "pass": true,
+   "detail": "to"
+  },
+  {
+   "check": "quiz q4 options distinct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "quiz q5 answer in options once",
+   "pass": true,
+   "detail": "always"
+  },
+  {
+   "check": "quiz q5 answer_word in answer",
+   "pass": true,
+   "detail": "always"
+  },
+  {
+   "check": "quiz q5 options distinct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "quiz q6 answer in options once",
+   "pass": true,
+   "detail": "washes"
+  },
+  {
+   "check": "quiz q6 answer_word in answer",
+   "pass": true,
+   "detail": "washes"
+  },
+  {
+   "check": "quiz q6 options distinct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "quiz q7 answer in options once",
+   "pass": true,
+   "detail": "does"
+  },
+  {
+   "check": "quiz q7 answer_word in answer",
+   "pass": true,
+   "detail": "does"
+  },
+  {
+   "check": "quiz q7 options distinct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "quiz q8 answer in options once",
+   "pass": true,
+   "detail": "van"
+  },
+  {
+   "check": "quiz q8 answer_word in answer",
+   "pass": true,
+   "detail": "van"
+  },
+  {
+   "check": "quiz q8 options distinct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "quiz q9 answer in options once",
+   "pass": true,
+   "detail": "river"
+  },
+  {
+   "check": "quiz q9 answer_word in answer",
+   "pass": true,
+   "detail": "river"
+  },
+  {
+   "check": "quiz q9 options distinct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "quiz q10 answer in options once",
+   "pass": true,
+   "detail": "Lucy."
+  },
+  {
+   "check": "quiz q10 answer_word in answer",
+   "pass": true,
+   "detail": "Lucy"
+  },
+  {
+   "check": "quiz q10 options distinct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "quiz q11 answer in options once",
+   "pass": true,
+   "detail": "It's quarter to nine."
+  },
+  {
+   "check": "quiz q11 answer_word in answer",
+   "pass": true,
+   "detail": "quarter to nine"
+  },
+  {
+   "check": "quiz q11 options distinct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "quiz q12 answer in options once",
+   "pass": true,
+   "detail": "The letter F."
+  },
+  {
+   "check": "quiz q12 answer_word in answer",
+   "pass": true,
+   "detail": "letter F"
+  },
+  {
+   "check": "quiz q12 options distinct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "quiz q1 pic is sweep, answer sweep",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "quiz q2 audio feed the dog, answer feed the dog",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "quiz q3 clock 8:30 answer half past eight",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "quiz q4 quarter to nine (to, not past/half)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "quiz q5 every day -> always only",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "quiz q6 she never washes (3rd person -es only)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "quiz q7 dad usually does the shopping",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "quiz q8 only van has v /v/",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "quiz q9 audio river, answer river",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "quiz q10 Lucy tidies up the rubbish (story)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "quiz q11 clock 8:45 answer quarter to nine",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "quiz q12 Lucy finds the letter F (story)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "mode star totals 6+14+6+15+12=53",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "workshop rounds 5 time + 4 adverb + 5 spelling = 14",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "builder pools >= play counts",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "vocab check 6, story 6, scramble 6, listen 6, quiz 12",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "games stars scramble6+memory3+listen6=15",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "build_clips = 226",
+   "pass": true,
+   "detail": "226"
+  },
+  {
+   "check": "manifest keys == clip keys",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "manifest texts == clip texts",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "every clip mp3 exists on disk",
+   "pass": true,
+   "detail": "[]"
+  },
+  {
+   "check": "clip exists x_sweep",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists x_dogwalk",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists x_time830",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists x_feeddog",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists x_fan",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists x_time845",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists x_cook",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists x_washup",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists x_time815",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists x_van",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists x_drydishes",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists x_shopping",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists w_sweep",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists w_cook",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists w_river",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists w_seven",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists w_leaf",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists w_roof",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists w_tidyup",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists w_sweep",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists w_cook",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists w_washup",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists w_feeddog",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists w_dogwalk",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists w_fan",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists w_fish",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists w_leaf",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists w_roof",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists w_van",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists w_vet",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists w_seven",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists w_river",
+   "pass": true,
+   "detail": ""
+  }
+ ]
+}
