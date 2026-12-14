@@ -486,8 +486,7 @@ button.w{background:#ffe9a8;border:0;border-bottom:2px solid #ffb703;border-radi
 .finish{text-align:center}.finish img{width:80px;height:80px;object-fit:contain}
 footer{text-align:center;padding:22px 16px 30px;color:#173f52}
 footer img{width:72px;height:72px;object-fit:contain}
-.hero-icons{display:flex;justify-content:center;gap:14px;margin-top:8px}
-.hero-icons svg{width:56px;height:56px}
+.hero-scene{max-width:420px;margin:10px auto 2px}.hero-scene svg{width:100%;height:auto;display:block;border-radius:18px;box-shadow:0 6px 18px rgba(23,63,82,.18)}
 .modecards{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:12px 0}
 .modecard{background:#fff;border:2px solid #a8d8ee;border-radius:16px;padding:16px 12px;text-align:left;cursor:pointer;font-size:16px}
 .modecard b{display:block;font-size:18px;margin-bottom:4px}.modecard span{color:#5a7a8a;font-size:13px;line-height:1.5}
@@ -628,7 +627,7 @@ def build():
 <header>
 <div class="brand"><img src="assets/mascot.png" alt="LumiStone mascot"><span>LumiStone 光石语言学苑</span></div>
 <h1>🧊 Who Killed the Iceman?</h1><p>Reading Explorer 2 · Unit 3B · History Detectives</p>
-<div class="hero-icons">__MOUNTAIN____ICE____AXE__</div>
+<div class="hero-scene"><svg viewBox="0 0 360 170" role="img" aria-label="Alpine glacier scene with Ötzi copper axe"><defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#dff2fa"/><stop offset="1" stop-color="#a8d8ee"/></linearGradient><linearGradient id="ice" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#bfe3f2"/></linearGradient><radialGradient id="glow" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#ffd166" stop-opacity=".55"/><stop offset="1" stop-color="#ffd166" stop-opacity="0"/></radialGradient></defs><rect width="360" height="170" rx="18" fill="url(#sky)"/><circle cx="306" cy="34" r="17" fill="#ffd166"/><circle cx="306" cy="34" r="26" fill="none" stroke="#ffd166" stroke-opacity=".45" stroke-width="5"/><path d="M0 118 L58 52 L96 92 L138 38 L188 96 L226 58 L282 112 L360 70 L360 170 L0 170Z" fill="#7fb8d4"/><path d="M138 38 L158 62 L146 70 L136 60 L124 68Z" fill="#fff"/><path d="M58 52 L72 68 L62 74 L52 66 L44 72Z" fill="#fff"/><path d="M226 58 L238 72 L229 77 L220 70Z" fill="#fff"/><path d="M0 132 Q90 112 180 128 T360 124 L360 170 L0 170Z" fill="url(#ice)"/><path d="M18 148 Q70 138 118 146 M210 152 Q268 142 330 150" stroke="#8fc9e4" stroke-width="3" fill="none" stroke-linecap="round"/><ellipse cx="252" cy="128" rx="52" ry="34" fill="url(#glow)"/><g transform="rotate(18 252 118)"><rect x="247" y="66" width="10" height="78" rx="5" fill="#8a5a2b"/><path d="M246 62 L286 52 C298 66 300 84 292 100 L248 92 C242 82 242 71 246 62Z" fill="#c97b4a" stroke="#8a4a1f" stroke-width="3"/><path d="M288 60 C294 70 295 84 290 96" stroke="#f2c49b" stroke-width="4" fill="none" stroke-linecap="round"/></g><path d="M226 146 l10-6 8 7 12-4" stroke="#5aa7c7" stroke-width="3" fill="none" stroke-linecap="round"/><g fill="#fff"><circle cx="42" cy="30" r="3"/><circle cx="96" cy="20" r="2.5"/><circle cx="176" cy="28" r="3"/><circle cx="214" cy="16" r="2.5"/><circle cx="330" cy="86" r="2.5"/><circle cx="24" cy="76" r="2.5"/></g><g stroke="#fff" stroke-width="2.4" stroke-linecap="round"><path d="M112 44v16M104 52h16M106 46l12 12M118 46l-12 12"/></g></svg></div>
 <div class="stars">⭐ <span id="starnum">0</span> / <span id="startotal">70</span></div></header>
 <div id="diag">正在加载训练程序…如果长时间停在这里，请截图发给老师。</div>
 <nav>
