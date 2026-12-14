@@ -39,78 +39,6 @@
   "dur_ok": true,
   "min_duration": 4.08
  },
- "s_b1": {
-  "intended": "Scientists believe Oetzi was an important person in his society.",
-  "heard": "Scientists believe Otzi was an important person in his society.",
-  "pass": true,
-  "duration": 4.89,
-  "dur_ok": true,
-  "min_duration": 2.4
- },
- "s_b2": {
-  "intended": "Examinations of his teeth and skull tell us that he was not a young man.",
-  "heard": "Examinations of his teeth and skull tell us that he was not a young man.",
-  "pass": true,
-  "duration": 5.08,
-  "dur_ok": true,
-  "min_duration": 3.6
- },
- "s_b3": {
-  "intended": "His arms were not the arms of a laborer.",
-  "heard": "His arms were not the arms of a laborer.",
-  "pass": true,
-  "duration": 3.14,
-  "dur_ok": true,
-  "min_duration": 2.16
- },
- "s_b4": {
-  "intended": "The things he carried also tell us about who he was.",
-  "heard": "The things he carried also tell us about who he was.",
-  "pass": true,
-  "duration": 3.63,
-  "dur_ok": true,
-  "min_duration": 2.64
- },
- "s_b5": {
-  "intended": "His knife was made of stone, but he carried a copper ax.",
-  "heard": "His knife was made of stone, but he carried a copper axe.",
-  "pass": true,
-  "duration": 3.93,
-  "dur_ok": true,
-  "min_duration": 2.88
- },
- "s_b6": {
-  "intended": "This was a valuable tool in Oetzi's time and implies that he was a wealthy man.",
-  "heard": "This was a valuable tool in Otzi's time and implies that he was a wealthy man.",
-  "pass": true,
-  "duration": 5.83,
-  "dur_ok": true,
-  "min_duration": 3.84
- },
- "s_b7": {
-  "intended": "He may have been a local leader.",
-  "heard": "He may have been a local leader.",
-  "pass": true,
-  "duration": 2.22,
-  "dur_ok": true,
-  "min_duration": 1.68
- },
- "s_b8": {
-  "intended": "A fire-starting kit was discovered with him, so we know he could make fire.",
-  "heard": "A fire starting kit was discovered with him, so we know he could make fire.",
-  "pass": true,
-  "duration": 4.89,
-  "dur_ok": true,
-  "min_duration": 3.36
- },
- "s_b9": {
-  "intended": "And the food he ate and carried enabled scientists to know exactly where in Italy he lived, a village down in the valley.",
-  "heard": "and the food he ate and carried enabled scientists to know exactly where in Italy he lived, a village down in the valley.",
-  "pass": true,
-  "duration": 8.52,
-  "dur_ok": true,
-  "min_duration": 5.52
- },
  "s_c1": {
   "intended": "But why did Oetzi die in such a high and icy place?",
   "heard": "But why did Oatsey die in such a high and icy place?",
@@ -479,25 +407,9 @@
   "dur_ok": true,
   "min_duration": 0.55
  },
- "w_laborer": {
-  "intended": "the laborer",
-  "heard": "The Laborer",
-  "pass": true,
-  "duration": 1.43,
-  "dur_ok": true,
-  "min_duration": 0.55
- },
  "w_valuable": {
   "intended": "valuable",
   "heard": "VALUABLE",
-  "pass": true,
-  "duration": 1.35,
-  "dur_ok": true,
-  "min_duration": 0.55
- },
- "w_wealthy": {
-  "intended": "wealthy",
-  "heard": "Wealthy",
   "pass": true,
   "duration": 1.35,
   "dur_ok": true,
@@ -567,14 +479,6 @@
   "dur_ok": true,
   "min_duration": 0.55
  },
- "w_society": {
-  "intended": "society",
-  "heard": "a society.",
-  "pass": true,
-  "duration": 1.58,
-  "dur_ok": true,
-  "min_duration": 0.55
- },
  "w_examination": {
   "intended": "examination",
   "heard": "Examination.",
@@ -612,14 +516,6 @@
   "heard": "Copper Axe",
   "pass": true,
   "duration": 1.58,
-  "dur_ok": true,
-  "min_duration": 0.55
- },
- "w_implies": {
-  "intended": "implies",
-  "heard": "implies",
-  "pass": true,
-  "duration": 1.35,
   "dur_ok": true,
   "min_duration": 0.55
  },
@@ -831,14 +727,6 @@
   "dur_ok": true,
   "min_duration": 1.44
  },
- "x_laborer": {
-  "intended": "The laborer carried heavy stones all day.",
-  "heard": "The laborer carried heavy stones all day.",
-  "pass": true,
-  "duration": 2.95,
-  "dur_ok": true,
-  "min_duration": 1.68
- },
  "x_valuable": {
   "intended": "This old coin is very valuable.",
   "heard": "This old coin is very valuable.",
@@ -846,14 +734,6 @@
   "duration": 2.67,
   "dur_ok": true,
   "min_duration": 1.44
- },
- "x_wealthy": {
-  "intended": "The wealthy man bought a big house.",
-  "heard": "The wealthy man bought a big house.",
-  "pass": true,
-  "duration": 2.48,
-  "dur_ok": true,
-  "min_duration": 1.68
  },
  "x_theory": {
   "intended": "There are many theories about the mystery.",
@@ -919,14 +799,6 @@
   "dur_ok": true,
   "min_duration": 1.2
  },
- "p_b": {
-  "intended": "Scientists believe Oetzi was an important person in his society. Examinations of his teeth and skull tell us that he was not a young man. His arms were not the arms of a laborer. The things he carried also tell us about who he was. His knife was made of stone, but he carried a copper ax. This was a valuable tool in Oetzi's time and implies that he was a wealthy man. He may have been a local leader. A fire-starting kit was discovered with him, so we know he could make fire. And the food he ate and carried enabled scientists to know exactly where in Italy he lived, a village down in the valley.",
-  "heard": "Scientists believe Otsi was an important person in his society. Examinations of his teeth and skull tell us that he was not a young man. His arms were not the arms of a laborer. The things he carried also tell us about who he was. His knife was made of stone, but he carried a copper axe. This was a valuable tool in Otsi's time and implies that he was a wealthy man. He may have been a local leader. A fire-starting kit was discovered with him, so we know he could make fire. And the food he ate and carried enabled scientists to know exactly where in Italy he lived, a village down in the valley.",
-  "pass": true,
-  "duration": 46.1,
-  "dur_ok": true,
-  "min_duration": 32.76
- },
  "p_c": {
   "intended": "But why did Oetzi die in such a high and icy place? There have been many theories. Some said he was a lost shepherd. Others thought he was killed in a religious ceremony. But these ideas were highly debatable.",
   "heard": "But why did Oatsey die in such a high and icy place? There have been many theories. Some said he was a lost shepherd. Others thought he was killed in a religious ceremony. But these ideas were highly debatable.",
@@ -966,5 +838,117 @@
   "duration": 42.71,
   "dur_ok": true,
   "min_duration": 29.4
+ },
+ "s_b1": {
+  "intended": "Scientists believe Oetzi was an important person in his village.",
+  "heard": "Scientists believe Otsi was an important person in his village.",
+  "pass": true,
+  "duration": 4.63,
+  "dur_ok": true,
+  "min_duration": 2.4
+ },
+ "s_b2": {
+  "intended": "Examinations of his teeth and skull tell us he was in his mid-forties when he died.",
+  "heard": "Examinations of his teeth and skull tell us he was in his mid-40s when he died.",
+  "pass": true,
+  "duration": 6.13,
+  "dur_ok": true,
+  "min_duration": 3.84
+ },
+ "s_b3": {
+  "intended": "The things he carried also tell us about who he was.",
+  "heard": "The things he carried also tell us about who he was.",
+  "pass": true,
+  "duration": 3.63,
+  "dur_ok": true,
+  "min_duration": 2.64
+ },
+ "s_b4": {
+  "intended": "His knife was made of stone, but he carried a copper ax.",
+  "heard": "His knife was made of stone, but he carried a copper axe.",
+  "pass": true,
+  "duration": 3.93,
+  "dur_ok": true,
+  "min_duration": 2.88
+ },
+ "s_b5": {
+  "intended": "This was a valuable tool in Oetzi's time and suggests that he may have been a local leader.",
+  "heard": "This was a valuable tool in Otsi's time and suggests that he may have been a local leader.",
+  "pass": true,
+  "duration": 6.21,
+  "dur_ok": true,
+  "min_duration": 4.32
+ },
+ "s_b6": {
+  "intended": "A fire-starting kit was discovered with him, so we know he could make fire.",
+  "heard": "A fire starting kit was discovered with him, so we know he could make fire.",
+  "pass": true,
+  "duration": 4.89,
+  "dur_ok": true,
+  "min_duration": 3.36
+ },
+ "s_b7": {
+  "intended": "And the food he ate and carried enabled scientists to know exactly where in Italy he lived, a village down in the valley.",
+  "heard": "and the food he ate and carried enabled scientists to know exactly where in Italy he lived, a village down in the valley.",
+  "pass": true,
+  "duration": 8.52,
+  "dur_ok": true,
+  "min_duration": 5.52
+ },
+ "p_b": {
+  "intended": "Scientists believe Oetzi was an important person in his village. Examinations of his teeth and skull tell us he was in his mid-forties when he died. The things he carried also tell us about who he was. His knife was made of stone, but he carried a copper ax. This was a valuable tool in Oetzi's time and suggests that he may have been a local leader. A fire-starting kit was discovered with him, so we know he could make fire. And the food he ate and carried enabled scientists to know exactly where in Italy he lived, a village down in the valley.",
+  "heard": "Scientists believe Otsi was an important person in his village. Examinations of his teeth and skull tell us he was in his mid-40s when he died. The things he carried also tell us about who he was. His knife was made of stone, but he carried a copper axe. This was a valuable tool in Otsi's time and suggests that he may have been a local leader. A fire-starting kit was discovered with him, so we know he could make fire. And the food he ate and carried enabled scientists to know exactly where in Italy he lived, a village down in the valley.",
+  "pass": true,
+  "duration": 42.24,
+  "dur_ok": true,
+  "min_duration": 29.12
+ },
+ "w_suggests": {
+  "intended": "suggests",
+  "heard": "It suggests.",
+  "pass": true,
+  "duration": 1.56,
+  "dur_ok": true,
+  "min_duration": 0.55
+ },
+ "w_important": {
+  "intended": "important",
+  "heard": "IMPORTANT",
+  "pass": true,
+  "duration": 1.45,
+  "dur_ok": true,
+  "min_duration": 0.55
+ },
+ "w_forties": {
+  "intended": "forties",
+  "heard": "40s",
+  "pass": true,
+  "duration": 1.35,
+  "dur_ok": true,
+  "min_duration": 0.55
+ },
+ "w_exactly": {
+  "intended": "exactly",
+  "heard": "Exactly.",
+  "pass": true,
+  "duration": 1.5,
+  "dur_ok": true,
+  "min_duration": 0.55
+ },
+ "x_suggests": {
+  "intended": "The dark clouds suggest that rain is coming.",
+  "heard": "The dark clouds suggest that rain is coming.",
+  "pass": true,
+  "duration": 3.2,
+  "dur_ok": true,
+  "min_duration": 1.92
+ },
+ "x_important": {
+  "intended": "He is an important person in his village.",
+  "heard": "He is an important person in his village.",
+  "pass": true,
+  "duration": 2.8,
+  "dur_ok": true,
+  "min_duration": 1.92
  }
 }

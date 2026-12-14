@@ -73,7 +73,7 @@ with sync_playwright() as pw:
     page.locator('nav button[data-mode="comp"]').click(); page.wait_for_timeout(300)
     check("readq count 8", page.locator("#readq .card").count() == 8)
     rq = page.locator("#readq .card").nth(1)
-    rq.locator(".opt", has_text="examinations of his teeth").click(); page.wait_for_timeout(200)
+    rq.locator(".opt", has_text="mid-forties").click(); page.wait_for_timeout(200)
     check("readq right", "答对" in rq.locator(".fb").inner_text())
     page.screenshot(path=os.path.join(SHOTS, "06-comp.png"))
     rows = page.locator("#numbers .numrow")

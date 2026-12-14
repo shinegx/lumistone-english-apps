@@ -42,7 +42,7 @@
   },
   {
    "where": "readq-1",
-   "evidence": "Examinations of his teeth and skull tell us that he was not a young man",
+   "evidence": "he was in his mid-forties when he died",
    "found": true
   },
   {
@@ -82,7 +82,7 @@
   },
   {
    "where": "skillfact-1",
-   "evidence": "He may have been a local leader",
+   "evidence": "suggests that he may have been a local leader",
    "found": true
   },
   {
@@ -107,7 +107,7 @@
   },
   {
    "where": "skillsignal-1",
-   "evidence": "He may have been a local leader",
+   "evidence": "suggests that he may have been a local leader",
    "found": true
   },
   {
@@ -147,7 +147,7 @@
   },
   {
    "where": "selfq-5",
-   "evidence": "He may have been a local leader",
+   "evidence": "suggests that he may have been a local leader",
    "found": true
   },
   {
@@ -184,7 +184,7 @@
   },
   {
    "where": "mainidea-B",
-   "answer": "Clues from his body and things suggest Ötzi was an important, wealthy man, maybe a local leader.",
+   "answer": "Clues from his body and things suggest Ötzi was an important man, maybe a local leader.",
    "in_options": true
   },
   {
@@ -279,7 +279,7 @@
   },
   {
    "where": "vocfill-5",
-   "answer": "wealthy",
+   "answer": "suggests",
    "in_options": true
   },
   {
@@ -299,7 +299,7 @@
   },
   {
    "where": "readq-1",
-   "answer": "From examinations of his teeth and skull.",
+   "answer": "In his mid-forties.",
    "in_options": true
   },
   {
@@ -438,12 +438,12 @@
    "in_options": true
   },
   {
-   "where": "chunks-b9",
+   "where": "chunks-b7",
    "answer": "And the food he ate and carried enabled ",
    "in_options": true
   },
   {
-   "where": "chunks-b6",
+   "where": "chunks-b5",
    "answer": "This was a valuable tool in Ötzi's time ",
    "in_options": true
   },
@@ -509,5 +509,5 @@
   "1": 21,
   "2": 5
  },
- "fingerprint": "39/39 sentences match fingerprint (word count + first/last word)"
+ "fingerprint": "37/37 sentences match fingerprint (word count + first/last word); B段为2026-12-14 Lucian纸质书照片第3版逐字原文"
 }

@@ -15,7 +15,7 @@ SENT = None
 for node in tree.body:
     if isinstance(node, ast.Assign) and node.targets[0].id == "SENT":
         SENT = ast.literal_eval(node.value)
-assert SENT and len(SENT) == 39, SENT
+assert SENT and len(SENT) == 37, SENT
 
 APP = os.path.expanduser("~/workspace/lumistone-apps/re2/unit3b")
 OUT = os.path.join(APP, "assets/audio")

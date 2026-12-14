@@ -10,7 +10,8 @@
 - 小标题：B “Who Was the Iceman?”、C “Clues to an Ancient Murder”、E “A Bloody Discovery”（Yumpu 目录确认）；A 的标题 “A Body in the Mountains” 仅旧版确认，**第 3 版未确认**（程序中保留，未标注不确定——交付报告中已标明）。
 - 脚注（carbon dating / copper / shepherd / flee / exposure）为旧版定义，**第 3 版是否保留未确认**。
 - 照片说明（captions）未知，程序未收录。
-- 不确定项：B 段确切措辞（believe / Examinations / knife / valuable / wealthy / local leader 句位置）、Klaus Oeggl 引文标点、*ax* 拼写（答案册作 ax）。
+- **B 段已于 2026-12-14 按 Lucian 纸质书照片逐字修正为第 3 版原文**（小标题 Who Was the Iceman?；village / mid-forties / suggests that he may have been a local leader / 破折号；目标词 leader、enabled 红色）。其余段落仍为重构版。
+- 不确定项：Klaus Oeggl 引文标点、*ax* 拼写（答案册作 ax）。
 
 ## 目标词（10）
 frozen, indicated, enabled, fled, cruelly, beneath, likely, chased, attacked, leader。
@@ -23,7 +24,7 @@ Distinguishing Facts from Speculation（p.49）。依据：elt365 scope-and-sequ
 全部自编，未复现教材练习（词汇练习、阅读理解、技能题均未抄）。扫描题答案均可在课文中定位，build_app.py 的 verify() 程序化校验。
 
 ## 音频
-Kokoro af_heart，句音频 39 + 段音频 7 + 生词 50 + 例句 20 + 标题/反馈 5 = 121 条，96 kbps，active-RMS 归一化 -20.5 dBFS。Ötzi 读作 “Oetzi”、Ötztal 读作 “Oetztal”、Klaus Oeggl 按拼读；年份读法 1991 = nineteen ninety-one，2001/2003/2010 = two thousand one/three/ten，5,300 = five thousand three hundred。转写核对结果见 audio_verification.json。
+Kokoro af_heart，句音频 37 + 段音频 7 + 生词 50 + 例句 20 + 标题/反馈 5 = 119 条，96 kbps，active-RMS 归一化 -20.5 dBFS。Ötzi 读作 “Oetzi”、Ötztal 读作 “Oetztal”、Klaus Oeggl 按拼读；年份读法 1991 = nineteen ninety-one，2001/2003/2010 = two thousand one/three/ten，5,300 = five thousand three hundred。转写核对结果见 audio_verification.json。
 
 ## 来源链接
 - Yumpu 第 3 版扫描 p.51：https://www.yumpu.com/en/document/view/68634748/reading-explorer-2-third-edition-paul-macintyre-david-bohlke/51

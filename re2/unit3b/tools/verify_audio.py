@@ -33,13 +33,13 @@ def norm(s, cid=""):
         s = s.replace(v, "oetztal")
     for v in ["oggle", "ogul", "oegle", "ogle"]:
         s = s.replace(v, "oeggl")
-    s = s.replace("axe", "ax").replace("shepard", "shepherd").replace("labourer", "laborer").replace("icemen", "iceman").replace("ice man", "iceman")
+    s = s.replace("40s", "forties").replace("axe", "ax").replace("shepard", "shepherd").replace("labourer", "laborer").replace("icemen", "iceman").replace("ice man", "iceman")
     s = s.replace("isn't", "is not").replace("don't", "do not").replace("it's", "it is")
     s = re.sub(r"\bc t\b", "ct", s)
     for d, w in [("10","ten"),("9","nine"),("4","four"),("3","three"),("2","two")]:
         s = re.sub(r"\b"+d+r"\b", w, s)
     if cid.startswith("w_"):
-        s = re.sub(r"^(a|an|the|i|is|it's) ", "", s)
+        s = re.sub(r"^(a|an|the|i|is|it|it's) ", "", s)
     return s
 
 # Whisper medium (per brief: transcribe_chunks.py --model whisper-medium); loaded once

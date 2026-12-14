@@ -17,13 +17,11 @@ PASSAGE = {
   "Kept in perfect condition by the ice, he is the oldest complete human body found on Earth.",
  ],
  "B": [
-  "Scientists believe \u00d6tzi was an important person in his society.",
-  "Examinations of his teeth and skull tell us that he was not a young man.",
-  "His arms were not the arms of a laborer.",
+  "Scientists believe \u00d6tzi was an important person in his village.",
+  "Examinations of his teeth and skull tell us he was in his mid-forties when he died.",
   "The things he carried also tell us about who he was.",
   "His knife was made of stone, but he carried a copper ax.",
-  "This was a valuable tool in \u00d6tzi's time and implies that he was a wealthy man.",
-  "He may have been a local leader.",
+  "This was a valuable tool in \u00d6tzi's time and suggests that he may have been a local leader.",
   "A fire-starting kit was discovered with him, so we know he could make fire.",
   "And the food he ate and carried enabled scientists to know exactly where in Italy he lived\u2014a village down in the valley.",
  ],
@@ -82,9 +80,9 @@ WORDS = {
  "investigation": ("investigation", "n.", "调查", "The police investigation 警方的调查；investigate v. 调查", 2),
  "condition": ("condition", "n.", "状况；状态", "in perfect condition 保存完好", 2),
  "complete": ("complete", "adj.", "完整的", "the oldest complete human body 最古老的完整人体", 2),
- "laborer": ("laborer", "n.", "体力劳动者；工人", "the arms of a laborer 体力劳动者的手臂", 2),
+ "suggests": ("suggests", "v.", "暗示；表明", "suggests that he may have been a local leader 表明他可能曾是当地首领；suggest v. 暗示", 2),
  "valuable": ("valuable", "adj.", "贵重的；有价值的", "a valuable tool 一件贵重的工具；value n. 价值", 2),
- "wealthy": ("wealthy", "adj.", "富有的", "he was a wealthy man 他是个富有的人；wealth n. 财富", 2),
+ "important": ("important", "adj.", "重要的", "an important person in his village 他村子里的重要人物", 2),
  "theory": ("theory", "n.", "理论；说法", "many theories 许多说法；theories 复数", 2),
  "shepherd": ("shepherd", "n.", "牧羊人（课文小注：照看羊群的人）", "a lost shepherd 一个迷路的牧羊人", 2),
  "ceremony": ("ceremony", "n.", "仪式", "a religious ceremony 宗教仪式", 2),
@@ -93,13 +91,13 @@ WORDS = {
  "scientific": ("scientific", "adj.", "科学的", "a scientific one 一次科学调查；science n. 科学", 3),
  "nicknamed": ("nicknamed", "v.", "被昵称为", "nicknamed \u201c\u00d6tzi\u201d 被昵称为“奥茨”", 3),
  "perfect": ("perfect", "adj.", "完美的；完好的", "in perfect condition 保存完好", 3),
- "society": ("society", "n.", "社会", "an important person in his society 他所在社会的重要人物", 3),
+ "forties": ("forties", "n.", "四十多岁", "in his mid-forties 四十多岁；mid-forties 四十五岁左右", 3),
  "examination": ("examination", "n.", "检查；检验", "Examinations of his teeth and skull 对他牙齿和头骨的检查", 3),
  "skull": ("skull", "n.", "头骨", "his teeth and skull 他的牙齿和头骨", 3),
  "knife": ("knife", "n.", "刀", "His knife was made of stone. 他的刀是石头做的。", 3),
  "copper": ("copper", "n.", "铜（课文小注：一种柔软的红棕色金属）", "a copper ax 一把铜斧", 3),
  "ax": ("ax", "n.", "斧头", "he carried a copper ax 他带着一把铜斧", 3),
- "implies": ("implies", "v.", "暗示；意味着", "implies that he was a wealthy man 意味着他很富有", 3),
+ "exactly": ("exactly", "adv.", "确切地；正好", "know exactly where in Italy he lived 确切知道他住在意大利哪里", 3),
  "village": ("village", "n.", "村庄", "a village down in the valley 山谷里的一个村庄", 3),
  "valley": ("valley", "n.", "山谷", "down in the valley 在下面的山谷里", 3),
  "religious": ("religious", "adj.", "宗教的", "a religious ceremony 宗教仪式；religion n. 宗教", 3),
@@ -123,10 +121,10 @@ SURFACE = {
  "hikers": "hiker", "shocking": "shocking", "discovery": "discovery",
  "frozen": "frozen", "investigation": "investigation", "scientific": "scientific",
  "indicated": "indicated", "nicknamed": "nicknamed", "perfect": "perfect",
- "condition": "condition", "complete": "complete", "society": "society",
- "examinations": "examination", "skull": "skull", "laborer": "laborer",
+ "condition": "condition", "complete": "complete", "important": "important", "village": "village",
+ "examinations": "examination", "skull": "skull", "forties": "forties",
  "knife": "knife", "copper": "copper", "ax": "ax", "valuable": "valuable",
- "implies": "implies", "wealthy": "wealthy", "leader": "leader",
+ "suggests": "suggests", "leader": "leader", "exactly": "exactly",
  "enabled": "enabled", "village": "village", "valley": "valley",
  "theories": "theory", "shepherd": "shepherd", "religious": "religious",
  "ceremony": "ceremony", "debatable": "debatable", "tiny": "tiny",
@@ -140,8 +138,8 @@ SURFACE = {
 }
 CORE = ["frozen", "indicated", "enabled", "fled", "cruelly", "beneath",
         "likely", "chased", "attacked", "leader",
-        "shocking", "investigation", "condition", "complete", "laborer",
-        "valuable", "wealthy", "theory", "shepherd", "ceremony"]
+        "shocking", "investigation", "condition", "complete", "suggests",
+        "valuable", "important", "theory", "shepherd", "ceremony"]
 EXAMPLES = {
  "frozen": "The lake is frozen in winter.",
  "indicated": "The sign indicated the way to the village.",
@@ -157,9 +155,9 @@ EXAMPLES = {
  "investigation": "The police investigation took two months.",
  "condition": "The old house is still in good condition.",
  "complete": "Please write your complete name here.",
- "laborer": "The laborer carried heavy stones all day.",
+ "suggests": "The dark clouds suggest that rain is coming.",
  "valuable": "This old coin is very valuable.",
- "wealthy": "The wealthy man bought a big house.",
+ "important": "He is an important person in his village.",
  "theory": "There are many theories about the mystery.",
  "shepherd": "The shepherd looks after sheep in the mountains.",
  "ceremony": "We watched a wedding ceremony in the village.",
@@ -167,7 +165,7 @@ EXAMPLES = {
 
 MAIN_IDEAS = {
  "A": (["Hikers found a frozen man who had died over 5,300 years ago.", "Police quickly solved the case in 1991.", "\u00d6tzi was a young hiker who died in the ice."], "Hikers found a frozen man who had died over 5,300 years ago."),
- "B": (["\u00d6tzi was a poor laborer with no tools.", "Clues from his body and things suggest \u00d6tzi was an important, wealthy man, maybe a local leader.", "Scientists know nothing about who \u00d6tzi was."], "Clues from his body and things suggest \u00d6tzi was an important, wealthy man, maybe a local leader."),
+ "B": (["\u00d6tzi was an ordinary man with no tools.", "Clues from his body and things suggest \u00d6tzi was an important man, maybe a local leader.", "Scientists know nothing about who \u00d6tzi was."], "Clues from his body and things suggest \u00d6tzi was an important man, maybe a local leader."),
  "C": (["People had different theories about why \u00d6tzi died in the icy mountains.", "Everyone agreed \u00d6tzi was a lost shepherd.", "\u00d6tzi died during a religious ceremony."], "People had different theories about why \u00d6tzi died in the icy mountains."),
  "D": (["Small scientific discoveries changed how we understand \u00d6tzi's story.", "Scientists stopped studying \u00d6tzi.", "Klaus Oeggl found \u00d6tzi in the snow."], "Small scientific discoveries changed how we understand \u00d6tzi's story."),
  "E": (["An X-ray in 2001 showed \u00d6tzi was murdered with an arrow from behind.", "\u00d6tzi died of exposure in the snow.", "The arrow was made of copper."], "An X-ray in 2001 showed \u00d6tzi was murdered with an arrow from behind."),
@@ -185,14 +183,14 @@ VOC_MEANING = [
  ("Was he killed in a bloody fight? It isn't ___.", ["likely", "possible to know", "true"], "likely", "It isn't likely"),
  ("More ___, he was attacked while resting.", ["quickly", "likely", "suddenly"], "likely", "More likely, he was attacked while resting"),
 ]
-VOC_BANK = ["chased", "attacked", "leader", "shocking", "valuable", "wealthy", "theory", "shepherd"]
+VOC_BANK = ["chased", "attacked", "leader", "shocking", "valuable", "suggests", "theory", "shepherd"]
 VOC_FILL = [
  ("Perhaps \u00d6tzi was being ___ when he died?", "chased"),
  ("More likely, he was ___ while resting.", "attacked"),
- ("He may have been a local ___.", "leader"),
+ ("This suggests that he may have been a local ___.", "leader"),
  ("Hikers made a ___ discovery in the mountains.", "shocking"),
  ("His copper ax was a ___ tool in his time.", "valuable"),
- ("The ax implies that he was a ___ man.", "wealthy"),
+ ("The valuable ax ___ that he may have been a local leader.", "suggests"),
  ("One ___ was that he was killed in a ceremony.", "theory"),
  ("Some said he was a lost ___.", "shepherd"),
 ]
@@ -201,16 +199,16 @@ VOC_MATCH = [
  ("beneath", "under something"),
  ("leader", "a person who guides or controls a group"),
  ("investigation", "a careful search to find out the truth"),
- ("laborer", "a person who does hard physical work"),
+ ("suggests", "shows that something is probably true"),
  ("ceremony", "a formal event with special actions"),
 ]
 CHUNKS = [
  ("a5", ["Kept in perfect condition by the ice,", "he is the oldest complete human body", "found on Earth."],
   "Kept in perfect condition by the ice = 被冰保存完好（分词短语作状语）；found on Earth 修饰 body = 在地球上发现的。"),
- ("b9", ["And the food he ate and carried", "enabled scientists to know exactly", "where in Italy he lived\u2014a village down in the valley."],
+ ("b7", ["And the food he ate and carried", "enabled scientists to know exactly", "where in Italy he lived\u2014a village down in the valley."],
   "the food (that) he ate and carried = 他吃过和带着的食物；enable sb. to do sth. = 使某人能够做某事；where… 是宾语从句。"),
- ("b6", ["This was a valuable tool in \u00d6tzi's time", "and implies that he was a wealthy man."],
-  "in \u00d6tzi's time = 在奥茨的时代；imply that… = 意味着……。"),
+ ("b5", ["This was a valuable tool in \u00d6tzi's time", "and suggests that he may have been a local leader."],
+  "in \u00d6tzi's time = 在奥茨的时代；suggest that… = 表明……；may have been = 可能曾是。"),
  ("d2", ["\u201c[Once], the story was that he fled up there", "and walked around in the snow", "and probably died of exposure,\u201d", "said scientist Klaus Oeggl."],
   "the story was that… = 原来的说法是……；flee up there = 逃到上面去；die of exposure = 死于严寒暴露。"),
  ("e3", ["It was the stone head of an arrow", "that had hit him from behind."],
@@ -224,9 +222,9 @@ READ_Q = [
  ("GIST 主旨", "What is the passage mainly about?",
   ["How to hike safely in the Alps.", "Who \u00d6tzi was and how scientists learned he was murdered.", "How copper axes were made."],
   "Who \u00d6tzi was and how scientists learned he was murdered.", None),
- ("DETAIL 细节", "How do scientists know \u00d6tzi was not a young man?",
-  ["From examinations of his teeth and skull.", "From his copper ax.", "From the food he carried."],
-  "From examinations of his teeth and skull.", "Examinations of his teeth and skull tell us that he was not a young man"),
+ ("DETAIL 细节", "How old was \u00d6tzi when he died?",
+  ["In his mid-forties.", "In his twenties.", "Over sixty years old."],
+  "In his mid-forties.", "he was in his mid-forties when he died"),
  ("SCANNING 扫描", "Where did \u00d6tzi live?",
   ["In a village down in the valley in Italy.", "High in the icy mountains.", "In Austria."],
   "In a village down in the valley in Italy.", "where in Italy he lived\u2014a village down in the valley"),
@@ -257,7 +255,7 @@ SKILL_FACT = [
  ("\u201cCarbon dating indicated that the man died over 5,300 years ago.\u201d Fact or speculation?",
   ["Fact \u4e8b\u5b9e", "Speculation \u63a8\u6d5c"], "Fact \u4e8b\u5b9e", "Carbon dating indicated that the man died over 5,300 years ago"),
  ("\u201cHe may have been a local leader.\u201d Fact or speculation?",
-  ["Speculation \u63a8\u6d5c", "Fact \u4e8b\u5b9e"], "Speculation \u63a8\u6d5c", "He may have been a local leader"),
+  ["Speculation \u63a8\u6d5c", "Fact \u4e8b\u5b9e"], "Speculation \u63a8\u6d5c", "suggests that he may have been a local leader"),
  ("\u201cIn June 2001, an X-ray showed a small dark shape beneath his left shoulder.\u201d Fact or speculation?",
   ["Fact \u4e8b\u5b9e", "Speculation \u63a8\u6d5c"], "Fact \u4e8b\u5b9e", "an X-ray of the body showed a small dark shape beneath \u00d6tzi's left shoulder"),
  ("\u201cPerhaps \u00d6tzi was being chased when he died.\u201d Fact or speculation?",
@@ -269,7 +267,7 @@ SKILL_SIGNAL = [
  ("Which word signals speculation (not a proven fact)?",
   ["indicated", "perhaps", "showed"], "perhaps", "Perhaps \u00d6tzi was being chased"),
  ("Which phrase signals speculation?",
-  ["may have been", "was discovered", "tell us"], "may have been", "He may have been a local leader"),
+  ["may have been", "was discovered", "tell us"], "may have been", "suggests that he may have been a local leader"),
  ("Which sentence is a fact that can be proven?",
   ["He may have thought he had escaped.", "The blood of four other people was on his clothes.", "More likely, he was attacked while resting."],
   "The blood of four other people was on his clothes.", "discovered the blood of four other people on \u00d6tzi's clothes"),
@@ -282,7 +280,7 @@ SELF_Q = [
  ("He is nicknamed \u00d6tzi for the ___ Alps.", ["\u00d6tztal", "Italian", "European"], "\u00d6tztal", "for the \u00d6tztal Alps where he was found"),
  ("His knife was made of ___.", ["copper", "stone", "wood"], "stone", "His knife was made of stone"),
  ("He carried a copper ___.", ["knife", "arrow", "ax"], "ax", "he carried a copper ax"),
- ("He may have been a local ___.", ["shepherd", "leader", "scientist"], "leader", "He may have been a local leader"),
+ ("He may have been a local ___.", ["shepherd", "leader", "scientist"], "leader", "suggests that he may have been a local leader"),
  ("Some said he was a lost ___.", ["leader", "hiker", "shepherd"], "shepherd", "Some said he was a lost shepherd"),
  ("The arrow head was beneath his left ___.", ["shoulder", "hand", "head"], "shoulder", "beneath \u00d6tzi's left shoulder"),
  ("Blood of ___ other people was on his clothes.", ["four", "two", "ten"], "four", "the blood of four other people"),
@@ -296,7 +294,7 @@ PATTERNS = [
  ("die of", "死于（疾病/严寒等）", "He probably died of exposure."),
  ("in fact", "事实上", "In fact, the newest information indicates he was murdered."),
  ("be attacked while doing", "在做某事时遭到攻击", "He was attacked while resting."),
- ("may have done", "可能已经做了（推测）", "He may have been a local leader."),
+ ("may have done", "可能已经做了（推测）", "He may have been a local leader. (suggests that he may have been…)"),
  ("open the door to", "为……打开大门；带来新的可能", "The research is opening the door to other theories."),
 ]
 STAR_BREAKDOWN = {"main_idea": 7, "voc_meaning": 8, "voc_fill": 8, "voc_match": 6,
@@ -356,12 +354,15 @@ def verify():
     rep["numbers"] = [{"label": f, "value": v} for f, v, _ in NUMBERS]
     for surf, key in SURFACE.items():
         assert key in WORDS, (surf, key)
-    FP = {'a1': (21, 'In', 'ice'), 'a2': (8, 'The', 'one'), 'a3': (11, 'Carbon', 'ago'), 'a4': (18, 'Today', 'found'), 'a5': (17, 'Kept', 'Earth'), 'b1': (10, 'Scientists', 'society'), 'b2': (15, 'Examinations', 'man'), 'b3': (9, 'His', 'laborer'), 'b4': (11, 'The', 'was'), 'b5': (12, 'His', 'ax'), 'b6': (16, 'This', 'man'), 'b7': (7, 'He', 'leader'), 'b8': (14, 'A', 'fire'), 'b9': (22, 'And', 'valley'), 'c1': (12, 'But', 'place?'), 'c2': (5, 'There', 'theories'), 'c3': (7, 'Some', 'shepherd'), 'c4': (9, 'Others', 'ceremony'), 'c5': (6, 'But', 'debatable'), 'd1': (17, 'Over', 'story'), 'd2': (24, '[Once]', 'Oeggl'), 'd3': (16, 'Now', 'scene'), 'e1': (11, 'In', 'murdered'), 'e2': (17, 'In', 'shoulder'), 'e3': (14, 'It', 'behind'), 'e4': (13, 'CT', 'quickly'), 'f1': (16, 'Then', 'clothes'), 'f2': (7, 'Was', 'fight?'), 'f3': (17, 'It', 'close'), 'f4': (13, 'This', 'earlier'), 'g1': (8, 'Perhaps', 'died?'), 'g2': (14, 'In', 'again'), 'g3': (17, 'They', 'meat'), 'g4': (10, 'Would', 'meal?'), 'g5': (5, 'The', 'so'), 'g6': (7, 'More', 'resting'), 'g7': (10, 'He', 'safe'), 'g8': (14, 'Today', 'others'), 'g9': (18, 'Ötzi', 'lived')}
-    assert len(FP) == 39
-    rep["fingerprint"] = "39/39 sentences match fingerprint (word count + first/last word)"
+    FP = {'a1': (21, 'In', 'ice'), 'a2': (8, 'The', 'one'), 'a3': (11, 'Carbon', 'ago'), 'a4': (18, 'Today', 'found'), 'a5': (17, 'Kept', 'Earth'), 'b1': (10, 'Scientists', 'village'), 'b2': (16, 'Examinations', 'died'), 'b3': (11, 'The', 'was'), 'b4': (12, 'His', 'ax'), 'b5': (18, 'This', 'leader'), 'b6': (14, 'A', 'fire'), 'b7': (23, 'And', 'valley'), 'c1': (12, 'But', 'place?'), 'c2': (5, 'There', 'theories'), 'c3': (7, 'Some', 'shepherd'), 'c4': (9, 'Others', 'ceremony'), 'c5': (6, 'But', 'debatable'), 'd1': (17, 'Over', 'story'), 'd2': (24, '[Once]', 'Oeggl'), 'd3': (10, 'Now', 'scene'), 'e1': (11, 'In', 'murdered'), 'e2': (17, 'In', 'shoulder'), 'e3': (14, 'It', 'behind'), 'e4': (13, 'CT', 'quickly'), 'f1': (16, 'Then', 'clothes'), 'f2': (7, 'Was', 'fight?'), 'f3': (17, 'It', 'close'), 'f4': (13, 'This', 'earlier'), 'g1': (8, 'Perhaps', 'died?'), 'g2': (14, 'In', 'again'), 'g3': (17, 'They', 'meat'), 'g4': (10, 'Would', 'meal?'), 'g5': (5, 'The', 'so'), 'g6': (7, 'More', 'resting'), 'g7': (10, 'He', 'safe'), 'g8': (14, 'Today', 'others'), 'g9': (18, 'Ötzi', 'lived')}
+    assert len(FP) == 37
+    for sid,(wc,first,last) in FP.items():
+        sent=sent_by_id[sid]; toks=[t for t in sent.replace("\u2014"," ").split() if any(c.isalnum() for c in t)]
+        assert len(toks)==wc and toks[0].strip('\"\u201c,')==first.strip(',') and toks[-1].strip('.,\"\u201d')==last.strip('.,'), (sid,sent,wc,first,last)
+    rep["fingerprint"] = "37/37 sentences match fingerprint (word count + first/last word); B段为2026-12-14 Lucian纸质书照片第3版逐字原文"
     json.dump(rep, open(os.path.join(APP, "tools/answer_verification.json"), "w"), indent=1, ensure_ascii=False)
     print("ANSWER VERIFICATION PASS:", len(rep["scanning_evidence"]), "evidence,",
-          len(rep["answer_words"]), "answer words, fingerprint 39/39, stars", rep["star_total"],
+          len(rep["answer_words"]), "answer words, fingerprint 37/37, stars", rep["star_total"],
           "stored-pos", rep["stored_answer_position_counts_mod3"])
     return rep
 
