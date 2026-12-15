@@ -1,0 +1,500 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Grade 1 English Placement Test & Trial Lesson v2 · 一年级英文测评与试听课</title>
+<style>
+:root{--ink:#26324D;--coral:#FF6B6B;--teal:#2EC4B6;--yellow:#FFC93C;--purple:#7B61C9;--blue:#4EA8FF;--green:#5BCB77;--radius:22px;--shadow:0 6px 0 rgba(38,50,77,.10),0 14px 28px rgba(38,50,77,.12)}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+body{margin:0;font-family:"Baloo 2","Comic Sans MS","Chalkboard SE",system-ui,-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;color:var(--ink);background:linear-gradient(180deg,#DFF3FF,#EAF7FF 40%,#FFF6E3);min-height:100vh}
+#app{max-width:480px;margin:0 auto;padding:14px 14px 34px}
+.brand{display:flex;align-items:center;gap:10px;justify-content:center;margin:6px 0 4px}
+.brand img{width:54px;height:54px;object-fit:contain}
+.brand b{font-size:19px}.brand span{display:block;font-size:12px;color:#5a6a8a;font-weight:600}
+h1{font-size:26px;text-align:center;margin:8px 0 2px;line-height:1.25}
+.sub{text-align:center;color:#5a6a8a;font-weight:700;margin:0 0 10px}
+.pointsbar{display:flex;justify-content:center;gap:10px;align-items:center;margin:8px 0}
+.pointsbar .bal{background:#fff;border:3px solid var(--yellow);border-radius:999px;padding:8px 18px;font-weight:900;font-size:19px;box-shadow:var(--shadow)}
+.card{background:#fff;border-radius:var(--radius);box-shadow:var(--shadow);padding:18px;margin:12px 0}
+.mode{display:block;width:100%;text-align:left;border:none;cursor:pointer;font-family:inherit;background:#fff;border-radius:var(--radius);box-shadow:var(--shadow);padding:18px;margin:12px 0;color:var(--ink)}
+.mode h2{margin:0 0 4px;font-size:22px}.mode p{margin:0;color:#5a6a8a;font-weight:600}
+.mode .tag{display:inline-block;background:var(--yellow);border-radius:999px;padding:2px 12px;font-weight:800;font-size:13px;margin-bottom:8px}
+.btn{border:none;cursor:pointer;font-family:inherit;font-weight:800;color:#fff;background:var(--coral);border-radius:999px;padding:14px 24px;font-size:18px;box-shadow:0 5px 0 rgba(0,0,0,.15);margin:4px}
+.btn.teal{background:var(--teal)}.btn.purple{background:var(--purple)}.btn.ghost{background:#fff;color:var(--ink)}
+.btn:active{transform:translateY(3px);box-shadow:0 2px 0 rgba(0,0,0,.15)}
+.btn:disabled{opacity:.45}
+.spk{width:56px;height:56px;border-radius:50%;border:none;cursor:pointer;background:var(--yellow);font-size:26px;box-shadow:0 4px 0 rgba(0,0,0,.15);flex:0 0 auto}
+.screen{display:none}.screen.active{display:block}
+.progress{height:14px;background:#e3ecfa;border-radius:999px;overflow:hidden;margin:10px 0}
+.progress i{display:block;height:100%;background:var(--teal);width:0;transition:width .3s}
+.sec{font-weight:800;color:var(--purple);font-size:14px;letter-spacing:.4px}
+.lvl{display:inline-block;border-radius:999px;padding:2px 12px;color:#fff;font-weight:900;font-size:13px}
+.lvlA{background:var(--green)}.lvlB{background:var(--blue)}.lvlC{background:var(--purple)}
+.qen{font-size:22px;font-weight:800;margin:6px 0 2px;line-height:1.3}
+.qcn{color:#5a6a8a;font-weight:700;margin:0 0 10px}
+.display{font-size:40px;font-weight:900;text-align:center;padding:12px 6px;line-height:1.3}
+.display.long{font-size:23px;text-align:left;background:#F2F7FF;border-radius:16px;padding:14px}
+.opts{display:grid;grid-template-columns:1fr 1fr 1fr;gap:10px;margin-top:12px}
+.opts.wide{grid-template-columns:1fr}
+.opt{border:3px solid #e3ecfa;background:#F7FBFF;border-radius:18px;padding:14px 4px;cursor:pointer;font-family:inherit;color:var(--ink);font-weight:800;font-size:18px;min-height:100px}
+.opts.wide .opt{min-height:56px;font-size:19px}
+.opt .pic{font-size:44px;display:block;line-height:1.15}
+.opt.right{border-color:var(--green);background:#E9FBEF}
+.opt.wrong{border-color:var(--coral);background:#FFF0F0;animation:shake .4s;opacity:.55}
+@keyframes shake{0%,100%{transform:none}25%{transform:translateX(-6px)}75%{transform:translateX(6px)}}
+.row{display:flex;align-items:center;gap:12px}
+.feedback{text-align:center;font-size:20px;font-weight:900;min-height:30px;margin:12px 0}
+.stars{text-align:center;font-size:28px;letter-spacing:3px;min-height:36px}
+table{width:100%;border-collapse:collapse;font-weight:700}
+td,th{padding:9px 6px;border-bottom:2px solid #eef3fb;text-align:left}
+.bigpic{font-size:80px;text-align:center;padding:8px}
+.line{font-size:24px;font-weight:900;text-align:center;line-height:1.35}
+.chips{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin:14px 0}
+.chip{border:none;cursor:pointer;font-family:inherit;font-weight:900;font-size:20px;background:#fff;border:3px solid var(--blue);color:var(--ink);border-radius:999px;padding:12px 20px;min-height:54px}
+.chip.sel{background:var(--blue);color:#fff}
+.chip.done{background:#E9FBEF;border-color:var(--green);opacity:.6}
+.built{min-height:56px;border:3px dashed #bcd6f5;border-radius:16px;display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:center;padding:8px;font-size:21px;font-weight:900}
+.footer{text-align:center;color:#5a6a8a;font-weight:700;margin-top:22px}
+.footer img{width:74px;height:74px;object-fit:contain}
+.grid4{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:14px 0}
+.flip{height:104px;border:3px solid var(--purple);background:linear-gradient(135deg,#7B61C9,#4EA8FF);border-radius:18px;cursor:pointer;font-family:inherit;color:#fff;font-weight:900;font-size:34px}
+.flip.open{background:#fff;color:var(--ink);font-size:20px}
+.flip.matched{background:#E9FBEF;border-color:var(--green);color:var(--ink);font-size:20px}
+.flip .pic{font-size:42px;display:block}
+.moles{display:grid;grid-template-columns:1fr 1fr 1fr;gap:10px;margin:14px 0}
+.mole{border:3px solid #e3ecfa;background:#FFF6E3;border-radius:50% 50% 18px 18px;padding:16px 2px 12px;cursor:pointer;font-family:inherit;color:var(--ink);font-weight:900;font-size:17px;min-height:112px;transition:transform .25s}
+.mole .pic{font-size:38px;display:block}
+.mole.up{transform:translateY(-8px);border-color:var(--yellow)}
+.mole.hit{background:#E9FBEF;border-color:var(--green)}
+.gift{display:flex;align-items:center;gap:14px;background:#fff;border:3px solid #e3ecfa;border-radius:18px;padding:14px;margin:10px 0}
+.gift .pic{font-size:48px}
+.gift .info{flex:1}.gift b{font-size:19px}.gift .cost{color:#5a6a8a;font-weight:800}
+.shelf{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;font-size:44px;min-height:56px}
+.burst{position:fixed;inset:0;pointer-events:none;overflow:hidden;z-index:50}
+.burst span{position:absolute;font-size:30px;animation:fall 1.4s ease-out forwards}
+@keyframes fall{0%{transform:translateY(-40px) rotate(0);opacity:1}100%{transform:translateY(70vh) rotate(260deg);opacity:0}}
+.mascotBounce{animation:bounce .7s ease}
+@keyframes bounce{0%,100%{transform:translateY(0)}40%{transform:translateY(-16px)}}
+noscript .card{border:3px solid var(--yellow)}
+</style></head><body>
+<div id="app">
+ <div class="brand"><img src="assets/mascot.png" alt="小光石" id="mascot"><div><b>LumiStone 光石语言学苑</b><span>Where Language Meets Heritage · 语言之中，遇见文化根脉</span></div></div>
+ <h1>Grade 1 English<br>Placement Test &amp; Trial Lesson</h1>
+ <p class="sub">一年级英文入学测评 + 试听课 · Ontario Grade 1 · v2</p>
+ <div class="pointsbar"><span class="bal">⭐ <span class="ptsBal">0</span> points 积分</span>
+ <button class="btn purple" onclick="showGifts()">🎁 Gift Shop 礼物店</button></div>
+
+ <div id="home" class="screen active">
+  <button class="mode" onclick="startTest()"><span class="tag">测评 PLACEMENT · 30 题</span>
+   <h2>⭐ Placement Test 入学测评</h2>
+   <p>Level A 简单热身 → Level B 一年级水平 → Level C 挑战探上限<br>答对得星星积分，答错可以再试，不扣分！</p></button>
+  <button class="mode" onclick="startTrial()"><span class="tag" style="background:var(--teal);color:#fff">试听 TRIAL · 9 个活动</span>
+   <h2>🎈 Trial Lesson 趣味试听课</h2>
+   <p>唱跳 · 听找 · 打地鼠 · 记忆翻牌 · 配对 · 拼句 · 故事<br>Sing, hunt, whack, flip, match, build &amp; story games!</p></button>
+  <button class="mode" onclick="showGifts()"><span class="tag" style="background:var(--coral);color:#fff">礼物 GIFTS</span>
+   <h2>🎁 Gift Shop 礼物兑换</h2>
+   <p>用星星积分换贴纸、徽章和奖杯！<br>Trade your star points for stickers &amp; badges!</p></button>
+  <button class="mode" onclick="show('guide')"><span class="tag" style="background:var(--purple);color:#fff">教师 TEACHER</span>
+   <h2>📋 Teacher Guide 教师说明</h2>
+   <p>Ontario Curriculum alignment, A/B/C levels &amp; ESL Steps<br>安省课程对齐、三段难度与 ESL 阶段评分说明</p></button>
+  <noscript><div class="card"><b>请开启 JavaScript 使用互动测评。</b><br>Please turn on JavaScript for the interactive test. 上方四张卡片为全部入口：入学测评 / 趣味试听课 / 礼物兑换 / 教师说明。</div></noscript>
+ </div>
+
+ <div id="quiz" class="screen"><div class="card">
+   <div class="row" style="justify-content:space-between"><span id="qlvl"></span><span class="sec" id="qnum"></span></div>
+   <div class="sec" id="qsec" style="margin-top:6px"></div>
+   <div class="progress"><i id="qbar"></i></div>
+   <div class="stars" id="qstars"></div>
+   <div class="row"><button class="spk" id="qspk" onclick="playQ()" aria-label="Listen">🔊</button>
+    <div><div class="qen" id="qen"></div><p class="qcn" id="qcn"></p></div></div>
+   <div class="display" id="qdisplay"></div>
+   <div class="opts" id="qopts"></div>
+   <div class="feedback" id="qfeed"></div>
+   <div style="text-align:center"><button class="btn ghost" onclick="show('home')">🏠 Home 首页</button></div>
+ </div></div>
+
+ <div id="oral" class="screen"><div class="card">
+  <div class="sec">ORAL COMMUNICATION · 口语（教师带领）</div>
+  <div class="bigpic">🗣️</div><div id="oralList"></div>
+  <div style="text-align:center;margin-top:14px"><button class="btn teal" onclick="finishTest()">See My Report 看报告 ⭐</button></div>
+ </div></div>
+
+ <div id="report" class="screen"><div class="card">
+  <h2 style="text-align:center;margin:4px 0">⭐ My Report 我的报告</h2>
+  <div class="stars" id="repStars"></div><div id="repTable"></div>
+  <div class="card" style="background:#F2F7FF;box-shadow:none" id="repBand"></div>
+  <p class="qcn">口语与书写请教师按 Teacher Guide 量表补充记录。Oral &amp; writing: teacher completes rubric in Teacher Guide.</p>
+  <div style="text-align:center"><button class="btn" onclick="startTrial()">🎈 Trial Lesson 试听课</button>
+  <button class="btn purple" onclick="showGifts()">🎁 Gift Shop 礼物店</button>
+  <button class="btn ghost" onclick="show('home')">🏠 Home</button></div>
+ </div></div>
+
+ <div id="trial" class="screen"><div class="card">
+  <div class="row" style="justify-content:space-between"><span class="sec" id="tsec"></span><span class="sec" id="tnum"></span></div>
+  <div class="progress"><i id="tbar"></i></div>
+  <div class="bigpic" id="tpic"></div>
+  <div class="line" id="tline"></div><p class="qcn" style="text-align:center" id="tlinecn"></p>
+  <div id="textra"></div>
+  <div class="row" style="justify-content:center;margin-top:10px">
+   <button class="spk" onclick="playT()" aria-label="Listen">🔊</button>
+   <button class="btn teal" id="tnext" onclick="nextTrial()">Next 下一个 ➜</button></div>
+  <p class="qcn" style="text-align:center" id="tact"></p>
+  <div style="text-align:center"><button class="btn ghost" onclick="show('home')">🏠 Home 首页</button></div>
+ </div></div>
+
+ <div id="gifts" class="screen"><div class="card">
+  <h2 style="text-align:center;margin:4px 0">🎁 Gift Shop 礼物店</h2>
+  <p class="sub">⭐ <span class="ptsBal">0</span> points 积分 · 选一个礼物兑换吧！</p>
+  <div id="giftList"></div>
+  <h3 style="text-align:center">🏆 My Gifts 我的礼物</h3>
+  <div class="shelf" id="giftShelf"></div>
+  <div class="feedback" id="giftFeed"></div>
+  <div style="text-align:center"><button class="btn ghost" onclick="show('home')">🏠 Home 首页</button>
+  <button class="btn ghost" onclick="resetPoints()">↺ Reset 重置积分（教师）</button></div>
+ </div></div>
+
+ <div id="done" class="screen"><div class="card" style="text-align:center">
+  <div class="bigpic">🏆</div><h2>Great Job! 太棒了！</h2>
+  <div class="stars">⭐⭐⭐⭐⭐</div>
+  <p class="qcn">You finished the trial lesson!<br>你完成了试听课！⭐ <span class="ptsBal">0</span> points</p>
+  <img src="assets/mascot.png" alt="小光石" style="width:110px;height:110px;object-fit:contain">
+  <p><b>LumiStone语言学苑出品</b><br><span class="qcn">Where Language Meets Heritage</span></p>
+  <button class="btn purple" onclick="showGifts()">🎁 Gift Shop 换礼物</button>
+  <button class="btn ghost" onclick="show('home')">🏠 Home 首页</button>
+ </div></div>
+
+ <div id="guide" class="screen"><div class="card">
+  <h2 style="margin-top:0">Teacher Guide 教师说明</h2>
+  <p><b>难度递进 Difficulty ladder（30 题）</b></p>
+  <table>
+   <tr><th>Level</th><th>内容</th><th>目的</th></tr>
+   <tr><td><span class="lvl lvlA">A 简单</span></td><td>字母首音、CVC、基础词汇/颜色动物听力、the、短句</td><td>建立信心</td></tr>
+   <tr><td><span class="lvl lvlB">B 普通一年级</span></td><td>sh/ch/th、长元音 a_e/i_e、said/they/were、听力句、短句阅读、拼写</td><td>安省一年级期望</td></tr>
+   <tr><td><span class="lvl lvlC">C 探上限</span></td><td>短文理解+推理、句子排序、-ed/-ing、复数、比较级</td><td>探上限</td></tr>
+  </table>
+  <p><b>Ontario Curriculum Grade 1 Language (2023)</b></p>
+  <table>
+   <tr><th>Strand</th><th>测评对应</th></tr>
+   <tr><td>A Oral Communication</td><td>Listening words/sentences/inference + 口语 5 问</td></tr>
+   <tr><td>B Foundations of Language</td><td>Letter sounds, CVC, digraphs, long vowels, endings</td></tr>
+   <tr><td>C Reading</td><td>Sight words, sentences, story comprehension &amp; inference</td></tr>
+   <tr><td>D Writing</td><td>Spelling choice, sentence order + 现场写句</td></tr>
+  </table>
+  <p><b>计分</b>：首答计分；答错温和提示并可重试（不扣分、不挫败），重试答对得一半积分。积分可到 Gift Shop 换虚拟礼物。</p>
+  <p><b>ESL/ELD Steps estimate（估算，非正式 STEP 评估）</b></p>
+  <table>
+   <tr><th>三段表现</th><th>参考阶段</th><th>教学起点</th></tr>
+   <tr><td>A &lt; 6/10</td><td>Step 1 入门</td><td>字母音、课堂用语、图片词汇</td></tr>
+   <tr><td>A ≥ 8，B &lt; 5</td><td>Step 2 发展中</td><td>CVC→digraph 拼读、sight words、句型</td></tr>
+   <tr><td>B ≥ 7，C &lt; 5</td><td>Step 3 接近年级期望</td><td>短文阅读、复述、简单写作</td></tr>
+   <tr><td>C ≥ 7</td><td>Step 4 年级期望内</td><td>分级阅读、段落表达，向二年级拓展</td></tr>
+  </table>
+  <p><b>口语量表（每问 0–2 分）</b>：0 无回应/中文；1 单词或短语；2 完整句（如 I am happy because...）。<br>
+  <b>书写观察</b>：写名字 + 试写一句 I see a ___ . / I like ___ .，看字母方向、空格、大小写、句号。</p>
+  <p class="qcn">孩子刚来加拿大两年、英语偏弱属常见轨迹；测评目的为分班与教学起点，不作年级判定。正式 STEP 由学校 ESL 教师评估。</p>
+  <div style="text-align:center"><button class="btn ghost" onclick="show('home')">🏠 Home 首页</button></div>
+ </div></div>
+
+ <div class="footer"><img src="assets/mascot.png" alt="小光石"><br>LumiStone语言学苑出品</div>
+</div>
+<script>
+const DATA = {"test": [{"id": "a1", "level": "A", "sec": "Letters & Sounds", "strand": "B Foundations", "en": "Listen. Which letter says B?", "cn": "听一听，哪个是字母 B？", "audio": "B. B.", "display": "", "opts": [["B", ""], ["D", ""], ["P", ""]], "ans": "B"}, {"id": "a2", "level": "A", "sec": "Letters & Sounds", "strand": "B Foundations", "en": "Which picture starts with the S sound?", "cn": "哪张图以 S 的音开头？", "audio": "S. Sss. S.", "display": "Ss", "opts": [["fish", "🐟"], ["sun", "☀️"], ["cat", "🐱"]], "ans": "sun"}, {"id": "a3", "level": "A", "sec": "Phonics CVC", "strand": "B Foundations", "en": "Read the word. Which picture is it?", "cn": "读一读这个词，是哪张图？", "audio": null, "display": "cat", "opts": [["dog", "🐶"], ["pig", "🐷"], ["cat", "🐱"]], "ans": "cat"}, {"id": "a4", "level": "A", "sec": "Phonics CVC", "strand": "B Foundations", "en": "Listen: p-i-g. Which word did you hear?", "cn": "听一听 p-i-g，你听到哪个词？", "audio": "Puh. Ih. Guh. Pig.", "display": "", "opts": [["big", ""], ["pin", ""], ["pig", ""]], "ans": "pig"}, {"id": "a5", "level": "A", "sec": "Listening Words", "strand": "A Oral Communication", "en": "Listen and find! Touch the apple.", "cn": "听一听找一找，点苹果！", "audio": "Touch the apple.", "display": "", "opts": [["banana", "🍌"], ["apple", "🍎"], ["grape", "🍇"]], "ans": "apple"}, {"id": "a6", "level": "A", "sec": "Listening Words", "strand": "A Oral Communication", "en": "Listen. Which one is blue?", "cn": "听一听，哪个是蓝色？", "audio": "Blue. Blue.", "display": "", "opts": [["red", "🔴"], ["blue", "🔵"], ["green", "🟢"]], "ans": "blue"}, {"id": "a7", "level": "A", "sec": "Listening Words", "strand": "A Oral Communication", "en": "Listen and find! Touch the dog.", "cn": "听一听找一找，点小狗！", "audio": "Touch the dog.", "display": "", "opts": [["cat", "🐱"], ["bird", "🐦"], ["dog", "🐶"]], "ans": "dog"}, {"id": "a8", "level": "A", "sec": "Sight Words", "strand": "C Reading", "en": "Listen. Which word is 'the'?", "cn": "听一听，哪个词是 the？", "audio": "The word is the. The.", "display": "", "opts": [["the", ""], ["and", ""], ["see", ""]], "ans": "the"}, {"id": "a9", "level": "A", "sec": "Listening Sentences", "strand": "A Oral Communication", "en": "Listen. Which picture matches?", "cn": "听一听，哪张图对？", "audio": "The dog is running.", "display": "", "opts": [["dog running", "🐶"], ["cat sleeping", "🐱"], ["bird flying", "🐦"]], "ans": "dog running"}, {"id": "a10", "level": "A", "sec": "Reading Sentences", "strand": "C Reading", "en": "Read: I see a fish. Which picture?", "cn": "读一读，哪张图对？", "audio": null, "display": "I see a fish.", "opts": [["fish", "🐟"], ["cat", "🐱"], ["bus", "🚌"]], "ans": "fish"}, {"id": "b1", "level": "B", "sec": "Digraphs sh/ch/th", "strand": "B Foundations", "en": "Which word starts with sh?", "cn": "哪个词以 sh 开头？", "audio": "Shuh. Shuh.", "display": "sh", "opts": [["ship", "🚢"], ["chip", "🍟"], ["thin", ""]], "ans": "ship"}, {"id": "b2", "level": "B", "sec": "Digraphs sh/ch/th", "strand": "B Foundations", "en": "Read the word. Which picture is it?", "cn": "读一读这个词，是哪张图？", "audio": null, "display": "chair", "opts": [["fish", "🐟"], ["chair", "🪑"], ["thumb", "👍"]], "ans": "chair"}, {"id": "b3", "level": "B", "sec": "Digraphs sh/ch/th", "strand": "B Foundations", "en": "Listen. Which word did you hear?", "cn": "听一听，你听到哪个词？", "audio": "Thumb. Thumb.", "display": "", "opts": [["thumb", ""], ["fish", ""], ["ship", ""]], "ans": "thumb"}, {"id": "b4", "level": "B", "sec": "Long Vowels a_e/i_e", "strand": "B Foundations", "en": "Read the word. Which picture is it?", "cn": "读一读这个词，是哪张图？", "audio": null, "display": "cake", "opts": [["bike", "🚲"], ["cap", "🧢"], ["cake", "🎂"]], "ans": "cake"}, {"id": "b5", "level": "B", "sec": "Long Vowels a_e/i_e", "strand": "B Foundations", "en": "Read the word. Which picture is it?", "cn": "读一读这个词，是哪张图？", "audio": null, "display": "kite", "opts": [["kite", "🪁"], ["cake", "🎂"], ["fish", "🐟"]], "ans": "kite"}, {"id": "b6", "level": "B", "sec": "Sight Words", "strand": "C Reading", "en": "Listen: She said hello. Which word is 'said'?", "cn": "听一听，哪个词是 said？", "audio": "She said hello. Said.", "display": "", "opts": [["they", ""], ["said", ""], ["were", ""]], "ans": "said"}, {"id": "b7", "level": "B", "sec": "Sight Words", "strand": "C Reading", "en": "Read and choose: They ___ happy.", "cn": "读一读，选缺的词。", "audio": null, "display": "They ___ happy.", "opts": [["was", ""], ["is", ""], ["were", ""]], "ans": "were"}, {"id": "b8", "level": "B", "sec": "Listening Sentences", "strand": "A Oral Communication", "en": "Listen. Which picture matches?", "cn": "听一听，哪张图对？", "audio": "The girl is reading a book.", "display": "", "opts": [["boy running", "👦"], ["girl reading", "👧📖"], ["cat sleeping", "🐱"]], "ans": "girl reading"}, {"id": "b9", "level": "B", "sec": "Reading Sentences", "strand": "C Reading", "en": "Read. How does Sam go to school?", "cn": "读一读，Sam 怎么去学校？", "audio": null, "display": "Sam has a red bike. He rides it to school.", "opts": [["by bike", "🚲"], ["by bus", "🚌"], ["on foot", "🚶"]], "ans": "by bike"}, {"id": "b10", "level": "B", "sec": "Spelling", "strand": "D Writing", "en": "Listen. Which word is spelled right?", "cn": "听一听，哪个词拼对了？", "audio": "Cake. Cake.", "display": "🎂", "opts": [["cak", ""], ["cake", ""], ["kaek", ""]], "ans": "cake"}, {"id": "c1", "level": "C", "sec": "Story Reading", "strand": "C Reading", "en": "Read the story. Where was the hat?", "cn": "读故事：帽子在哪里？", "audio": null, "display": "Mia lost her hat at the park. She looked under the tree. Her dog found the hat!", "opts": [["under the tree", "🌳"], ["in the water", "💧"], ["at school", "🏫"]], "ans": "under the tree"}, {"id": "c2", "level": "C", "sec": "Story Inference", "strand": "C Reading", "en": "Read. Why did Tom take an umbrella?", "cn": "读一读，Tom 为什么带伞？", "audio": null, "display": "Tom put on his boots. He took an umbrella. Dark clouds filled the sky.", "opts": [["It might rain.", "🌧️"], ["It is sunny.", "☀️"], ["It is snowing.", "❄️"]], "ans": "It might rain."}, {"id": "c3", "level": "C", "sec": "Sentence Order", "strand": "D Writing", "en": "Which sentence is right?", "cn": "哪个句子是对的？", "audio": null, "display": "", "opts": [["Cat the mat on is.", ""], ["The cat is on the mat.", ""], ["On mat cat the is.", ""]], "ans": "The cat is on the mat."}, {"id": "c4", "level": "C", "sec": "Word Endings -ing", "strand": "B Foundations", "en": "Read and choose: Look! The bird is ___.", "cn": "读一读，选缺的词。", "audio": null, "display": "Look! The bird is ___.", "opts": [["fly", ""], ["flew", ""], ["flying", ""]], "ans": "flying"}, {"id": "c5", "level": "C", "sec": "Word Endings -ed", "strand": "B Foundations", "en": "Read and choose: Yesterday, we ___ soccer.", "cn": "读一读，选缺的词。", "audio": null, "display": "Yesterday, we ___ soccer.", "opts": [["played", ""], ["play", ""], ["playing", ""]], "ans": "played"}, {"id": "c6", "level": "C", "sec": "Plurals", "strand": "B Foundations", "en": "Read and choose: One box, two ___.", "cn": "读一读，选缺的词。", "audio": null, "display": "One box, two ___.", "opts": [["boxs", ""], ["boxes", ""], ["box", ""]], "ans": "boxes"}, {"id": "c7", "level": "C", "sec": "Comparatives", "strand": "B Foundations", "en": "Read and choose: A horse is ___ than a dog.", "cn": "读一读，选缺的词。", "audio": null, "display": "A horse is ___ than a dog.", "opts": [["big", ""], ["biggest", ""], ["bigger", ""]], "ans": "bigger"}, {"id": "c8", "level": "C", "sec": "Listening Inference", "strand": "A Oral Communication", "en": "Listen. How is the weather?", "cn": "听一听，天气怎么样？", "audio": "I need my mittens and my scarf. Brrr!", "display": "", "opts": [["hot", "☀️"], ["cold", "🥶"], ["rainy", "🌧️"]], "ans": "cold"}, {"id": "c9", "level": "C", "sec": "Spelling", "strand": "D Writing", "en": "Listen. Which word is spelled right?", "cn": "听一听，哪个词拼对了？", "audio": "Friend. Friend.", "display": "👫", "opts": [["frend", ""], ["friand", ""], ["friend", ""]], "ans": "friend"}, {"id": "c10", "level": "C", "sec": "Story Sequence", "strand": "C Reading", "en": "Read. What did Ana do first?", "cn": "读一读，Ana 先做了什么？", "audio": null, "display": "First, Ana planted a seed. Then she gave it water. Soon a small green plant grew.", "opts": [["gave it water", "💧"], ["planted a seed", "🌱"], ["picked the plant", "🌿"]], "ans": "planted a seed"}], "trial": [{"id": "t1", "title_en": "Hello Song & Move", "title_cn": "打招呼歌 · 动起来", "game": "sing", "audio": "Hello, hello! How are you? I am happy, thank you! Clap your hands and stomp your feet!", "line_en": "Hello, hello! How are you? 👋", "line_cn": "你好，你好！你怎么样？拍拍手，跺跺脚！", "act_en": "Sing, clap, and stomp!", "act_cn": "唱一唱，拍手跺脚动起来！", "pic": "👋"}, {"id": "t2", "title_en": "How Do You Feel? Because...", "title_cn": "你感觉怎么样？因为……", "game": "feelings", "audio": "I am happy because I can play. I am tired. I am hungry.", "line_en": "I am happy because I can play. 😊", "line_cn": "我很开心，因为我可以玩。", "act_en": "Tap your feeling, then say: I am ... because ...", "act_cn": "点一点你的感受，再说 I am … because …", "pic": "😊"}, {"id": "t3", "title_en": "Colour Hunt Game", "title_cn": "颜色听找游戏", "game": "hunt", "audio": "Listen and find the colour! Touch red!", "line_en": "Listen and find! 🎨", "line_cn": "听一听，找一找颜色！", "act_en": "Listen fast and tap the right colour. Earn stars!", "act_cn": "听清楚，快速点对颜色，赢星星！", "pic": "🌈"}, {"id": "t4", "title_en": "Whack-a-Mole: sh · ch · th", "title_cn": "打地鼠：sh · ch · th", "game": "mole", "audio": "Listen for the sound. Shuh, ship. Chuh, chair. Thuh, thumb.", "line_en": "sh-sh-ship 🚢  ch-ch-chair 🪑  th-th-thumb 👍", "line_cn": "听音打地鼠：点对含这个音的词！", "act_en": "Hear the sound, whack the right mole!", "act_cn": "听到音，敲对那只地鼠！", "pic": "🐹"}, {"id": "t5", "title_en": "Memory Flip Cards", "title_cn": "记忆翻牌配对", "game": "memory", "audio": "Flip the cards. Find the pairs! Cake, bike, ship, fish.", "line_en": "Flip and match! 🃏", "line_cn": "翻牌找配对：词和图是一对！", "act_en": "Flip two cards. Match the word and picture!", "act_cn": "翻两张牌，把词和图配成一对！", "pic": "🃏"}, {"id": "t6", "title_en": "Match the Words", "title_cn": "词图配对", "game": "match", "audio": "Match the word to the picture. Chair, kite, thumb, cake.", "line_en": "chair 🪑 · kite 🪁 · thumb 👍 · cake 🎂", "line_cn": "点一个词，再点对应的图。", "act_en": "Tap a word, then tap its picture!", "act_cn": "先点词，再点图，配对成功得星星！", "pic": "🧩"}, {"id": "t7", "title_en": "Sentence Builder Pro", "title_cn": "拼句小高手", "game": "builder", "audio": "Build the sentence. The little dog can run fast.", "line_en": "The little dog can run fast. 🐶", "line_cn": "小狗跑得很快。把词块拼成句子！", "act_en": "Tap the words in order. Two sentences to build!", "act_cn": "按顺序点词块，要拼两个句子哦！", "pic": "🐶"}, {"id": "t8", "title_en": "Mini Story: Mia and the Hat", "title_cn": "小故事：Mia 的帽子", "game": "story", "audio": "Mia lost her hat at the park. She looked under the tree. She looked by the slide. Then her dog ran to her with the hat in his mouth. Mia laughed and hugged her dog.", "line_en": "Mia lost her hat... 🧢🐶", "line_cn": "Mia 的帽子丢了，小狗帮她找到了！", "act_en": "Listen to the story and answer two questions!", "act_cn": "听故事，回答两个问题！", "pic": "🧢"}, {"id": "t9", "title_en": "Listen & Do + Goodbye", "title_cn": "听指令做动作 + 再见歌", "game": "listen_do", "audio": "Touch the banana, then touch the apple. Great job! Goodbye, goodbye! See you soon!", "line_en": "Touch the banana, then the apple! 🍌➜🍎", "line_cn": "先点香蕉，再点苹果！", "act_en": "Two steps! Then sing goodbye and visit the Gift Shop!", "act_cn": "两步指令！然后唱再见歌，去礼物店换礼物！", "pic": "🍌"}], "oral": [{"en": "What is your name? How old are you?", "cn": "你叫什么名字？几岁了？", "audio": "What is your name? How old are you?"}, {"en": "How are you today? I am happy because ...", "cn": "你今天怎么样？试着说 because…", "audio": "How are you today? I am happy because..."}, {"en": "Look at the picture. Tell me two things. I see ... It is ...", "cn": "看图说两句：I see… It is…", "audio": "Look at the picture. Tell me two things."}, {"en": "What is your favourite animal? Why?", "cn": "你最喜欢什么动物？为什么？", "audio": "What is your favourite animal? Why?"}, {"en": "What did you do yesterday? I played / I went ...", "cn": "你昨天做了什么？试着用过去式。", "audio": "What did you do yesterday?"}], "gifts": [{"id": "g1", "name_en": "Rainbow Sticker", "name_cn": "彩虹贴纸", "pic": "🌈", "cost": 30}, {"id": "g2", "name_en": "Cat Sticker", "name_cn": "小猫贴纸", "pic": "🐱", "cost": 50}, {"id": "g3", "name_en": "Super Star Badge", "name_cn": "超级星星徽章", "pic": "🏅", "cost": 80}, {"id": "g4", "name_en": "Rocket Badge", "name_cn": "火箭徽章", "pic": "🚀", "cost": 120}, {"id": "g5", "name_en": "Mystery Gift Box", "name_cn": "神秘礼物盒", "pic": "🎁", "cost": 180}, {"id": "g6", "name_en": "Champion Trophy", "name_cn": "冠军奖杯", "pic": "🏆", "cost": 250}]};
+let audio = new Audio();
+function play(src){ audio.pause(); audio = new Audio(src); audio.play().catch(()=>{}); }
+function shuffle(a){ a=a.slice(); for(let i=a.length-1;i>0;i--){ const j=Math.floor(Math.random()*(i+1)); [a[i],a[j]]=[a[j],a[i]]; } return a; }
+function show(id){ document.querySelectorAll('.screen').forEach(s=>s.classList.remove('active')); document.getElementById(id).classList.add('active'); window.scrollTo(0,0); updateBal(); }
+/* ---------- Points & gifts (localStorage) ---------- */
+let points = parseInt(localStorage.getItem('g1v2_points')||'0',10)||0;
+let owned = JSON.parse(localStorage.getItem('g1v2_owned')||'[]');
+function savePts(){ localStorage.setItem('g1v2_points',String(points)); localStorage.setItem('g1v2_owned',JSON.stringify(owned)); updateBal(); }
+function updateBal(){ document.querySelectorAll('.ptsBal').forEach(e=>e.textContent=points); }
+function addPoints(n){ points+=n; savePts(); }
+function burst(){ const b=document.createElement('div'); b.className='burst';
+  const icons=['⭐','🎉','✨','🌟','🎈'];
+  for(let i=0;i<18;i++){ const s=document.createElement('span'); s.textContent=icons[i%icons.length];
+    s.style.left=(Math.random()*92)+'vw'; s.style.top='-40px'; s.style.animationDelay=(Math.random()*0.35)+'s'; b.appendChild(s); }
+  document.body.appendChild(b); setTimeout(()=>b.remove(),2200);
+  const m=document.getElementById('mascot'); m.classList.remove('mascotBounce'); void m.offsetWidth; m.classList.add('mascotBounce'); }
+function showGifts(){ show('gifts'); play('assets/audio/gift.mp3'); renderGifts(); }
+function renderGifts(){
+  const list=document.getElementById('giftList'); list.innerHTML='';
+  DATA.gifts.forEach(g=>{
+    const has=owned.includes(g.id);
+    const d=document.createElement('div'); d.className='gift';
+    d.innerHTML='<span class="pic">'+g.pic+'</span><div class="info"><b>'+g.name_en+'</b><br>'+g.name_cn+
+      '<div class="cost">⭐ '+g.cost+' points</div></div>';
+    const b=document.createElement('button'); b.className='btn '+(has?'teal':'purple');
+    b.textContent=has?'✓ Got it 已获得':(points>=g.cost?'Redeem 兑换':'Need '+(g.cost-points)+' more 还差 '+(g.cost-points));
+    b.disabled=has||points<g.cost; b.dataset.gift=g.id;
+    b.onclick=()=>{ if(points<g.cost||owned.includes(g.id))return; points-=g.cost; owned.push(g.id); savePts(); burst();
+      play('assets/audio/great_job.mp3');
+      document.getElementById('giftFeed').textContent='🎉 You got the '+g.name_en+'! 你获得了'+g.name_cn+'！';
+      renderGifts(); };
+    d.appendChild(b); list.appendChild(d);
+  });
+  const shelf=document.getElementById('giftShelf');
+  shelf.innerHTML=owned.length?owned.map(id=>{const g=DATA.gifts.find(x=>x.id===id);return g?'<span title="'+g.name_en+'">'+g.pic+'</span>':'';}).join('')
+    :'<span style="font-size:17px;color:#5a6a8a;font-weight:700">No gifts yet — earn stars first! 还没有礼物，先去赢星星吧！</span>';
+  updateBal();
+}
+function resetPoints(){ points=0; owned=[]; savePts(); renderGifts();
+  document.getElementById('giftFeed').textContent='Points reset. 积分已重置。'; }
+/* ---------- Placement test: first attempt scored, retry without penalty ---------- */
+let qi=0, score=0, byLevel={}, bySec={}, attempts=0, locked=false, starsWon=0;
+function startTest(){ qi=0; score=0; byLevel={}; bySec={}; starsWon=0; show('quiz');
+  play('assets/audio/title_test.mp3'); setTimeout(renderQ,600); }
+function renderQ(){
+  const it=DATA.test[qi]; attempts=0; locked=false;
+  document.getElementById('qlvl').innerHTML='<span class="lvl lvl'+it.level+'">Level '+it.level+
+    (it.level==='A'?' 简单热身':it.level==='B'?' 一年级水平':' 挑战探上限')+'</span>';
+  document.getElementById('qsec').textContent=it.sec+' · '+it.strand;
+  document.getElementById('qnum').textContent=(qi+1)+' / '+DATA.test.length+' · ⭐ '+points;
+  document.getElementById('qbar').style.width=(qi/DATA.test.length*100)+'%';
+  document.getElementById('qstars').textContent='⭐'.repeat(Math.min(10,starsWon));
+  document.getElementById('qen').textContent=it.en;
+  document.getElementById('qcn').textContent=it.cn;
+  const disp=document.getElementById('qdisplay');
+  disp.textContent=it.display||''; disp.style.display=it.display?'block':'none';
+  disp.className='display'+((it.display&&it.display.length>24)?' long':'');
+  document.getElementById('qfeed').textContent='';
+  document.getElementById('qspk').style.visibility=it.audio?'visible':'hidden';
+  const box=document.getElementById('qopts'); box.innerHTML='';
+  box.className='opts'+(it.opts.some(o=>o[0].length>14)?' wide':'');
+  shuffle(it.opts).forEach(o=>{
+    const b=document.createElement('button'); b.className='opt'; b.dataset.label=o[0];
+    b.innerHTML=(o[1]?'<span class="pic">'+o[1]+'</span>':'')+o[0];
+    b.onclick=()=>answer(b,it); box.appendChild(b);
+  });
+  if(it.audio) setTimeout(playQ,350);
+}
+function playQ(){ const it=DATA.test[qi]; if(it&&it.audio) play('assets/audio/q_'+it.id+'.mp3'); }
+function answer(btn,it){
+  if(locked||btn.disabled) return;
+  const ok = btn.dataset.label===it.ans;
+  if(attempts===0){
+    byLevel[it.level]=byLevel[it.level]||{got:0,total:0}; byLevel[it.level].total++;
+    bySec[it.sec]=bySec[it.sec]||{got:0,total:0}; bySec[it.sec].total++;
+    if(ok){ score++; byLevel[it.level].got++; bySec[it.sec].got++; }
+  }
+  attempts++;
+  if(ok){ locked=true; btn.classList.add('right');
+    const pts = attempts===1?10:5; addPoints(pts); starsWon++; burst();
+    document.getElementById('qstars').textContent='⭐'.repeat(Math.min(10,starsWon));
+    document.getElementById('qfeed').textContent='⭐ Great job! +'+pts+' points 太棒了！';
+    play('assets/audio/great_job.mp3');
+    setTimeout(()=>{ qi++; if(qi<DATA.test.length) renderQ(); else renderOral(); },1700);
+  } else { btn.classList.add('wrong'); btn.disabled=true;
+    document.getElementById('qfeed').textContent='💪 Good try! Try again — you can do it! 再试一次，你可以的！';
+    play('assets/audio/try_again.mp3');
+  }
+}
+function renderOral(){
+  show('oral');
+  document.getElementById('oralList').innerHTML=DATA.oral.map((p,i)=>
+   '<div class="row" style="margin:12px 0"><button class="spk" onclick="play(\'assets/audio/oral_'+(i+1)+'.mp3\')">🔊</button><div><div class="qen" style="font-size:20px">'+p.en+'</div><p class="qcn">'+p.cn+'</p></div></div>').join('');
+}
+function finishTest(){
+  show('report');
+  const total=DATA.test.length;
+  document.getElementById('repStars').textContent='⭐'.repeat(Math.max(1,Math.round(score/total*5)));
+  const lvName={A:'Level A 简单热身',B:'Level B 一年级水平',C:'Level C 挑战探上限'};
+  let rows='<table><tr><th>Level 难度段</th><th>Score 得分</th></tr>';
+  ['A','B','C'].forEach(l=>{ const s=byLevel[l]||{got:0,total:0};
+    rows+='<tr><td><span class="lvl lvl'+l+'">'+lvName[l]+'</span></td><td>'+s.got+' / '+s.total+'</td></tr>'; });
+  rows+='<tr><td><b>Total 总分</b></td><td><b>'+score+' / '+total+'</b></td></tr></table>';
+  rows+='<table style="margin-top:8px"><tr><th>Skill 技能</th><th>Score</th></tr>';
+  Object.keys(bySec).forEach(s=>{ rows+='<tr><td>'+s+'</td><td>'+bySec[s].got+' / '+bySec[s].total+'</td></tr>'; });
+  rows+='</table><p class="qcn" style="text-align:center">⭐ '+points+' points — visit the Gift Shop! 去礼物店换礼物吧！</p>';
+  document.getElementById('repTable').innerHTML=rows;
+  const A=(byLevel.A||{got:0}).got, B=(byLevel.B||{got:0}).got, C=(byLevel.C||{got:0}).got;
+  let band;
+  if(C>=7) band='Step 4 年级期望内：C 段探上限表现强。教学起点：分级阅读、段落表达，向二年级内容拓展。';
+  else if(B>=7) band='Step 3 接近年级期望：B 段（一年级水平）基本达标。教学起点：短文阅读理解、口头复述、简单写作，补 -ed/-ing 与推理题。';
+  else if(A>=8) band='Step 2 发展中：A 段基础扎实，B 段待加强。教学起点：sh/ch/th 与长元音拼读、said/they/were、听力句与短句阅读。';
+  else if(A>=6) band='Step 1–2 过渡：基础正在建立。教学起点：字母音与 CVC 拼读、课堂用语、图片词汇 + 高频词 the/see/my。';
+  else band='Step 1 入门：先建立信心。教学起点：字母名与首音、颜色动物等生活词汇、课堂用语，游戏化输入为主。';
+  document.getElementById('repBand').innerHTML='<b>ESL Steps 参考 + 教学起点建议：</b>'+band;
+}
+/* ---------- Trial lesson games ---------- */
+let ti=0; const awarded={};
+function awardOnce(key,pts){ if(awarded[key])return 0; awarded[key]=1; addPoints(pts); return pts; }
+function startTrial(){ ti=0; show('trial'); play('assets/audio/title_trial.mp3'); setTimeout(renderT,600); }
+function optGame(ex,opts,ans,feedId,pts,winMsg){
+  ex.innerHTML='<div class="opts"></div><div class="feedback" id="'+feedId+'"></div>';
+  const box=ex.querySelector('.opts'); let done=false;
+  shuffle(opts).forEach(o=>{ const b=document.createElement('button'); b.className='opt'; b.dataset.label=o[0];
+    b.innerHTML=(o[1]?'<span class="pic">'+o[1]+'</span>':'')+o[0];
+    b.onclick=()=>{ if(done||b.disabled)return;
+      if(b.dataset.label===ans){ done=true; b.classList.add('right'); const p=awardOnce(feedId+ans,pts); burst();
+        document.getElementById(feedId).textContent='⭐ '+winMsg+(p?' +'+p+' points':'');
+        play('assets/audio/great_job.mp3'); }
+      else { b.classList.add('wrong'); b.disabled=true;
+        document.getElementById(feedId).textContent='💪 Good try! Try again! 再试一次！';
+        play('assets/audio/try_again.mp3'); } };
+    box.appendChild(b); });
+}
+function renderT(){
+  const t=DATA.trial[ti];
+  document.getElementById('tsec').textContent=t.title_en+' · '+t.title_cn;
+  document.getElementById('tnum').textContent=(ti+1)+' / '+DATA.trial.length+' · ⭐ '+points;
+  document.getElementById('tbar').style.width=(ti/DATA.trial.length*100)+'%';
+  document.getElementById('tpic').textContent=t.pic;
+  document.getElementById('tline').textContent=t.line_en;
+  document.getElementById('tlinecn').textContent=t.line_cn;
+  document.getElementById('tact').textContent=t.act_en+' '+t.act_cn;
+  const ex=document.getElementById('textra'); ex.innerHTML='';
+  if(t.game==='feelings'){
+    ex.innerHTML='<div class="opts" id="feelOpts"></div><div class="feedback" id="feelFeed"></div>';
+    const box=document.getElementById('feelOpts');
+    shuffle([['happy','😊'],['tired','😴'],['hungry','🍎']]).forEach(o=>{
+      const b=document.createElement('button'); b.className='opt'; b.dataset.label=o[0];
+      b.innerHTML='<span class="pic">'+o[1]+'</span>'+o[0];
+      b.onclick=()=>{ b.classList.add('right'); const p=awardOnce('feelings',10); burst();
+        document.getElementById('feelFeed').textContent='⭐ Say it: I am '+o[0]+' because ... '+(p?'+'+p+' points':'');
+        play('assets/audio/great_job.mp3'); };
+      box.appendChild(b); });
+  }
+  if(t.game==='hunt'){ /* colour hunt rounds */
+    const rounds=[['red','🔴'],['blue','🔵'],['green','🟢'],['yellow','🟡']];
+    let r=0;
+    const draw=()=>{ ex.innerHTML='<div class="opts" id="huntOpts"></div><div class="feedback" id="huntFeed">Round '+(r+1)+' / 4 · Listen! 听一听！</div>';
+      const box=document.getElementById('huntOpts');
+      shuffle(rounds).forEach(o=>{ const b=document.createElement('button'); b.className='opt'; b.dataset.label=o[0];
+        b.innerHTML='<span class="pic">'+o[1]+'</span>'+o[0];
+        b.onclick=()=>{ if(b.disabled)return;
+          if(o[0]===rounds[r][0]){ b.classList.add('right'); const p=awardOnce('hunt'+r,5); burst();
+            document.getElementById('huntFeed').textContent='⭐ Yes! '+o[0]+'! '+(p?'+'+p+' points':'');
+            play('assets/audio/great_job.mp3'); r++;
+            if(r<rounds.length) setTimeout(()=>{draw(); play('assets/audio/col_'+rounds[r][0]+'.mp3');},1300);
+            else setTimeout(()=>{document.getElementById('huntFeed').textContent='🏆 Colour Hunt complete! 颜色猎手完成！';},1300);
+          } else { b.classList.add('wrong'); b.disabled=true;
+            document.getElementById('huntFeed').textContent='💪 Good try! Listen again! 再听一次！';
+            play('assets/audio/col_'+rounds[r][0]+'.mp3'); } };
+        box.appendChild(b); });
+    };
+    draw(); setTimeout(()=>play('assets/audio/col_red.mp3'),900);
+  }
+  if(t.game==='mole'){ /* whack-a-mole digraphs */
+    const moles=[['ship','🚢','sh'],['chair','🪑','ch'],['thumb','👍','th'],['fish','🐟','sh'],['cheese','🧀','ch'],['three','3️⃣','th']];
+    const rounds=['sh','ch','th','sh','ch','th']; let r=0;
+    ex.innerHTML='<div class="feedback" id="moleFeed">Listen for the sound! 听音打地鼠！</div><div class="moles" id="moleBox"></div>';
+    const box=document.getElementById('moleBox');
+    const cells=shuffle(moles).map(m=>{ const b=document.createElement('button'); b.className='mole';
+      b.dataset.label=m[0]; b.dataset.snd=m[2];
+      b.innerHTML='<span class="pic">🐹</span>'+m[1]+'<br>'+m[0];
+      b.onclick=()=>{ if(b.disabled||r>=rounds.length)return;
+        if(m[2]===rounds[r]){ b.classList.add('hit'); const p=awardOnce('mole'+r,5); burst();
+          document.getElementById('moleFeed').textContent='⭐ Whack! '+m[0]+' has '+m[2]+'! '+(p?'+'+p+' points':'');
+          play('assets/audio/great_job.mp3'); r++;
+          if(r<rounds.length) setTimeout(()=>{ pop(); play('assets/audio/snd_'+rounds[r]+'.mp3'); },1200);
+          else setTimeout(()=>{document.getElementById('moleFeed').textContent='🏆 Mole Master! 打地鼠大师！';},1200);
+        } else { b.classList.add('wrong'); setTimeout(()=>b.classList.remove('wrong'),500);
+          document.getElementById('moleFeed').textContent='💪 Good try! Listen: '+rounds[r]+'... 再听一次！';
+          play('assets/audio/snd_'+rounds[r]+'.mp3'); } };
+      box.appendChild(b); return b; });
+    function pop(){ cells.forEach(c=>c.classList.remove('up'));
+      shuffle(cells).slice(0,3).forEach(c=>c.classList.add('up')); }
+    pop(); setInterval(()=>{ if(DATA.trial[ti]&&DATA.trial[ti].game==='mole') pop(); },1600);
+    setTimeout(()=>play('assets/audio/snd_sh.mp3'),900);
+  }
+  if(t.game==='memory'){ /* memory flip pairs word<->pic */
+    const pairs=[['cake','🎂'],['bike','🚲'],['ship','🚢'],['fish','🐟']];
+    let cards=[]; pairs.forEach(p=>{ cards.push({key:p[0],face:p[0],pic:''}); cards.push({key:p[0],face:p[0],pic:p[1]}); });
+    cards=shuffle(cards); let open=[], matched=0, lock=false;
+    ex.innerHTML='<div class="grid4" id="memBox"></div><div class="feedback" id="memFeed">Flip two cards! 翻两张牌！</div>';
+    const box=document.getElementById('memBox');
+    cards.forEach(c=>{ const b=document.createElement('button'); b.className='flip'; b.dataset.key=c.key; b.textContent='⭐';
+      b.onclick=()=>{ if(lock||b.classList.contains('open')||b.classList.contains('matched'))return;
+        b.classList.add('open'); b.innerHTML=(c.pic?'<span class="pic">'+c.pic+'</span>':'')+c.face; open.push(b);
+        if(open.length===2){ lock=true;
+          if(open[0].dataset.key===open[1].dataset.key){ open.forEach(x=>{x.classList.add('matched');x.classList.remove('open');});
+            matched++; const p=awardOnce('mem'+c.key,10); burst();
+            document.getElementById('memFeed').textContent='⭐ Match! '+c.key+'! '+(p?'+'+p+' points':'')+' ('+matched+' / 4)';
+            play('assets/audio/great_job.mp3'); open=[]; lock=false;
+            if(matched===4) document.getElementById('memFeed').textContent='🏆 Memory Master! 记忆大师！';
+          } else { document.getElementById('memFeed').textContent='💪 Good try! Remember the cards! 记住位置再试！';
+            setTimeout(()=>{ open.forEach(x=>{x.classList.remove('open');x.textContent='⭐';}); open=[]; lock=false; },1100); } } };
+      box.appendChild(b); });
+  }
+  if(t.game==='match'){ /* tap word then picture */
+    const pairs=[['chair','🪑'],['kite','🪁'],['thumb','👍'],['cake','🎂']];
+    let sel=null, matched=0;
+    ex.innerHTML='<div class="chips" id="matchWords"></div><div class="opts" id="matchPics" style="grid-template-columns:1fr 1fr 1fr 1fr"></div><div class="feedback" id="matchFeed">Tap a word first! 先点一个词！</div>';
+    const wb=document.getElementById('matchWords'), pb=document.getElementById('matchPics');
+    shuffle(pairs).forEach(p=>{ const c=document.createElement('button'); c.className='chip'; c.textContent=p[0]; c.dataset.label=p[0];
+      c.onclick=()=>{ if(c.disabled)return; wb.querySelectorAll('.chip').forEach(x=>x.classList.remove('sel'));
+        c.classList.add('sel'); sel=c;
+        document.getElementById('matchFeed').textContent='Now tap the picture for "'+p[0]+'"! 再点对应的图！'; };
+      wb.appendChild(c); });
+    shuffle(pairs).forEach(p=>{ const b=document.createElement('button'); b.className='opt'; b.dataset.label=p[0];
+      b.innerHTML='<span class="pic">'+p[1]+'</span>';
+      b.onclick=()=>{ if(b.disabled)return;
+        if(!sel){ document.getElementById('matchFeed').textContent='Tap a word first! 先点一个词！'; return; }
+        if(sel.dataset.label===p[0]){ b.classList.add('right'); b.disabled=true;
+          sel.classList.add('done'); sel.disabled=true; matched++;
+          const pts=awardOnce('match'+p[0],5); burst();
+          document.getElementById('matchFeed').textContent='⭐ Match! '+p[0]+'! '+(pts?'+'+pts+' points':'')+' ('+matched+' / 4)';
+          play('assets/audio/great_job.mp3'); sel=null;
+          if(matched===4) document.getElementById('matchFeed').textContent='🏆 Match Master! 配对大师！';
+        } else { b.classList.add('wrong'); setTimeout(()=>b.classList.remove('wrong'),600);
+          document.getElementById('matchFeed').textContent='💪 Good try! Try another picture! 换一张图试试！';
+          play('assets/audio/try_again.mp3'); } };
+      pb.appendChild(b); });
+  }
+  if(t.game==='builder'){ /* two sentence rounds */
+    const sentences=[['The','little','dog','can','run','fast.'],['She','said','they','were','happy.']];
+    let round=0;
+    const draw=()=>{ const words=sentences[round]; let built=[];
+      ex.innerHTML='<div class="feedback">Sentence '+(round+1)+' / 2 拼第 '+(round+1)+' 句</div><div class="built" id="built"></div><div class="chips" id="chips"></div><div class="feedback" id="bfeed"></div>';
+      const chips=document.getElementById('chips');
+      shuffle(words).forEach(w=>{ const c=document.createElement('button'); c.className='chip'; c.textContent=w;
+        c.onclick=()=>{ built.push(w); c.disabled=true; c.style.opacity=.35;
+          document.getElementById('built').textContent=built.join(' ');
+          if(built.length===words.length){
+            if(built.join(' ')===words.join(' ')){ const p=awardOnce('builder'+round,15); burst();
+              document.getElementById('bfeed').textContent='⭐ Yes! '+words.join(' ')+(p?' +'+p+' points':'');
+              play('assets/audio/great_job.mp3'); round++;
+              if(round<sentences.length) setTimeout(draw,1600);
+              else setTimeout(()=>{document.getElementById('bfeed').textContent='🏆 Sentence Builder Pro! 拼句小高手！';},1600);
+            } else { document.getElementById('bfeed').textContent='💪 Good try! Try again! 再拼一次！';
+              play('assets/audio/try_again.mp3'); setTimeout(draw,1400); } } };
+        chips.appendChild(c); }); };
+    draw();
+  }
+  if(t.game==='story'){ /* story + 2 inference questions */
+    ex.innerHTML='<div class="display long" style="font-size:20px">Mia lost her hat at the park. She looked under the tree. She looked by the slide. Then her dog ran to her with the hat in his mouth. Mia laughed and hugged her dog.</div><div id="storyQ"></div>';
+    const qs=[{q:'Where did Mia look first? Mia 先找了哪里？',opts:[['under the tree','🌳'],['by the slide','🛝'],['at school','🏫']],ans:'under the tree',win:'Yes! Under the tree!'},
+              {q:'How did Mia feel at the end? 最后 Mia 感觉怎么样？',opts:[['happy','😊'],['sad','😢'],['angry','😠']],ans:'happy',win:'Yes! Mia laughed — she was happy!'}];
+    let qi2=0;
+    const drawQ=()=>{ const holder=document.getElementById('storyQ');
+      holder.innerHTML='<div class="qen" style="text-align:center">'+qs[qi2].q+'</div><div id="storyOpts"></div>';
+      optGame(document.getElementById('storyOpts'),qs[qi2].opts,qs[qi2].ans,'sfeed'+qi2,10,qs[qi2].win);
+      const iv=setInterval(()=>{ const f=document.getElementById('sfeed'+qi2);
+        if(f&&f.textContent.includes('⭐')){ clearInterval(iv); qi2++;
+          if(qi2<qs.length) setTimeout(drawQ,1600);
+          else setTimeout(()=>{holder.innerHTML='<div class="feedback">🏆 Story Star! 故事小明星！</div>';},1600); } },400); };
+    drawQ();
+  }
+  if(t.game==='listen_do'){ /* two-step instruction */
+    const steps=['banana','apple']; let step=0;
+    ex.innerHTML='<div class="opts" id="ldOpts"></div><div class="feedback" id="ldFeed">Step 1: Touch the banana! 第一步：点香蕉！</div>';
+    const box=document.getElementById('ldOpts');
+    shuffle([['banana','🍌'],['apple','🍎'],['grape','🍇']]).forEach(o=>{
+      const b=document.createElement('button'); b.className='opt'; b.dataset.label=o[0];
+      b.innerHTML='<span class="pic">'+o[1]+'</span>'+o[0];
+      b.onclick=()=>{ if(step>=steps.length)return;
+        if(o[0]===steps[step]){ b.classList.add('right'); step++; burst();
+          if(step<steps.length) document.getElementById('ldFeed').textContent='⭐ Step 2: Now touch the apple! 第二步：点苹果！';
+          else { const p=awardOnce('listen_do',15);
+            document.getElementById('ldFeed').textContent='🏆 Two steps done! '+(p?'+'+p+' points':'')+' 去礼物店换礼物吧！';
+            play('assets/audio/great_job.mp3'); }
+        } else { b.classList.add('wrong'); setTimeout(()=>b.classList.remove('wrong'),600);
+          document.getElementById('ldFeed').textContent='💪 Good try! Listen again! 再听一次！';
+          play('assets/audio/try_again.mp3'); } };
+      box.appendChild(b); });
+  }
+  setTimeout(playT,350);
+}
+function playT(){ const t=DATA.trial[ti]; if(t) play('assets/audio/'+t.id+'.mp3'); }
+function nextTrial(){ awardOnce('activity'+ti,5); ti++; if(ti<DATA.trial.length) renderT(); else { show('done'); burst(); } }
+updateBal();
+</script></body></html>
