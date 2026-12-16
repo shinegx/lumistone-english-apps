@@ -22,7 +22,6 @@
  "title_test": "English Placement Test. Let's play, earn stars, and learn!",
  "great_job": "Great job! You got stars!",
  "try_again": "Good try! You can do it. Try again!",
- "gift": "Welcome to the Gift Shop! Trade your stars for a gift!",
  "u1": "Hello! Today we learn Unit One: A, B, C. Twelve new words, one chant, and lots of games. Are you ready?",
  "u2": "Letter A says ah. Apple, ax, ant, alligator. Listen, point, and repeat. We say an apple, an ant, an alligator.",
  "u3": "Letter B says buh. Bear, bird, bed, banana. Listen, point, and repeat. We say a bear, a bird, a banana.",
@@ -63,5 +62,7 @@
  "w_bear": "Bear. I see a bear. It is a big bear.",
  "w_bed": "Bed. I see a bed. Time to sleep.",
  "w_cat": "Cat. I see a cat. It is a cool cat.",
- "w_cup": "Cup. I see a cup. It is on the table."
+ "w_cup": "Cup. I see a cup. It is on the table.",
+ "sticker": "Sticker time! Twenty stars get one sticker!",
+ "sticker_got": "Hooray! You got your sticker! Great job!"
 }
