@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Grade 1 English Placement Test & Trial Lesson v3 · 一年级英文测评与试听课</title>
+<title>Grade 1 English Placement Test & Trial Lesson v4 · 一年级英文测评与试听课</title>
 <style>
 :root{--ink:#26324D;--coral:#FF6B6B;--teal:#2EC4B6;--yellow:#FFC93C;--purple:#7B61C9;--blue:#4EA8FF;--green:#5BCB77;--radius:22px;--shadow:0 6px 0 rgba(38,50,77,.10),0 14px 28px rgba(38,50,77,.12)}
 *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
@@ -79,7 +79,7 @@ noscript .card{border:3px solid var(--yellow)}
 <div id="app">
  <div class="brand"><img src="assets/mascot.png" alt="小光石" id="mascot"><div><b>LumiStone 光石语言学苑</b><span>Where Language Meets Heritage · 语言之中，遇见文化根脉</span></div></div>
  <h1>Grade 1 English<br>Placement Test &amp; Trial Lesson</h1>
- <p class="sub">一年级英文入学测评 + 试听课 · Ontario Grade 1 · Oxford Phonics World 路径 · v3</p>
+ <p class="sub">一年级英文入学测评 + 试听课 · Ontario Grade 1 · Oxford Phonics World 路径 · v4</p>
  <div class="pointsbar"><span class="bal">⭐ <span class="ptsBal">0</span> points 积分</span>
  <button class="btn purple" onclick="showGifts()">🎁 Gift Shop 礼物店</button></div>
 
@@ -87,9 +87,9 @@ noscript .card{border:3px solid var(--yellow)}
   <button class="mode" onclick="startTest()"><span class="tag">测评 PLACEMENT · 30 题</span>
    <h2>⭐ Placement Test 入学测评</h2>
    <p>Level A 简单热身 → Level B 一年级水平 → Level C 挑战探上限<br>答对得星星积分，答错可以再试，不扣分！</p></button>
-  <button class="mode" onclick="startTrial()"><span class="tag" style="background:var(--teal);color:#fff">试听 TRIAL · 12 个活动</span>
-   <h2>🎈 Trial Lesson 趣味试听课</h2>
-   <p>以 Oxford Phonics World 为骨架，不只拼读：歌曲 · 故事 · 游戏 · 口语 · 听力 · 阅读 · 书写 · 唱跳<br>OPW backbone + songs, stories, games, speaking, listening, reading &amp; writing!</p></button>
+  <button class="mode" onclick="startTrial()"><span class="tag" style="background:var(--teal);color:#fff">试听 TRIAL · 30 分钟正式课 · 10 个环节</span>
+   <h2>🎈 Trial Lesson 正式试听课 · OPW Unit 1</h2>
+   <p>Oxford Phonics World Level 1 · Unit 1 (Aa Bb Cc) 正式第一单元 · 30 分钟<br>12 个单词 + chant + 分类/听力/阅读/口语/拼写/故事，难度递进、不只拼读<br>每题音频说完，才出现下一题按钮 🔊➜</p></button>
   <button class="mode" onclick="showGifts()"><span class="tag" style="background:var(--coral);color:#fff">礼物 GIFTS</span>
    <h2>🎁 Gift Shop 礼物兑换</h2>
    <p>用星星积分换贴纸、徽章和奖杯！<br>Trade your star points for stickers &amp; badges!</p></button>
@@ -109,6 +109,7 @@ noscript .card{border:3px solid var(--yellow)}
    <div class="display" id="qdisplay"></div>
    <div class="opts" id="qopts"></div>
    <div class="feedback" id="qfeed"></div>
+   <div style="text-align:center"><button class="btn teal" id="qnext" style="display:none" onclick="nextQ()">Next 下一题 ➜</button></div>
    <div style="text-align:center"><button class="btn ghost" onclick="show('home')">🏠 Home 首页</button></div>
  </div></div>
 
@@ -179,7 +180,8 @@ noscript .card{border:3px solid var(--yellow)}
    <tr><td>Level 3 Long Vowels</td><td>长元音 a_e/i_e 等拼写</td><td>试听 t7 翻牌、t11 拼写；测评 B 段</td></tr>
    <tr><td>Level 4–5 预览</td><td>辅音组合 sh/ch/th、字母组合</td><td>试听 t6 打地鼠（趣味预览）</td></tr>
   </table>
-  <p><b>训练模式多样化</b>：12 个活动轮换歌曲唱跳、口语表达、听力游戏、拼读游戏、记忆/配对游戏、拼句书写、故事阅读、拼写——拼读只占约三分之一，核心是课堂不枯燥、给孩子兴趣与信心。</p>
+  <p><b>试听课 v4（30 分钟正式课）</b>：Oxford Phonics World Level 1 Unit 1 (Aa Bb Cc) 正式第一单元——12 词 apple/ax/ant/alligator、bear/bird/bed/banana、cat/cup/car/computer，句型 I see a/an… / It is a/an…，a/an 区分。流程：0-3 热身地图 → 3-15 Aa/Bb/Cc 听指读 → 15-18 chant+首音分类 → 18-21 听力圈选 → 21-24 阅读 → 24-27 口语拼句 → 27-29 拼写 → 29-30 故事+exit ticket。训练模式多样化，课堂不枯燥。</p>
+  <p><b>音频规则（v4 修复）</b>：每道题的题目/反馈音频播放期间选项与 Next 按钮锁定；音频完整播完（ended）后才出现/启用「下一题」按钮，绝不中途跳题。教师可点 🔊 重听。</p>
   <p><b>Ontario Curriculum Grade 1 Language (2023)</b></p>
   <table>
    <tr><th>Strand</th><th>测评对应</th></tr>
@@ -206,11 +208,36 @@ noscript .card{border:3px solid var(--yellow)}
  <div class="footer"><img src="assets/mascot.png" alt="小光石"><br>LumiStone语言学苑出品</div>
 </div>
 <script>
-const DATA = {"test": [{"id": "a1", "level": "A", "sec": "Letters & Sounds", "strand": "B Foundations", "en": "Listen. Which letter says B?", "cn": "听一听，哪个是字母 B？", "audio": "B. B.", "display": "", "opts": [["B", ""], ["D", ""], ["P", ""]], "ans": "B"}, {"id": "a2", "level": "A", "sec": "Letters & Sounds", "strand": "B Foundations", "en": "Which picture starts with the S sound?", "cn": "哪张图以 S 的音开头？", "audio": "S. Sss. S.", "display": "Ss", "opts": [["fish", "🐟"], ["sun", "☀️"], ["cat", "🐱"]], "ans": "sun"}, {"id": "a3", "level": "A", "sec": "Phonics CVC", "strand": "B Foundations", "en": "Read the word. Which picture is it?", "cn": "读一读这个词，是哪张图？", "audio": null, "display": "cat", "opts": [["dog", "🐶"], ["pig", "🐷"], ["cat", "🐱"]], "ans": "cat"}, {"id": "a4", "level": "A", "sec": "Phonics CVC", "strand": "B Foundations", "en": "Listen: p-i-g. Which word did you hear?", "cn": "听一听 p-i-g，你听到哪个词？", "audio": "Puh. Ih. Guh. Pig.", "display": "", "opts": [["big", ""], ["pin", ""], ["pig", ""]], "ans": "pig"}, {"id": "a5", "level": "A", "sec": "Listening Words", "strand": "A Oral Communication", "en": "Listen and find! Touch the apple.", "cn": "听一听找一找，点苹果！", "audio": "Touch the apple.", "display": "", "opts": [["banana", "🍌"], ["apple", "🍎"], ["grape", "🍇"]], "ans": "apple"}, {"id": "a6", "level": "A", "sec": "Listening Words", "strand": "A Oral Communication", "en": "Listen. Which one is blue?", "cn": "听一听，哪个是蓝色？", "audio": "Blue. Blue.", "display": "", "opts": [["red", "🔴"], ["blue", "🔵"], ["green", "🟢"]], "ans": "blue"}, {"id": "a7", "level": "A", "sec": "Listening Words", "strand": "A Oral Communication", "en": "Listen and find! Touch the dog.", "cn": "听一听找一找，点小狗！", "audio": "Touch the dog.", "display": "", "opts": [["cat", "🐱"], ["bird", "🐦"], ["dog", "🐶"]], "ans": "dog"}, {"id": "a8", "level": "A", "sec": "Sight Words", "strand": "C Reading", "en": "Listen. Which word is 'the'?", "cn": "听一听，哪个词是 the？", "audio": "The word is the. The.", "display": "", "opts": [["the", ""], ["and", ""], ["see", ""]], "ans": "the"}, {"id": "a9", "level": "A", "sec": "Listening Sentences", "strand": "A Oral Communication", "en": "Listen. Which picture matches?", "cn": "听一听，哪张图对？", "audio": "The dog is running.", "display": "", "opts": [["dog running", "🐶"], ["cat sleeping", "🐱"], ["bird flying", "🐦"]], "ans": "dog running"}, {"id": "a10", "level": "A", "sec": "Reading Sentences", "strand": "C Reading", "en": "Read: I see a fish. Which picture?", "cn": "读一读，哪张图对？", "audio": null, "display": "I see a fish.", "opts": [["fish", "🐟"], ["cat", "🐱"], ["bus", "🚌"]], "ans": "fish"}, {"id": "b1", "level": "B", "sec": "Digraphs sh/ch/th", "strand": "B Foundations", "en": "Which word starts with sh?", "cn": "哪个词以 sh 开头？", "audio": "Shuh. Shuh.", "display": "sh", "opts": [["ship", "🚢"], ["chip", "🍟"], ["thin", ""]], "ans": "ship"}, {"id": "b2", "level": "B", "sec": "Digraphs sh/ch/th", "strand": "B Foundations", "en": "Read the word. Which picture is it?", "cn": "读一读这个词，是哪张图？", "audio": null, "display": "chair", "opts": [["fish", "🐟"], ["chair", "🪑"], ["thumb", "👍"]], "ans": "chair"}, {"id": "b3", "level": "B", "sec": "Digraphs sh/ch/th", "strand": "B Foundations", "en": "Listen. Which word did you hear?", "cn": "听一听，你听到哪个词？", "audio": "Thumb. Thumb.", "display": "", "opts": [["thumb", ""], ["fish", ""], ["ship", ""]], "ans": "thumb"}, {"id": "b4", "level": "B", "sec": "Long Vowels a_e/i_e", "strand": "B Foundations", "en": "Read the word. Which picture is it?", "cn": "读一读这个词，是哪张图？", "audio": null, "display": "cake", "opts": [["bike", "🚲"], ["cap", "🧢"], ["cake", "🎂"]], "ans": "cake"}, {"id": "b5", "level": "B", "sec": "Long Vowels a_e/i_e", "strand": "B Foundations", "en": "Read the word. Which picture is it?", "cn": "读一读这个词，是哪张图？", "audio": null, "display": "kite", "opts": [["kite", "🪁"], ["cake", "🎂"], ["fish", "🐟"]], "ans": "kite"}, {"id": "b6", "level": "B", "sec": "Sight Words", "strand": "C Reading", "en": "Listen: She said hello. Which word is 'said'?", "cn": "听一听，哪个词是 said？", "audio": "She said hello. Said.", "display": "", "opts": [["they", ""], ["said", ""], ["were", ""]], "ans": "said"}, {"id": "b7", "level": "B", "sec": "Sight Words", "strand": "C Reading", "en": "Read and choose: They ___ happy.", "cn": "读一读，选缺的词。", "audio": null, "display": "They ___ happy.", "opts": [["was", ""], ["is", ""], ["were", ""]], "ans": "were"}, {"id": "b8", "level": "B", "sec": "Listening Sentences", "strand": "A Oral Communication", "en": "Listen. Which picture matches?", "cn": "听一听，哪张图对？", "audio": "The girl is reading a book.", "display": "", "opts": [["boy running", "👦"], ["girl reading", "👧📖"], ["cat sleeping", "🐱"]], "ans": "girl reading"}, {"id": "b9", "level": "B", "sec": "Reading Sentences", "strand": "C Reading", "en": "Read. How does Sam go to school?", "cn": "读一读，Sam 怎么去学校？", "audio": null, "display": "Sam has a red bike. He rides it to school.", "opts": [["by bike", "🚲"], ["by bus", "🚌"], ["on foot", "🚶"]], "ans": "by bike"}, {"id": "b10", "level": "B", "sec": "Spelling", "strand": "D Writing", "en": "Listen. Which word is spelled right?", "cn": "听一听，哪个词拼对了？", "audio": "Cake. Cake.", "display": "🎂", "opts": [["cak", ""], ["cake", ""], ["kaek", ""]], "ans": "cake"}, {"id": "c1", "level": "C", "sec": "Story Reading", "strand": "C Reading", "en": "Read the story. Where was the hat?", "cn": "读故事：帽子在哪里？", "audio": null, "display": "Mia lost her hat at the park. She looked under the tree. Her dog found the hat!", "opts": [["under the tree", "🌳"], ["in the water", "💧"], ["at school", "🏫"]], "ans": "under the tree"}, {"id": "c2", "level": "C", "sec": "Story Inference", "strand": "C Reading", "en": "Read. Why did Tom take an umbrella?", "cn": "读一读，Tom 为什么带伞？", "audio": null, "display": "Tom put on his boots. He took an umbrella. Dark clouds filled the sky.", "opts": [["It might rain.", "🌧️"], ["It is sunny.", "☀️"], ["It is snowing.", "❄️"]], "ans": "It might rain."}, {"id": "c3", "level": "C", "sec": "Sentence Order", "strand": "D Writing", "en": "Which sentence is right?", "cn": "哪个句子是对的？", "audio": null, "display": "", "opts": [["Cat the mat on is.", ""], ["The cat is on the mat.", ""], ["On mat cat the is.", ""]], "ans": "The cat is on the mat."}, {"id": "c4", "level": "C", "sec": "Word Endings -ing", "strand": "B Foundations", "en": "Read and choose: Look! The bird is ___.", "cn": "读一读，选缺的词。", "audio": null, "display": "Look! The bird is ___.", "opts": [["fly", ""], ["flew", ""], ["flying", ""]], "ans": "flying"}, {"id": "c5", "level": "C", "sec": "Word Endings -ed", "strand": "B Foundations", "en": "Read and choose: Yesterday, we ___ soccer.", "cn": "读一读，选缺的词。", "audio": null, "display": "Yesterday, we ___ soccer.", "opts": [["played", ""], ["play", ""], ["playing", ""]], "ans": "played"}, {"id": "c6", "level": "C", "sec": "Plurals", "strand": "B Foundations", "en": "Read and choose: One box, two ___.", "cn": "读一读，选缺的词。", "audio": null, "display": "One box, two ___.", "opts": [["boxs", ""], ["boxes", ""], ["box", ""]], "ans": "boxes"}, {"id": "c7", "level": "C", "sec": "Comparatives", "strand": "B Foundations", "en": "Read and choose: A horse is ___ than a dog.", "cn": "读一读，选缺的词。", "audio": null, "display": "A horse is ___ than a dog.", "opts": [["big", ""], ["biggest", ""], ["bigger", ""]], "ans": "bigger"}, {"id": "c8", "level": "C", "sec": "Listening Inference", "strand": "A Oral Communication", "en": "Listen. How is the weather?", "cn": "听一听，天气怎么样？", "audio": "I need my mittens and my scarf. Brrr!", "display": "", "opts": [["hot", "☀️"], ["cold", "🥶"], ["rainy", "🌧️"]], "ans": "cold"}, {"id": "c9", "level": "C", "sec": "Spelling", "strand": "D Writing", "en": "Listen. Which word is spelled right?", "cn": "听一听，哪个词拼对了？", "audio": "Friend. Friend.", "display": "👫", "opts": [["frend", ""], ["friand", ""], ["friend", ""]], "ans": "friend"}, {"id": "c10", "level": "C", "sec": "Story Sequence", "strand": "C Reading", "en": "Read. What did Ana do first?", "cn": "读一读，Ana 先做了什么？", "audio": null, "display": "First, Ana planted a seed. Then she gave it water. Soon a small green plant grew.", "opts": [["gave it water", "💧"], ["planted a seed", "🌱"], ["picked the plant", "🌿"]], "ans": "planted a seed"}], "trial": [{"id": "t1", "title_en": "Hello Song & Move", "title_cn": "打招呼歌 · 动起来", "game": "sing", "mode": "🎵 Song & Dance 歌曲唱跳", "opw": "Warm-up 热身", "audio": "Hello, hello! How are you? I am happy, thank you! Clap your hands and stomp your feet!", "line_en": "Hello, hello! How are you? 👋", "line_cn": "你好，你好！你怎么样？拍拍手，跺跺脚！", "act_en": "Sing, clap, and stomp!", "act_cn": "唱一唱，拍手跺脚动起来！", "pic": "👋"}, {"id": "t2", "title_en": "Letter Sound Hunt", "title_cn": "字母音听找", "game": "letters", "mode": "🔤 Phonics Game 拼读游戏", "opw": "Oxford Phonics World Level 1 · Alphabet", "audio": "Listen for the letter sound. Buh, B. Sss, S. Mmm, M.", "line_en": "B · S · M — listen and tap! 🔤", "line_cn": "听字母音，点对字母！", "act_en": "Hear the sound, tap the letter!", "act_cn": "听到音，点对那个字母！", "pic": "🔤"}, {"id": "t3", "title_en": "How Do You Feel? Because...", "title_cn": "你感觉怎么样？因为……", "game": "feelings", "mode": "🗣️ Speaking 口语表达", "opw": "Speaking 说", "audio": "I am happy because I can play. I am tired. I am hungry.", "line_en": "I am happy because I can play. 😊", "line_cn": "我很开心，因为我可以玩。", "act_en": "Tap your feeling, then say: I am ... because ...", "act_cn": "点一点你的感受，再说 I am … because …", "pic": "😊"}, {"id": "t4", "title_en": "Colour Hunt Game", "title_cn": "颜色听找游戏", "game": "hunt", "mode": "👂 Listening 听力游戏", "opw": "Listening 听", "audio": "Listen and find the colour! Touch red!", "line_en": "Listen and find! 🎨", "line_cn": "听一听，找一找颜色！", "act_en": "Listen fast and tap the right colour. Earn stars!", "act_cn": "听清楚，快速点对颜色，赢星星！", "pic": "🌈"}, {"id": "t5", "title_en": "Blend & Build CVC", "title_cn": "拼读拼词", "game": "blend", "mode": "🧩 Phonics Blend 拼读合成", "opw": "Oxford Phonics World Level 2 · Short Vowels", "audio": "Blend the sounds. Kuh, ah, tuh. Cat! Puh, ih, guh. Pig!", "line_en": "c-a-t → cat 🐱", "line_cn": "把音拼起来，变成一个词！", "act_en": "Listen, blend, and tap the picture!", "act_cn": "听一听，拼一拼，点对图片！", "pic": "🧩"}, {"id": "t6", "title_en": "Whack-a-Mole: sh · ch · th", "title_cn": "打地鼠：sh · ch · th", "game": "mole", "mode": "🐹 Game 游戏", "opw": "Oxford Phonics World Level 4 preview · Digraphs", "audio": "Listen for the sound. Shuh, ship. Chuh, chair. Thuh, thumb.", "line_en": "sh-sh-ship 🚢  ch-ch-chair 🪑  th-th-thumb 👍", "line_cn": "听音打地鼠：点对含这个音的词！", "act_en": "Hear the sound, whack the right mole!", "act_cn": "听到音，敲对那只地鼠！", "pic": "🐹"}, {"id": "t7", "title_en": "Memory Flip Cards", "title_cn": "记忆翻牌配对", "game": "memory", "mode": "🃏 Memory Game 记忆游戏", "opw": "Oxford Phonics World Level 3 · Long Vowels", "audio": "Flip the cards. Find the pairs! Cake, bike, ship, fish.", "line_en": "Flip and match! 🃏", "line_cn": "翻牌找配对：词和图是一对！", "act_en": "Flip two cards. Match the word and picture!", "act_cn": "翻两张牌，把词和图配成一对！", "pic": "🃏"}, {"id": "t8", "title_en": "Match the Words", "title_cn": "词图配对", "game": "match", "mode": "📖 Reading 阅读认词", "opw": "Reading 读", "audio": "Match the word to the picture. Chair, kite, thumb, cake.", "line_en": "chair 🪑 · kite 🪁 · thumb 👍 · cake 🎂", "line_cn": "点一个词，再点对应的图。", "act_en": "Tap a word, then tap its picture!", "act_cn": "先点词，再点图，配对成功得星星！", "pic": "🧩"}, {"id": "t9", "title_en": "Sentence Builder Pro", "title_cn": "拼句小高手", "game": "builder", "mode": "✍️ Writing 句子书写", "opw": "Writing 写", "audio": "Build the sentence. The little dog can run fast.", "line_en": "The little dog can run fast. 🐶", "line_cn": "小狗跑得很快。把词块拼成句子！", "act_en": "Tap the words in order. Two sentences to build!", "act_cn": "按顺序点词块，要拼两个句子哦！", "pic": "🐶"}, {"id": "t10", "title_en": "Mini Story: Mia and the Hat", "title_cn": "小故事：Mia 的帽子", "game": "story", "mode": "📚 Story 故事阅读", "opw": "Story 故事", "audio": "Mia lost her hat at the park. She looked under the tree. She looked by the slide. Then her dog ran to her with the hat in his mouth. Mia laughed and hugged her dog.", "line_en": "Mia lost her hat... 🧢🐶", "line_cn": "Mia 的帽子丢了，小狗帮她找到了！", "act_en": "Listen to the story and answer two questions!", "act_cn": "听故事，回答两个问题！", "pic": "🧢"}, {"id": "t11", "title_en": "Spell & Shine", "title_cn": "拼写小明星", "game": "spell", "mode": "✏️ Spelling 拼写", "opw": "Oxford Phonics World Level 3 · Long Vowels", "audio": "Spell the word. Cake. C, A, K, E. Cake!", "line_en": "🎂 c-a-k-e → cake", "line_cn": "按顺序点字母，拼出 cake！", "act_en": "Tap the letters in order to spell!", "act_cn": "按顺序点字母，拼对得星星！", "pic": "✏️"}, {"id": "t12", "title_en": "Listen & Do + Goodbye", "title_cn": "听指令做动作 + 再见歌", "game": "listen_do", "mode": "🎵 Song & Movement 唱跳收尾", "opw": "Goodbye 再见", "audio": "Touch the banana, then touch the apple. Great job! Goodbye, goodbye! See you soon!", "line_en": "Touch the banana, then the apple! 🍌➜🍎", "line_cn": "先点香蕉，再点苹果！", "act_en": "Two steps! Then sing goodbye and visit the Gift Shop!", "act_cn": "两步指令！然后唱再见歌，去礼物店换礼物！", "pic": "🍌"}], "oral": [{"en": "What is your name? How old are you?", "cn": "你叫什么名字？几岁了？", "audio": "What is your name? How old are you?"}, {"en": "How are you today? I am happy because ...", "cn": "你今天怎么样？试着说 because…", "audio": "How are you today? I am happy because..."}, {"en": "Look at the picture. Tell me two things. I see ... It is ...", "cn": "看图说两句：I see… It is…", "audio": "Look at the picture. Tell me two things."}, {"en": "What is your favourite animal? Why?", "cn": "你最喜欢什么动物？为什么？", "audio": "What is your favourite animal? Why?"}, {"en": "What did you do yesterday? I played / I went ...", "cn": "你昨天做了什么？试着用过去式。", "audio": "What did you do yesterday?"}], "gifts": [{"id": "g1", "name_en": "Rainbow Sticker", "name_cn": "彩虹贴纸", "pic": "🌈", "cost": 30}, {"id": "g2", "name_en": "Cat Sticker", "name_cn": "小猫贴纸", "pic": "🐱", "cost": 50}, {"id": "g3", "name_en": "Super Star Badge", "name_cn": "超级星星徽章", "pic": "🏅", "cost": 80}, {"id": "g4", "name_en": "Rocket Badge", "name_cn": "火箭徽章", "pic": "🚀", "cost": 120}, {"id": "g5", "name_en": "Mystery Gift Box", "name_cn": "神秘礼物盒", "pic": "🎁", "cost": 180}, {"id": "g6", "name_en": "Champion Trophy", "name_cn": "冠军奖杯", "pic": "🏆", "cost": 250}]};
-let audio = new Audio();
-function play(src){ audio.pause(); audio = new Audio(src); audio.play().catch(()=>{}); }
+const DATA = {"test": [{"id": "a1", "level": "A", "sec": "Letters & Sounds", "strand": "B Foundations", "en": "Listen. Which letter says B?", "cn": "听一听，哪个是字母 B？", "audio": "B. B.", "display": "", "opts": [["B", ""], ["D", ""], ["P", ""]], "ans": "B"}, {"id": "a2", "level": "A", "sec": "Letters & Sounds", "strand": "B Foundations", "en": "Which picture starts with the S sound?", "cn": "哪张图以 S 的音开头？", "audio": "S. Sss. S.", "display": "Ss", "opts": [["fish", "🐟"], ["sun", "☀️"], ["cat", "🐱"]], "ans": "sun"}, {"id": "a3", "level": "A", "sec": "Phonics CVC", "strand": "B Foundations", "en": "Read the word. Which picture is it?", "cn": "读一读这个词，是哪张图？", "audio": null, "display": "cat", "opts": [["dog", "🐶"], ["pig", "🐷"], ["cat", "🐱"]], "ans": "cat"}, {"id": "a4", "level": "A", "sec": "Phonics CVC", "strand": "B Foundations", "en": "Listen: p-i-g. Which word did you hear?", "cn": "听一听 p-i-g，你听到哪个词？", "audio": "Puh. Ih. Guh. Pig.", "display": "", "opts": [["big", ""], ["pin", ""], ["pig", ""]], "ans": "pig"}, {"id": "a5", "level": "A", "sec": "Listening Words", "strand": "A Oral Communication", "en": "Listen and find! Touch the apple.", "cn": "听一听找一找，点苹果！", "audio": "Touch the apple.", "display": "", "opts": [["banana", "🍌"], ["apple", "🍎"], ["grape", "🍇"]], "ans": "apple"}, {"id": "a6", "level": "A", "sec": "Listening Words", "strand": "A Oral Communication", "en": "Listen. Which one is blue?", "cn": "听一听，哪个是蓝色？", "audio": "Blue. Blue.", "display": "", "opts": [["red", "🔴"], ["blue", "🔵"], ["green", "🟢"]], "ans": "blue"}, {"id": "a7", "level": "A", "sec": "Listening Words", "strand": "A Oral Communication", "en": "Listen and find! Touch the dog.", "cn": "听一听找一找，点小狗！", "audio": "Touch the dog.", "display": "", "opts": [["cat", "🐱"], ["bird", "🐦"], ["dog", "🐶"]], "ans": "dog"}, {"id": "a8", "level": "A", "sec": "Sight Words", "strand": "C Reading", "en": "Listen. Which word is 'the'?", "cn": "听一听，哪个词是 the？", "audio": "The word is the. The.", "display": "", "opts": [["the", ""], ["and", ""], ["see", ""]], "ans": "the"}, {"id": "a9", "level": "A", "sec": "Listening Sentences", "strand": "A Oral Communication", "en": "Listen. Which picture matches?", "cn": "听一听，哪张图对？", "audio": "The dog is running.", "display": "", "opts": [["dog running", "🐶"], ["cat sleeping", "🐱"], ["bird flying", "🐦"]], "ans": "dog running"}, {"id": "a10", "level": "A", "sec": "Reading Sentences", "strand": "C Reading", "en": "Read: I see a fish. Which picture?", "cn": "读一读，哪张图对？", "audio": null, "display": "I see a fish.", "opts": [["fish", "🐟"], ["cat", "🐱"], ["bus", "🚌"]], "ans": "fish"}, {"id": "b1", "level": "B", "sec": "Digraphs sh/ch/th", "strand": "B Foundations", "en": "Which word starts with sh?", "cn": "哪个词以 sh 开头？", "audio": "Shuh. Shuh.", "display": "sh", "opts": [["ship", "🚢"], ["chip", "🍟"], ["thin", ""]], "ans": "ship"}, {"id": "b2", "level": "B", "sec": "Digraphs sh/ch/th", "strand": "B Foundations", "en": "Read the word. Which picture is it?", "cn": "读一读这个词，是哪张图？", "audio": null, "display": "chair", "opts": [["fish", "🐟"], ["chair", "🪑"], ["thumb", "👍"]], "ans": "chair"}, {"id": "b3", "level": "B", "sec": "Digraphs sh/ch/th", "strand": "B Foundations", "en": "Listen. Which word did you hear?", "cn": "听一听，你听到哪个词？", "audio": "Thumb. Thumb.", "display": "", "opts": [["thumb", ""], ["fish", ""], ["ship", ""]], "ans": "thumb"}, {"id": "b4", "level": "B", "sec": "Long Vowels a_e/i_e", "strand": "B Foundations", "en": "Read the word. Which picture is it?", "cn": "读一读这个词，是哪张图？", "audio": null, "display": "cake", "opts": [["bike", "🚲"], ["cap", "🧢"], ["cake", "🎂"]], "ans": "cake"}, {"id": "b5", "level": "B", "sec": "Long Vowels a_e/i_e", "strand": "B Foundations", "en": "Read the word. Which picture is it?", "cn": "读一读这个词，是哪张图？", "audio": null, "display": "kite", "opts": [["kite", "🪁"], ["cake", "🎂"], ["fish", "🐟"]], "ans": "kite"}, {"id": "b6", "level": "B", "sec": "Sight Words", "strand": "C Reading", "en": "Listen: She said hello. Which word is 'said'?", "cn": "听一听，哪个词是 said？", "audio": "She said hello. Said.", "display": "", "opts": [["they", ""], ["said", ""], ["were", ""]], "ans": "said"}, {"id": "b7", "level": "B", "sec": "Sight Words", "strand": "C Reading", "en": "Read and choose: They ___ happy.", "cn": "读一读，选缺的词。", "audio": null, "display": "They ___ happy.", "opts": [["was", ""], ["is", ""], ["were", ""]], "ans": "were"}, {"id": "b8", "level": "B", "sec": "Listening Sentences", "strand": "A Oral Communication", "en": "Listen. Which picture matches?", "cn": "听一听，哪张图对？", "audio": "The girl is reading a book.", "display": "", "opts": [["boy running", "👦"], ["girl reading", "👧📖"], ["cat sleeping", "🐱"]], "ans": "girl reading"}, {"id": "b9", "level": "B", "sec": "Reading Sentences", "strand": "C Reading", "en": "Read. How does Sam go to school?", "cn": "读一读，Sam 怎么去学校？", "audio": null, "display": "Sam has a red bike. He rides it to school.", "opts": [["by bike", "🚲"], ["by bus", "🚌"], ["on foot", "🚶"]], "ans": "by bike"}, {"id": "b10", "level": "B", "sec": "Spelling", "strand": "D Writing", "en": "Listen. Which word is spelled right?", "cn": "听一听，哪个词拼对了？", "audio": "Cake. Cake.", "display": "🎂", "opts": [["cak", ""], ["cake", ""], ["kaek", ""]], "ans": "cake"}, {"id": "c1", "level": "C", "sec": "Story Reading", "strand": "C Reading", "en": "Read the story. Where was the hat?", "cn": "读故事：帽子在哪里？", "audio": null, "display": "Mia lost her hat at the park. She looked under the tree. Her dog found the hat!", "opts": [["under the tree", "🌳"], ["in the water", "💧"], ["at school", "🏫"]], "ans": "under the tree"}, {"id": "c2", "level": "C", "sec": "Story Inference", "strand": "C Reading", "en": "Read. Why did Tom take an umbrella?", "cn": "读一读，Tom 为什么带伞？", "audio": null, "display": "Tom put on his boots. He took an umbrella. Dark clouds filled the sky.", "opts": [["It might rain.", "🌧️"], ["It is sunny.", "☀️"], ["It is snowing.", "❄️"]], "ans": "It might rain."}, {"id": "c3", "level": "C", "sec": "Sentence Order", "strand": "D Writing", "en": "Which sentence is right?", "cn": "哪个句子是对的？", "audio": null, "display": "", "opts": [["Cat the mat on is.", ""], ["The cat is on the mat.", ""], ["On mat cat the is.", ""]], "ans": "The cat is on the mat."}, {"id": "c4", "level": "C", "sec": "Word Endings -ing", "strand": "B Foundations", "en": "Read and choose: Look! The bird is ___.", "cn": "读一读，选缺的词。", "audio": null, "display": "Look! The bird is ___.", "opts": [["fly", ""], ["flew", ""], ["flying", ""]], "ans": "flying"}, {"id": "c5", "level": "C", "sec": "Word Endings -ed", "strand": "B Foundations", "en": "Read and choose: Yesterday, we ___ soccer.", "cn": "读一读，选缺的词。", "audio": null, "display": "Yesterday, we ___ soccer.", "opts": [["played", ""], ["play", ""], ["playing", ""]], "ans": "played"}, {"id": "c6", "level": "C", "sec": "Plurals", "strand": "B Foundations", "en": "Read and choose: One box, two ___.", "cn": "读一读，选缺的词。", "audio": null, "display": "One box, two ___.", "opts": [["boxs", ""], ["boxes", ""], ["box", ""]], "ans": "boxes"}, {"id": "c7", "level": "C", "sec": "Comparatives", "strand": "B Foundations", "en": "Read and choose: A horse is ___ than a dog.", "cn": "读一读，选缺的词。", "audio": null, "display": "A horse is ___ than a dog.", "opts": [["big", ""], ["biggest", ""], ["bigger", ""]], "ans": "bigger"}, {"id": "c8", "level": "C", "sec": "Listening Inference", "strand": "A Oral Communication", "en": "Listen. How is the weather?", "cn": "听一听，天气怎么样？", "audio": "I need my mittens and my scarf. Brrr!", "display": "", "opts": [["hot", "☀️"], ["cold", "🥶"], ["rainy", "🌧️"]], "ans": "cold"}, {"id": "c9", "level": "C", "sec": "Spelling", "strand": "D Writing", "en": "Listen. Which word is spelled right?", "cn": "听一听，哪个词拼对了？", "audio": "Friend. Friend.", "display": "👫", "opts": [["frend", ""], ["friand", ""], ["friend", ""]], "ans": "friend"}, {"id": "c10", "level": "C", "sec": "Story Sequence", "strand": "C Reading", "en": "Read. What did Ana do first?", "cn": "读一读，Ana 先做了什么？", "audio": null, "display": "First, Ana planted a seed. Then she gave it water. Soon a small green plant grew.", "opts": [["gave it water", "💧"], ["planted a seed", "🌱"], ["picked the plant", "🌿"]], "ans": "planted a seed"}], "trial": [{"id": "u1", "title_en": "Unit 1 Map & Warm-up", "title_cn": "单元地图 · 热身 (0-3 min)", "game": "map", "mode": "🗺️ Warm-up 热身", "opw": "OPW L1 Unit 1 · Aa Bb Cc", "audio": "Hello! Today we learn Unit One: A, B, C.", "line_en": "Unit 1: Aa · Bb · Cc 🗺️", "line_cn": "今天学正式第一单元：12 个单词 + 一首 chant + 故事！", "act_en": "Today I can: say 12 words, use a/an, read sentences!", "act_cn": "成功标准：会说12词、会用 a/an、能读句子！", "pic": "🗺️"}, {"id": "u2", "title_en": "Aa: apple · ax · ant · alligator", "title_cn": "字母 Aa 四词 (3-7 min)", "game": "wordsA", "mode": "🔤 Listen, Point, Repeat 听指读", "opw": "OPW L1 Unit 1 · Aa", "audio": "Letter A says ah.", "line_en": "Aa — apple 🍎 ax 🪓 ant 🐜 alligator 🐊", "line_cn": "点每张卡，听完整句子再跟读：an apple / an ant / an alligator", "act_en": "Tap all 4 cards. Listen to the whole sentence!", "act_cn": "点完 4 张卡，听完整句再跟读！", "pic": "🍎"}, {"id": "u3", "title_en": "Bb: bear · bird · bed · banana", "title_cn": "字母 Bb 四词 (7-11 min)", "game": "wordsB", "mode": "🔤 Listen, Point, Repeat 听指读", "opw": "OPW L1 Unit 1 · Bb", "audio": "Letter B says buh.", "line_en": "Bb — bear 🐻 bird 🐦 bed 🛏️ banana 🍌", "line_cn": "点每张卡，听完整句子：a bear / a bird / a banana", "act_en": "Tap all 4 cards. Say: It is a big bear!", "act_cn": "点完 4 张卡，说一说 It is a big bear!", "pic": "🐻"}, {"id": "u4", "title_en": "Cc: cat · cup · car · computer", "title_cn": "字母 Cc 四词 (11-15 min)", "game": "wordsC", "mode": "🔤 Listen, Point, Repeat 听指读", "opw": "OPW L1 Unit 1 · Cc", "audio": "Letter C says kuh.", "line_en": "Cc — cat 🐱 cup ☕ car 🚗 computer 💻", "line_cn": "点每张卡，听完整句子：a cool cat / a fast car", "act_en": "Tap all 4 cards. Say: It is a cool cat!", "act_cn": "点完 4 张卡，说一说 It is a cool cat!", "pic": "🐱"}, {"id": "u5", "title_en": "Chant & First-Sound Sort", "title_cn": "Chant + 首音分类 (15-18 min)", "game": "sort", "mode": "🎵 Chant & Game 唱诵游戏", "opw": "OPW L1 Unit 1 · Review", "audio": "Chant time!", "line_en": "A-A-apple and ant! B-B-bear and banana! C-C-cat and computer!", "line_cn": "唱完 chant，听词分首音：A / B / C？共 6 轮", "act_en": "Listen to the word. Which sound does it start with?", "act_cn": "听单词，它以哪个音开头？", "pic": "🎵"}, {"id": "u6", "title_en": "Listen & Circle: Sentences", "title_cn": "听力圈选：听句子选图 (18-21 min)", "game": "listen", "mode": "👂 Listening 听力", "opw": "OPW L1 Unit 1 · Listening", "audio": "Listen carefully.", "line_en": "Listen to the whole sentence 👂", "line_cn": "听完整句再选图，共 4 轮——听完才解锁选项", "act_en": "Hear the whole sentence, then tap the picture.", "act_cn": "听完整句，再点对图片。", "pic": "👂"}, {"id": "u7", "title_en": "Reading: a or an?", "title_cn": "阅读挑战：a 还是 an？(21-24 min)", "game": "reading", "mode": "📖 Reading 阅读", "opw": "OPW L1 Unit 1 · Reading", "audio": "Reading time.", "line_en": "I see ___ alligator. a or an? 📖", "line_cn": "读句子选答案，小心 a / an 陷阱！共 4 轮", "act_en": "Read first. Watch out for a and an!", "act_cn": "先读句子，注意 a 和 an！", "pic": "📖"}, {"id": "u8", "title_en": "Speaking: What Is It? + Build", "title_cn": "口语问答 + 拼句 (24-27 min)", "game": "builder2", "mode": "🗣️ Speaking 口语", "opw": "OPW L1 Unit 1 · Speaking", "audio": "Speaking time.", "line_en": "What is it? It is an alligator! 🗣️", "line_cn": "先口头回答老师，再拼两个完整句子", "act_en": "Answer out loud, then build two sentences.", "act_cn": "大声回答，再拼两句。", "pic": "🗣️"}, {"id": "u9", "title_en": "Writing: Spell Long Words", "title_cn": "书写拼写：长单词 (27-29 min)", "game": "spell2", "mode": "✏️ Writing 书写", "opw": "OPW L1 Unit 1 · Writing", "audio": "Writing time.", "line_en": "banana 🍌 · computer 💻", "line_cn": "按顺序拼长单词：banana 6 个字母，computer 8 个！", "act_en": "Spell letter by letter. No picture hints for letters!", "act_cn": "一个字母一个字母拼，挑战长词！", "pic": "✏️"}, {"id": "u10", "title_en": "Story & Exit Ticket", "title_cn": "故事复盘 + 出口票 (29-30 min)", "game": "story2", "mode": "📚 Story 故事", "opw": "OPW L1 Unit 1 · Story", "audio": "Story time.", "line_en": "The Cat, the Ant, and the Bear 📚", "line_cn": "听完整故事，回答 3 个问题，换礼物！", "act_en": "Listen to the whole story, then answer.", "act_cn": "听完整故事，再回答问题。", "pic": "📚"}], "oral": [{"en": "What is your name? How old are you?", "cn": "你叫什么名字？几岁了？", "audio": "What is your name? How old are you?"}, {"en": "How are you today? I am happy because ...", "cn": "你今天怎么样？试着说 because…", "audio": "How are you today? I am happy because..."}, {"en": "Look at the picture. Tell me two things. I see ... It is ...", "cn": "看图说两句：I see… It is…", "audio": "Look at the picture. Tell me two things."}, {"en": "What is your favourite animal? Why?", "cn": "你最喜欢什么动物？为什么？", "audio": "What is your favourite animal? Why?"}, {"en": "What did you do yesterday? I played / I went ...", "cn": "你昨天做了什么？试着用过去式。", "audio": "What did you do yesterday?"}], "gifts": [{"id": "g1", "name_en": "Rainbow Sticker", "name_cn": "彩虹贴纸", "pic": "🌈", "cost": 30}, {"id": "g2", "name_en": "Cat Sticker", "name_cn": "小猫贴纸", "pic": "🐱", "cost": 50}, {"id": "g3", "name_en": "Super Star Badge", "name_cn": "超级星星徽章", "pic": "🏅", "cost": 80}, {"id": "g4", "name_en": "Rocket Badge", "name_cn": "火箭徽章", "pic": "🚀", "cost": 120}, {"id": "g5", "name_en": "Mystery Gift Box", "name_cn": "神秘礼物盒", "pic": "🎁", "cost": 180}, {"id": "g6", "name_en": "Champion Trophy", "name_cn": "冠军奖杯", "pic": "🏆", "cost": 250}]};
+let audio = new Audio(), audioBusy=false, audioSeq=0, pendingFinish=null;
+function setAudioUI(){ const n=document.getElementById('tnext');
+  if(n){ n.disabled=audioBusy; n.textContent=audioBusy?'🔊 Listening… 听完再继续':'Next 下一个 ➜'; }
+  document.querySelectorAll('.spk').forEach(b=>b.disabled=audioBusy); }
+/* v4 audio rule: playback locks advance controls; the returned promise
+   resolves ONLY on the audio 'ended' event (or error), so no question
+   can advance while its sentence is still playing. */
+function playAndWait(src){ const seq=++audioSeq; const prev=pendingFinish;
+  try{ audio.pause(); }catch(e){}
+  audio=new Audio(src); audioBusy=true; setAudioUI();
+  if(prev) prev();
+  return new Promise(resolve=>{ let done=false;
+    const finish=()=>{ if(done)return; done=true;
+      if(pendingFinish===finish)pendingFinish=null;
+      if(seq===audioSeq){ audioBusy=false; setAudioUI(); } resolve(); };
+    pendingFinish=finish;
+    audio.addEventListener('ended',finish);
+    audio.addEventListener('error',finish);
+    audio.addEventListener('loadedmetadata',()=>{ if(isFinite(audio.duration)&&audio.duration>0)
+      setTimeout(finish,(audio.duration+2.5)*1000); });
+    setTimeout(finish,25000);
+    const p=audio.play(); if(p&&p.catch)p.catch(()=>setTimeout(finish,300));
+  }); }
+function play(src){ return playAndWait(src); }
+function stopAudio(){ audioSeq++; try{ audio.pause(); }catch(e){}
+  audioBusy=false; setAudioUI(); if(pendingFinish)pendingFinish(); }
+function wait(ms){ return new Promise(r=>setTimeout(r,ms)); }
 function shuffle(a){ a=a.slice(); for(let i=a.length-1;i>0;i--){ const j=Math.floor(Math.random()*(i+1)); [a[i],a[j]]=[a[j],a[i]]; } return a; }
-function show(id){ document.querySelectorAll('.screen').forEach(s=>s.classList.remove('active')); document.getElementById(id).classList.add('active'); window.scrollTo(0,0); updateBal(); }
+function show(id){ if(id==='home') stopAudio(); document.querySelectorAll('.screen').forEach(s=>s.classList.remove('active')); document.getElementById(id).classList.add('active'); window.scrollTo(0,0); updateBal(); }
 /* ---------- Points & gifts (localStorage) ---------- */
 let points = parseInt(localStorage.getItem('g1v2_points')||'0',10)||0;
 let owned = JSON.parse(localStorage.getItem('g1v2_owned')||'[]');
@@ -249,8 +276,11 @@ function resetPoints(){ points=0; owned=[]; savePts(); renderGifts();
   document.getElementById('giftFeed').textContent='Points reset. 积分已重置。'; }
 /* ---------- Placement test: first attempt scored, retry without penalty ---------- */
 let qi=0, score=0, byLevel={}, bySec={}, attempts=0, locked=false, starsWon=0;
-function startTest(){ qi=0; score=0; byLevel={}; bySec={}; starsWon=0; show('quiz');
-  play('assets/audio/title_test.mp3'); setTimeout(renderQ,600); }
+async function startTest(){ qi=0; score=0; byLevel={}; bySec={}; starsWon=0; show('quiz');
+  document.getElementById('qopts').innerHTML=''; document.getElementById('qen').textContent='🔊 Listen…';
+  await playAndWait('assets/audio/title_test.mp3'); renderQ(); }
+function nextQ(){ document.getElementById('qnext').style.display='none';
+  qi++; if(qi<DATA.test.length) renderQ(); else renderOral(); }
 function renderQ(){
   const it=DATA.test[qi]; attempts=0; locked=false;
   document.getElementById('qlvl').innerHTML='<span class="lvl lvl'+it.level+'">Level '+it.level+
@@ -273,10 +303,13 @@ function renderQ(){
     b.innerHTML=(o[1]?'<span class="pic">'+o[1]+'</span>':'')+o[0];
     b.onclick=()=>answer(b,it); box.appendChild(b);
   });
-  if(it.audio) setTimeout(playQ,350);
+  document.getElementById('qnext').style.display='none';
+  if(it.audio){ box.querySelectorAll('.opt').forEach(b=>b.disabled=true);
+    (async()=>{ await wait(350); await playQ();
+      if(!locked) box.querySelectorAll('.opt').forEach(b=>{ if(!b.classList.contains('wrong')) b.disabled=false; }); })(); }
 }
-function playQ(){ const it=DATA.test[qi]; if(it&&it.audio) play('assets/audio/q_'+it.id+'.mp3'); }
-function answer(btn,it){
+function playQ(){ const it=DATA.test[qi]; if(it&&it.audio) return playAndWait('assets/audio/q_'+it.id+'.mp3'); }
+async function answer(btn,it){
   if(locked||btn.disabled) return;
   const ok = btn.dataset.label===it.ans;
   if(attempts===0){
@@ -288,12 +321,17 @@ function answer(btn,it){
   if(ok){ locked=true; btn.classList.add('right');
     const pts = attempts===1?10:5; addPoints(pts); starsWon++; burst();
     document.getElementById('qstars').textContent='⭐'.repeat(Math.min(10,starsWon));
+    document.getElementById('qfeed').textContent='⭐ Great job! +'+pts+' points 太棒了！🔊 Listen…';
+    document.querySelectorAll('#qopts .opt').forEach(b=>b.disabled=true);
+    await playAndWait('assets/audio/great_job.mp3');
     document.getElementById('qfeed').textContent='⭐ Great job! +'+pts+' points 太棒了！';
-    play('assets/audio/great_job.mp3');
-    setTimeout(()=>{ qi++; if(qi<DATA.test.length) renderQ(); else renderOral(); },1700);
+    document.getElementById('qnext').style.display='inline-block';
   } else { btn.classList.add('wrong'); btn.disabled=true;
-    document.getElementById('qfeed').textContent='💪 Good try! Try again — you can do it! 再试一次，你可以的！';
-    play('assets/audio/try_again.mp3');
+    document.getElementById('qfeed').textContent='💪 Good try! Try again — you can do it! 再试一次，你可以的！🔊';
+    const others=[...document.querySelectorAll('#qopts .opt')].filter(b=>!b.disabled);
+    others.forEach(b=>b.disabled=true);
+    await playAndWait('assets/audio/try_again.mp3');
+    if(!locked) others.forEach(b=>b.disabled=false);
   }
 }
 function renderOral(){
@@ -326,23 +364,142 @@ function finishTest(){
 /* ---------- Trial lesson games ---------- */
 let ti=0; const awarded={};
 function awardOnce(key,pts){ if(awarded[key])return 0; awarded[key]=1; addPoints(pts); return pts; }
-function startTrial(){ ti=0; show('trial'); play('assets/audio/title_trial.mp3'); setTimeout(renderT,600); }
-function optGame(ex,opts,ans,feedId,pts,winMsg){
-  ex.innerHTML='<div class="opts"></div><div class="feedback" id="'+feedId+'"></div>';
-  const box=ex.querySelector('.opts'); let done=false;
-  shuffle(opts).forEach(o=>{ const b=document.createElement('button'); b.className='opt'; b.dataset.label=o[0];
-    b.innerHTML=(o[1]?'<span class="pic">'+o[1]+'</span>':'')+o[0];
-    b.onclick=()=>{ if(done||b.disabled)return;
-      if(b.dataset.label===ans){ done=true; b.classList.add('right'); const p=awardOnce(feedId+ans,pts); burst();
-        document.getElementById(feedId).textContent='⭐ '+winMsg+(p?' +'+p+' points':'');
-        play('assets/audio/great_job.mp3'); }
-      else { b.classList.add('wrong'); b.disabled=true;
-        document.getElementById(feedId).textContent='💪 Good try! Try again! 再试一次！';
-        play('assets/audio/try_again.mp3'); } };
+function startTrial(){ ti=0; show('trial'); renderT(); }
+
+/* ===== v4 trial: OPW L1 Unit 1 formal 30-min lesson =====
+   Audio rule everywhere: options locked while audio plays; the
+   "Next question" button appears only after feedback audio ENDED. */
+let trialToken=0;
+function lockBox(ex,on){ ex.style.pointerEvents=on?'none':'auto'; ex.style.opacity=on?'.75':'1'; }
+function roundGame(ex,rounds,token){
+  let r=0;
+  async function draw(){
+    if(token!==trialToken) return;
+    const rd=rounds[r];
+    ex.innerHTML='<div class="feedback">'+rd.prompt+'</div><div class="opts'+(rd.wide?' wide':'')+'"></div>'+
+      '<div class="feedback" id="rgFeed">🔊 Listen first… 先听完再选</div>'+
+      '<div style="text-align:center"><button class="btn teal" id="rgNext" style="display:none">'+
+      (r+1<rounds.length?'Next question 下一题 ➜':'Finish 完成本环节 🏆')+'</button></div>';
+    const box=ex.querySelector('.opts'), feed=ex.querySelector('#rgFeed'), nxt=ex.querySelector('#rgNext');
+    let done=false;
+    shuffle(rd.opts).forEach(o=>{ const b=document.createElement('button'); b.className='opt'; b.dataset.label=o[0]; b.disabled=true;
+      b.innerHTML=(o[1]?'<span class="pic">'+o[1]+'</span>':'')+o[0];
+      b.onclick=async()=>{ if(done||b.disabled||audioBusy)return;
+        if(b.dataset.label===rd.ans){ done=true; b.classList.add('right'); burst();
+          const p=awardOnce(rd.key,rd.pts||10);
+          box.querySelectorAll('.opt').forEach(x=>x.disabled=true);
+          feed.textContent='⭐ '+rd.feedText+(p?' +'+p+' points':'')+' 🔊 Listen…';
+          await playAndWait('assets/audio/'+rd.feedAudio+'.mp3');
+          if(token!==trialToken)return;
+          feed.textContent='⭐ '+rd.feedText+(p?' +'+p+' points':'');
+          nxt.style.display='inline-block';
+        } else { b.classList.add('wrong'); b.disabled=true;
+          const others=[...box.querySelectorAll('.opt')].filter(x=>!x.disabled);
+          others.forEach(x=>x.disabled=true);
+          feed.textContent='💪 Good try! Listen, then try again! 🔊';
+          await playAndWait('assets/audio/try_again.mp3');
+          if(token!==trialToken||done)return;
+          feed.textContent='💪 Try again! 再试一次！';
+          others.forEach(x=>x.disabled=false); } };
+      box.appendChild(b); });
+    nxt.onclick=()=>{ if(audioBusy)return; r++;
+      if(r<rounds.length) draw();
+      else { ex.innerHTML='<div class="feedback">🏆 '+rd.doneText+'</div>'; } };
+    if(rd.promptAudio) await playAndWait('assets/audio/'+rd.promptAudio+'.mp3');
+    if(token!==trialToken||done)return;
+    feed.textContent=rd.hint||'Now choose! 现在选吧！';
+    box.querySelectorAll('.opt').forEach(x=>{ if(!x.classList.contains('wrong'))x.disabled=false; });
+  }
+  draw();
+}
+const WORDS={A:[['apple','🍎'],['ax','🪓'],['ant','🐜'],['alligator','🐊']],
+             B:[['bear','🐻'],['bird','🐦'],['bed','🛏️'],['banana','🍌']],
+             C:[['cat','🐱'],['cup','☕'],['car','🚗'],['computer','💻']]};
+function wordCards(ex,letter,token){
+  const seen=new Set();
+  ex.innerHTML='<div class="opts" style="grid-template-columns:1fr 1fr"></div><div class="feedback" id="wcFeed">Tap a card! 点一张卡！(0/4)</div>';
+  const box=ex.querySelector('.opts'), feed=ex.querySelector('#wcFeed');
+  shuffle(WORDS[letter]).forEach(w=>{ const b=document.createElement('button'); b.className='opt'; b.dataset.label=w[0];
+    b.innerHTML='<span class="pic">'+w[1]+'</span>'+w[0];
+    b.onclick=async()=>{ if(audioBusy)return; b.classList.add('right'); seen.add(w[0]);
+      feed.textContent='🔊 Listen to the whole sentence… 听完整句，跟读一遍！';
+      lockBox(ex,true);
+      await playAndWait('assets/audio/w_'+w[0]+'.mp3');
+      if(token!==trialToken)return;
+      lockBox(ex,false);
+      const p=awardOnce('word_'+w[0],5);
+      feed.textContent='⭐ '+w[0]+'! ('+seen.size+'/4)'+(p?' +'+p+' points':'')+
+        (seen.size===4?' 🏆 All 4 words! 四个词全会啦！':' Tap the next card! 点下一张！'); };
     box.appendChild(b); });
 }
-function renderT(){
-  const t=DATA.trial[ti];
+function builderGame(ex,sentences,token){
+  let round=0;
+  async function draw(){
+    if(token!==trialToken)return;
+    const words=sentences[round].words; let built=[];
+    ex.innerHTML='<div class="feedback">Sentence '+(round+1)+' / '+sentences.length+' 拼第 '+(round+1)+' 句：'+sentences[round].cn+'</div>'+
+      '<div class="built" id="built"></div><div class="chips" id="chips"></div><div class="feedback" id="bfeed"></div>'+
+      '<div style="text-align:center"><button class="btn teal" id="bnext" style="display:none">'+
+      (round+1<sentences.length?'Next sentence 下一句 ➜':'Finish 完成本环节 🏆')+'</button></div>';
+    const chips=ex.querySelector('#chips'), feed=ex.querySelector('#bfeed'), nxt=ex.querySelector('#bnext');
+    shuffle(words).forEach(w=>{ const c=document.createElement('button'); c.className='chip'; c.textContent=w;
+      c.onclick=async()=>{ if(c.disabled||audioBusy)return; built.push(w); c.disabled=true; c.style.opacity=.35;
+        ex.querySelector('#built').textContent=built.join(' ');
+        if(built.length===words.length){
+          if(built.join(' ')===words.join(' ')){ const p=awardOnce('builder2_'+round,15); burst();
+            feed.textContent='⭐ Yes! '+words.join(' ')+(p?' +'+p+' points':'')+' 🔊 Listen…';
+            lockBox(ex,true);
+            await playAndWait('assets/audio/'+sentences[round].audio+'.mp3');
+            if(token!==trialToken)return;
+            lockBox(ex,false); nxt.style.display='inline-block';
+          } else { feed.textContent='💪 Good try! Listen, then build again! 🔊';
+            lockBox(ex,true);
+            await playAndWait('assets/audio/try_again.mp3');
+            if(token!==trialToken)return;
+            lockBox(ex,false); draw(); } } };
+      chips.appendChild(c); });
+    nxt.onclick=()=>{ if(audioBusy)return; round++;
+      if(round<sentences.length) draw();
+      else ex.innerHTML='<div class="feedback">🏆 Speaking Star! 口语小明星！</div>'; };
+  }
+  draw();
+}
+function spellGame(ex,words,token){
+  let round=0;
+  async function draw(){
+    if(token!==trialToken)return;
+    const w=words[round][0]; let built='';
+    ex.innerHTML='<div class="bigpic">'+words[round][1]+'</div><div class="built" id="spellBuilt">'+'_ '.repeat(w.length)+'</div>'+
+      '<div class="chips" id="spellChips"></div><div class="feedback" id="spellFeed">Spell '+w+' ('+w.length+' letters)! 拼一拼！</div>'+
+      '<div style="text-align:center"><button class="btn teal" id="snext" style="display:none">'+
+      (round+1<words.length?'Next word 下一个词 ➜':'Finish 完成本环节 🏆')+'</button></div>';
+    const chips=ex.querySelector('#spellChips'), feed=ex.querySelector('#spellFeed'), nxt=ex.querySelector('#snext');
+    shuffle(w.split('')).forEach(ch=>{ const c=document.createElement('button'); c.className='chip'; c.textContent=ch;
+      c.onclick=async()=>{ if(c.disabled||audioBusy)return;
+        if(ch===w[built.length]){ built+=ch; c.disabled=true; c.style.opacity=.35;
+          ex.querySelector('#spellBuilt').textContent=built.split('').join(' ')+' _'.repeat(w.length-built.length);
+          if(built===w){ const p=awardOnce('spell2_'+round,15); burst();
+            feed.textContent='⭐ Yes! '+w+'!'+(p?' +'+p+' points':'')+' 🔊 Listen…';
+            lockBox(ex,true);
+            await playAndWait('assets/audio/'+words[round][2]+'.mp3');
+            if(token!==trialToken)return;
+            lockBox(ex,false); nxt.style.display='inline-block'; }
+        } else { c.classList.add('sel'); setTimeout(()=>c.classList.remove('sel'),500);
+          feed.textContent='💪 Good try! Which letter is next? 🔊';
+          lockBox(ex,true);
+          await playAndWait('assets/audio/try_again.mp3');
+          if(token!==trialToken)return;
+          lockBox(ex,false);
+          feed.textContent='💪 Which letter is next? 下一个字母是哪个？'; } };
+      chips.appendChild(c); });
+    nxt.onclick=()=>{ if(audioBusy)return; round++;
+      if(round<words.length) draw();
+      else ex.innerHTML='<div class="feedback">🏆 Spelling Star! 拼写小明星！</div>'; };
+  }
+  draw();
+}
+async function renderT(){
+  const t=DATA.trial[ti]; const token=++trialToken;
   document.getElementById('tsec').textContent=(t.mode?t.mode+' · ':'')+t.title_en+' · '+t.title_cn+(t.opw?' · '+t.opw:'');
   document.getElementById('tnum').textContent=(ti+1)+' / '+DATA.trial.length+' · ⭐ '+points;
   document.getElementById('tbar').style.width=(ti/DATA.trial.length*100)+'%';
@@ -350,217 +507,66 @@ function renderT(){
   document.getElementById('tline').textContent=t.line_en;
   document.getElementById('tlinecn').textContent=t.line_cn;
   document.getElementById('tact').textContent=t.act_en+' '+t.act_cn;
-  const ex=document.getElementById('textra'); ex.innerHTML='';
-
-  if(t.game==='letters'){
-    const rounds=[['B','🐻 bear'],['S','☀️ sun'],['M','🐭 mouse']]; let r=0;
-    const draw=()=>{ ex.innerHTML='<div class="opts" id="letOpts"></div><div class="feedback" id="letFeed">Listen! 听一听！</div>';
-      const box=document.getElementById('letOpts');
-      shuffle(rounds).forEach(o=>{ const b=document.createElement('button'); b.className='opt'; b.dataset.label=o[0];
-        b.innerHTML='<span class="pic">'+o[0]+o[0].toLowerCase()+'</span>'+o[1];
-        b.onclick=()=>{ if(b.disabled)return;
-          if(o[0]===rounds[r][0]){ b.classList.add('right'); const p=awardOnce('letters'+r,5); burst();
-            document.getElementById('letFeed').textContent='⭐ Yes! '+o[0]+'! '+(p?'+'+p+' points':'');
-            play('assets/audio/great_job.mp3'); r++;
-            if(r<rounds.length) setTimeout(()=>{draw(); play('assets/audio/let_'+rounds[r][0].toLowerCase()+'.mp3');},1200);
-            else setTimeout(()=>{document.getElementById('letFeed').textContent='🏆 Letter Star! 字母小明星！';},1200);
-          } else { b.classList.add('wrong'); b.disabled=true;
-            document.getElementById('letFeed').textContent='💪 Good try! Listen again! 再听一次！';
-            play('assets/audio/let_'+rounds[r][0].toLowerCase()+'.mp3'); } };
-        box.appendChild(b); }); };
-    draw(); setTimeout(()=>play('assets/audio/let_b.mp3'),900);
+  const ex=document.getElementById('textra'); ex.innerHTML=''; lockBox(ex,false);
+  if(t.game==='map'){
+    ex.innerHTML='<div class="opts" style="grid-template-columns:1fr 1fr 1fr">'+
+      '<div class="opt"><span class="pic">Aa</span>apple · ax<br>ant · alligator</div>'+
+      '<div class="opt"><span class="pic">Bb</span>bear · bird<br>bed · banana</div>'+
+      '<div class="opt"><span class="pic">Cc</span>cat · cup<br>car · computer</div></div>'+
+      '<div class="feedback">🎯 I can say 12 words! I can use a/an! I can read sentences!<br>我能说12个词、会用 a/an、能读句子！</div>';
   }
-  if(t.game==='blend'){
-    const rounds=[['cat','🐱'],['pig','🐷'],['bus','🚌']]; let r=0;
-    const draw=()=>{ ex.innerHTML='<div class="display">'+rounds[r][0].split('').join('-')+' → ?</div><div class="opts" id="blendOpts"></div><div class="feedback" id="blendFeed">Blend it! 拼一拼！</div>';
-      const box=document.getElementById('blendOpts');
-      shuffle(rounds).forEach(o=>{ const b=document.createElement('button'); b.className='opt'; b.dataset.label=o[0];
-        b.innerHTML='<span class="pic">'+o[1]+'</span>'+o[0];
-        b.onclick=()=>{ if(b.disabled)return;
-          if(o[0]===rounds[r][0]){ b.classList.add('right'); const p=awardOnce('blend'+r,10); burst();
-            document.getElementById('blendFeed').textContent='⭐ Yes! '+o[0]+'! '+(p?'+'+p+' points':'');
-            play('assets/audio/great_job.mp3'); r++;
-            if(r<rounds.length) setTimeout(()=>{draw(); play('assets/audio/blend_'+rounds[r][0]+'.mp3');},1300);
-            else setTimeout(()=>{document.getElementById('blendFeed').textContent='🏆 Blend Master! 拼读大师！';},1300);
-          } else { b.classList.add('wrong'); b.disabled=true;
-            document.getElementById('blendFeed').textContent='💪 Good try! Listen and blend again! 再拼一次！';
-            play('assets/audio/blend_'+rounds[r][0]+'.mp3'); } };
-        box.appendChild(b); }); };
-    draw(); setTimeout(()=>play('assets/audio/blend_cat.mp3'),900);
+  if(t.game==='wordsA') wordCards(ex,'A',token);
+  if(t.game==='wordsB') wordCards(ex,'B',token);
+  if(t.game==='wordsC') wordCards(ex,'C',token);
+  const buildLater=()=>{
+  if(t.game==='sort') roundGame(ex,[
+    {prompt:'🐜 Listen: which first sound? 听词分首音 (1/6)',promptAudio:'w_ant',opts:[['A',''],['B',''],['C','']],ans:'A',feedAudio:'sort_a',feedText:'Ant starts with A!',key:'sort1',doneText:'Sort Master! 分类大师！'},
+    {prompt:'🍌 Listen: which first sound? (2/6)',promptAudio:'w_banana',opts:[['A',''],['B',''],['C','']],ans:'B',feedAudio:'sort_b',feedText:'Banana starts with B!',key:'sort2',doneText:'Sort Master! 分类大师！'},
+    {prompt:'💻 Listen: which first sound? (3/6)',promptAudio:'w_computer',opts:[['A',''],['B',''],['C','']],ans:'C',feedAudio:'sort_c',feedText:'Computer starts with C!',key:'sort3',doneText:'Sort Master! 分类大师！'},
+    {prompt:'🐊 Listen: which first sound? (4/6)',promptAudio:'w_alligator',opts:[['A',''],['B',''],['C','']],ans:'A',feedAudio:'sort_a',feedText:'Alligator starts with A!',key:'sort4',doneText:'Sort Master! 分类大师！'},
+    {prompt:'🐦 Listen: which first sound? (5/6)',promptAudio:'w_bird',opts:[['A',''],['B',''],['C','']],ans:'B',feedAudio:'sort_b',feedText:'Bird starts with B!',key:'sort5',doneText:'Sort Master! 分类大师！'},
+    {prompt:'🚗 Listen: which first sound? (6/6)',promptAudio:'w_car',opts:[['A',''],['B',''],['C','']],ans:'C',feedAudio:'sort_c',feedText:'Car starts with C!',key:'sort6',doneText:'Sort Master! 分类大师！'}],token);
+  if(t.game==='listen') roundGame(ex,[
+    {prompt:'👂 Listen to the sentence. Which picture? (1/4)',promptAudio:'lq1',opts:[['bear in bed','🐻🛏️'],['cat in car','🐱🚗'],['bird on computer','🐦💻']],ans:'bear in bed',feedAudio:'lq1',feedText:'The big bear is sleeping in the bed.',key:'lq1',doneText:'Listening Star! 听力小明星！'},
+    {prompt:'👂 Listen to the sentence. Which picture? (2/4)',promptAudio:'lq2',opts:[['ant on apple','🐜🍎'],['bear with banana','🐻🍌'],['cat with cup','🐱☕']],ans:'ant on apple',feedAudio:'lq2',feedText:'An ant is on the red apple.',key:'lq2',doneText:'Listening Star! 听力小明星！'},
+    {prompt:'👂 Listen to the sentence. Which picture? (3/4)',promptAudio:'lq3',opts:[['bird in bed','🐦🛏️'],['cat in car','🐱🚗'],['ant on banana','🐜🍌']],ans:'cat in car',feedAudio:'lq3',feedText:'The cool cat is in the fast car.',key:'lq3',doneText:'Listening Star! 听力小明星！'},
+    {prompt:'👂 Listen to the sentence. Which picture? (4/4)',promptAudio:'lq4',opts:[['bear on bed','🐻🛏️'],['cat on apple','🐱🍎'],['bird at computer','🐦💻']],ans:'bird at computer',feedAudio:'lq4',feedText:'A little bird is looking at the computer.',key:'lq4',doneText:'Listening Star! 听力小明星！'}],token);
+  if(t.game==='reading') roundGame(ex,[
+    {prompt:'📖 Read: I see ___ alligator. (1/4)',opts:[['a',''],['an',''],['the cat','🐱']],ans:'an',feedAudio:'rq1',feedText:'I see an alligator!',key:'rq1',doneText:'Reading Star! 阅读小明星！'},
+    {prompt:'📖 Read: It is ___ banana. (2/4)',opts:[['an',''],['a',''],['an ant','🐜']],ans:'a',feedAudio:'rq2',feedText:'It is a banana!',key:'rq2',doneText:'Reading Star! 阅读小明星！'},
+    {prompt:'📖 Read: The bird can fly over the car. Which picture? (3/4)',opts:[['bird over car','🐦🚗'],['bear in bed','🐻🛏️'],['cat with cup','🐱☕']],ans:'bird over car',feedAudio:'rq3',feedText:'The bird can fly over the car.',key:'rq3',doneText:'Reading Star! 阅读小明星！'},
+    {prompt:'📖 Read: ___ ant and ___ apple. (4/4)',opts:[['A / a',''],['An / an',''],['A / an','']],ans:'An / an',feedAudio:'rq4',feedText:'An ant and an apple!',key:'rq4',doneText:'Reading Star! 阅读小明星！'}],token);
+  if(t.game==='builder2') builderGame(ex,[
+    {words:['I','see','an','alligator.','It','is','big.'],cn:'我看见一只鳄鱼，它很大。',audio:'bq1'},
+    {words:['The','big','bear','can','run','fast.'],cn:'大熊能跑得很快。',audio:'bq2'}],token);
+  if(t.game==='spell2') spellGame(ex,[['banana','🍌','sq1'],['computer','💻','sq2']],token);
+  if(t.game==='story2'){
+    ex.innerHTML='<div class="display long" style="font-size:19px">One morning, a cool cat saw a red apple. An ant was on the apple. Then a big bear came with a banana. The cat, the ant, and the bear ate together under a tree. A little bird sang a happy song.</div>'+
+      '<div class="feedback" id="storyWait">🔊 Listen to the whole story first… 先听完整故事</div><div id="storyQ"></div>';
   }
-  if(t.game==='spell'){
-    const words=[['cake','🎂'],['bike','🚲']]; let round=0;
-    const draw=()=>{ const w=words[round][0]; let built='';
-      ex.innerHTML='<div class="bigpic">'+words[round][1]+'</div><div class="built" id="spellBuilt">_ _ _ _</div><div class="chips" id="spellChips"></div><div class="feedback" id="spellFeed">Spell '+w+'! 拼一拼！</div>';
-      const chips=document.getElementById('spellChips');
-      shuffle(w.split('')).forEach(ch=>{ const c=document.createElement('button'); c.className='chip'; c.textContent=ch;
-        c.onclick=()=>{ if(c.disabled)return;
-          if(ch===w[built.length]){ built+=ch; c.disabled=true; c.style.opacity=.35;
-            document.getElementById('spellBuilt').textContent=built.split('').join(' ')+' _'.repeat(w.length-built.length);
-            if(built===w){ const p=awardOnce('spell'+round,15); burst();
-              document.getElementById('spellFeed').textContent='⭐ Yes! '+w+'! '+(p?'+'+p+' points':'');
-              play('assets/audio/great_job.mp3'); round++;
-              if(round<words.length) setTimeout(draw,1500);
-              else setTimeout(()=>{document.getElementById('spellFeed').textContent='🏆 Spelling Star! 拼写小明星！';},1500); }
-          } else { c.classList.add('sel'); setTimeout(()=>c.classList.remove('sel'),500);
-            document.getElementById('spellFeed').textContent='💪 Good try! Which letter is next? 下一个字母是哪个？';
-            play('assets/audio/try_again.mp3'); } };
-        chips.appendChild(c); }); };
-    draw();
+  };
+  if(!['sort','listen','reading','builder2','spell2','story2'].includes(t.game)) buildLater();
+  else ex.innerHTML='<div class="feedback">🔊 Listen first… 先听老师说完</div>';
+  /* intro audio first: lock activity + Next until it has fully played */
+  lockBox(ex,true); setAudioUI();
+  await wait(300);
+  await playAndWait('assets/audio/'+t.id+'.mp3');
+  if(token!==trialToken) return;
+  if(['sort','listen','reading','builder2','spell2','story2'].includes(t.game)) buildLater();
+  if(t.game==='story2'){
+    lockBox(ex,true);
+    await playAndWait('assets/audio/story.mp3');
+    if(token!==trialToken) return;
+    const w=document.getElementById('storyWait'); if(w)w.textContent='Now answer! 现在回答问题！';
+    roundGame(document.getElementById('storyQ'),[
+      {prompt:'Where was the ant? 蚂蚁在哪里？(1/3)',opts:[['on the apple','🐜🍎'],['in the car','🚗'],['on the bed','🛏️']],ans:'on the apple',feedAudio:'stq1',feedText:'The ant was on the red apple.',key:'stq1',doneText:'Story Star! 故事小明星！去换礼物吧！'},
+      {prompt:'Who brought a banana? 谁带来了香蕉？(2/3)',opts:[['the cat','🐱'],['the bear','🐻'],['the bird','🐦']],ans:'the bear',feedAudio:'stq2',feedText:'The big bear brought a banana.',key:'stq2',doneText:'Story Star! 故事小明星！去换礼物吧！'},
+      {prompt:'Who sang a song? 谁唱了歌？(3/3)',opts:[['the ant','🐜'],['the bear','🐻'],['the bird','🐦']],ans:'the bird',feedAudio:'stq3',feedText:'The little bird sang a happy song.',key:'stq3',doneText:'Story Star! 故事小明星！去换礼物吧！'}],token);
   }
-  if(t.game==='feelings'){
-    ex.innerHTML='<div class="opts" id="feelOpts"></div><div class="feedback" id="feelFeed"></div>';
-    const box=document.getElementById('feelOpts');
-    shuffle([['happy','😊'],['tired','😴'],['hungry','🍎']]).forEach(o=>{
-      const b=document.createElement('button'); b.className='opt'; b.dataset.label=o[0];
-      b.innerHTML='<span class="pic">'+o[1]+'</span>'+o[0];
-      b.onclick=()=>{ b.classList.add('right'); const p=awardOnce('feelings',10); burst();
-        document.getElementById('feelFeed').textContent='⭐ Say it: I am '+o[0]+' because ... '+(p?'+'+p+' points':'');
-        play('assets/audio/great_job.mp3'); };
-      box.appendChild(b); });
-  }
-  if(t.game==='hunt'){ /* colour hunt rounds */
-    const rounds=[['red','🔴'],['blue','🔵'],['green','🟢'],['yellow','🟡']];
-    let r=0;
-    const draw=()=>{ ex.innerHTML='<div class="opts" id="huntOpts"></div><div class="feedback" id="huntFeed">Round '+(r+1)+' / 4 · Listen! 听一听！</div>';
-      const box=document.getElementById('huntOpts');
-      shuffle(rounds).forEach(o=>{ const b=document.createElement('button'); b.className='opt'; b.dataset.label=o[0];
-        b.innerHTML='<span class="pic">'+o[1]+'</span>'+o[0];
-        b.onclick=()=>{ if(b.disabled)return;
-          if(o[0]===rounds[r][0]){ b.classList.add('right'); const p=awardOnce('hunt'+r,5); burst();
-            document.getElementById('huntFeed').textContent='⭐ Yes! '+o[0]+'! '+(p?'+'+p+' points':'');
-            play('assets/audio/great_job.mp3'); r++;
-            if(r<rounds.length) setTimeout(()=>{draw(); play('assets/audio/col_'+rounds[r][0]+'.mp3');},1300);
-            else setTimeout(()=>{document.getElementById('huntFeed').textContent='🏆 Colour Hunt complete! 颜色猎手完成！';},1300);
-          } else { b.classList.add('wrong'); b.disabled=true;
-            document.getElementById('huntFeed').textContent='💪 Good try! Listen again! 再听一次！';
-            play('assets/audio/col_'+rounds[r][0]+'.mp3'); } };
-        box.appendChild(b); });
-    };
-    draw(); setTimeout(()=>play('assets/audio/col_red.mp3'),900);
-  }
-  if(t.game==='mole'){ /* whack-a-mole digraphs */
-    const moles=[['ship','🚢','sh'],['chair','🪑','ch'],['thumb','👍','th'],['fish','🐟','sh'],['cheese','🧀','ch'],['three','3️⃣','th']];
-    const rounds=['sh','ch','th','sh','ch','th']; let r=0;
-    ex.innerHTML='<div class="feedback" id="moleFeed">Listen for the sound! 听音打地鼠！</div><div class="moles" id="moleBox"></div>';
-    const box=document.getElementById('moleBox');
-    const cells=shuffle(moles).map(m=>{ const b=document.createElement('button'); b.className='mole';
-      b.dataset.label=m[0]; b.dataset.snd=m[2];
-      b.innerHTML='<span class="pic">🐹</span>'+m[1]+'<br>'+m[0];
-      b.onclick=()=>{ if(b.disabled||r>=rounds.length)return;
-        if(m[2]===rounds[r]){ b.classList.add('hit'); const p=awardOnce('mole'+r,5); burst();
-          document.getElementById('moleFeed').textContent='⭐ Whack! '+m[0]+' has '+m[2]+'! '+(p?'+'+p+' points':'');
-          play('assets/audio/great_job.mp3'); r++;
-          if(r<rounds.length) setTimeout(()=>{ pop(); play('assets/audio/snd_'+rounds[r]+'.mp3'); },1200);
-          else setTimeout(()=>{document.getElementById('moleFeed').textContent='🏆 Mole Master! 打地鼠大师！';},1200);
-        } else { b.classList.add('wrong'); setTimeout(()=>b.classList.remove('wrong'),500);
-          document.getElementById('moleFeed').textContent='💪 Good try! Listen: '+rounds[r]+'... 再听一次！';
-          play('assets/audio/snd_'+rounds[r]+'.mp3'); } };
-      box.appendChild(b); return b; });
-    function pop(){ cells.forEach(c=>c.classList.remove('up'));
-      shuffle(cells).slice(0,3).forEach(c=>c.classList.add('up')); }
-    pop(); setInterval(()=>{ if(DATA.trial[ti]&&DATA.trial[ti].game==='mole') pop(); },1600);
-    setTimeout(()=>play('assets/audio/snd_sh.mp3'),900);
-  }
-  if(t.game==='memory'){ /* memory flip pairs word<->pic */
-    const pairs=[['cake','🎂'],['bike','🚲'],['ship','🚢'],['fish','🐟']];
-    let cards=[]; pairs.forEach(p=>{ cards.push({key:p[0],face:p[0],pic:''}); cards.push({key:p[0],face:p[0],pic:p[1]}); });
-    cards=shuffle(cards); let open=[], matched=0, lock=false;
-    ex.innerHTML='<div class="grid4" id="memBox"></div><div class="feedback" id="memFeed">Flip two cards! 翻两张牌！</div>';
-    const box=document.getElementById('memBox');
-    cards.forEach(c=>{ const b=document.createElement('button'); b.className='flip'; b.dataset.key=c.key; b.textContent='⭐';
-      b.onclick=()=>{ if(lock||b.classList.contains('open')||b.classList.contains('matched'))return;
-        b.classList.add('open'); b.innerHTML=(c.pic?'<span class="pic">'+c.pic+'</span>':'')+c.face; open.push(b);
-        if(open.length===2){ lock=true;
-          if(open[0].dataset.key===open[1].dataset.key){ open.forEach(x=>{x.classList.add('matched');x.classList.remove('open');});
-            matched++; const p=awardOnce('mem'+c.key,10); burst();
-            document.getElementById('memFeed').textContent='⭐ Match! '+c.key+'! '+(p?'+'+p+' points':'')+' ('+matched+' / 4)';
-            play('assets/audio/great_job.mp3'); open=[]; lock=false;
-            if(matched===4) document.getElementById('memFeed').textContent='🏆 Memory Master! 记忆大师！';
-          } else { document.getElementById('memFeed').textContent='💪 Good try! Remember the cards! 记住位置再试！';
-            setTimeout(()=>{ open.forEach(x=>{x.classList.remove('open');x.textContent='⭐';}); open=[]; lock=false; },1100); } } };
-      box.appendChild(b); });
-  }
-  if(t.game==='match'){ /* tap word then picture */
-    const pairs=[['chair','🪑'],['kite','🪁'],['thumb','👍'],['cake','🎂']];
-    let sel=null, matched=0;
-    ex.innerHTML='<div class="chips" id="matchWords"></div><div class="opts" id="matchPics" style="grid-template-columns:1fr 1fr 1fr 1fr"></div><div class="feedback" id="matchFeed">Tap a word first! 先点一个词！</div>';
-    const wb=document.getElementById('matchWords'), pb=document.getElementById('matchPics');
-    shuffle(pairs).forEach(p=>{ const c=document.createElement('button'); c.className='chip'; c.textContent=p[0]; c.dataset.label=p[0];
-      c.onclick=()=>{ if(c.disabled)return; wb.querySelectorAll('.chip').forEach(x=>x.classList.remove('sel'));
-        c.classList.add('sel'); sel=c;
-        document.getElementById('matchFeed').textContent='Now tap the picture for "'+p[0]+'"! 再点对应的图！'; };
-      wb.appendChild(c); });
-    shuffle(pairs).forEach(p=>{ const b=document.createElement('button'); b.className='opt'; b.dataset.label=p[0];
-      b.innerHTML='<span class="pic">'+p[1]+'</span>';
-      b.onclick=()=>{ if(b.disabled)return;
-        if(!sel){ document.getElementById('matchFeed').textContent='Tap a word first! 先点一个词！'; return; }
-        if(sel.dataset.label===p[0]){ b.classList.add('right'); b.disabled=true;
-          sel.classList.add('done'); sel.disabled=true; matched++;
-          const pts=awardOnce('match'+p[0],5); burst();
-          document.getElementById('matchFeed').textContent='⭐ Match! '+p[0]+'! '+(pts?'+'+pts+' points':'')+' ('+matched+' / 4)';
-          play('assets/audio/great_job.mp3'); sel=null;
-          if(matched===4) document.getElementById('matchFeed').textContent='🏆 Match Master! 配对大师！';
-        } else { b.classList.add('wrong'); setTimeout(()=>b.classList.remove('wrong'),600);
-          document.getElementById('matchFeed').textContent='💪 Good try! Try another picture! 换一张图试试！';
-          play('assets/audio/try_again.mp3'); } };
-      pb.appendChild(b); });
-  }
-  if(t.game==='builder'){ /* two sentence rounds */
-    const sentences=[['The','little','dog','can','run','fast.'],['She','said','they','were','happy.']];
-    let round=0;
-    const draw=()=>{ const words=sentences[round]; let built=[];
-      ex.innerHTML='<div class="feedback">Sentence '+(round+1)+' / 2 拼第 '+(round+1)+' 句</div><div class="built" id="built"></div><div class="chips" id="chips"></div><div class="feedback" id="bfeed"></div>';
-      const chips=document.getElementById('chips');
-      shuffle(words).forEach(w=>{ const c=document.createElement('button'); c.className='chip'; c.textContent=w;
-        c.onclick=()=>{ built.push(w); c.disabled=true; c.style.opacity=.35;
-          document.getElementById('built').textContent=built.join(' ');
-          if(built.length===words.length){
-            if(built.join(' ')===words.join(' ')){ const p=awardOnce('builder'+round,15); burst();
-              document.getElementById('bfeed').textContent='⭐ Yes! '+words.join(' ')+(p?' +'+p+' points':'');
-              play('assets/audio/great_job.mp3'); round++;
-              if(round<sentences.length) setTimeout(draw,1600);
-              else setTimeout(()=>{document.getElementById('bfeed').textContent='🏆 Sentence Builder Pro! 拼句小高手！';},1600);
-            } else { document.getElementById('bfeed').textContent='💪 Good try! Try again! 再拼一次！';
-              play('assets/audio/try_again.mp3'); setTimeout(draw,1400); } } };
-        chips.appendChild(c); }); };
-    draw();
-  }
-  if(t.game==='story'){ /* story + 2 inference questions */
-    ex.innerHTML='<div class="display long" style="font-size:20px">Mia lost her hat at the park. She looked under the tree. She looked by the slide. Then her dog ran to her with the hat in his mouth. Mia laughed and hugged her dog.</div><div id="storyQ"></div>';
-    const qs=[{q:'Where did Mia look first? Mia 先找了哪里？',opts:[['under the tree','🌳'],['by the slide','🛝'],['at school','🏫']],ans:'under the tree',win:'Yes! Under the tree!'},
-              {q:'How did Mia feel at the end? 最后 Mia 感觉怎么样？',opts:[['happy','😊'],['sad','😢'],['angry','😠']],ans:'happy',win:'Yes! Mia laughed — she was happy!'}];
-    let qi2=0;
-    const drawQ=()=>{ const holder=document.getElementById('storyQ');
-      holder.innerHTML='<div class="qen" style="text-align:center">'+qs[qi2].q+'</div><div id="storyOpts"></div>';
-      optGame(document.getElementById('storyOpts'),qs[qi2].opts,qs[qi2].ans,'sfeed'+qi2,10,qs[qi2].win);
-      const iv=setInterval(()=>{ const f=document.getElementById('sfeed'+qi2);
-        if(f&&f.textContent.includes('⭐')){ clearInterval(iv); qi2++;
-          if(qi2<qs.length) setTimeout(drawQ,1600);
-          else setTimeout(()=>{holder.innerHTML='<div class="feedback">🏆 Story Star! 故事小明星！</div>';},1600); } },400); };
-    drawQ();
-  }
-  if(t.game==='listen_do'){ /* two-step instruction */
-    const steps=['banana','apple']; let step=0;
-    ex.innerHTML='<div class="opts" id="ldOpts"></div><div class="feedback" id="ldFeed">Step 1: Touch the banana! 第一步：点香蕉！</div>';
-    const box=document.getElementById('ldOpts');
-    shuffle([['banana','🍌'],['apple','🍎'],['grape','🍇']]).forEach(o=>{
-      const b=document.createElement('button'); b.className='opt'; b.dataset.label=o[0];
-      b.innerHTML='<span class="pic">'+o[1]+'</span>'+o[0];
-      b.onclick=()=>{ if(step>=steps.length)return;
-        if(o[0]===steps[step]){ b.classList.add('right'); step++; burst();
-          if(step<steps.length) document.getElementById('ldFeed').textContent='⭐ Step 2: Now touch the apple! 第二步：点苹果！';
-          else { const p=awardOnce('listen_do',15);
-            document.getElementById('ldFeed').textContent='🏆 Two steps done! '+(p?'+'+p+' points':'')+' 去礼物店换礼物吧！';
-            play('assets/audio/great_job.mp3'); }
-        } else { b.classList.add('wrong'); setTimeout(()=>b.classList.remove('wrong'),600);
-          document.getElementById('ldFeed').textContent='💪 Good try! Listen again! 再听一次！';
-          play('assets/audio/try_again.mp3'); } };
-      box.appendChild(b); });
-  }
-  setTimeout(playT,350);
+  lockBox(ex,false); setAudioUI();
 }
-function playT(){ const t=DATA.trial[ti]; if(t) play('assets/audio/'+t.id+'.mp3'); }
-function nextTrial(){ awardOnce('activity'+ti,5); ti++; if(ti<DATA.trial.length) renderT(); else { show('done'); burst(); } }
+function playT(){ const t=DATA.trial[ti]; if(t) return playAndWait('assets/audio/'+t.id+'.mp3'); }
+function nextTrial(){ if(audioBusy) return; awardOnce('activity'+ti,5); ti++;
+  if(ti<DATA.trial.length) renderT(); else { show('done'); burst(); } }
 updateBal();
 </script></body></html>
