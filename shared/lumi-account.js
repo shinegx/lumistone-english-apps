@@ -15,7 +15,12 @@
   function call(action, data) {
     var body = Object.assign({ action: action }, data || {});
     var headers = { "Content-Type": "application/json" };
-    if (token()) headers["Authorization"] = "Bearer " + token();
+    // 腾讯云 HTTP 网关会改写/吞掉 Authorization 头，token 必须同时放 body。
+    // register/login 不带旧 token，避免旧登录态污染新注册/登录。
+    if (action !== "register" && action !== "login" && token()) {
+      body.token = token();
+      headers["Authorization"] = "Bearer " + token();
+    }
     return fetch(API, { method: "POST", headers: headers, body: JSON.stringify(body) })
       .then(function (r) { return r.json().catch(function () { return { ok: false, error: "服务器无响应" }; }); })
       .then(function (j) {
