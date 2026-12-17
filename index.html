@@ -37,35 +37,48 @@ h1{color:#0B2A5B; font-weight:900;}
 .card p{color:#4A6390;}
 .go{color:#0B6FE0;}
 footer{color:#4A6390;}
+  .linehead { max-width:480px; margin:26px auto 12px; font-size:19px; font-weight:900; color:#0B2A5B; }
+  .linehead small { display:block; font-size:13px; font-weight:700; color:#4A6390; margin-top:3px; }
+  .card .row { display:flex; gap:14px; align-items:flex-start; }
+  .card img.cover { width:76px; height:98px; object-fit:contain; background:#FFF6E3; border-radius:8px; box-shadow:0 4px 12px rgba(11,42,91,.28); flex:0 0 auto; }
+  .card .meta { min-width:0; }
+  .soon { opacity:.92; }
+  .soon .go { color:#B07D10; }
 </style>
 </head>
 <body>
   <h1>LumiStone English Apps</h1>
-  <p class="sub">Fun English practice for young learners · 少儿英文互动练习</p>
+  <p class="sub">课后平日训练的好帮手 · 中国线 / 加拿大线两条课程体系</p>
+
+  <div class="linehead">中国线 · Super Minds 主线<small>原版课打底子 · 小学阶段 · 衔接 KET / PET</small></div>
   <a class="card" href="sm2/">
-    <span class="tag">SUPER MINDS 2</span>
-    <h2>Super Minds 2 互动系列</h2>
-    <p>词汇点读、句型工坊、故事时间、游戏区与自查挑战 — 每个单词、每句话都能听。</p>
-    <div class="go">进入系列 →</div>
+    <div class="row"><img class="cover" src="shared/covers/sm2.jpg" alt="SUPER MINDS 2"><div class="meta"><span class="tag">SUPER MINDS 2</span><h2>Super Minds 2 互动系列</h2><p>词汇点读、句型工坊、故事时间、游戏区与自查挑战 — 每个单词、每句话都能听。</p><div class="go">进入系列 →</div></div></div>
   </a>
   <a class="card" href="sm3/">
-    <span class="tag">SUPER MINDS 3</span>
-    <h2>Super Minds 3 互动系列</h2>
-    <p>词汇点读、句型工坊、故事时间、游戏区与自查挑战 — 每个单词、每句话都能听。</p>
-    <div class="go">进入系列 →</div>
+    <div class="row"><img class="cover" src="shared/covers/sm3.jpg" alt="SUPER MINDS 3"><div class="meta"><span class="tag">SUPER MINDS 3</span><h2>Super Minds 3 互动系列</h2><p>词汇点读、句型工坊、故事时间、游戏区与自查挑战 — 每个单词、每句话都能听。</p><div class="go">进入系列 →</div></div></div>
+  </a>
+  <div class="linehead">中国线 · Reading Explorer 精读线<small>初中起原版精读 · 对接校内阅读与中考题型</small></div>
+  <a class="card" href="ref/">
+    <div class="row"><img class="cover" src="shared/covers/ref.jpg" alt="READING EXPLORER FOUNDATIONS"><div class="meta"><span class="tag">READING EXPLORER FOUNDATIONS</span><h2>Reading Explorer Foundations 精读系列</h2><p>课文精读、词汇工坊、拆句训练、阅读理解与技能攻略 — 每段可跟读，每个生词可点读。</p><div class="go">进入系列 →</div></div></div>
   </a>
   <a class="card" href="re2/">
-    <span class="tag">READING EXPLORER 2</span>
-    <h2>Reading Explorer 2 精读系列</h2>
-    <p>课文精读、词汇工坊、拆句训练、阅读理解与技能攻略 — 每段可跟读，每个生词可点读。</p>
-    <div class="go">进入系列 →</div>
+    <div class="row"><img class="cover" src="shared/covers/re2.jpg" alt="READING EXPLORER 2"><div class="meta"><span class="tag">READING EXPLORER 2</span><h2>Reading Explorer 2 精读系列</h2><p>课文精读、词汇工坊、拆句训练、阅读理解与技能攻略 — 每段可跟读，每个生词可点读。</p><div class="go">进入系列 →</div></div></div>
   </a>
+  <div class="linehead">加拿大线 · ELA 读写拔高主线<small>对标安省课程 · Wonders / WonderSkills 按年级进阶</small></div>
+  <div class="card soon">
+    <div class="row"><img class="cover" src="shared/covers/wonders.jpg" alt="ELA · WONDERS"><div class="meta"><span class="tag">ELA · WONDERS</span><h2>Wonders / WonderSkills ELA 读写拔高</h2><p>北美原版拼读与阅读启蒙、结构写作、整本书阅读 — 互动练习建设中。</p><div class="go">即将上线</div></div></div>
+  </div>
+  <div class="linehead">加拿大线 · 新移民 ESL 桥<small>按英文水平分级 · 1–2 年接入 ELA 主线</small></div>
   <a class="card" href="ref/">
-    <span class="tag">READING EXPLORER FOUNDATIONS</span>
-    <h2>Reading Explorer Foundations 精读系列</h2>
-    <p>课文精读、词汇工坊、拆句训练、阅读理解与技能攻略 — 每段可跟读，每个生词可点读。</p>
-    <div class="go">进入系列 →</div>
+    <div class="row"><img class="cover" src="shared/covers/ref.jpg" alt="READING EXPLORER FOUNDATIONS"><div class="meta"><span class="tag">READING EXPLORER FOUNDATIONS</span><h2>Reading Explorer Foundations 精读系列</h2><p>新移民初中桥：学术词汇、长难句与段落主旨。课文精读、词汇工坊、拆句训练、阅读理解与技能攻略 — 每段可跟读，每个生词可点读。</p><div class="go">进入系列 →</div></div></div>
   </a>
-  <footer>LumiStone 光石语言学苑</footer>
+  <a class="card" href="re2/">
+    <div class="row"><img class="cover" src="shared/covers/re2.jpg" alt="READING EXPLORER 2"><div class="meta"><span class="tag">READING EXPLORER 2</span><h2>Reading Explorer 2 精读系列</h2><p>新移民高中桥：对接学校 ESLAO–ESLEO，进 ENG2D。课文精读、词汇工坊、拆句训练、阅读理解与技能攻略 — 每段可跟读，每个生词可点读。</p><div class="go">进入系列 →</div></div></div>
+  </a>
+  <div class="linehead">加拿大线 · 中文读写<small>本地华裔孩子学中文 · 马立平《中文》体系</small></div>
+  <div class="card soon">
+    <div class="row"><img class="cover" src="shared/covers/chinese.jpg" alt="中文读写"><div class="meta"><span class="tag">中文读写</span><h2>中文读写 · 马立平《中文》体系</h2><p>海外华裔孩子的中文阅读与写作 — 互动练习建设中。</p><div class="go">即将上线</div></div></div>
+  </div>
+  <footer>LumiStone 光石语言学苑 · 语言之中，遇见文化根脉</footer>
 </body>
 </html>
