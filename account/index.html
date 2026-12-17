@@ -6,13 +6,16 @@
 <title>我的课程 · LumiStone</title>
 <style>
   * { box-sizing: border-box; margin: 0; padding: 0; }
-  body { font-family: -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif; background: linear-gradient(160deg, #fdf6e3, #e8f4ff); min-height: 100vh; padding: 24px 16px 40px; color: #243447; }
+  body { font-family: -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif; background: linear-gradient(rgba(253,246,227,.45), rgba(232,244,255,.78) 55%, rgba(253,246,227,.92)), url("toronto-bg.jpg") center top / auto 360px no-repeat fixed, #e8f4ff; min-height: 100vh; padding: 24px 16px 40px; color: #243447; }
+  .langbar { max-width: 480px; margin: 0 auto 6px; text-align: right; }
+  .langbtn { border: 2px solid rgba(255,255,255,.9); background: rgba(255,255,255,.85); border-radius: 999px; padding: 6px 14px; font-size: 14px; font-weight: 700; color: #243447; cursor: pointer; box-shadow: 0 2px 8px rgba(36,52,71,.15); }
+  .head { text-shadow: 0 1px 10px rgba(255,255,255,.9); }
   .wrap { max-width: 480px; margin: 0 auto; }
   .head { text-align: center; margin-bottom: 20px; }
   .head img { width: 84px; height: 84px; object-fit: contain; }
   h1 { font-size: 26px; margin: 8px 0 4px; }
   .sub { color: #5a6b80; font-size: 14px; }
-  .card { background: #fff; border-radius: 20px; padding: 22px 20px; box-shadow: 0 4px 16px rgba(36,52,71,.10); margin-bottom: 16px; }
+  .card { background: rgba(255,255,255,.96); border-radius: 20px; padding: 22px 20px; box-shadow: 0 4px 16px rgba(36,52,71,.10); margin-bottom: 16px; }
   .tabs { display: flex; gap: 8px; margin-bottom: 18px; }
   .tab { flex: 1; padding: 11px; border: 2px solid #e3ebf5; background: #fff; border-radius: 12px; font-size: 16px; font-weight: 700; color: #5a6b80; cursor: pointer; }
   .tab.on { border-color: #ffb703; background: #fff8e6; color: #5a3d00; }
@@ -44,50 +47,51 @@
 </style>
 </head>
 <body>
+<div class="langbar"><button class="langbtn" id="langBtn" type="button">EN</button></div>
 <div class="wrap">
   <div class="head">
     <img src="mascot.png" alt="小光石">
-    <h1>我的课程</h1>
-    <p class="sub">LumiStone 光石语言学苑 · 互动练习</p>
+    <h1 data-i18n="title">我的课程</h1>
+    <p class="sub" data-i18n="sub">LumiStone 光石语言学苑 · 加拿大多伦多</p>
   </div>
 
   <!-- 登录 / 注册 -->
   <div class="card" id="authCard">
     <div class="tabs">
-      <button class="tab on" id="tabLogin" type="button">登录</button>
-      <button class="tab" id="tabRegister" type="button">注册新账号</button>
+      <button class="tab on" id="tabLogin" type="button" data-i18n="login">登录</button>
+      <button class="tab" id="tabRegister" type="button" data-i18n="registerTab">注册新账号</button>
     </div>
-    <label for="phone">家长手机号</label>
-    <input id="phone" type="tel" inputmode="tel" autocomplete="username" placeholder="请输入手机号">
-    <label for="password">密码</label>
-    <input id="password" type="password" autocomplete="current-password" placeholder="请输入密码">
+    <label for="phone" data-i18n="phone">家长手机号</label>
+    <input id="phone" type="tel" inputmode="tel" autocomplete="username" data-i18n-ph="phonePh" placeholder="请输入手机号">
+    <label for="password" data-i18n="password">密码</label>
+    <input id="password" type="password" autocomplete="current-password" data-i18n-ph="passwordPh" placeholder="请输入密码">
     <button class="btn" id="submitBtn" type="button">登录</button>
     <div class="msg" id="authMsg"></div>
-    <p class="hint" id="authHint">登录一次即可，之后打开本页自动进入我的课程。<br>忘记密码请联系老师人工重置。</p>
+    <p class="hint" id="authHint" data-i18n="hint">登录一次即可，之后打开本页自动进入我的课程。忘记密码请联系老师人工重置。</p>
   </div>
 
   <!-- 我的课程：只显示已购书目，未购书目不出现 -->
   <div id="courseArea" class="hidden">
     <div class="who">
       <b id="whoText"></b>
-      <button class="logout" id="logoutBtn" type="button">退出登录</button>
+      <button class="logout" id="logoutBtn" type="button" data-i18n="logout">退出登录</button>
     </div>
     <div id="bookList"></div>
     <div class="card redeem">
-      <h2 style="font-size:18px;margin-bottom:6px;">激活新课程</h2>
-      <p style="color:#5a6b80;font-size:14px;line-height:1.6;">购买后老师会发激活码，输入后课程会出现在这里。</p>
-      <label for="code">激活码</label>
-      <input id="code" type="text" placeholder="例如 LUMI-XXXX-XXXX" autocomplete="off">
-      <button class="btn" id="redeemBtn" type="button">激活</button>
+      <h2 style="font-size:18px;margin-bottom:6px;" data-i18n="redeemTitle">激活新课程</h2>
+      <p style="color:#5a6b80;font-size:14px;line-height:1.6;" data-i18n="redeemDesc">购买后老师会发激活码，输入后课程会出现在这里。</p>
+      <label for="code" data-i18n="code">激活码</label>
+      <input id="code" type="text" data-i18n-ph="codePh" placeholder="例如 LUMI-XXXX-XXXX" autocomplete="off">
+      <button class="btn" id="redeemBtn" type="button" data-i18n="redeemBtn">激活</button>
       <div class="msg" id="redeemMsg"></div>
     </div>
   </div>
 
   <noscript>
-    <div class="card"><p class="empty">请开启浏览器脚本后登录，<br>登录后这里会显示你的课程。</p></div>
+    <div class="card"><p class="empty">请开启浏览器脚本后登录，登录后这里会显示你的课程。 / Please enable JavaScript to sign in.</p></div>
   </noscript>
 
-  <footer>LumiStone语言学苑出品</footer>
+  <footer data-i18n="footer">LumiStone语言学苑出品 · 加拿大多伦多</footer>
 </div>
 
 <script src="../shared/catalog.js"></script>
@@ -96,12 +100,57 @@
 (function () {
   var mode = "login";
   var $ = function (id) { return document.getElementById(id); };
+  var I18N = {
+    zh: { title:"我的课程", sub:"LumiStone 光石语言学苑 · 加拿大多伦多", login:"登录", registerTab:"注册新账号", register:"注册并登录",
+      phone:"家长手机号", phonePh:"请输入手机号", password:"密码", passwordPh:"请输入密码",
+      hint:"登录一次即可，之后打开本页自动进入我的课程。忘记密码请联系老师人工重置。",
+      logout:"退出登录", redeemTitle:"激活新课程", redeemDesc:"购买后老师会发激活码，输入后课程会出现在这里。",
+      code:"激活码", codePh:"例如 LUMI-XXXX-XXXX", redeemBtn:"激活", footer:"LumiStone语言学苑出品 · 加拿大多伦多",
+      wait:"请稍候…", badPhone:"请输入正确的手机号", badPw:"密码至少 6 位", needCode:"请输入激活码",
+      expired:"登录已过期，请重新登录", who:"家长账号 ", go:"进入 →",
+      empty:"你的课程还没有开通。购买后输入老师发的激活码，课程就会出现在这里。",
+      redeemOk:function(n){return "激活成功：" + n + " 已加入你的课程";}, docTitle:"我的课程 · LumiStone" },
+    en: { title:"My Courses", sub:"LumiStone Language Academy · Toronto, Canada", login:"Sign In", registerTab:"Create Account", register:"Register & Sign In",
+      phone:"Parent Mobile Number", phonePh:"Enter your mobile number", password:"Password", passwordPh:"Enter your password",
+      hint:"Sign in once and this page will open your courses automatically. Forgot your password? Contact your teacher to reset it.",
+      logout:"Sign Out", redeemTitle:"Activate a New Course", redeemDesc:"After purchase, your teacher will send an activation code. Enter it here and the course will appear above.",
+      code:"Activation Code", codePh:"e.g. LUMI-XXXX-XXXX", redeemBtn:"Activate", footer:"By LumiStone Language Academy · Toronto, Canada",
+      wait:"Please wait…", badPhone:"Please enter a valid mobile number", badPw:"Password must be at least 6 characters", needCode:"Please enter the activation code",
+      expired:"Your session has expired. Please sign in again.", who:"Parent account ", go:"Open →",
+      empty:"No courses are active yet. Enter the activation code from your teacher and your course will appear here.",
+      redeemOk:function(n){return "Activated: " + n + " has been added to your courses";}, docTitle:"My Courses · LumiStone" }
+  };
+  var lang = localStorage.getItem("lumi-lang") === "en" ? "en" : "zh";
+  function t(k){ return I18N[lang][k]; }
+  function bookName(n){ return lang === "en" ? n.replace("互动系列","Interactive Series").replace("精读系列","Close Reading Series") : n; }
+  function applyLang(){
+    document.documentElement.lang = lang === "en" ? "en" : "zh-CN";
+    document.title = t("docTitle");
+    document.querySelectorAll("[data-i18n]").forEach(function(el){ el.textContent = t(el.getAttribute("data-i18n")); });
+    document.querySelectorAll("[data-i18n-ph]").forEach(function(el){ el.placeholder = t(el.getAttribute("data-i18n-ph")); });
+    $("langBtn").textContent = lang === "en" ? "中文" : "EN";
+    $("submitBtn").textContent = mode === "login" ? t("login") : t("register");
+    localStorage.setItem("lumi-lang", lang);
+  }
+
+  function errMsg(e){
+    if (lang !== "en") return e.message;
+    var map = {"密码不正确":"Incorrect password","该手机号已注册，请直接登录":"This number is already registered. Please sign in.",
+      "激活码不正确，请核对后重试":"Invalid activation code. Please check and try again.",
+      "该激活码已被使用":"This activation code has already been used.",
+      "你已开通这门课程，无需重复激活":"This course is already active on your account.",
+      "登录已过期，请重新登录":"Your session has expired. Please sign in again.",
+      "服务器出错，请稍后再试":"Server error. Please try again later."};
+    return map[e.message] || e.message;
+  }
+  $("langBtn").onclick = function(){ lang = lang === "en" ? "zh" : "en"; applyLang(); if (!$("courseArea").classList.contains("hidden")) enterCourses(true); };
+
 
   function setMode(m) {
     mode = m;
     $("tabLogin").classList.toggle("on", m === "login");
     $("tabRegister").classList.toggle("on", m === "register");
-    $("submitBtn").textContent = m === "login" ? "登录" : "注册并登录";
+    $("submitBtn").textContent = m === "login" ? t("login") : t("register");
     $("password").autocomplete = m === "login" ? "current-password" : "new-password";
     showMsg("authMsg", "", "");
   }
@@ -117,19 +166,19 @@
   $("submitBtn").onclick = function () {
     var phone = $("phone").value.replace(/[\s-]/g, "");
     var pw = $("password").value;
-    if (!/^\+?\d{7,15}$/.test(phone)) return showMsg("authMsg", "请输入正确的手机号", "err");
-    if (pw.length < 6) return showMsg("authMsg", "密码至少 6 位", "err");
+    if (!/^\+?\d{7,15}$/.test(phone)) return showMsg("authMsg", t("badPhone"), "err");
+    if (pw.length < 6) return showMsg("authMsg", t("badPw"), "err");
     var btn = $("submitBtn");
     btn.disabled = true;
-    btn.textContent = "请稍候…";
+    btn.textContent = t("wait");
     var fn = mode === "login" ? LumiAccount.login : LumiAccount.register;
     fn(phone, pw).then(function () {
       enterCourses();
     }).catch(function (e) {
-      showMsg("authMsg", e.message, "err");
+      showMsg("authMsg", errMsg(e), "err");
     }).then(function () {
       btn.disabled = false;
-      btn.textContent = mode === "login" ? "登录" : "注册并登录";
+      btn.textContent = mode === "login" ? t("login") : t("register");
     });
   };
 
@@ -141,15 +190,15 @@
 
   $("redeemBtn").onclick = function () {
     var code = $("code").value.trim().toUpperCase();
-    if (!code) return showMsg("redeemMsg", "请输入激活码", "err");
+    if (!code) return showMsg("redeemMsg", t("needCode"), "err");
     var btn = $("redeemBtn");
     btn.disabled = true;
     LumiAccount.redeem(code).then(function (j) {
-      showMsg("redeemMsg", "激活成功：" + j.bookName + " 已加入你的课程", "ok");
+      showMsg("redeemMsg", t("redeemOk")(bookName(j.bookName)), "ok");
       $("code").value = "";
       enterCourses(true);
     }).catch(function (e) {
-      showMsg("redeemMsg", e.message, "err");
+      showMsg("redeemMsg", errMsg(e), "err");
     }).then(function () { btn.disabled = false; });
   };
 
@@ -159,7 +208,7 @@
         var me = res[0], prog = res[1].progress || {};
         $("authCard").classList.add("hidden");
         $("courseArea").classList.remove("hidden");
-        $("whoText").textContent = "家长账号 " + me.phone;
+        $("whoText").textContent = t("who") + me.phone;
         renderBooks(me.books || [], prog);
       })
       .catch(function () {
@@ -167,7 +216,7 @@
         LumiAccount.logout();
         $("courseArea").classList.add("hidden");
         $("authCard").classList.remove("hidden");
-        showMsg("authMsg", "登录已过期，请重新登录", "err");
+        showMsg("authMsg", t("expired"), "err");
       });
   }
 
@@ -177,23 +226,24 @@
     // 只显示已购书目；未购书目不出现在课程页
     var owned = window.LUMI_CATALOG.filter(function (b) { return ownedIds.indexOf(b.id) >= 0; });
     if (!owned.length) {
-      list.innerHTML = '<div class="card"><p class="empty">你的课程还没有开通。<br>购买后输入老师发的激活码，<br>课程就会出现在这里。</p></div>';
+      list.innerHTML = '<div class="card"><p class="empty">' + t("empty") + '</p></div>';
       return;
     }
     owned.forEach(function (book) {
       var card = document.createElement("div");
       card.className = "card book";
-      var html = '<span class="tag">' + book.tag + '</span><h2>' + book.name + "</h2>";
+      var html = '<span class="tag">' + book.tag + '</span><h2>' + bookName(book.name) + "</h2>";
       book.units.filter(function (u) { return !u.trial; }).forEach(function (u) {
         var p = prog[u.id];
         var stars = p && p.stars ? '<span class="stars">★ ' + p.stars + "</span>" : "";
-        html += '<a class="unit" href="' + u.path + '"><span class="name">' + u.name + "</span>" + stars + '<span class="go">进入 →</span></a>';
+        html += '<a class="unit" href="' + u.path + '"><span class="name">' + u.name + "</span>" + stars + '<span class="go">' + t("go") + '</span></a>';
       });
       card.innerHTML = html;
       list.appendChild(card);
     });
   }
 
+  applyLang();
   if (LumiAccount.isLoggedIn()) enterCourses();
 })();
 </script>
