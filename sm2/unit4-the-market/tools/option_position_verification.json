@@ -1,0 +1,177 @@
+{
+ "loads": 20,
+ "method": "Playwright fresh load x20, click through every mode; correct-answer display position per round, aggregated by type. Fisher-Yates shuffle at every render, judged by option identity.",
+ "types": {
+  "vocab_check": {
+   "n_options": 4,
+   "positions": {
+    "1": 22,
+    "2": 33,
+    "3": 32,
+    "0": 33
+   },
+   "samples": 120,
+   "expected_per_position": 30.0,
+   "max_deviation_ratio": 0.267,
+   "chi2": 2.87,
+   "df": 3
+  },
+  "workshop_builder_first_tile_of_7": {
+   "n_options": 7,
+   "positions": {
+    "3": 11,
+    "5": 14,
+    "1": 13,
+    "2": 14,
+    "0": 19,
+    "4": 16,
+    "6": 13
+   },
+   "samples": 100,
+   "expected_per_position": 14.3,
+   "max_deviation_ratio": 0.33,
+   "chi2": 2.76,
+   "df": 6
+  },
+  "workshop_spelling": {
+   "n_options": 3,
+   "positions": {
+    "0": 28,
+    "2": 33,
+    "1": 39
+   },
+   "samples": 100,
+   "expected_per_position": 33.3,
+   "max_deviation_ratio": 0.17,
+   "chi2": 1.82,
+   "df": 2
+  },
+  "workshop_builder_first_tile_of_8": {
+   "n_options": 8,
+   "positions": {
+    "6": 4,
+    "3": 3,
+    "4": 2,
+    "5": 3,
+    "7": 6,
+    "2": 5,
+    "0": 6,
+    "1": 4
+   },
+   "samples": 33,
+   "expected_per_position": 4.1,
+   "max_deviation_ratio": 0.515,
+   "chi2": 3.61,
+   "df": 7
+  },
+  "workshop_builder_first_tile_of_9": {
+   "n_options": 9,
+   "positions": {
+    "8": 11,
+    "5": 7,
+    "4": 5,
+    "3": 7,
+    "2": 3,
+    "0": 5,
+    "7": 6,
+    "6": 2,
+    "1": 1
+   },
+   "samples": 47,
+   "expected_per_position": 5.2,
+   "max_deviation_ratio": 1.106,
+   "chi2": 14.09,
+   "df": 8
+  },
+  "story": {
+   "n_options": 3,
+   "positions": {
+    "0": 50,
+    "2": 37,
+    "1": 33
+   },
+   "samples": 120,
+   "expected_per_position": 40.0,
+   "max_deviation_ratio": 0.25,
+   "chi2": 3.95,
+   "df": 2
+  },
+  "scramble_first_letter_of_6": {
+   "n_options": 6,
+   "positions": {
+    "0": 17,
+    "4": 19,
+    "1": 13,
+    "5": 23,
+    "2": 13,
+    "3": 15
+   },
+   "samples": 100,
+   "expected_per_position": 16.7,
+   "max_deviation_ratio": 0.38,
+   "chi2": 4.52,
+   "df": 5
+  },
+  "scramble_first_letter_of_5": {
+   "n_options": 5,
+   "positions": {
+    "1": 6,
+    "2": 2,
+    "0": 5,
+    "3": 4,
+    "4": 3
+   },
+   "samples": 20,
+   "expected_per_position": 4.0,
+   "max_deviation_ratio": 0.5,
+   "chi2": 2.5,
+   "df": 4
+  },
+  "memory_tomatoes_word_card": {
+   "n_options": 12,
+   "positions": {
+    "0": 1,
+    "7": 2,
+    "11": 4,
+    "9": 3,
+    "2": 2,
+    "3": 4,
+    "4": 1,
+    "5": 2,
+    "10": 1
+   },
+   "samples": 20,
+   "expected_per_position": 1.7,
+   "max_deviation_ratio": 1.4,
+   "chi2": 13.6,
+   "df": 11
+  },
+  "games_listen": {
+   "n_options": 4,
+   "positions": {
+    "0": 36,
+    "3": 35,
+    "1": 26,
+    "2": 23
+   },
+   "samples": 120,
+   "expected_per_position": 30.0,
+   "max_deviation_ratio": 0.233,
+   "chi2": 4.2,
+   "df": 3
+  },
+  "quiz": {
+   "n_options": 3,
+   "positions": {
+    "2": 86,
+    "1": 100,
+    "0": 54
+   },
+   "samples": 240,
+   "expected_per_position": 80.0,
+   "max_deviation_ratio": 0.325,
+   "chi2": 13.9,
+   "df": 2
+  }
+ }
+}

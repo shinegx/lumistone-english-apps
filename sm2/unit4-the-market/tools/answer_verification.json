@@ -1,0 +1,1607 @@
+{
+ "total": 320,
+ "pass": 320,
+ "fail": 0,
+ "results": [
+  {
+   "check": "food core 9",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "food 2 six",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "market words 6",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "would-you-like in tomato example",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "are-there-any in beans example",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "is-there-any in bread example",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "transport ids unique",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "transport example contains word: tomatoes",
+   "pass": true,
+   "detail": "Would you like some tomatoes?"
+  },
+  {
+   "check": "transport example contains word: beans",
+   "pass": true,
+   "detail": "Are there any beans in the basket?"
+  },
+  {
+   "check": "transport example contains word: greens",
+   "pass": true,
+   "detail": "The greens are fresh and green."
+  },
+  {
+   "check": "transport example contains word: potatoes",
+   "pass": true,
+   "detail": "We have potatoes for dinner."
+  },
+  {
+   "check": "transport example contains word: kiwis",
+   "pass": true,
+   "detail": "Would you like some kiwis?"
+  },
+  {
+   "check": "transport example contains word: lemons",
+   "pass": true,
+   "detail": "The lemons are yellow and sour."
+  },
+  {
+   "check": "transport example contains word: grapes",
+   "pass": true,
+   "detail": "Would you like some grapes?"
+  },
+  {
+   "check": "transport example contains word: eggs",
+   "pass": true,
+   "detail": "Are there any eggs in the fridge?"
+  },
+  {
+   "check": "transport example contains word: watermelons",
+   "pass": true,
+   "detail": "The watermelons are big and sweet."
+  },
+  {
+   "check": "actions ids unique",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "actions example contains word: bread",
+   "pass": true,
+   "detail": "Is there any bread in the basket?"
+  },
+  {
+   "check": "actions example contains word: mangos",
+   "pass": true,
+   "detail": "Would you like some mangos?"
+  },
+  {
+   "check": "actions example contains word: fish",
+   "pass": true,
+   "detail": "Is there any fish for dinner?"
+  },
+  {
+   "check": "actions example contains word: apple",
+   "pass": true,
+   "detail": "Would you like an apple?"
+  },
+  {
+   "check": "actions example contains word: pear",
+   "pass": true,
+   "detail": "Are there any pears in the fridge?"
+  },
+  {
+   "check": "actions example contains word: banana",
+   "pass": true,
+   "detail": "Would you like a banana?"
+  },
+  {
+   "check": "places ids unique",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "places example contains word: market",
+   "pass": true,
+   "detail": "We buy food at the market."
+  },
+  {
+   "check": "places example contains word: basket",
+   "pass": true,
+   "detail": "The eggs are in the basket."
+  },
+  {
+   "check": "places example contains word: fridge",
+   "pass": true,
+   "detail": "The milk is in the fridge."
+  },
+  {
+   "check": "places example contains word: shop",
+   "pass": true,
+   "detail": "The shop is next to the market."
+  },
+  {
+   "check": "places example contains word: list",
+   "pass": true,
+   "detail": "Mum has a shopping list."
+  },
+  {
+   "check": "places example contains word: money",
+   "pass": true,
+   "detail": "We pay money for food."
+  },
+  {
+   "check": "phonics ids unique",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "phonics example contains word: water",
+   "pass": true,
+   "detail": "Would you like some water?"
+  },
+  {
+   "check": "phonics example contains word: window",
+   "pass": true,
+   "detail": "Open the window, please."
+  },
+  {
+   "check": "phonics example contains word: watch",
+   "pass": true,
+   "detail": "My watch is blue."
+  },
+  {
+   "check": "phonics example contains word: white",
+   "pass": true,
+   "detail": "The eggs are white."
+  },
+  {
+   "check": "phonics example contains word: whale",
+   "pass": true,
+   "detail": "The whale is very big."
+  },
+  {
+   "check": "phonics example contains word: wheel",
+   "pass": true,
+   "detail": "The bus has four wheels."
+  },
+  {
+   "check": "phonics example contains word: wheat",
+   "pass": true,
+   "detail": "Bread comes from wheat."
+  },
+  {
+   "check": "phonics example contains word: web",
+   "pass": true,
+   "detail": "The spider has a web."
+  },
+  {
+   "check": "phonics example contains word: whistle",
+   "pass": true,
+   "detail": "Blow the whistle!"
+  },
+  {
+   "check": "phonics patterns are w/wh",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "phonics water has w",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "phonics window has w",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "phonics watch has w",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "phonics white has wh",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "phonics whale has wh",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "phonics wheel has wh",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "phonics wheat has wh",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "phonics web has w",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "phonics whistle has wh",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "spelling water answer in options once",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "spelling water options distinct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "spelling water answer has w",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "spelling distractor 'whater' is not the answer word",
+   "pass": true,
+   "detail": "whater"
+  },
+  {
+   "check": "spelling distractor 'watter' is not the answer word",
+   "pass": true,
+   "detail": "watter"
+  },
+  {
+   "check": "spelling window answer in options once",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "spelling window options distinct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "spelling window answer has w",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "spelling distractor 'whindow' is not the answer word",
+   "pass": true,
+   "detail": "whindow"
+  },
+  {
+   "check": "spelling distractor 'windo' is not the answer word",
+   "pass": true,
+   "detail": "windo"
+  },
+  {
+   "check": "spelling white answer in options once",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "spelling white options distinct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "spelling white answer has wh",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "spelling distractor 'wite' is not the answer word",
+   "pass": true,
+   "detail": "wite"
+  },
+  {
+   "check": "spelling distractor 'whitte' is not the answer word",
+   "pass": true,
+   "detail": "whitte"
+  },
+  {
+   "check": "spelling whale answer in options once",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "spelling whale options distinct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "spelling whale answer has wh",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "spelling distractor 'wale' is not the answer word",
+   "pass": true,
+   "detail": "wale"
+  },
+  {
+   "check": "spelling distractor 'whalle' is not the answer word",
+   "pass": true,
+   "detail": "whalle"
+  },
+  {
+   "check": "spelling wheel answer in options once",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "spelling wheel options distinct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "spelling wheel answer has wh",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "spelling distractor 'weel' is not the answer word",
+   "pass": true,
+   "detail": "weel"
+  },
+  {
+   "check": "spelling distractor 'whell' is not the answer word",
+   "pass": true,
+   "detail": "whell"
+  },
+  {
+   "check": "spelling watch answer in options once",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "spelling watch options distinct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "spelling watch answer has w",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "spelling distractor 'whatch' is not the answer word",
+   "pass": true,
+   "detail": "whatch"
+  },
+  {
+   "check": "spelling distractor 'wach' is not the answer word",
+   "pass": true,
+   "detail": "wach"
+  },
+  {
+   "check": "spelling wheat answer in options once",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "spelling wheat options distinct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "spelling wheat answer has wh",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "spelling distractor 'weat' is not the answer word",
+   "pass": true,
+   "detail": "weat"
+  },
+  {
+   "check": "spelling distractor 'wheet' is not the answer word",
+   "pass": true,
+   "detail": "wheet"
+  },
+  {
+   "check": "like builder reconstructs: 'Would you like some tomatoes?'",
+   "pass": true,
+   "detail": "Would you like some tomatoes?"
+  },
+  {
+   "check": "would-you-like builder form: 'Would you like some tomatoes?'",
+   "pass": true,
+   "detail": "Would you like some tomatoes?"
+  },
+  {
+   "check": "like builder distractor not in sentence: 'Would you like some tomatoes?'",
+   "pass": true,
+   "detail": "Do"
+  },
+  {
+   "check": "like builder reconstructs: 'Would you like some bread?'",
+   "pass": true,
+   "detail": "Would you like some bread?"
+  },
+  {
+   "check": "would-you-like builder form: 'Would you like some bread?'",
+   "pass": true,
+   "detail": "Would you like some bread?"
+  },
+  {
+   "check": "like builder distractor not in sentence: 'Would you like some bread?'",
+   "pass": true,
+   "detail": "Are"
+  },
+  {
+   "check": "like builder reconstructs: 'Would you like an apple?'",
+   "pass": true,
+   "detail": "Would you like an apple?"
+  },
+  {
+   "check": "would-you-like builder form: 'Would you like an apple?'",
+   "pass": true,
+   "detail": "Would you like an apple?"
+  },
+  {
+   "check": "like builder distractor not in sentence: 'Would you like an apple?'",
+   "pass": true,
+   "detail": "Is"
+  },
+  {
+   "check": "like builder reconstructs: 'Would you like some grapes?'",
+   "pass": true,
+   "detail": "Would you like some grapes?"
+  },
+  {
+   "check": "would-you-like builder form: 'Would you like some grapes?'",
+   "pass": true,
+   "detail": "Would you like some grapes?"
+  },
+  {
+   "check": "like builder distractor not in sentence: 'Would you like some grapes?'",
+   "pass": true,
+   "detail": "Does"
+  },
+  {
+   "check": "like builder reconstructs: 'Would you like a banana?'",
+   "pass": true,
+   "detail": "Would you like a banana?"
+  },
+  {
+   "check": "would-you-like builder form: 'Would you like a banana?'",
+   "pass": true,
+   "detail": "Would you like a banana?"
+  },
+  {
+   "check": "like builder distractor not in sentence: 'Would you like a banana?'",
+   "pass": true,
+   "detail": "Am"
+  },
+  {
+   "check": "like builder reconstructs: 'Would you like some kiwis?'",
+   "pass": true,
+   "detail": "Would you like some kiwis?"
+  },
+  {
+   "check": "would-you-like builder form: 'Would you like some kiwis?'",
+   "pass": true,
+   "detail": "Would you like some kiwis?"
+  },
+  {
+   "check": "like builder distractor not in sentence: 'Would you like some kiwis?'",
+   "pass": true,
+   "detail": "Did"
+  },
+  {
+   "check": "doing builder reconstructs: 'Are there any eggs in the fridge?'",
+   "pass": true,
+   "detail": "Are there any eggs in the fridge?"
+  },
+  {
+   "check": "there-any/answer builder form: 'Are there any eggs in the fridge?'",
+   "pass": true,
+   "detail": "Are there any eggs in the fridge?"
+  },
+  {
+   "check": "doing builder distractor not in sentence: 'Are there any eggs in the fridge?'",
+   "pass": true,
+   "detail": "Is"
+  },
+  {
+   "check": "doing builder reconstructs: 'Is there any bread in the basket?'",
+   "pass": true,
+   "detail": "Is there any bread in the basket?"
+  },
+  {
+   "check": "there-any/answer builder form: 'Is there any bread in the basket?'",
+   "pass": true,
+   "detail": "Is there any bread in the basket?"
+  },
+  {
+   "check": "doing builder distractor not in sentence: 'Is there any bread in the basket?'",
+   "pass": true,
+   "detail": "Are"
+  },
+  {
+   "check": "doing builder reconstructs: 'Are there any pears in the fridge?'",
+   "pass": true,
+   "detail": "Are there any pears in the fridge?"
+  },
+  {
+   "check": "there-any/answer builder form: 'Are there any pears in the fridge?'",
+   "pass": true,
+   "detail": "Are there any pears in the fridge?"
+  },
+  {
+   "check": "doing builder distractor not in sentence: 'Are there any pears in the fridge?'",
+   "pass": true,
+   "detail": "some"
+  },
+  {
+   "check": "doing builder reconstructs: 'Is there any fish for dinner?'",
+   "pass": true,
+   "detail": "Is there any fish for dinner?"
+  },
+  {
+   "check": "there-any/answer builder form: 'Is there any fish for dinner?'",
+   "pass": true,
+   "detail": "Is there any fish for dinner?"
+  },
+  {
+   "check": "doing builder distractor not in sentence: 'Is there any fish for dinner?'",
+   "pass": true,
+   "detail": "are"
+  },
+  {
+   "check": "doing builder reconstructs: 'Yes, please. I like grapes.'",
+   "pass": true,
+   "detail": "Yes, please. I like grapes."
+  },
+  {
+   "check": "there-any/answer builder form: 'Yes, please. I like grapes.'",
+   "pass": true,
+   "detail": "Yes, please. I like grapes."
+  },
+  {
+   "check": "doing builder distractor not in sentence: 'Yes, please. I like grapes.'",
+   "pass": true,
+   "detail": "thank"
+  },
+  {
+   "check": "doing builder reconstructs: 'No, thank you. Lemons are sour.'",
+   "pass": true,
+   "detail": "No, thank you. Lemons are sour."
+  },
+  {
+   "check": "there-any/answer builder form: 'No, thank you. Lemons are sour.'",
+   "pass": true,
+   "detail": "No, thank you. Lemons are sour."
+  },
+  {
+   "check": "doing builder distractor not in sentence: 'No, thank you. Lemons are sour.'",
+   "pass": true,
+   "detail": "please"
+  },
+  {
+   "check": "story scenes 6",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "story p1 answer in options once",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "story p1 options distinct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "story p1 answer_word in answer",
+   "pass": true,
+   "detail": "market"
+  },
+  {
+   "check": "story p1 answer_word supported by page text",
+   "pass": true,
+   "detail": "market"
+  },
+  {
+   "check": "story p2 answer in options once",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "story p2 options distinct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "story p2 answer_word in answer",
+   "pass": true,
+   "detail": "honest"
+  },
+  {
+   "check": "story p2 answer_word supported by page text",
+   "pass": true,
+   "detail": "honest"
+  },
+  {
+   "check": "story p3 answer in options once",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "story p3 options distinct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "story p3 answer_word in answer",
+   "pass": true,
+   "detail": "cheating"
+  },
+  {
+   "check": "story p3 answer_word supported by page text",
+   "pass": true,
+   "detail": "cheating"
+  },
+  {
+   "check": "story p4 answer in options once",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "story p4 options distinct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "story p4 answer_word in answer",
+   "pass": true,
+   "detail": "sorry"
+  },
+  {
+   "check": "story p4 answer_word supported by page text",
+   "pass": true,
+   "detail": "sorry"
+  },
+  {
+   "check": "story p5 answer in options once",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "story p5 options distinct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "story p5 answer_word in answer",
+   "pass": true,
+   "detail": "good"
+  },
+  {
+   "check": "story p5 answer_word supported by page text",
+   "pass": true,
+   "detail": "good"
+  },
+  {
+   "check": "story p6 answer in options once",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "story p6 options distinct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "story p6 answer_word in answer",
+   "pass": true,
+   "detail": "cheating"
+  },
+  {
+   "check": "story p6 answer_word supported by page text",
+   "pass": true,
+   "detail": "cheating"
+  },
+  {
+   "check": "story verified element present: at the market",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "story verified element present: honest",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "story verified element present: cheating",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "story verified element present: i am sorry",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "story verified element present: only good apples",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "story verified element present: cheating doesn't pay",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "vocabcheck target in options once: tomatoes",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "vocabcheck options all from transport set: tomatoes",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "vocabcheck audio speaks target word: tomatoes",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "vocabcheck target in options once: watermelons",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "vocabcheck options all from transport set: watermelons",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "vocabcheck audio speaks target word: watermelons",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "vocabcheck target in options once: bread",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "vocabcheck options all from actions set: bread",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "vocabcheck audio speaks target word: bread",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "vocabcheck target in options once: basket",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "vocabcheck options all from places set: basket",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "vocabcheck audio speaks target word: basket",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "vocabcheck target in options once: whale",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "vocabcheck options all from phonics set: whale",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "vocabcheck audio speaks target word: whale",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "vocabcheck target in options once: eggs",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "vocabcheck options all from transport set: eggs",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "vocabcheck audio speaks target word: eggs",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "listen target in options once: grapes",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "listen options all from transport set: grapes",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "listen audio speaks target word: grapes",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "listen target in options once: mangos",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "listen options all from actions set: mangos",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "listen audio speaks target word: mangos",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "listen target in options once: fridge",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "listen options all from places set: fridge",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "listen audio speaks target word: fridge",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "listen target in options once: market",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "listen options all from places set: market",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "listen audio speaks target word: market",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "listen target in options once: water",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "listen options all from phonics set: water",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "listen audio speaks target word: water",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "listen target in options once: banana",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "listen options all from actions set: banana",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "listen audio speaks target word: banana",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "scramble grapes word length>=4, letters only",
+   "pass": true,
+   "detail": "grapes"
+  },
+  {
+   "check": "scramble lemons word length>=4, letters only",
+   "pass": true,
+   "detail": "lemons"
+  },
+  {
+   "check": "scramble bread word length>=4, letters only",
+   "pass": true,
+   "detail": "bread"
+  },
+  {
+   "check": "scramble market word length>=4, letters only",
+   "pass": true,
+   "detail": "market"
+  },
+  {
+   "check": "scramble basket word length>=4, letters only",
+   "pass": true,
+   "detail": "basket"
+  },
+  {
+   "check": "scramble banana word length>=4, letters only",
+   "pass": true,
+   "detail": "banana"
+  },
+  {
+   "check": "memory set is 6 food words",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "quiz q1 answer in options once",
+   "pass": true,
+   "detail": "watermelons"
+  },
+  {
+   "check": "quiz q1 answer_word in answer",
+   "pass": true,
+   "detail": "watermelons"
+  },
+  {
+   "check": "quiz q1 options distinct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "quiz q2 answer in options once",
+   "pass": true,
+   "detail": "tomatoes"
+  },
+  {
+   "check": "quiz q2 answer_word in answer",
+   "pass": true,
+   "detail": "tomatoes"
+  },
+  {
+   "check": "quiz q2 options distinct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "quiz q3 answer in options once",
+   "pass": true,
+   "detail": "an"
+  },
+  {
+   "check": "quiz q3 answer_word in answer",
+   "pass": true,
+   "detail": "an"
+  },
+  {
+   "check": "quiz q3 options distinct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "quiz q4 answer in options once",
+   "pass": true,
+   "detail": "some"
+  },
+  {
+   "check": "quiz q4 answer_word in answer",
+   "pass": true,
+   "detail": "some"
+  },
+  {
+   "check": "quiz q4 options distinct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "quiz q5 answer in options once",
+   "pass": true,
+   "detail": "please"
+  },
+  {
+   "check": "quiz q5 answer_word in answer",
+   "pass": true,
+   "detail": "please"
+  },
+  {
+   "check": "quiz q5 options distinct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "quiz q6 answer in options once",
+   "pass": true,
+   "detail": "Are"
+  },
+  {
+   "check": "quiz q6 answer_word in answer",
+   "pass": true,
+   "detail": "Are"
+  },
+  {
+   "check": "quiz q6 options distinct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "quiz q7 answer in options once",
+   "pass": true,
+   "detail": "basket"
+  },
+  {
+   "check": "quiz q7 answer_word in answer",
+   "pass": true,
+   "detail": "basket"
+  },
+  {
+   "check": "quiz q7 options distinct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "quiz q8 answer in options once",
+   "pass": true,
+   "detail": "aren't any"
+  },
+  {
+   "check": "quiz q8 answer_word in answer",
+   "pass": true,
+   "detail": "aren't"
+  },
+  {
+   "check": "quiz q8 options distinct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "quiz q9 answer in options once",
+   "pass": true,
+   "detail": "whale"
+  },
+  {
+   "check": "quiz q9 answer_word in answer",
+   "pass": true,
+   "detail": "whale"
+  },
+  {
+   "check": "quiz q9 options distinct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "quiz q10 answer in options once",
+   "pass": true,
+   "detail": "grapes"
+  },
+  {
+   "check": "quiz q10 answer_word in answer",
+   "pass": true,
+   "detail": "grapes"
+  },
+  {
+   "check": "quiz q10 options distinct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "quiz q11 answer in options once",
+   "pass": true,
+   "detail": "market"
+  },
+  {
+   "check": "quiz q11 answer_word in answer",
+   "pass": true,
+   "detail": "market"
+  },
+  {
+   "check": "quiz q11 options distinct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "quiz q12 answer in options once",
+   "pass": true,
+   "detail": "pay"
+  },
+  {
+   "check": "quiz q12 answer_word in answer",
+   "pass": true,
+   "detail": "pay"
+  },
+  {
+   "check": "quiz q12 options distinct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "quiz q1 pic watermelons",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "quiz q2 audio tomatoes",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "quiz q3 an apple (only an)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "quiz q4 some bread (uncountable)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "quiz q5 Yes please",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "quiz q6 Are there any eggs (plural)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "quiz q7 bread in basket",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "quiz q8 aren't any",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "quiz q9 only whale has wh",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "quiz q10 audio grapes",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "quiz q11 buy food at market",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "quiz q12 cheating doesn't pay in story",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "mode star totals 6+14+6+15+12=53",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "workshop rounds 5 like + 4 doing + 5 spelling = 14",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "builder pools >= play counts",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "vocab check 6, story 6, scramble 6, listen 6, quiz 12",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists w_tomatoes",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists x_tomatoes",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists w_watermelons",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists x_watermelons",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists w_bread",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists x_bread",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists w_basket",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists x_basket",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists w_whale",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists x_whale",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists w_eggs",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists x_eggs",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists w_grapes",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists x_grapes",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists w_mangos",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists x_mangos",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists w_fridge",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists x_fridge",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists w_market",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists x_market",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists w_water",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists x_water",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists w_banana",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists x_banana",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists w_grapes",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists w_lemons",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists w_bread",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists w_market",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists w_basket",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists w_banana",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists w_tomatoes",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists w_grapes",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists w_eggs",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists w_lemons",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists w_kiwis",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists w_watermelons",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists w_water",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists w_window",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists w_white",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists w_whale",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists w_wheel",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists w_watch",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists w_wheat",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clips exist w_/x_ tomatoes",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clips exist w_/x_ beans",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clips exist w_/x_ greens",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clips exist w_/x_ potatoes",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clips exist w_/x_ kiwis",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clips exist w_/x_ lemons",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clips exist w_/x_ grapes",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clips exist w_/x_ eggs",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clips exist w_/x_ watermelons",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clips exist w_/x_ bread",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clips exist w_/x_ mangos",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clips exist w_/x_ fish",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clips exist w_/x_ apple",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clips exist w_/x_ pear",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clips exist w_/x_ banana",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clips exist w_/x_ market",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clips exist w_/x_ basket",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clips exist w_/x_ fridge",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clips exist w_/x_ shop",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clips exist w_/x_ list",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clips exist w_/x_ money",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clips exist w_/x_ water",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clips exist w_/x_ window",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clips exist w_/x_ watch",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clips exist w_/x_ white",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clips exist w_/x_ whale",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clips exist w_/x_ wheel",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clips exist w_/x_ wheat",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clips exist w_/x_ web",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clips exist w_/x_ whistle",
+   "pass": true,
+   "detail": ""
+  }
+ ]
+}

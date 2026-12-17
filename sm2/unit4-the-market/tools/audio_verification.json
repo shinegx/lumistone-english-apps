@@ -1,0 +1,1944 @@
+{
+ "title": {
+  "intended": "Super Minds 2, Unit 4. The market!",
+  "heard": "Super Minds 2 Unit 4, The Market.",
+  "duration": 3.22,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "mode_vocab": {
+  "intended": "Word Explorer. Tap a card and listen!",
+  "heard": "Word Explorer, tap a card and listen.",
+  "duration": 2.94,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "mode_workshop": {
+  "intended": "Sentence Workshop. Build and spell!",
+  "heard": "Sentence Workshop, build and spell.",
+  "duration": 2.86,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "mode_story": {
+  "intended": "Story Time. Bad apples.",
+  "heard": "Story Time, bad apples.",
+  "duration": 2.31,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "mode_games": {
+  "intended": "Game Zone. Play and win stars!",
+  "heard": "Game Zone, play and win stars.",
+  "duration": 2.48,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "mode_quiz": {
+  "intended": "Challenge Quiz. Show what you know!",
+  "heard": "Challenge Quiz, show what you know.",
+  "duration": 2.54,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "g_scramble": {
+  "intended": "Word Scramble. Tap the letters in order!",
+  "heard": "Word Scramble, tap the letters in order.",
+  "duration": 2.92,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "g_memory": {
+  "intended": "Memory Match. Find the pairs!",
+  "heard": "Memory match, find the pairs.",
+  "duration": 2.52,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "g_listen": {
+  "intended": "Listen and Tap. Listen and tap the right one!",
+  "heard": "Listen and tap, listen and tap the right one.",
+  "duration": 3.54,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "fb_great": {
+  "intended": "Great job!",
+  "heard": "Great job.",
+  "duration": 1.39,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "fb_yes": {
+  "intended": "Yes! That's right!",
+  "heard": "Yes, that's right.",
+  "duration": 1.69,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "fb_try": {
+  "intended": "Try again!",
+  "heard": "Try again.",
+  "duration": 1.39,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "fb_done": {
+  "intended": "Great job! You did it!",
+  "heard": "Great job, you did it.",
+  "duration": 1.99,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "fb_perfect": {
+  "intended": "Perfect! Well done!",
+  "heard": "Perfect, well done.",
+  "duration": 1.81,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "q_listen": {
+  "intended": "Listen!",
+  "heard": "Listen.",
+  "duration": 1.24,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "q_where": {
+  "intended": "How can we buy food?",
+  "heard": "How can we buy food?",
+  "duration": 1.84,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "w_tomatoes": {
+  "intended": "tomatoes",
+  "heard": "tomatoes",
+  "duration": 1.2,
+  "duration_ok": true,
+  "pass": true,
+  "method": "individual"
+ },
+ "x_tomatoes": {
+  "intended": "Would you like some tomatoes?",
+  "heard": "Would you like some tomatoes?",
+  "duration": 2.03,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "w_beans": {
+  "intended": "beans",
+  "heard": "Beans.",
+  "duration": 1.35,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "x_beans": {
+  "intended": "Are there any beans in the basket?",
+  "heard": "Are there any beans in the basket?",
+  "duration": 2.26,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "w_greens": {
+  "intended": "greens",
+  "heard": "Greens.",
+  "duration": 1.35,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "x_greens": {
+  "intended": "The greens are fresh and green.",
+  "heard": "The greens are fresh and green.",
+  "duration": 2.24,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "w_potatoes": {
+  "intended": "potatoes",
+  "heard": "Potatoes.",
+  "duration": 1.47,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "x_potatoes": {
+  "intended": "We have potatoes for dinner.",
+  "heard": "We have potatoes for dinner.",
+  "duration": 2.07,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "w_kiwis": {
+  "intended": "kiwis",
+  "heard": "Kiwis.",
+  "duration": 1.32,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "x_kiwis": {
+  "intended": "Would you like some kiwis?",
+  "heard": "Would you like some kiwis?",
+  "duration": 1.84,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "w_lemons": {
+  "intended": "lemons",
+  "heard": "Lemons",
+  "duration": 1.37,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "x_lemons": {
+  "intended": "The lemons are yellow and sour.",
+  "heard": "The lemons are yellow and sour.",
+  "duration": 2.31,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "w_grapes": {
+  "intended": "grapes",
+  "heard": "Grapes",
+  "duration": 1.35,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "x_grapes": {
+  "intended": "Would you like some grapes?",
+  "heard": "Would you like some grapes?",
+  "duration": 1.77,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "w_eggs": {
+  "intended": "eggs",
+  "heard": "Eggs",
+  "duration": 1.22,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "x_eggs": {
+  "intended": "Are there any eggs in the fridge?",
+  "heard": "Are there any eggs in the fridge?",
+  "duration": 2.18,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "w_watermelons": {
+  "intended": "watermelons",
+  "heard": "Watermelons",
+  "duration": 1.45,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "x_watermelons": {
+  "intended": "The watermelons are big and sweet.",
+  "heard": "The watermelons are big and sweet.",
+  "duration": 2.48,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "w_bread": {
+  "intended": "bread",
+  "heard": "Bread",
+  "duration": 0.9,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "x_bread": {
+  "intended": "Is there any bread in the basket?",
+  "heard": "Is there any bread in the basket?",
+  "duration": 2.2,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "w_mangos": {
+  "intended": "mangos",
+  "heard": "mangoes",
+  "duration": 1.28,
+  "duration_ok": true,
+  "pass": true,
+  "method": "individual",
+  "adjudicated": "mangos/mangoes same pronunciation, spelling variant",
+  "ear_check": true
+ },
+ "x_mangos": {
+  "intended": "Would you like some mangos?",
+  "heard": "Would you like some mangoes?",
+  "duration": 1.88,
+  "duration_ok": true,
+  "pass": true,
+  "method": "individual",
+  "adjudicated": "mangos/mangoes same pronunciation, spelling variant",
+  "ear_check": true
+ },
+ "w_fish": {
+  "intended": "fish",
+  "heard": "fish",
+  "duration": 1.2,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "x_fish": {
+  "intended": "Is there any fish for dinner?",
+  "heard": "Is there any fish for dinner?",
+  "duration": 2.01,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "w_apple": {
+  "intended": "apple",
+  "heard": "Apple",
+  "duration": 1.22,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "x_apple": {
+  "intended": "Would you like an apple?",
+  "heard": "Would you like an apple?",
+  "duration": 1.73,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "w_pear": {
+  "intended": "pear",
+  "heard": "pear",
+  "duration": 1.11,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "x_pear": {
+  "intended": "Are there any pears in the fridge?",
+  "heard": "Are there any pears in the fridge?",
+  "duration": 2.18,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "w_banana": {
+  "intended": "banana",
+  "heard": "Banana",
+  "duration": 1.26,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "x_banana": {
+  "intended": "Would you like a banana?",
+  "heard": "Would you like a banana?",
+  "duration": 1.73,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "w_market": {
+  "intended": "market",
+  "heard": "market",
+  "duration": 1.13,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "x_market": {
+  "intended": "We buy food at the market.",
+  "heard": "We buy food at the market.",
+  "duration": 2.05,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "w_basket": {
+  "intended": "basket",
+  "heard": "Basket.",
+  "duration": 1.26,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "x_basket": {
+  "intended": "The eggs are in the basket.",
+  "heard": "The eggs are in the basket.",
+  "duration": 2.01,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "w_fridge": {
+  "intended": "fridge",
+  "heard": "Fridge.",
+  "duration": 1.24,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "x_fridge": {
+  "intended": "The milk is in the fridge.",
+  "heard": "The milk is in the fridge.",
+  "duration": 2.05,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "w_shop": {
+  "intended": "shop",
+  "heard": "Shop.",
+  "duration": 1.09,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "x_shop": {
+  "intended": "The shop is next to the market.",
+  "heard": "The shop is next to the market.",
+  "duration": 2.18,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "w_list": {
+  "intended": "list",
+  "heard": "List.",
+  "duration": 1.13,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "x_list": {
+  "intended": "Mum has a shopping list.",
+  "heard": "Mom has a shopping list.",
+  "duration": 2.01,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "w_money": {
+  "intended": "money",
+  "heard": "Money.",
+  "duration": 1.09,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "x_money": {
+  "intended": "We pay money for food.",
+  "heard": "We pay money for food.",
+  "duration": 1.86,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "w_water": {
+  "intended": "water",
+  "heard": "Water",
+  "duration": 1.15,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "x_water": {
+  "intended": "Would you like some water?",
+  "heard": "Would you like some water?",
+  "duration": 1.75,
+  "duration_ok": true,
+  "pass": true,
+  "method": "individual"
+ },
+ "w_window": {
+  "intended": "window",
+  "heard": "Window",
+  "duration": 0.98,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "x_window": {
+  "intended": "Open the window, please.",
+  "heard": "Open the window, please.",
+  "duration": 1.99,
+  "duration_ok": true,
+  "pass": true,
+  "method": "individual"
+ },
+ "w_watch": {
+  "intended": "watch",
+  "heard": "Watch",
+  "duration": 1.15,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "x_watch": {
+  "intended": "My watch is blue.",
+  "heard": "My watch is blue.",
+  "duration": 1.67,
+  "duration_ok": true,
+  "pass": true,
+  "method": "individual"
+ },
+ "w_white": {
+  "intended": "white",
+  "heard": "White",
+  "duration": 1.2,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "x_white": {
+  "intended": "The eggs are white.",
+  "heard": "The eggs are white.",
+  "duration": 1.6,
+  "duration_ok": true,
+  "pass": true,
+  "method": "individual"
+ },
+ "w_whale": {
+  "intended": "whale",
+  "heard": "Whale",
+  "duration": 1.18,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "x_whale": {
+  "intended": "The whale is very big.",
+  "heard": "The whale is very big.",
+  "duration": 1.86,
+  "duration_ok": true,
+  "pass": true,
+  "method": "individual"
+ },
+ "w_wheel": {
+  "intended": "wheel",
+  "heard": "Wheel",
+  "duration": 1.02,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "x_wheel": {
+  "intended": "The bus has four wheels.",
+  "heard": "The bus has four wheels.",
+  "duration": 1.88,
+  "duration_ok": true,
+  "pass": true,
+  "method": "individual"
+ },
+ "w_wheat": {
+  "intended": "wheat",
+  "heard": "Wheat",
+  "duration": 1.26,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "x_wheat": {
+  "intended": "Bread comes from wheat.",
+  "heard": "Bread comes from wheat.",
+  "duration": 1.75,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "w_web": {
+  "intended": "web",
+  "heard": "Web",
+  "duration": 1.07,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "x_web": {
+  "intended": "The spider has a web.",
+  "heard": "The spider has a web.",
+  "duration": 1.79,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "w_whistle": {
+  "intended": "whistle",
+  "heard": "Whistle",
+  "duration": 1.13,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "x_whistle": {
+  "intended": "Blow the whistle!",
+  "heard": "Blow the whistle.",
+  "duration": 1.47,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "L_A": {
+  "intended": "The letter A.",
+  "heard": "The letter A",
+  "duration": 1.45,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "L_B": {
+  "intended": "The letter B.",
+  "heard": "The letter B",
+  "duration": 1.47,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "L_C": {
+  "intended": "The letter C.",
+  "heard": "The letter C",
+  "duration": 1.49,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "L_D": {
+  "intended": "The letter D.",
+  "heard": "The letter D",
+  "duration": 1.47,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "L_E": {
+  "intended": "The letter E.",
+  "heard": "The letter E",
+  "duration": 1.47,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "L_F": {
+  "intended": "The letter F.",
+  "heard": "The letter F",
+  "duration": 1.41,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "L_G": {
+  "intended": "The letter G.",
+  "heard": "The letter G",
+  "duration": 1.51,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "L_H": {
+  "intended": "The letter H.",
+  "heard": "The letter H.",
+  "duration": 1.49,
+  "duration_ok": true,
+  "pass": true,
+  "method": "individual"
+ },
+ "L_I": {
+  "intended": "The letter I.",
+  "heard": "the letter I,",
+  "duration": 1.45,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "L_J": {
+  "intended": "The letter J.",
+  "heard": "the letter J,",
+  "duration": 1.49,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "L_K": {
+  "intended": "The letter K.",
+  "heard": "the letter K,",
+  "duration": 1.47,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "L_L": {
+  "intended": "The letter L.",
+  "heard": "the letter L,",
+  "duration": 1.45,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "L_M": {
+  "intended": "The letter M.",
+  "heard": "the letter M,",
+  "duration": 1.49,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "L_N": {
+  "intended": "The letter N.",
+  "heard": "the letter N,",
+  "duration": 1.45,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "L_O": {
+  "intended": "The letter O.",
+  "heard": "the letter O,",
+  "duration": 1.45,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "L_P": {
+  "intended": "The letter P.",
+  "heard": "the letter P,",
+  "duration": 1.47,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "L_Q": {
+  "intended": "The letter Q.",
+  "heard": "the letter Q,",
+  "duration": 1.51,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "L_R": {
+  "intended": "The letter R.",
+  "heard": "the letter R,",
+  "duration": 1.45,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "L_S": {
+  "intended": "The letter S.",
+  "heard": "the letter S,",
+  "duration": 1.45,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "L_T": {
+  "intended": "The letter T.",
+  "heard": "the letter T,",
+  "duration": 1.53,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "L_U": {
+  "intended": "The letter U.",
+  "heard": "the letter U,",
+  "duration": 1.51,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "L_V": {
+  "intended": "The letter V.",
+  "heard": "the letter V,",
+  "duration": 1.47,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "L_W": {
+  "intended": "The letter W.",
+  "heard": "the letter W,",
+  "duration": 1.7,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "L_X": {
+  "intended": "The letter X.",
+  "heard": "the letter X,",
+  "duration": 1.47,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "L_Y": {
+  "intended": "The letter Y.",
+  "heard": "the letter Y,",
+  "duration": 1.47,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "L_Z": {
+  "intended": "The letter Z.",
+  "heard": "the letter Z.",
+  "duration": 1.51,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "lb_0": {
+  "intended": "Would you like some tomatoes?",
+  "heard": "Would you like some tomatoes?",
+  "duration": 2.03,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "lb_1": {
+  "intended": "Would you like some bread?",
+  "heard": "Would you like some bread?",
+  "duration": 1.73,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "lb_2": {
+  "intended": "Would you like an apple?",
+  "heard": "Would you like an apple?",
+  "duration": 1.73,
+  "duration_ok": true,
+  "pass": true,
+  "method": "individual"
+ },
+ "lb_3": {
+  "intended": "Would you like some grapes?",
+  "heard": "Would you like some grapes?",
+  "duration": 1.77,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "lb_4": {
+  "intended": "Would you like a banana?",
+  "heard": "Would you like a banana?",
+  "duration": 1.73,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "lb_5": {
+  "intended": "Would you like some kiwis?",
+  "heard": "Would you like some kiwis?",
+  "duration": 1.84,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "db_0": {
+  "intended": "Are there any eggs in the fridge?",
+  "heard": "Are there any eggs in the fridge?",
+  "duration": 2.18,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "db_1": {
+  "intended": "Is there any bread in the basket?",
+  "heard": "Is there any bread in the basket?",
+  "duration": 2.2,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "db_2": {
+  "intended": "Are there any pears in the fridge?",
+  "heard": "Are there any pears in the fridge?",
+  "duration": 2.18,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "db_3": {
+  "intended": "Is there any fish for dinner?",
+  "heard": "Is there any fish for dinner?",
+  "duration": 2.01,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "db_4": {
+  "intended": "Yes, please. I like grapes.",
+  "heard": "Yes, please. I like grapes.",
+  "duration": 2.26,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "db_5": {
+  "intended": "No, thank you. Lemons are sour.",
+  "heard": "No, thank you. Lemons are sour.",
+  "duration": 2.65,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "t_am": {
+  "intended": "Am",
+  "heard": "Am.",
+  "duration": 1.15,
+  "duration_ok": true,
+  "pass": true,
+  "method": "individual"
+ },
+ "t_are": {
+  "intended": "are",
+  "heard": "R.",
+  "duration": 1.0,
+  "duration_ok": true,
+  "pass": true,
+  "method": "individual",
+  "adjudicated": "are/R homophone, isolated function word",
+  "ear_check": true
+ },
+ "t_did": {
+  "intended": "Did",
+  "heard": "Did",
+  "duration": 1.13,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "t_do": {
+  "intended": "Do",
+  "heard": "Do",
+  "duration": 1.11,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "t_does": {
+  "intended": "Does",
+  "heard": "does",
+  "duration": 1.3,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "t_i": {
+  "intended": "I",
+  "heard": "Aye.",
+  "duration": 1.09,
+  "duration_ok": true,
+  "pass": true,
+  "method": "individual",
+  "adjudicated": "I/aye homophone, isolated word",
+  "ear_check": true
+ },
+ "t_is": {
+  "intended": "Is",
+  "heard": "is",
+  "duration": 0.94,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "t_lemons": {
+  "intended": "Lemons",
+  "heard": "lemons",
+  "duration": 1.37,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "t_no": {
+  "intended": "No",
+  "heard": "no",
+  "duration": 1.08,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "t_would": {
+  "intended": "Would",
+  "heard": "would",
+  "duration": 1.09,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "t_yes": {
+  "intended": "Yes",
+  "heard": "yes",
+  "duration": 1.24,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "t_a": {
+  "intended": "a",
+  "heard": "a",
+  "duration": 1.02,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "t_an": {
+  "intended": "an",
+  "heard": "an",
+  "duration": 1.11,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "t_any": {
+  "intended": "any",
+  "heard": "any",
+  "duration": 1.11,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "t_apple": {
+  "intended": "apple",
+  "heard": "apple",
+  "duration": 1.28,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "t_banana": {
+  "intended": "banana",
+  "heard": "banana",
+  "duration": 1.26,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "t_basket": {
+  "intended": "basket",
+  "heard": "basket",
+  "duration": 1.26,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "t_bread": {
+  "intended": "bread",
+  "heard": "Bread",
+  "duration": 0.96,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "t_dinner": {
+  "intended": "dinner",
+  "heard": "Dinner",
+  "duration": 1.15,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "t_eggs": {
+  "intended": "eggs",
+  "heard": "Eggs",
+  "duration": 1.22,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "t_fish": {
+  "intended": "fish",
+  "heard": "Fish",
+  "duration": 1.04,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "t_for": {
+  "intended": "for",
+  "heard": "4",
+  "duration": 1.06,
+  "duration_ok": true,
+  "pass": true,
+  "method": "individual",
+  "adjudicated": "for/four homophone, heard \"4\"",
+  "ear_check": true
+ },
+ "t_fridge": {
+  "intended": "fridge",
+  "heard": "Fridge",
+  "duration": 1.24,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "t_grapes": {
+  "intended": "grapes",
+  "heard": "Grapes",
+  "duration": 1.35,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "t_in": {
+  "intended": "in",
+  "heard": "In.",
+  "duration": 1.09,
+  "duration_ok": true,
+  "pass": true,
+  "method": "individual"
+ },
+ "t_kiwis": {
+  "intended": "kiwis",
+  "heard": "Kiwis",
+  "duration": 1.32,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "t_like": {
+  "intended": "like",
+  "heard": "Like",
+  "duration": 1.28,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "t_pears": {
+  "intended": "pears",
+  "heard": "Pairs",
+  "duration": 1.28,
+  "duration_ok": true,
+  "pass": true,
+  "method": "individual",
+  "adjudicated": "pears/pairs homophone",
+  "ear_check": true
+ },
+ "t_please": {
+  "intended": "please",
+  "heard": "Please.",
+  "duration": 1.28,
+  "duration_ok": true,
+  "pass": true,
+  "method": "individual"
+ },
+ "t_some": {
+  "intended": "some",
+  "heard": "Some.",
+  "duration": 1.02,
+  "duration_ok": true,
+  "pass": true,
+  "method": "individual"
+ },
+ "t_sour": {
+  "intended": "sour",
+  "heard": "sour",
+  "duration": 1.26,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "t_thank": {
+  "intended": "thank",
+  "heard": "thank",
+  "duration": 1.13,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "t_the": {
+  "intended": "the",
+  "heard": "the",
+  "duration": 0.83,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "t_there": {
+  "intended": "there",
+  "heard": "there",
+  "duration": 1.24,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "t_tomatoes": {
+  "intended": "tomatoes",
+  "heard": "tomatoes",
+  "duration": 1.2,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "t_you": {
+  "intended": "you",
+  "heard": "you",
+  "duration": 1.02,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "st_0_0": {
+  "intended": "The Super Friends are at the market.",
+  "heard": "The super friends are at the market",
+  "duration": 2.39,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "st_0_1": {
+  "intended": "\"Look at the apples!\" says Misty.",
+  "heard": "Look at the apples says Misty",
+  "duration": 2.54,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "st_0_2": {
+  "intended": "The apples are red and big.",
+  "heard": "The apples are red and big",
+  "duration": 2.18,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "stq_0": {
+  "intended": "Where are the Super Friends?",
+  "heard": "Where are the super friends?",
+  "duration": 1.86,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "sto_0_0": {
+  "intended": "At the market.",
+  "heard": "at the market",
+  "duration": 1.43,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "sto_0_1": {
+  "intended": "At school.",
+  "heard": "at school",
+  "duration": 1.36,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "sto_0_2": {
+  "intended": "In the park.",
+  "heard": "in the park",
+  "duration": 1.37,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "st_1_0": {
+  "intended": "Some apples are good and sweet.",
+  "heard": "Some apples are good and sweet",
+  "duration": 2.28,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "st_1_1": {
+  "intended": "Some apples are bad inside.",
+  "heard": "Some apples are bad inside",
+  "duration": 2.2,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "st_1_2": {
+  "intended": "\"We must be honest,\" says Flash.",
+  "heard": "We must be honest says flash",
+  "duration": 2.5,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "stq_1": {
+  "intended": "What must the friends be?",
+  "heard": "What must the friends be?",
+  "duration": 1.86,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "sto_1_0": {
+  "intended": "Honest.",
+  "heard": "honest",
+  "duration": 1.3,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "sto_1_1": {
+  "intended": "Fast.",
+  "heard": "Fast.",
+  "duration": 1.53,
+  "duration_ok": true,
+  "pass": true,
+  "method": "individual"
+ },
+ "sto_1_2": {
+  "intended": "Quiet.",
+  "heard": "Quiet",
+  "duration": 1.15,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "st_2_0": {
+  "intended": "A man puts bad apples under good apples.",
+  "heard": "a man puts bad apples under good apples",
+  "duration": 2.73,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "st_2_1": {
+  "intended": "\"That is cheating!\" says Thunder.",
+  "heard": "That is cheating, says Thunder.",
+  "duration": 2.41,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "st_2_2": {
+  "intended": "Cheating is not fair.",
+  "heard": "Cheating is not fair.",
+  "duration": 1.84,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "stq_2": {
+  "intended": "What is the man doing?",
+  "heard": "What is the man doing?",
+  "duration": 1.73,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "sto_2_0": {
+  "intended": "Cheating.",
+  "heard": "Cheating.",
+  "duration": 1.3,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "sto_2_1": {
+  "intended": "Sleeping.",
+  "heard": "Sleeping.",
+  "duration": 1.3,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "sto_2_2": {
+  "intended": "Singing.",
+  "heard": "Singing.",
+  "duration": 1.15,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "st_3_0": {
+  "intended": "\"Please tell the truth,\" says Whisper.",
+  "heard": "Please tell the truth, says Whisper.",
+  "duration": 2.65,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "st_3_1": {
+  "intended": "The man looks at the bad apples.",
+  "heard": "The man looks at the bad apples.",
+  "duration": 2.16,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "st_3_2": {
+  "intended": "\"You are right. I am sorry.\"",
+  "heard": "You are right, I am sorry.",
+  "duration": 2.18,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "stq_3": {
+  "intended": "What does the man say?",
+  "heard": "What does the man say?",
+  "duration": 1.71,
+  "duration_ok": true,
+  "pass": true,
+  "method": "individual"
+ },
+ "sto_3_0": {
+  "intended": "I am sorry.",
+  "heard": "I am sorry.",
+  "duration": 1.47,
+  "duration_ok": true,
+  "pass": true,
+  "method": "individual"
+ },
+ "sto_3_1": {
+  "intended": "Go away.",
+  "heard": "Go away.",
+  "duration": 1.32,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "sto_3_2": {
+  "intended": "Thank you.",
+  "heard": "Thank you.",
+  "duration": 1.2,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "st_4_0": {
+  "intended": "Now there are only good apples.",
+  "heard": "Now there are only good apples.",
+  "duration": 2.16,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "st_4_1": {
+  "intended": "\"Would you like an apple?\" asks the man.",
+  "heard": "Would you like an apple? asks the man.",
+  "duration": 2.77,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "st_4_2": {
+  "intended": "\"Yes, please!\" say the friends.",
+  "heard": "Yes, please, say the friends.",
+  "duration": 2.33,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "stq_4": {
+  "intended": "What apples are there now?",
+  "heard": "What apples are there now?",
+  "duration": 1.88,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "sto_4_0": {
+  "intended": "Only good apples.",
+  "heard": "Only good apples.",
+  "duration": 1.71,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "sto_4_1": {
+  "intended": "Only bad apples.",
+  "heard": "Only bad apples.",
+  "duration": 1.71,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "sto_4_2": {
+  "intended": "No apples.",
+  "heard": "No apples.",
+  "duration": 1.35,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "st_5_0": {
+  "intended": "The friends eat the sweet apples.",
+  "heard": "The friends eat the sweet apples.",
+  "duration": 2.35,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "st_5_1": {
+  "intended": "Everyone is happy at the market.",
+  "heard": "Everyone is happy at the market.",
+  "duration": 2.35,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "st_5_2": {
+  "intended": "Cheating doesn't pay!",
+  "heard": "Cheating doesn't pay.",
+  "duration": 1.75,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "stq_5": {
+  "intended": "What doesn't pay?",
+  "heard": "What doesn't pay?",
+  "duration": 1.45,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "sto_5_0": {
+  "intended": "Cheating.",
+  "heard": "Cheating.",
+  "duration": 1.3,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "sto_5_1": {
+  "intended": "Sharing.",
+  "heard": "Sharing",
+  "duration": 1.22,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "sto_5_2": {
+  "intended": "Helping.",
+  "heard": "Helping",
+  "duration": 1.2,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "zq_0": {
+  "intended": "What is this?",
+  "heard": "What is this?",
+  "duration": 1.43,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "zo_0_0": {
+  "intended": "watermelons",
+  "heard": "Watermelons",
+  "duration": 1.45,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "zo_0_1": {
+  "intended": "lemons",
+  "heard": "Lemons",
+  "duration": 1.37,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "zo_0_2": {
+  "intended": "potatoes",
+  "heard": "Potatoes",
+  "duration": 1.47,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "zq_1": {
+  "intended": "Listen and choose the word.",
+  "heard": "Listen and choose the word.",
+  "duration": 2.17,
+  "duration_ok": true,
+  "pass": true,
+  "method": "individual"
+ },
+ "zo_1_0": {
+  "intended": "tomatoes",
+  "heard": "tomatoes",
+  "duration": 1.2,
+  "duration_ok": true,
+  "pass": true,
+  "method": "individual"
+ },
+ "zo_1_1": {
+  "intended": "potatoes",
+  "heard": "Potatoes",
+  "duration": 1.47,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "zo_1_2": {
+  "intended": "mangos",
+  "heard": "mangoes",
+  "duration": 1.28,
+  "duration_ok": true,
+  "pass": true,
+  "method": "individual",
+  "adjudicated": "mangos/mangoes same pronunciation, spelling variant",
+  "ear_check": true
+ },
+ "zq_2": {
+  "intended": "Would you like blank apple?",
+  "heard": "Would you like blank apple?",
+  "duration": 2.43,
+  "duration_ok": true,
+  "pass": true,
+  "method": "individual"
+ },
+ "zo_2_0": {
+  "intended": "an",
+  "heard": "N",
+  "duration": 0.98,
+  "duration_ok": true,
+  "pass": true,
+  "method": "individual",
+  "adjudicated": "an/N homophone, isolated function word",
+  "ear_check": true
+ },
+ "zo_2_1": {
+  "intended": "some",
+  "heard": "some",
+  "duration": 1.02,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "zo_2_2": {
+  "intended": "any",
+  "heard": "Any.",
+  "duration": 1.11,
+  "duration_ok": true,
+  "pass": true,
+  "method": "individual"
+ },
+ "zq_3": {
+  "intended": "Would you like blank bread?",
+  "heard": "Would you like blank bread?",
+  "duration": 1.9,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "zo_3_0": {
+  "intended": "some",
+  "heard": "some",
+  "duration": 1.02,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "zo_3_1": {
+  "intended": "a",
+  "heard": "a",
+  "duration": 1.02,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "zo_3_2": {
+  "intended": "an",
+  "heard": "N",
+  "duration": 0.98,
+  "duration_ok": true,
+  "pass": true,
+  "method": "individual",
+  "adjudicated": "an/N homophone, isolated function word",
+  "ear_check": true
+ },
+ "zq_4": {
+  "intended": "Would you like a banana? Yes, blank.",
+  "heard": "Would you like a banana? Yes blank",
+  "duration": 2.77,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "zo_4_0": {
+  "intended": "please",
+  "heard": "please",
+  "duration": 1.28,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "zo_4_1": {
+  "intended": "thank you",
+  "heard": "Thank you",
+  "duration": 1.15,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "zo_4_2": {
+  "intended": "sorry",
+  "heard": "Sorry",
+  "duration": 1.22,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "zq_5": {
+  "intended": "blank there any eggs in the fridge?",
+  "heard": "Blank there any eggs in the fridge?",
+  "duration": 2.33,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "zo_5_0": {
+  "intended": "Are",
+  "heard": "R.",
+  "duration": 1.0,
+  "duration_ok": true,
+  "pass": true,
+  "method": "individual",
+  "adjudicated": "Are/R homophone, isolated function word",
+  "ear_check": true
+ },
+ "zo_5_1": {
+  "intended": "Is",
+  "heard": "is",
+  "duration": 0.94,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "zo_5_2": {
+  "intended": "Am",
+  "heard": "Am.",
+  "duration": 1.15,
+  "duration_ok": true,
+  "pass": true,
+  "method": "individual"
+ },
+ "zq_6": {
+  "intended": "Is there any bread in the blank?",
+  "heard": "Is there any bread in the blank?",
+  "duration": 2.05,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "zo_6_0": {
+  "intended": "basket",
+  "heard": "Basket",
+  "duration": 1.26,
+  "duration_ok": true,
+  "pass": true,
+  "method": "individual"
+ },
+ "zo_6_1": {
+  "intended": "fridge",
+  "heard": "fridge",
+  "duration": 1.24,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "zo_6_2": {
+  "intended": "market",
+  "heard": "market",
+  "duration": 1.13,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "zq_7": {
+  "intended": "Are there any pears? No, there blank.",
+  "heard": "Are there any pairs? No, they're blank.",
+  "duration": 2.67,
+  "duration_ok": true,
+  "pass": true,
+  "method": "individual",
+  "adjudicated": "pears/pairs + there/they're homophones in sentence context",
+  "ear_check": true
+ },
+ "zo_7_0": {
+  "intended": "aren't any",
+  "heard": "aren't any",
+  "duration": 1.28,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "zo_7_1": {
+  "intended": "isn't any",
+  "heard": "isn't any",
+  "duration": 1.37,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "zo_7_2": {
+  "intended": "is any",
+  "heard": "is any",
+  "duration": 1.3,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "zq_8": {
+  "intended": "Which word has wh?",
+  "heard": "Which word has wh?",
+  "duration": 2.03,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "zo_8_0": {
+  "intended": "whale",
+  "heard": "whale",
+  "duration": 1.18,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "zo_8_1": {
+  "intended": "water",
+  "heard": "water",
+  "duration": 1.21,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "zo_8_2": {
+  "intended": "window",
+  "heard": "Window.",
+  "duration": 0.98,
+  "duration_ok": true,
+  "pass": true,
+  "method": "individual"
+ },
+ "zq_9": {
+  "intended": "Listen and choose the word.",
+  "heard": "Listen and choose the word.",
+  "duration": 2.17,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "zo_9_0": {
+  "intended": "grapes",
+  "heard": "grapes",
+  "duration": 1.35,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "zo_9_1": {
+  "intended": "beans",
+  "heard": "beans",
+  "duration": 1.35,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "zo_9_2": {
+  "intended": "greens",
+  "heard": "greens",
+  "duration": 1.35,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "zq_10": {
+  "intended": "We buy food at the blank.",
+  "heard": "We buy food at the blank.",
+  "duration": 1.94,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "zo_10_0": {
+  "intended": "market",
+  "heard": "market",
+  "duration": 1.13,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "zo_10_1": {
+  "intended": "fridge",
+  "heard": "fridge",
+  "duration": 1.24,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "zo_10_2": {
+  "intended": "basket",
+  "heard": "basket",
+  "duration": 1.26,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "zq_11": {
+  "intended": "Cheating doesn't blank.",
+  "heard": "Cheating doesn't blank.",
+  "duration": 1.75,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "zo_11_0": {
+  "intended": "pay",
+  "heard": "pay",
+  "duration": 1.11,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "zo_11_1": {
+  "intended": "play",
+  "heard": "play",
+  "duration": 1.34,
+  "duration_ok": true,
+  "pass": true,
+  "method": "batch"
+ },
+ "zo_11_2": {
+  "intended": "say",
+  "heard": "Say.",
+  "duration": 1.38,
+  "duration_ok": true,
+  "pass": true,
+  "method": "individual"
+ }
+}

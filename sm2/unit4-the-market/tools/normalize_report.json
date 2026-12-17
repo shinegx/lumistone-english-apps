@@ -1,0 +1,962 @@
+{
+ "title": {
+  "gain_db": 0.44,
+  "peak_capped": false
+ },
+ "mode_vocab": {
+  "gain_db": 0.44,
+  "peak_capped": false
+ },
+ "mode_workshop": {
+  "gain_db": 0.45,
+  "peak_capped": false
+ },
+ "mode_story": {
+  "gain_db": 0.44,
+  "peak_capped": false
+ },
+ "mode_games": {
+  "gain_db": 0.45,
+  "peak_capped": false
+ },
+ "mode_quiz": {
+  "gain_db": 0.44,
+  "peak_capped": false
+ },
+ "g_scramble": {
+  "gain_db": 0.49,
+  "peak_capped": false
+ },
+ "g_memory": {
+  "gain_db": 0.44,
+  "peak_capped": false
+ },
+ "g_listen": {
+  "gain_db": 0.45,
+  "peak_capped": false
+ },
+ "fb_great": {
+  "gain_db": 0.44,
+  "peak_capped": false
+ },
+ "fb_yes": {
+  "gain_db": 0.45,
+  "peak_capped": false
+ },
+ "fb_try": {
+  "gain_db": 0.45,
+  "peak_capped": false
+ },
+ "fb_done": {
+  "gain_db": 0.45,
+  "peak_capped": false
+ },
+ "fb_perfect": {
+  "gain_db": 0.45,
+  "peak_capped": false
+ },
+ "q_listen": {
+  "gain_db": 0.44,
+  "peak_capped": false
+ },
+ "q_where": {
+  "gain_db": 0.45,
+  "peak_capped": false
+ },
+ "w_tomatoes": {
+  "gain_db": 0.45,
+  "peak_capped": false
+ },
+ "x_tomatoes": {
+  "gain_db": 0.44,
+  "peak_capped": false
+ },
+ "w_beans": {
+  "gain_db": 0.45,
+  "peak_capped": false
+ },
+ "x_beans": {
+  "gain_db": 0.44,
+  "peak_capped": false
+ },
+ "w_greens": {
+  "gain_db": 0.45,
+  "peak_capped": false
+ },
+ "x_greens": {
+  "gain_db": 0.45,
+  "peak_capped": false
+ },
+ "w_potatoes": {
+  "gain_db": 0.44,
+  "peak_capped": false
+ },
+ "x_potatoes": {
+  "gain_db": 0.49,
+  "peak_capped": false
+ },
+ "w_kiwis": {
+  "gain_db": 0.45,
+  "peak_capped": false
+ },
+ "x_kiwis": {
+  "gain_db": 0.45,
+  "peak_capped": false
+ },
+ "w_lemons": {
+  "gain_db": 0.44,
+  "peak_capped": false
+ },
+ "x_lemons": {
+  "gain_db": 0.44,
+  "peak_capped": false
+ },
+ "w_grapes": {
+  "gain_db": 0.44,
+  "peak_capped": false
+ },
+ "x_grapes": {
+  "gain_db": 0.45,
+  "peak_capped": false
+ },
+ "w_eggs": {
+  "gain_db": 0.44,
+  "peak_capped": false
+ },
+ "x_eggs": {
+  "gain_db": 0.45,
+  "peak_capped": false
+ },
+ "w_watermelons": {
+  "gain_db": 0.44,
+  "peak_capped": false
+ },
+ "x_watermelons": {
+  "gain_db": 0.44,
+  "peak_capped": false
+ },
+ "w_bread": {
+  "gain_db": 0.44,
+  "peak_capped": false
+ },
+ "x_bread": {
+  "gain_db": 0.44,
+  "peak_capped": false
+ },
+ "w_mangos": {
+  "gain_db": 0.44,
+  "peak_capped": false
+ },
+ "x_mangos": {
+  "gain_db": 0.44,
+  "peak_capped": false
+ },
+ "w_fish": {
+  "gain_db": 0.45,
+  "peak_capped": false
+ },
+ "x_fish": {
+  "gain_db": 0.39,
+  "peak_capped": false
+ },
+ "w_apple": {
+  "gain_db": 0.45,
+  "peak_capped": false
+ },
+ "x_apple": {
+  "gain_db": 0.44,
+  "peak_capped": false
+ },
+ "w_pear": {
+  "gain_db": 0.44,
+  "peak_capped": false
+ },
+ "x_pear": {
+  "gain_db": 0.58,
+  "peak_capped": true
+ },
+ "w_banana": {
+  "gain_db": 0.44,
+  "peak_capped": false
+ },
+ "x_banana": {
+  "gain_db": 0.45,
+  "peak_capped": false
+ },
+ "w_market": {
+  "gain_db": 0.45,
+  "peak_capped": false
+ },
+ "x_market": {
+  "gain_db": 0.45,
+  "peak_capped": false
+ },
+ "w_basket": {
+  "gain_db": 0.45,
+  "peak_capped": false
+ },
+ "x_basket": {
+  "gain_db": 0.45,
+  "peak_capped": false
+ },
+ "w_fridge": {
+  "gain_db": 0.44,
+  "peak_capped": false
+ },
+ "x_fridge": {
+  "gain_db": 0.43,
+  "peak_capped": false
+ },
+ "w_shop": {
+  "gain_db": 0.46,
+  "peak_capped": false
+ },
+ "x_shop": {
+  "gain_db": 0.44,
+  "peak_capped": false
+ },
+ "w_list": {
+  "gain_db": 0.45,
+  "peak_capped": false
+ },
+ "x_list": {
+  "gain_db": 0.45,
+  "peak_capped": false
+ },
+ "w_money": {
+  "gain_db": 0.45,
+  "peak_capped": false
+ },
+ "x_money": {
+  "gain_db": 0.45,
+  "peak_capped": false
+ },
+ "w_water": {
+  "gain_db": 0.44,
+  "peak_capped": false
+ },
+ "x_water": {
+  "gain_db": 0.44,
+  "peak_capped": false
+ },
+ "w_window": {
+  "gain_db": 0.45,
+  "peak_capped": false
+ },
+ "x_window": {
+  "gain_db": 0.44,
+  "peak_capped": false
+ },
+ "w_watch": {
+  "gain_db": 0.45,
+  "peak_capped": false
+ },
+ "x_watch": {
+  "gain_db": 0.45,
+  "peak_capped": false
+ },
+ "w_white": {
+  "gain_db": 0.45,
+  "peak_capped": false
+ },
+ "x_white": {
+  "gain_db": 0.45,
+  "peak_capped": false
+ },
+ "w_whale": {
+  "gain_db": 0.45,
+  "peak_capped": false
+ },
+ "x_whale": {
+  "gain_db": 0.45,
+  "peak_capped": false
+ },
+ "w_wheel": {
+  "gain_db": 0.44,
+  "peak_capped": false
+ },
+ "x_wheel": {
+  "gain_db": 0.45,
+  "peak_capped": false
+ },
+ "w_wheat": {
+  "gain_db": 0.45,
+  "peak_capped": false
+ },
+ "x_wheat": {
+  "gain_db": 0.44,
+  "peak_capped": false
+ },
+ "w_web": {
+  "gain_db": 0.44,
+  "peak_capped": false
+ },
+ "x_web": {
+  "gain_db": 0.46,
+  "peak_capped": false
+ },
+ "w_whistle": {
+  "gain_db": 0.45,
+  "peak_capped": false
+ },
+ "x_whistle": {
+  "gain_db": 0.44,
+  "peak_capped": false
+ },
+ "L_A": {
+  "gain_db": 0.44,
+  "peak_capped": false
+ },
+ "L_B": {
+  "gain_db": 0.44,
+  "peak_capped": false
+ },
+ "L_C": {
+  "gain_db": 0.45,
+  "peak_capped": false
+ },
+ "L_D": {
+  "gain_db": 0.45,
+  "peak_capped": false
+ },
+ "L_E": {
+  "gain_db": 0.45,
+  "peak_capped": false
+ },
+ "L_F": {
+  "gain_db": 0.46,
+  "peak_capped": false
+ },
+ "L_G": {
+  "gain_db": 0.45,
+  "peak_capped": false
+ },
+ "L_H": {
+  "gain_db": 0.45,
+  "peak_capped": false
+ },
+ "L_I": {
+  "gain_db": 0.45,
+  "peak_capped": false
+ },
+ "L_J": {
+  "gain_db": 0.45,
+  "peak_capped": false
+ },
+ "L_K": {
+  "gain_db": 0.44,
+  "peak_capped": false
+ },
+ "L_L": {
+  "gain_db": 0.45,
+  "peak_capped": false
+ },
+ "L_M": {
+  "gain_db": 0.43,
+  "peak_capped": false
+ },
+ "L_N": {
+  "gain_db": 0.44,
+  "peak_capped": false
+ },
+ "L_O": {
+  "gain_db": 0.45,
+  "peak_capped": false
+ },
+ "L_P": {
+  "gain_db": 0.44,
+  "peak_capped": false
+ },
+ "L_Q": {
+  "gain_db": 0.45,
+  "peak_capped": false
+ },
+ "L_R": {
+  "gain_db": 0.45,
+  "peak_capped": false
+ },
+ "L_S": {
+  "gain_db": 0.45,
+  "peak_capped": false
+ },
+ "L_T": {
+  "gain_db": 0.45,
+  "peak_capped": false
+ },
+ "L_U": {
+  "gain_db": 0.45,
+  "peak_capped": false
+ },
+ "L_V": {
+  "gain_db": 0.44,
+  "peak_capped": false
+ },
+ "L_W": {
+  "gain_db": 0.44,
+  "peak_capped": false
+ },
+ "L_X": {
+  "gain_db": 0.45,
+  "peak_capped": false
+ },
+ "L_Y": {
+  "gain_db": 0.45,
+  "peak_capped": false
+ },
+ "L_Z": {
+  "gain_db": 0.45,
+  "peak_capped": false
+ },
+ "lb_0": {
+  "gain_db": 0.44,
+  "peak_capped": false
+ },
+ "lb_1": {
+  "gain_db": 0.45,
+  "peak_capped": false
+ },
+ "lb_2": {
+  "gain_db": 0.44,
+  "peak_capped": false
+ },
+ "lb_3": {
+  "gain_db": 0.45,
+  "peak_capped": false
+ },
+ "lb_4": {
+  "gain_db": 0.45,
+  "peak_capped": false
+ },
+ "lb_5": {
+  "gain_db": 0.45,
+  "peak_capped": false
+ },
+ "db_0": {
+  "gain_db": 0.45,
+  "peak_capped": false
+ },
+ "db_1": {
+  "gain_db": 0.44,
+  "peak_capped": false
+ },
+ "db_2": {
+  "gain_db": 0.58,
+  "peak_capped": true
+ },
+ "db_3": {
+  "gain_db": 0.39,
+  "peak_capped": false
+ },
+ "db_4": {
+  "gain_db": 0.45,
+  "peak_capped": false
+ },
+ "db_5": {
+  "gain_db": 0.44,
+  "peak_capped": false
+ },
+ "t_am": {
+  "gain_db": 0.45,
+  "peak_capped": false
+ },
+ "t_are": {
+  "gain_db": -0.91,
+  "peak_capped": false
+ },
+ "t_did": {
+  "gain_db": 0.46,
+  "peak_capped": false
+ },
+ "t_do": {
+  "gain_db": 0.45,
+  "peak_capped": false
+ },
+ "t_does": {
+  "gain_db": 0.45,
+  "peak_capped": false
+ },
+ "t_i": {
+  "gain_db": -0.01,
+  "peak_capped": false
+ },
+ "t_is": {
+  "gain_db": 0.45,
+  "peak_capped": false
+ },
+ "t_lemons": {
+  "gain_db": 0.44,
+  "peak_capped": false
+ },
+ "t_no": {
+  "gain_db": 0.45,
+  "peak_capped": false
+ },
+ "t_would": {
+  "gain_db": 0.44,
+  "peak_capped": false
+ },
+ "t_yes": {
+  "gain_db": 0.44,
+  "peak_capped": false
+ },
+ "t_a": {
+  "gain_db": 0.44,
+  "peak_capped": false
+ },
+ "t_an": {
+  "gain_db": 0.45,
+  "peak_capped": false
+ },
+ "t_any": {
+  "gain_db": 0.45,
+  "peak_capped": false
+ },
+ "t_apple": {
+  "gain_db": 0.44,
+  "peak_capped": false
+ },
+ "t_banana": {
+  "gain_db": 0.44,
+  "peak_capped": false
+ },
+ "t_basket": {
+  "gain_db": 0.45,
+  "peak_capped": false
+ },
+ "t_bread": {
+  "gain_db": 0.44,
+  "peak_capped": false
+ },
+ "t_dinner": {
+  "gain_db": 0.47,
+  "peak_capped": false
+ },
+ "t_eggs": {
+  "gain_db": 0.44,
+  "peak_capped": false
+ },
+ "t_fish": {
+  "gain_db": 0.45,
+  "peak_capped": false
+ },
+ "t_for": {
+  "gain_db": 0.44,
+  "peak_capped": false
+ },
+ "t_fridge": {
+  "gain_db": 0.44,
+  "peak_capped": false
+ },
+ "t_grapes": {
+  "gain_db": 0.44,
+  "peak_capped": false
+ },
+ "t_in": {
+  "gain_db": 0.45,
+  "peak_capped": false
+ },
+ "t_kiwis": {
+  "gain_db": 0.45,
+  "peak_capped": false
+ },
+ "t_like": {
+  "gain_db": 0.44,
+  "peak_capped": false
+ },
+ "t_pears": {
+  "gain_db": 0.45,
+  "peak_capped": false
+ },
+ "t_please": {
+  "gain_db": 0.45,
+  "peak_capped": false
+ },
+ "t_some": {
+  "gain_db": 0.44,
+  "peak_capped": false
+ },
+ "t_sour": {
+  "gain_db": 0.45,
+  "peak_capped": false
+ },
+ "t_thank": {
+  "gain_db": 0.44,
+  "peak_capped": false
+ },
+ "t_the": {
+  "gain_db": 0.44,
+  "peak_capped": false
+ },
+ "t_there": {
+  "gain_db": 0.45,
+  "peak_capped": false
+ },
+ "t_tomatoes": {
+  "gain_db": 0.45,
+  "peak_capped": false
+ },
+ "t_you": {
+  "gain_db": 0.46,
+  "peak_capped": false
+ },
+ "st_0_0": {
+  "gain_db": 0.44,
+  "peak_capped": false
+ },
+ "st_0_1": {
+  "gain_db": 0.44,
+  "peak_capped": true
+ },
+ "st_0_2": {
+  "gain_db": 0.41,
+  "peak_capped": true
+ },
+ "stq_0": {
+  "gain_db": 0.46,
+  "peak_capped": false
+ },
+ "sto_0_0": {
+  "gain_db": 0.45,
+  "peak_capped": false
+ },
+ "sto_0_1": {
+  "gain_db": 0.45,
+  "peak_capped": false
+ },
+ "sto_0_2": {
+  "gain_db": 0.45,
+  "peak_capped": false
+ },
+ "st_1_0": {
+  "gain_db": 0.46,
+  "peak_capped": false
+ },
+ "st_1_1": {
+  "gain_db": 0.45,
+  "peak_capped": false
+ },
+ "st_1_2": {
+  "gain_db": 0.44,
+  "peak_capped": false
+ },
+ "stq_1": {
+  "gain_db": 0.45,
+  "peak_capped": false
+ },
+ "sto_1_0": {
+  "gain_db": 0.45,
+  "peak_capped": false
+ },
+ "sto_1_1": {
+  "gain_db": 0.45,
+  "peak_capped": false
+ },
+ "sto_1_2": {
+  "gain_db": 0.45,
+  "peak_capped": false
+ },
+ "st_2_0": {
+  "gain_db": 0.4,
+  "peak_capped": false
+ },
+ "st_2_1": {
+  "gain_db": 0.44,
+  "peak_capped": false
+ },
+ "st_2_2": {
+  "gain_db": 0.44,
+  "peak_capped": false
+ },
+ "stq_2": {
+  "gain_db": 0.44,
+  "peak_capped": false
+ },
+ "sto_2_0": {
+  "gain_db": 0.46,
+  "peak_capped": false
+ },
+ "sto_2_1": {
+  "gain_db": 0.45,
+  "peak_capped": false
+ },
+ "sto_2_2": {
+  "gain_db": 0.44,
+  "peak_capped": false
+ },
+ "st_3_0": {
+  "gain_db": 0.45,
+  "peak_capped": false
+ },
+ "st_3_1": {
+  "gain_db": 0.45,
+  "peak_capped": false
+ },
+ "st_3_2": {
+  "gain_db": 0.45,
+  "peak_capped": false
+ },
+ "stq_3": {
+  "gain_db": 0.45,
+  "peak_capped": false
+ },
+ "sto_3_0": {
+  "gain_db": 0.44,
+  "peak_capped": false
+ },
+ "sto_3_1": {
+  "gain_db": 0.43,
+  "peak_capped": false
+ },
+ "sto_3_2": {
+  "gain_db": 0.45,
+  "peak_capped": false
+ },
+ "st_4_0": {
+  "gain_db": 0.45,
+  "peak_capped": false
+ },
+ "st_4_1": {
+  "gain_db": 0.45,
+  "peak_capped": false
+ },
+ "st_4_2": {
+  "gain_db": 0.44,
+  "peak_capped": false
+ },
+ "stq_4": {
+  "gain_db": 0.33,
+  "peak_capped": true
+ },
+ "sto_4_0": {
+  "gain_db": 0.44,
+  "peak_capped": false
+ },
+ "sto_4_1": {
+  "gain_db": 0.44,
+  "peak_capped": false
+ },
+ "sto_4_2": {
+  "gain_db": 0.45,
+  "peak_capped": false
+ },
+ "st_5_0": {
+  "gain_db": 0.45,
+  "peak_capped": false
+ },
+ "st_5_1": {
+  "gain_db": 0.45,
+  "peak_capped": false
+ },
+ "st_5_2": {
+  "gain_db": 0.44,
+  "peak_capped": false
+ },
+ "stq_5": {
+  "gain_db": 0.45,
+  "peak_capped": false
+ },
+ "sto_5_0": {
+  "gain_db": 0.46,
+  "peak_capped": false
+ },
+ "sto_5_1": {
+  "gain_db": 0.45,
+  "peak_capped": false
+ },
+ "sto_5_2": {
+  "gain_db": 0.45,
+  "peak_capped": false
+ },
+ "zq_0": {
+  "gain_db": 0.45,
+  "peak_capped": false
+ },
+ "zo_0_0": {
+  "gain_db": 0.44,
+  "peak_capped": false
+ },
+ "zo_0_1": {
+  "gain_db": 0.44,
+  "peak_capped": false
+ },
+ "zo_0_2": {
+  "gain_db": 0.44,
+  "peak_capped": false
+ },
+ "zq_1": {
+  "gain_db": 0.45,
+  "peak_capped": false
+ },
+ "zo_1_0": {
+  "gain_db": 0.45,
+  "peak_capped": false
+ },
+ "zo_1_1": {
+  "gain_db": 0.44,
+  "peak_capped": false
+ },
+ "zo_1_2": {
+  "gain_db": 0.44,
+  "peak_capped": false
+ },
+ "zq_2": {
+  "gain_db": 0.46,
+  "peak_capped": false
+ },
+ "zo_2_0": {
+  "gain_db": -0.56,
+  "peak_capped": false
+ },
+ "zo_2_1": {
+  "gain_db": 0.44,
+  "peak_capped": false
+ },
+ "zo_2_2": {
+  "gain_db": 0.45,
+  "peak_capped": false
+ },
+ "zq_3": {
+  "gain_db": 0.45,
+  "peak_capped": false
+ },
+ "zo_3_0": {
+  "gain_db": 0.44,
+  "peak_capped": false
+ },
+ "zo_3_1": {
+  "gain_db": 0.44,
+  "peak_capped": false
+ },
+ "zo_3_2": {
+  "gain_db": -0.56,
+  "peak_capped": false
+ },
+ "zq_4": {
+  "gain_db": 0.44,
+  "peak_capped": false
+ },
+ "zo_4_0": {
+  "gain_db": 0.45,
+  "peak_capped": false
+ },
+ "zo_4_1": {
+  "gain_db": 0.32,
+  "peak_capped": false
+ },
+ "zo_4_2": {
+  "gain_db": 0.44,
+  "peak_capped": false
+ },
+ "zq_5": {
+  "gain_db": 0.45,
+  "peak_capped": false
+ },
+ "zo_5_0": {
+  "gain_db": -0.91,
+  "peak_capped": false
+ },
+ "zo_5_1": {
+  "gain_db": 0.45,
+  "peak_capped": false
+ },
+ "zo_5_2": {
+  "gain_db": 0.45,
+  "peak_capped": false
+ },
+ "zq_6": {
+  "gain_db": 0.44,
+  "peak_capped": false
+ },
+ "zo_6_0": {
+  "gain_db": 0.45,
+  "peak_capped": false
+ },
+ "zo_6_1": {
+  "gain_db": 0.44,
+  "peak_capped": false
+ },
+ "zo_6_2": {
+  "gain_db": 0.45,
+  "peak_capped": false
+ },
+ "zq_7": {
+  "gain_db": 0.45,
+  "peak_capped": false
+ },
+ "zo_7_0": {
+  "gain_db": 0.44,
+  "peak_capped": false
+ },
+ "zo_7_1": {
+  "gain_db": 0.45,
+  "peak_capped": false
+ },
+ "zo_7_2": {
+  "gain_db": 0.44,
+  "peak_capped": false
+ },
+ "zq_8": {
+  "gain_db": 0.45,
+  "peak_capped": false
+ },
+ "zo_8_0": {
+  "gain_db": 0.45,
+  "peak_capped": false
+ },
+ "zo_8_1": {
+  "gain_db": 0.45,
+  "peak_capped": false
+ },
+ "zo_8_2": {
+  "gain_db": 0.45,
+  "peak_capped": false
+ },
+ "zq_9": {
+  "gain_db": 0.45,
+  "peak_capped": false
+ },
+ "zo_9_0": {
+  "gain_db": 0.44,
+  "peak_capped": false
+ },
+ "zo_9_1": {
+  "gain_db": 0.45,
+  "peak_capped": false
+ },
+ "zo_9_2": {
+  "gain_db": 0.45,
+  "peak_capped": false
+ },
+ "zq_10": {
+  "gain_db": 0.44,
+  "peak_capped": false
+ },
+ "zo_10_0": {
+  "gain_db": 0.45,
+  "peak_capped": false
+ },
+ "zo_10_1": {
+  "gain_db": 0.44,
+  "peak_capped": false
+ },
+ "zo_10_2": {
+  "gain_db": 0.45,
+  "peak_capped": false
+ },
+ "zq_11": {
+  "gain_db": 0.45,
+  "peak_capped": false
+ },
+ "zo_11_0": {
+  "gain_db": 0.44,
+  "peak_capped": false
+ },
+ "zo_11_1": {
+  "gain_db": 0.45,
+  "peak_capped": false
+ },
+ "zo_11_2": {
+  "gain_db": 0.44,
+  "peak_capped": false
+ }
+}
