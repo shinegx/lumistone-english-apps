@@ -48,9 +48,15 @@ function createApi(db, secret) {
           const phone = normPhone(req.phone);
           if (!/^\+?\d{7,15}$/.test(phone)) return err("请输入正确的手机号");
           if (!req.password || req.password.length < 6) return err("密码至少 6 位");
+          const studentCn = String(req.studentCn || "").trim().slice(0, 30);
+          const studentEn = String(req.studentEn || "").trim().slice(0, 50);
+          const className = String(req.className || "").trim().slice(0, 50);
+          if (!studentCn) return err("请填写学生中文姓名");
+          if (!studentEn) return err("请填写学生英文姓名");
+          if (!className) return err("请填写班级 / 课程");
           if (await db.getUser(phone)) return err("该手机号已注册，请直接登录");
           const salt = crypto.randomBytes(16).toString("hex");
-          await db.addUser({ phone, salt, hash: hashPassword(req.password, salt), createdAt: Date.now() });
+          await db.addUser({ phone, salt, hash: hashPassword(req.password, salt), studentCn, studentEn, className, createdAt: Date.now() });
           return { ok: true, token: signToken(secret, phone), phone };
         }
         if (action === "login") {
@@ -65,7 +71,10 @@ function createApi(db, secret) {
         if (!phone) return err("登录已过期，请重新登录");
 
         if (action === "me") {
-          return { ok: true, phone, books: await ownedBooks(phone) };
+          const user = await db.getUser(phone);
+          return { ok: true, phone, books: await ownedBooks(phone),
+            studentCn: (user && user.studentCn) || "", studentEn: (user && user.studentEn) || "",
+            className: (user && user.className) || "" };
         }
         if (action === "redeem") {
           const code = String(req.code || "").trim().toUpperCase();

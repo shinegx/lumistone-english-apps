@@ -28,8 +28,10 @@
     api: API,
     isLoggedIn: function () { return !!token(); },
     phone: phone,
-    register: function (p, pw) {
-      return call("register", { phone: p, password: pw }).then(function (j) { save(j.token, p); return j; });
+    register: function (p, pw, extra) {
+      var data = { phone: p, password: pw };
+      if (extra) { data.studentCn = extra.studentCn || ""; data.studentEn = extra.studentEn || ""; data.className = extra.className || ""; }
+      return call("register", data).then(function (j) { save(j.token, p); return j; });
     },
     login: function (p, pw) {
       return call("login", { phone: p, password: pw }).then(function (j) { save(j.token, p); return j; });

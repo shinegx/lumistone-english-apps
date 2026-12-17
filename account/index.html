@@ -6,7 +6,7 @@
 <title>我的课程 · LumiStone</title>
 <style>
   * { box-sizing: border-box; margin: 0; padding: 0; }
-  body { font-family: -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif; background: linear-gradient(rgba(253,246,227,.45), rgba(232,244,255,.78) 55%, rgba(253,246,227,.92)), url("toronto-bg.jpg") center top / auto 360px no-repeat fixed, #e8f4ff; min-height: 100vh; padding: 24px 16px 40px; color: #243447; }
+  body { font-family: -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif; background: linear-gradient(rgba(255,252,240,.10), rgba(220,240,255,.22) 55%, rgba(255,248,225,.38)), url("toronto-bg.jpg") center center / cover no-repeat fixed, #bfe3ff; min-height: 100vh; padding: 24px 16px 40px; color: #243447; }
   .langbar { max-width: 480px; margin: 0 auto 6px; text-align: right; }
   .langbtn { background: rgba(11,42,91,.88); color: #fff; border: 1px solid rgba(255,201,60,.9); border-radius: 999px; padding: 6px 16px; font-size: 14px; font-weight: 800; cursor: pointer; box-shadow: 0 4px 14px rgba(11,42,91,.35); }
   .head { text-shadow: 0 1px 10px rgba(255,255,255,.9); }
@@ -31,7 +31,7 @@
   .msg.ok { display: block; color: #1e8449; }
   .hint { margin-top: 14px; color: #8a99ad; font-size: 13px; line-height: 1.7; text-align: center; }
   .who { display: flex; justify-content: space-between; align-items: center; margin-bottom: 16px; }
-  .who b { font-size: 16px; }
+  .who b { font-size: 16px; color: #0b2a5b; text-shadow: 0 1px 8px rgba(255,255,255,.95); line-height: 1.5; }
   .logout { border: none; background: none; color: #1a73e8; font-size: 15px; font-weight: 700; cursor: pointer; }
   .tag { display: inline-block; background: #ffb703; color: #5a3d00; font-size: 12px; font-weight: 700; padding: 3px 10px; border-radius: 999px; margin-bottom: 8px; }
   .book h2 { font-size: 20px; margin-bottom: 12px; }
@@ -42,7 +42,7 @@
   .unit .go { color: #1a73e8; font-weight: 700; font-size: 15px; white-space: nowrap; margin-left: 10px; }
   .empty { text-align: center; color: #5a6b80; line-height: 1.8; font-size: 15px; padding: 8px 0; }
   .redeem input { text-transform: uppercase; letter-spacing: 1px; text-align: center; font-weight: 700; }
-  footer { text-align: center; color: #8a99ad; font-size: 13px; margin-top: 28px; line-height: 1.8; }
+  footer { text-align: center; color: #33506e; font-weight: 600; text-shadow: 0 1px 8px rgba(255,255,255,.95), 0 0 3px rgba(255,255,255,.9); font-size: 13px; margin-top: 28px; line-height: 1.8; }
   .hidden { display: none !important; }
   .slogan { color: #0b2a5b; font-size: 16px; font-weight: 800; letter-spacing: 3px; margin: 12px 0 0; text-shadow: 0 1px 0 rgba(255,255,255,.9); }
 </style>
@@ -67,6 +67,14 @@
     <input id="phone" type="tel" inputmode="tel" autocomplete="username" data-i18n-ph="phonePh" placeholder="请输入手机号">
     <label for="password" data-i18n="password">密码</label>
     <input id="password" type="password" autocomplete="current-password" data-i18n-ph="passwordPh" placeholder="请输入密码">
+    <div id="regFields" class="hidden">
+      <label for="studentCn" data-i18n="studentCn">学生中文姓名</label>
+      <input id="studentCn" type="text" autocomplete="off" data-i18n-ph="studentCnPh" placeholder="例如：王小明">
+      <label for="studentEn" data-i18n="studentEn">学生英文姓名</label>
+      <input id="studentEn" type="text" autocomplete="off" data-i18n-ph="studentEnPh" placeholder="例如：Ming Wang">
+      <label for="className" data-i18n="className">班级 / 课程</label>
+      <input id="className" type="text" autocomplete="off" data-i18n-ph="classNamePh" placeholder="例如：Super Minds 2">
+    </div>
     <button class="btn" id="submitBtn" type="button">登录</button>
     <div class="msg" id="authMsg"></div>
     <p class="hint" id="authHint" data-i18n="hint">登录一次即可，之后打开本页自动进入我的课程。忘记密码请联系老师人工重置。</p>
@@ -104,7 +112,7 @@
   var $ = function (id) { return document.getElementById(id); };
   var I18N = {
     zh: { title:"我的课程", sub:"LumiStone 光石语言学苑 · 加拿大多伦多", slogan:"语言之中，遇见文化根脉", login:"登录", registerTab:"注册新账号", register:"注册并登录",
-      phone:"家长手机号", phonePh:"请输入手机号", password:"密码", passwordPh:"请输入密码",
+      phone:"家长手机号", phonePh:"请输入手机号", password:"密码", passwordPh:"请输入密码", studentCn:"学生中文姓名", studentCnPh:"例如：王小明", studentEn:"学生英文姓名", studentEnPh:"例如：Ming Wang", className:"班级 / 课程", classNamePh:"例如：Super Minds 2", needStudent:"请填写学生中英文姓名和班级 / 课程",
       hint:"登录一次即可，之后打开本页自动进入我的课程。忘记密码请联系老师人工重置。",
       logout:"退出登录", redeemTitle:"激活新课程", redeemDesc:"购买后老师会发激活码，输入后课程会出现在这里。",
       code:"激活码", codePh:"例如 LUMI-XXXX-XXXX", redeemBtn:"激活", footer:"LumiStone语言学苑出品 · 加拿大多伦多<br>© 2026 LumiStone Language Academy. All rights reserved.<br><a href='https://lumistone.ca' target='_blank' rel='noopener' style='color:#1a73e8;text-decoration:none;font-weight:700;'>lumistone.ca</a>",
@@ -113,7 +121,7 @@
       empty:"你的课程还没有开通。购买后输入老师发的激活码，课程就会出现在这里。",
       redeemOk:function(n){return "激活成功：" + n + " 已加入你的课程";}, docTitle:"我的课程 · LumiStone" },
     en: { title:"My Courses", sub:"LumiStone Language Academy · Toronto, Canada", slogan:"Where Language Meets Heritage", login:"Sign In", registerTab:"Create Account", register:"Register & Sign In",
-      phone:"Parent Mobile Number", phonePh:"Enter your mobile number", password:"Password", passwordPh:"Enter your password",
+      phone:"Parent Mobile Number", phonePh:"Enter your mobile number", password:"Password", passwordPh:"Enter your password", studentCn:"Student Chinese Name", studentCnPh:"e.g. 王小明", studentEn:"Student English Name", studentEnPh:"e.g. Ming Wang", className:"Class / Course", classNamePh:"e.g. Super Minds 2", needStudent:"Please enter the student Chinese name, English name and class / course",
       hint:"Sign in once and this page will open your courses automatically. Forgot your password? Contact your teacher to reset it.",
       logout:"Sign Out", redeemTitle:"Activate a New Course", redeemDesc:"After purchase, your teacher will send an activation code. Enter it here and the course will appear above.",
       code:"Activation Code", codePh:"e.g. LUMI-XXXX-XXXX", redeemBtn:"Activate", footer:"By LumiStone Language Academy · Toronto, Canada<br>© 2026 LumiStone Language Academy. All rights reserved.<br><a href='https://lumistone.ca' target='_blank' rel='noopener' style='color:#1a73e8;text-decoration:none;font-weight:700;'>lumistone.ca</a>",
@@ -142,7 +150,8 @@
       "该激活码已被使用":"This activation code has already been used.",
       "你已开通这门课程，无需重复激活":"This course is already active on your account.",
       "登录已过期，请重新登录":"Your session has expired. Please sign in again.",
-      "服务器出错，请稍后再试":"Server error. Please try again later."};
+      "服务器出错，请稍后再试":"Server error. Please try again later.",
+      "请填写学生中文姓名":"Please enter the student Chinese name","请填写学生英文姓名":"Please enter the student English name","请填写班级 / 课程":"Please enter the class / course"};
     return map[e.message] || e.message;
   }
   $("langBtn").onclick = function(){ lang = lang === "en" ? "zh" : "en"; applyLang(); if (!$("courseArea").classList.contains("hidden")) enterCourses(true); };
@@ -154,6 +163,7 @@
     $("tabRegister").classList.toggle("on", m === "register");
     $("submitBtn").textContent = m === "login" ? t("login") : t("register");
     $("password").autocomplete = m === "login" ? "current-password" : "new-password";
+    $("regFields").classList.toggle("hidden", m !== "register");
     showMsg("authMsg", "", "");
   }
   function showMsg(id, text, cls) {
@@ -173,8 +183,13 @@
     var btn = $("submitBtn");
     btn.disabled = true;
     btn.textContent = t("wait");
+    var extra = null;
+    if (mode === "register") {
+      extra = { studentCn: $("studentCn").value.trim(), studentEn: $("studentEn").value.trim(), className: $("className").value.trim() };
+      if (!extra.studentCn || !extra.studentEn || !extra.className) return showMsg("authMsg", t("needStudent"), "err");
+    }
     var fn = mode === "login" ? LumiAccount.login : LumiAccount.register;
-    fn(phone, pw).then(function () {
+    fn(phone, pw, extra).then(function () {
       enterCourses();
     }).catch(function (e) {
       showMsg("authMsg", errMsg(e), "err");
@@ -210,7 +225,10 @@
         var me = res[0], prog = res[1].progress || {};
         $("authCard").classList.add("hidden");
         $("courseArea").classList.remove("hidden");
-        $("whoText").textContent = t("who") + me.phone;
+        var whoParts = [];
+        if (me.studentCn || me.studentEn) whoParts.push([me.studentCn, me.studentEn].filter(Boolean).join(" / "));
+        if (me.className) whoParts.push(me.className);
+        $("whoText").textContent = whoParts.length ? whoParts.join(" · ") : t("who") + me.phone;
         renderBooks(me.books || [], prog);
       })
       .catch(function () {
