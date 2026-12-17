@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Reading Explorer Foundations · Unit 11A — The Mammoth's Tale</title>
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:-apple-system,'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif;background:#fdf6ec;color:#33302b}
+header{background:linear-gradient(135deg,#f2c48d,#e8875a);color:#4a2c14;padding:18px 16px 12px;text-align:center;position:relative}
+header h1{margin:0;font-size:20px;padding:0 44px}header p{margin:4px 0 0;font-size:14px}
+.logo{position:absolute;top:10px;right:12px;width:46px;height:46px}
+.stars{font-size:15px;font-weight:700;margin-top:6px}
+nav{display:flex;flex-wrap:wrap;gap:6px;justify-content:center;padding:10px;background:#fff;position:sticky;top:0;z-index:5;box-shadow:0 1px 6px rgba(0,0,0,.08)}
+nav button{border:2px solid #c96f2e;background:#fdf0e2;border-radius:999px;padding:7px 12px;font-size:14px;cursor:pointer}
+nav button.on{background:#c96f2e;color:#fff;font-weight:700}
+main{max-width:760px;margin:0 auto;padding:14px}
+section.mode{display:none}section.mode.on{display:block}
+.card,.para{background:#fff;border-radius:16px;padding:16px;margin:12px 0;box-shadow:0 2px 10px rgba(0,0,0,.06)}
+.para-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:8px}
+.para-tag{background:#c96f2e;color:#fff;border-radius:8px;padding:3px 10px;font-weight:700;font-size:13px}
+.play-para,.speak,.act{background:#c96f2e;color:#fff;border:0;border-radius:999px;padding:8px 14px;font-size:14px;cursor:pointer}
+.speak{padding:6px 12px;font-size:13px;margin-top:6px}
+.ptext{font-size:18px;line-height:1.75}
+.sent{cursor:pointer;border-radius:6px;padding:1px 2px}.sent:hover{background:#fff3cd}.sent.playing{background:#d3f9d8}
+button.w{background:#ffe9a8;border:0;border-bottom:2px solid #ffb703;border-radius:4px;font:inherit;cursor:pointer;padding:0 3px;color:#7a4a00}
+.check{margin-top:12px;border-top:1px dashed #ddd;padding-top:10px}
+.q{font-weight:700;margin:14px 0 8px;font-size:16px}
+.opt{display:block;width:100%;text-align:left;background:#fdf6ec;border:2px solid #e8b06a;border-radius:12px;padding:11px 13px;margin:6px 0;font-size:16px;cursor:pointer}
+.opt.right{background:#d3f9d8;border-color:#2b8a3e}.opt.wrong{background:#ffe3e3;border-color:#e63946}
+.fb{font-weight:700;margin-top:6px;min-height:20px}
+.wordgrid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.wcard{background:#fff;border:2px solid #f0d3ae;border-radius:14px;padding:12px}
+.wcard b{font-size:18px}.gloss{font-size:14px;margin:4px 0}.fam{font-size:12px;color:#666}.ex{font-size:13px;color:#555;margin-top:4px}
+.chip{display:inline-block;background:#e7f5ff;border:2px solid #4dabf7;border-radius:999px;padding:8px 13px;margin:4px;font-size:15px;cursor:pointer}
+.chip.used{opacity:.35;pointer-events:none}.chip.sel{background:#4dabf7;color:#fff}
+.slot{min-height:44px;border:2px dashed #e8b06a;border-radius:12px;padding:8px;margin:8px 0;font-size:16px;background:#fffdf7}
+.tier{background:#fff;border-left:5px solid #e8875a;border-radius:10px;padding:10px 14px;margin:10px 0}
+.tier p{margin:4px 0;font-size:15px}
+.info{width:100%;height:auto;background:#fffdf7;border-radius:12px}
+#popup{position:fixed;left:50%;bottom:18px;transform:translateX(-50%);background:#fff;border:2px solid #e8875a;border-radius:16px;padding:14px 18px;box-shadow:0 8px 30px rgba(0,0,0,.2);display:none;z-index:50;max-width:92vw}
+#popup b{font-size:20px}#popup .close{float:right;border:0;background:none;font-size:18px;cursor:pointer}
+footer{text-align:center;padding:22px 10px 30px;color:#8a6d4b;font-size:14px}
+.timer{font-weight:800;color:#c0392b;font-size:18px}
+h2{font-size:20px}h3{font-size:17px;margin-top:22px}
+</style></head><body>
+<header><svg class="logo" viewBox="0 0 100 100" aria-label="小光石"><polygon points="50,6 88,38 50,94 12,38" fill="#f5a623"/><polygon points="50,6 88,38 50,38" fill="#ffd98a"/><polygon points="50,6 50,38 12,38" fill="#f7c65c"/><circle cx="41" cy="52" r="3.4" fill="#5b3a00"/><circle cx="59" cy="52" r="3.4" fill="#5b3a00"/><path d="M42 63 Q50 70 58 63" stroke="#5b3a00" stroke-width="3" fill="none" stroke-linecap="round"/><circle cx="34" cy="60" r="4" fill="#ffb3a0" opacity=".8"/><circle cx="66" cy="60" r="4" fill="#ffb3a0" opacity=".8"/></svg><h1>🦣 The Mammoth's Tale</h1>
+<p>Reading Explorer Foundations · Unit 11A · Giants of the Past</p><p>LumiStone 光石语言学苑</p>
+<div class="stars">⭐ <span id="starCount">0</span> / 74</div>
+<button class="speak" data-audio="title">🔊 听标题</button></header>
+<div id="diag" style="background:#fff3cd;color:#7a4a00;text-align:center;padding:8px;font-size:14px">正在加载训练程序…如果长时间停在这里，请截图发给老师。</div>
+<nav id="nav">
+<button class="on" onclick="showMode('m-read',this)">课文精读</button>
+<button onclick="showMode('m-vocab',this)">词汇工坊</button>
+<button onclick="showMode('m-rebuild',this)">拆句训练</button>
+<button onclick="showMode('m-comp',this)">阅读理解</button>
+<button onclick="showMode('m-skill',this)">技能攻略</button>
+<button onclick="showMode('m-check',this)">分层自查</button>
+</nav>
+<main>
+<section class="mode on" id="m-read"><h2>课文精读</h2>
+<p>点句子听朗读，点黄色生词看意思，每段听完做一道主旨题。</p>
+<div class="card"><b>图片说明</b><p>Lyuba is the best-preserved mammoth mummy in the world.（柳芭是世界上保存最完好的猛犸象木乃伊。）</p><p>Lyuba died when she fell into wet mud near a river. The ground froze and kept her body whole. In 2006, melting caused her body to wash free.（柳芭掉进河边湿泥中死去，地面冻结保存了她的身体；2006 年融化使她的身体被冲出。）</p></div>
+<div class="para"><div class="para-head"><span class="para-tag">Paragraph A</span>
+<button class="play-para" data-audio="p_a">▶ 整段跟读</button></div>
+<p class="ptext"><span class="sent" data-audio="s_a1">The <button class="w" data-lemma="strange" data-gloss="adj. 奇怪的" data-fam="">strange</button> animal in the <button class="w" data-lemma="ice" data-gloss="n. 冰" data-fam="in the ice 在冰里">ice</button> looked like it was <button class="w" data-lemma="sleep" data-gloss="v. 睡觉" data-fam="looked like it was sleeping 看起来像在睡觉">sleeping.</button></span> <span class="sent" data-audio="s_a2">Ten-year-old Kostia Khudi and his brother had never seen anything like it.</span> <span class="sent" data-audio="s_a3">Their father, a <button class="w" data-lemma="reindeer" data-gloss="n. 驯鹿" data-fam="a reindeer herder 驯鹿牧人">reindeer</button> <button class="w" data-lemma="herder" data-gloss="n. 牧人" data-fam="looks after a large group of animals">herder</button> <button class="w" data-lemma="name" data-gloss="v. 命名" data-fam="named it after Yuri&#x27;s wife 以尤里的妻子命名">named</button> Yuri Khudi, went to ask a friend for <button class="w" data-lemma="advice" data-gloss="n. 建议" data-fam="ask a friend for advice 向朋友征求建议">advice.</button></span> <span class="sent" data-audio="s_a4">But when he <button class="w" data-lemma="return" data-gloss="v. 返回" data-fam="when he returned 当他回来时">returned,</button> the body had <button class="w" data-lemma="disappear" data-gloss="v. 消失" data-fam="the body had disappeared 尸体不见了">disappeared.</button></span></p><div class="check" data-check="A"></div></div><div class="para"><div class="para-head"><span class="para-tag">Paragraph B</span>
+<button class="play-para" data-audio="p_b">▶ 整段跟读</button></div>
+<p class="ptext"><span class="sent" data-audio="s_b1">Yuri soon found the animal&#x27;s body <button class="w" data-lemma="lean against" data-gloss="靠在……上" data-fam="leaning against a store 靠在一家商店旁">leaning</button> against a store in a <button class="w" data-lemma="nearby" data-gloss="adj. 附近的" data-fam="a nearby town 附近的小镇">nearby</button> town.</span> <span class="sent" data-audio="s_b2">While he was away, his <button class="w" data-lemma="cousin" data-gloss="n. 堂/表亲" data-fam="">cousin</button> had <button class="w" data-lemma="sell" data-gloss="v. 卖" data-fam="sell–sold–sold">sold</button> it to the store <button class="w" data-lemma="owner" data-gloss="n. 主人；店主" data-fam="the store owner 店主">owner.</button></span> <span class="sent" data-audio="s_b3">Dogs had eaten part of the <button class="w" data-lemma="tail" data-gloss="n. 尾巴" data-fam="">tail</button> and ear.</span> <span class="sent" data-audio="s_b4">But it was still in almost “as close to <button class="w" data-lemma="perfect" data-gloss="adj. 完美的" data-fam="perfect condition 完美的状态">perfect</button> <button class="w" data-lemma="condition" data-gloss="n. 状态；状况" data-fam="in perfect condition 保存完好">condition</button> as you can imagine,” says <button class="w" data-lemma="scientist" data-gloss="n. 科学家" data-fam="science n. 科学">scientist</button> Daniel Fisher.</span> <span class="sent" data-audio="s_b5">The <button class="w" data-lemma="police" data-gloss="n. 警察" data-fam="The police came to help. 警察来帮忙了。">police</button> came to help.</span> <span class="sent" data-audio="s_b6">The body was taken by <button class="w" data-lemma="helicopter" data-gloss="n. 直升机" data-fam="by helicopter 乘直升机">helicopter</button> to a <button class="w" data-lemma="museum" data-gloss="n. 博物馆" data-fam="">museum.</button></span> <span class="sent" data-audio="s_b7">The animal was a baby mammoth from the <button class="w" data-lemma="ice" data-gloss="n. 冰" data-fam="in the ice 在冰里">Ice</button> Age.</span> <span class="sent" data-audio="s_b8">It was <button class="w" data-lemma="female" data-gloss="adj. 雌性的" data-fam="反义词 male 雄性的">female,</button> so the scientists <button class="w" data-lemma="name" data-gloss="v. 命名" data-fam="named it after Yuri&#x27;s wife 以尤里的妻子命名">named</button> it after Yuri&#x27;s wife.</span></p><div class="check" data-check="B"></div></div><div class="para"><div class="para-head"><span class="para-tag">Paragraph C</span>
+<button class="play-para" data-audio="p_c">▶ 整段跟读</button></div>
+<p class="ptext"><span class="sent" data-audio="s_c1">From Siberia, the mammoth was <button class="w" data-lemma="send" data-gloss="v. 送；寄" data-fam="send–sent–sent；was sent 被送往">sent</button> to the Netherlands and Japan.</span> <span class="sent" data-audio="s_c2">Scientists there studied it in <button class="w" data-lemma="detail" data-gloss="n. 细节" data-fam="in detail 详细地">detail.</button></span> <span class="sent" data-audio="s_c3">Studies of her <button class="w" data-lemma="tooth" data-gloss="n. 牙齿" data-fam="tooth–teeth">teeth</button> and <button class="w" data-lemma="tusk" data-gloss="n. 长牙；獠牙" data-fam="long, curved tusks 又长又弯的长牙">tusks</button> showed she was just one month old when she died.</span> <span class="sent" data-audio="s_c4"><button class="w" data-lemma="research" data-gloss="n. 研究" data-fam="Research has shown us 研究向我们表明">Research</button> has also shown us the <button class="w" data-lemma="sequence" data-gloss="n. 顺序；一系列" data-fam="the sequence of events 事件的先后顺序">sequence</button> of <button class="w" data-lemma="event" data-gloss="n. 事件" data-fam="">events</button> that led to her death.</span> <span class="sent" data-audio="s_c5">Lyuba fell and died near a <button class="w" data-lemma="muddy" data-gloss="adj. 泥泞的" data-fam="a muddy river 泥泞的河边">muddy</button> river.</span> <span class="sent" data-audio="s_c6">The <button class="w" data-lemma="mud" data-gloss="n. 泥" data-fam="wet mud 湿泥">mud</button> helped keep her body <button class="w" data-lemma="frozen" data-gloss="adj. 冻结的" data-fam="keep her body frozen 让她的身体保持冻结">frozen</button> until she was found, 40,000 years later.</span> <span class="sent" data-audio="s_c7">Scientists hope that <button class="w" data-lemma="further" data-gloss="adj. 进一步的" data-fam="further studies 进一步的研究">further</button> studies will help <button class="w" data-lemma="explain" data-gloss="v. 解释" data-fam="help explain 帮助解释">explain</button> how mammoths like Lyuba lived.</span> <span class="sent" data-audio="s_c8">They also want to know why mammoths became <button class="w" data-lemma="extinct" data-gloss="adj. 灭绝的" data-fam="became extinct 灭绝了">extinct.</button></span></p><div class="check" data-check="C"></div></div></section>
+
+<section class="mode" id="m-vocab"><h2>词汇工坊</h2><h3>生词卡片</h3>
+<div class="wordgrid"><div class="wcard"><b>disappear</b><div class="gloss">v. 消失</div><div class="fam">the body had disappeared 尸体不见了</div><div class="ex">When Yuri returned, the body had disappeared.</div><button class="speak" data-audio="w_disappear">🔊 单词</button> <button class="speak" data-audio="x_disappear">🔊 例句</button></div><div class="wcard"><b>further</b><div class="gloss">adj. 进一步的</div><div class="fam">further studies 进一步的研究</div><div class="ex">Scientists hope further studies will explain how mammoths lived.</div><button class="speak" data-audio="w_further">🔊 单词</button> <button class="speak" data-audio="x_further">🔊 例句</button></div><div class="wcard"><b>imagine</b><div class="gloss">v. 想象</div><div class="fam">as you can imagine 正如你能想象的</div><div class="ex">It was as close to perfect as you can imagine.</div><button class="speak" data-audio="w_imagine">🔊 单词</button> <button class="speak" data-audio="x_imagine">🔊 例句</button></div><div class="wcard"><b>in detail</b><div class="gloss">详细地</div><div class="fam">study it in detail 详细研究它</div><div class="ex">Scientists studied the mammoth in detail.</div><button class="speak" data-audio="w_in_detail">🔊 单词</button> <button class="speak" data-audio="x_in_detail">🔊 例句</button></div><div class="wcard"><b>nearby</b><div class="gloss">adj. 附近的</div><div class="fam">a nearby town 附近的小镇</div><div class="ex">Yuri found the body in a nearby town.</div><button class="speak" data-audio="w_nearby">🔊 单词</button> <button class="speak" data-audio="x_nearby">🔊 例句</button></div><div class="wcard"><b>owner</b><div class="gloss">n. 主人；店主</div><div class="fam">the store owner 店主</div><div class="ex">His cousin had sold it to the store owner.</div><button class="speak" data-audio="w_owner">🔊 单词</button> <button class="speak" data-audio="x_owner">🔊 例句</button></div><div class="wcard"><b>perfect</b><div class="gloss">adj. 完美的</div><div class="fam">perfect condition 完美的状态</div><div class="ex">The body was in almost perfect condition.</div><button class="speak" data-audio="w_perfect">🔊 单词</button> <button class="speak" data-audio="x_perfect">🔊 例句</button></div><div class="wcard"><b>store</b><div class="gloss">n. 商店</div><div class="fam">leaning against a store 靠在商店旁</div><div class="ex">The body was leaning against a store.</div><button class="speak" data-audio="w_store">🔊 单词</button> <button class="speak" data-audio="x_store">🔊 例句</button></div><div class="wcard"><b>mammoth</b><div class="gloss">n. 猛犸象</div><div class="fam">a baby mammoth 一只小猛犸象</div><div class="ex">Lyuba was a baby mammoth from the Ice Age.</div><button class="speak" data-audio="w_mammoth">🔊 单词</button> <button class="speak" data-audio="x_mammoth">🔊 例句</button></div><div class="wcard"><b>extinct</b><div class="gloss">adj. 灭绝的</div><div class="fam">became extinct 灭绝了</div><div class="ex">Scientists want to know why mammoths became extinct.</div><button class="speak" data-audio="w_extinct">🔊 单词</button> <button class="speak" data-audio="x_extinct">🔊 例句</button></div><div class="wcard"><b>tusk</b><div class="gloss">n. 长牙；獠牙</div><div class="fam">teeth and tusks 牙齿和长牙</div><div class="ex">Studies of her teeth and tusks showed her age.</div><button class="speak" data-audio="w_tusk">🔊 单词</button> <button class="speak" data-audio="x_tusk">🔊 例句</button></div><div class="wcard"><b>herder</b><div class="gloss">n. 牧人</div><div class="fam">a reindeer herder 驯鹿牧人</div><div class="ex">Yuri Khudi was a reindeer herder.</div><button class="speak" data-audio="w_herder">🔊 单词</button> <button class="speak" data-audio="x_herder">🔊 例句</button></div><div class="wcard"><b>advice</b><div class="gloss">n. 建议</div><div class="fam">ask for advice 征求建议</div><div class="ex">He went to ask a friend for advice.</div><button class="speak" data-audio="w_advice">🔊 单词</button> <button class="speak" data-audio="x_advice">🔊 例句</button></div><div class="wcard"><b>condition</b><div class="gloss">n. 状态；状况</div><div class="fam">in perfect condition 保存完好</div><div class="ex">The body was still in almost perfect condition.</div><button class="speak" data-audio="w_condition">🔊 单词</button> <button class="speak" data-audio="x_condition">🔊 例句</button></div><div class="wcard"><b>frozen</b><div class="gloss">adj. 冻结的</div><div class="fam">keep her body frozen 保持冻结</div><div class="ex">The mud helped keep her body frozen.</div><button class="speak" data-audio="w_frozen">🔊 单词</button> <button class="speak" data-audio="x_frozen">🔊 例句</button></div><div class="wcard"><b>museum</b><div class="gloss">n. 博物馆</div><div class="fam">taken to a museum 被送到博物馆</div><div class="ex">The body was taken by helicopter to a museum.</div><button class="speak" data-audio="w_museum">🔊 单词</button> <button class="speak" data-audio="x_museum">🔊 例句</button></div><div class="wcard"><b>helicopter</b><div class="gloss">n. 直升机</div><div class="fam">by helicopter 乘直升机</div><div class="ex">The police helped take the body by helicopter.</div><button class="speak" data-audio="w_helicopter">🔊 单词</button> <button class="speak" data-audio="x_helicopter">🔊 例句</button></div><div class="wcard"><b>female</b><div class="gloss">adj. 雌性的</div><div class="fam">反义词 male 雄性的</div><div class="ex">The baby mammoth was female.</div><button class="speak" data-audio="w_female">🔊 单词</button> <button class="speak" data-audio="x_female">🔊 例句</button></div></div>
+<h3>练习 1：选词填空</h3><div id="vocab1"></div>
+<h3>练习 2：词库填空</h3><div id="vocab2"></div>
+<h3>练习 3：配对（词 ↔ 英文解释）</h3><p>先点左边的词，再点右边的解释。</p><div id="match"></div>
+</section>
+
+<section class="mode" id="m-rebuild"><h2>拆句训练</h2>
+<p>点语块，按正确顺序拼成课文原句。</p><div id="rebuild"></div></section>
+
+<section class="mode" id="m-comp"><h2>阅读理解</h2><div id="reading"></div>
+<h3>🎧 听力挑战：先听音频，再答题</h3><p>点播放听一句课文，音频播完选项才会解锁；答对后点「下一题」。</p><div id="listen"></div>
+<h3>🔢 数字侦探：课文里的数字</h3><div id="numbers"></div>
+<h3>⏳ 时间排序挑战</h3><p>按时间先后顺序，依次点击四件事。</p><div id="order"></div></section>
+
+<section class="mode" id="m-skill"><h2>技能攻略：Understanding Passive Sentences（理解被动句）</h2>
+<div class="card"><p>主动句里主语是<b>动作发出者（doer）</b>；被动句里主语是<b>动作承受者（receiver）</b>，发出者如果出现，通常跟在 <b>by</b> 后面。被动结构：<b>be + 过去分词</b>。读课文时先问：主语是做动作的人，还是被动作影响的人？</p></div>
+<div class="card"><svg viewBox="0 0 700 345" class="info" role="img" aria-label="Understanding passive sentences chart">
+<text x="4" y="20" font-size="16" font-weight="700" fill="#4a2c14">Understanding Passive Sentences — Doer or Receiver?</text><rect x="4" y="26" width="692" height="62" rx="12" fill="#2b8a3e" opacity="0.12"/><text x="16" y="52" font-size="17" font-weight="700" fill="#2b8a3e">Active</text><text x="190" y="52" font-size="15" fill="#555">The boys found a mammoth.</text><text x="16" y="76" font-size="15" fill="#333">Subject = doer（动作发出者）</text><rect x="4" y="98" width="692" height="62" rx="12" fill="#1971c2" opacity="0.12"/><text x="16" y="124" font-size="17" font-weight="700" fill="#1971c2">Passive</text><text x="190" y="124" font-size="15" fill="#555">A mammoth was found (by the boys).</text><text x="16" y="148" font-size="15" fill="#333">Subject = receiver（动作承受者）</text><rect x="4" y="170" width="692" height="62" rx="12" fill="#e8590c" opacity="0.12"/><text x="16" y="196" font-size="17" font-weight="700" fill="#e8590c">Past passive</text><text x="190" y="196" font-size="15" fill="#555">It had been sold to the store owner.</text><text x="16" y="220" font-size="15" fill="#333">had been + past participle</text><rect x="4" y="242" width="692" height="62" rx="12" fill="#862e9c" opacity="0.12"/><text x="16" y="268" font-size="17" font-weight="700" fill="#862e9c">Future passive</text><text x="190" y="268" font-size="15" fill="#555">It will be studied by scientists.</text><text x="16" y="292" font-size="15" fill="#333">will be + past participle</text></svg></div>
+<div class="card"><svg viewBox="0 0 700 300" class="info" role="img" aria-label="Mammoth and elephant facts">
+<text x="4" y="20" font-size="16" font-weight="700" fill="#4a2c14">Woolly Mammoth vs. Elephant</text>
+<text x="16" y="70" font-size="16" fill="#1971c2" font-weight="700">Mammoth hair</text><text x="220" y="70" font-size="15" fill="#333">long and thick</text>
+<text x="16" y="120" font-size="16" fill="#e8590c" font-weight="700">Mammoth tusks</text><text x="220" y="120" font-size="15" fill="#333">long and curved</text>
+<text x="16" y="170" font-size="16" fill="#862e9c" font-weight="700">Elephant tusks</text><text x="220" y="170" font-size="15" fill="#333">short and straight</text>
+<text x="16" y="220" font-size="16" fill="#2b8a3e" font-weight="700">Elephants today</text><text x="220" y="220" font-size="15" fill="#333">about 470,000 living</text>
+<text x="16" y="270" font-size="15" fill="#666">Mammoths became extinct about 4,000 years ago</text></svg></div>
+<h3>被动句侦探练习</h3><div id="skill"></div>
+<h3>⚡ 10 秒速读挑战</h3>
+<div class="card"><b>速读卡：Lyuba Numbers</b><p>Kostia: ten years old · Lyuba: one month old · Found: 40,000 years later</p></div>
+<div id="speed"></div></section>
+
+<section class="mode" id="m-check"><h2>分层自查</h2><h3>知识点分层</h3><div class="tier"><b>必须掌握（目标词）</b><p>disappear · further · imagine · in detail · nearby · owner · perfect · store</p></div><div class="tier"><b>中考高频</b><p>advice · condition · explain · female · frozen · museum · strange · extinct</p></div><div class="tier"><b>先认识，不强求</b><p>mammoth · tusk · herder · reindeer · helicopter · sequence</p></div>
+<h3>句型宝库</h3><div class="tier"><b>The body was taken by helicopter</b><p>be + 过去分词：被动语态，承受者作主语</p></div><div class="tier"><b>the mammoth was sent to the Netherlands</b><p>was sent：被送往（send–sent–sent）</p></div><div class="tier"><b>named it after Yuri's wife</b><p>name … after …：以……命名</p></div><div class="tier"><b>leaning against a store</b><p>lean against：靠在……上</p></div><div class="tier"><b>ask a friend for advice</b><p>ask sb. for advice：向某人征求建议</p></div><div class="tier"><b>as close to perfect condition as you can imagine</b><p>as … as you can imagine：尽可能接近完美</p></div><div class="tier"><b>keep her body frozen until she was found</b><p>keep + 宾语 + 形容词；until 直到……为止</p></div><div class="tier"><b>the sequence of events that led to her death</b><p>lead to：导致；that 引导定语从句</p></div><div class="tier"><b>in detail / in danger / in fact</b><p>in + 名词短语：详细地 / 在危险中 / 事实上</p></div>
+<h3>终极自查（12 题）</h3><div id="final"></div></section>
+</main>
+<div id="popup"><button class="close" onclick="document.getElementById('popup').style.display='none'">✕</button>
+<b id="popWord"></b><div id="popGloss"></div><div id="popFam" class="fam"></div><div id="popEx" class="ex"></div>
+<button class="speak" id="popAudio">🔊 发音</button></div>
+<footer>LumiStone语言学苑出品<br>语言之中，遇见文化根脉 · Where Language Meets Heritage</footer>
+<script>
+const DATA={"mainIdea": [{"q": "Paragraph A is mainly about ___ .", "opts": [{"t": "two boys find a strange animal in the ice, but it disappears", "ok": 1}, {"t": "scientists study a baby mammoth in Japan"}, {"t": "mammoths became extinct 4,000 years ago"}, {"t": "a store owner buys a mammoth"}], "note": ""}, {"q": "What does paragraph B mainly tell us?", "opts": [{"t": "The body is found again and taken to a museum", "ok": 1}, {"t": "Lyuba fell near a muddy river"}, {"t": "Mammoths had long, curved tusks"}, {"t": "Scientists study Lyuba's teeth"}], "note": ""}, {"q": "Paragraph C is mainly about ___ .", "opts": [{"t": "what scientists learned from studying Lyuba", "ok": 1}, {"t": "how Yuri's cousin sold the body"}, {"t": "why dogs ate part of the tail"}, {"t": "where reindeer herders live"}], "note": ""}], "cards": [["disappear", "v. 消失", "the body had disappeared 尸体不见了"], ["further", "adj. 进一步的", "further studies 进一步的研究"], ["imagine", "v. 想象", "as you can imagine 正如你能想象的"], ["in detail", "详细地", "study it in detail 详细研究它"], ["nearby", "adj. 附近的", "a nearby town 附近的小镇"], ["owner", "n. 主人；店主", "the store owner 店主"], ["perfect", "adj. 完美的", "perfect condition 完美的状态"], ["store", "n. 商店", "leaning against a store 靠在商店旁"], ["mammoth", "n. 猛犸象", "a baby mammoth 一只小猛犸象"], ["extinct", "adj. 灭绝的", "became extinct 灭绝了"], ["tusk", "n. 长牙；獠牙", "teeth and tusks 牙齿和长牙"], ["herder", "n. 牧人", "a reindeer herder 驯鹿牧人"], ["advice", "n. 建议", "ask for advice 征求建议"], ["condition", "n. 状态；状况", "in perfect condition 保存完好"], ["frozen", "adj. 冻结的", "keep her body frozen 保持冻结"], ["museum", "n. 博物馆", "taken to a museum 被送到博物馆"], ["helicopter", "n. 直升机", "by helicopter 乘直升机"], ["female", "adj. 雌性的", "反义词 male 雄性的"]], "vocab1": [{"q": "But when Yuri returned, the body had ___ .", "opts": [{"t": "disappeared", "ok": 1}, {"t": "imagined"}, {"t": "leaned"}, {"t": "frozen"}], "note": ""}, {"q": "Scientists hope that ___ studies will help explain how mammoths lived.", "opts": [{"t": "further", "ok": 1}, {"t": "nearby"}, {"t": "perfect"}, {"t": "female"}], "note": ""}, {"q": "It was as close to perfect condition as you can ___ .", "opts": [{"t": "imagine", "ok": 1}, {"t": "disappear"}, {"t": "lean"}, {"t": "sell"}], "note": ""}, {"q": "Scientists in the Netherlands and Japan studied it ___ .", "opts": [{"t": "in detail", "ok": 1}, {"t": "in danger"}, {"t": "in action"}, {"t": "in fact"}], "note": ""}, {"q": "Yuri found the body leaning against a store in a ___ town.", "opts": [{"t": "nearby", "ok": 1}, {"t": "frozen"}, {"t": "perfect"}, {"t": "female"}], "note": ""}, {"q": "His cousin had sold it to the store ___ .", "opts": [{"t": "owner", "ok": 1}, {"t": "herder"}, {"t": "scientist"}, {"t": "cousin"}], "note": ""}, {"q": "The body was still in almost ___ condition.", "opts": [{"t": "perfect", "ok": 1}, {"t": "nearby"}, {"t": "muddy"}, {"t": "strange"}], "note": ""}, {"q": "The animal's body was leaning against a ___ .", "opts": [{"t": "store", "ok": 1}, {"t": "museum"}, {"t": "river"}, {"t": "helicopter"}], "note": ""}], "vocab2": [{"q": "Lyuba was a baby ___ from the Ice Age.", "opts": [{"t": "mammoth", "ok": 1}, {"t": "elephant"}, {"t": "reindeer"}, {"t": "scientist"}], "note": ""}, {"q": "Scientists want to know why mammoths became ___ .", "opts": [{"t": "extinct", "ok": 1}, {"t": "frozen"}, {"t": "perfect"}, {"t": "nearby"}], "note": ""}, {"q": "Studies of her teeth and ___ showed she was one month old.", "opts": [{"t": "tusks", "ok": 1}, {"t": "tails"}, {"t": "ears"}, {"t": "stores"}], "note": ""}, {"q": "Yuri Khudi was a reindeer ___ .", "opts": [{"t": "herder", "ok": 1}, {"t": "owner"}, {"t": "scientist"}, {"t": "police officer"}], "note": ""}, {"q": "The mud helped keep her body ___ for 40,000 years.", "opts": [{"t": "frozen", "ok": 1}, {"t": "perfect"}, {"t": "female"}, {"t": "nearby"}], "note": ""}, {"q": "The body was taken by helicopter to a ___ .", "opts": [{"t": "museum", "ok": 1}, {"t": "store"}, {"t": "river"}, {"t": "town"}], "note": ""}], "match": [["disappear", "to go away so it can no longer be seen"], ["imagine", "to picture something in your mind"], ["in detail", "very carefully, looking at every part"], ["nearby", "close; not far away"], ["owner", "the person who owns something"], ["perfect", "as good as it can possibly be"]], "rebuild": [[["The strange animal in the ice", "looked like", "it was sleeping."], "look like：看起来像"], [["Their father, a reindeer herder named Yuri Khudi,", "went to ask a friend", "for advice."], "ask sb. for advice：向某人征求建议"], [["Yuri soon found the animal's body", "leaning against a store", "in a nearby town."], "lean against：靠在……上"], [["While he was away,", "his cousin had sold it", "to the store owner."], "while：当……的时候"], [["The body was taken", "by helicopter", "to a museum."], "was taken：被带走（被动语态）"], [["It was female,", "so the scientists named it", "after Yuri's wife."], "name … after …：以……命名"], [["The mud helped keep her body frozen", "until she was found,", "40,000 years later."], "until：直到……为止"]], "reading": [{"q": "Who first saw the strange animal in the ice?", "opts": [{"t": "Kostia Khudi and his brother", "ok": 1}, {"t": "Daniel Fisher and the police"}, {"t": "The store owner and his cousin"}, {"t": "Scientists in Japan"}], "note": ""}, {"q": "Why did Yuri go to see a friend?", "opts": [{"t": "To ask for advice", "ok": 1}, {"t": "To sell the body"}, {"t": "To buy a store"}, {"t": "To study mammoths"}], "note": ""}, {"q": "What happened while Yuri was away?", "opts": [{"t": "His cousin sold the body to a store owner", "ok": 1}, {"t": "Dogs took the body to a museum"}, {"t": "The police found the body in the ice"}, {"t": "Scientists sent the body to Japan"}], "note": ""}, {"q": "What had dogs eaten?", "opts": [{"t": "Part of the tail and ear", "ok": 1}, {"t": "The teeth and tusks"}, {"t": "The whole body"}, {"t": "Part of the store"}], "note": ""}, {"q": "How was the body taken to the museum?", "opts": [{"t": "By helicopter", "ok": 1}, {"t": "By reindeer"}, {"t": "By boat"}, {"t": "It was carried by dogs"}], "note": ""}, {"q": "Why was the baby mammoth named Lyuba?", "opts": [{"t": "It was named after Yuri's wife", "ok": 1}, {"t": "It was named after the town"}, {"t": "It was named after Daniel Fisher"}, {"t": "Lyuba means 'ice' in Siberia"}], "note": ""}, {"q": "To which two places was the mammoth sent from Siberia?", "opts": [{"t": "The Netherlands and Japan", "ok": 1}, {"t": "France and Japan"}, {"t": "The Netherlands and China"}, {"t": "Japan and the United States"}], "note": ""}, {"q": "How old was Lyuba when she died?", "opts": [{"t": "One month old", "ok": 1}, {"t": "Ten years old"}, {"t": "4,000 years old"}, {"t": "40,000 years old"}], "note": ""}, {"q": "Where did Lyuba fall and die?", "opts": [{"t": "Near a muddy river", "ok": 1}, {"t": "In a nearby town"}, {"t": "Inside a museum"}, {"t": "Against a store"}], "note": ""}, {"q": "What do scientists still want to know?", "opts": [{"t": "Why mammoths became extinct", "ok": 1}, {"t": "Who sold the body"}, {"t": "Where the store was"}, {"t": "How old Kostia was"}], "note": ""}], "numbers": [{"q": "Ten — What does this number tell us?", "opts": [{"t": "Kostia Khudi was ten years old", "ok": 1}, {"t": "Lyuba was ten months old"}, {"t": "Ten scientists studied Lyuba"}, {"t": "The body was found ten years later"}], "note": ""}, {"q": "One month — What is true about this time?", "opts": [{"t": "Lyuba was just one month old when she died", "ok": 1}, {"t": "Yuri was away for one month"}, {"t": "The body was in the store for one month"}, {"t": "Scientists studied her for one month"}], "note": ""}, {"q": "40,000 — What does this number mean?", "opts": [{"t": "Lyuba was found 40,000 years after she died", "ok": 1}, {"t": "Mammoths became extinct 40,000 years ago"}, {"t": "40,000 mammoths lived in Siberia"}, {"t": "The body weighed 40,000 kilograms"}], "note": ""}, {"q": "4,000 — What happened about this many years ago?", "opts": [{"t": "Woolly mammoths became extinct", "ok": 1}, {"t": "Lyuba fell near a river"}, {"t": "Kostia found the body"}, {"t": "The museum was built"}], "note": ""}, {"q": "470,000 — What does this number describe?", "opts": [{"t": "About 470,000 elephants are living today", "ok": 1}, {"t": "470,000 mammoths lived in Siberia"}, {"t": "Lyuba's body was 470,000 years old"}, {"t": "470,000 people visited the museum"}], "note": ""}], "order": ["Lyuba falls and dies near a muddy river (40,000 years ago)", "Kostia and his brother find the strange animal in the ice", "Yuri's cousin sells the body to a store owner", "The body is taken by helicopter to a museum", "Scientists study Lyuba in the Netherlands and Japan"], "skill": [{"q": "“The body was taken by helicopter to a museum.” The receiver of the action is ___ .", "opts": [{"t": "the body", "ok": 1}, {"t": "the helicopter"}, {"t": "the museum"}, {"t": "the police"}], "note": ""}, {"q": "“The mammoth was sent to the Netherlands and Japan.” This sentence is ___ .", "opts": [{"t": "passive — the mammoth receives the action", "ok": 1}, {"t": "active — the mammoth does the action"}, {"t": "about the future"}, {"t": "a question"}], "note": ""}, {"q": "“Dogs had eaten part of the tail.” The doer of the action is ___ .", "opts": [{"t": "dogs", "ok": 1}, {"t": "part of the tail"}, {"t": "the ear"}, {"t": "Yuri"}], "note": ""}, {"q": "Which sentence is passive?", "opts": [{"t": "The baby mammoth was named after Yuri's wife.", "ok": 1}, {"t": "Scientists studied it in detail."}, {"t": "Lyuba fell near a muddy river."}, {"t": "Yuri found the body in a nearby town."}], "note": ""}, {"q": "“His cousin had sold it to the store owner.” In passive form, this becomes ___ .", "opts": [{"t": "It had been sold to the store owner.", "ok": 1}, {"t": "It had sold to the store owner."}, {"t": "It was sell to the store owner."}, {"t": "It sells to the store owner."}], "note": ""}, {"q": "“Scientists will study the body further.” In passive form, this becomes ___ .", "opts": [{"t": "The body will be studied further.", "ok": 1}, {"t": "The body will study further."}, {"t": "The body is study further."}, {"t": "The body studied further by will."}], "note": ""}], "speed": [{"q": "How old was Kostia?", "opts": [{"t": "Ten years old", "ok": 1}, {"t": "One month old"}, {"t": "40,000 years old"}, {"t": "Four years old"}], "note": ""}, {"q": "How old was Lyuba when she died?", "opts": [{"t": "One month old", "ok": 1}, {"t": "Ten years old"}, {"t": "4,000 years old"}, {"t": "40,000 years old"}], "note": ""}, {"q": "How many years later was Lyuba found?", "opts": [{"t": "40,000 years", "ok": 1}, {"t": "4,000 years"}, {"t": "470,000 years"}, {"t": "Ten years"}], "note": ""}], "final": [{"q": "The strange animal in the ice looked like it was ___ .", "opts": [{"t": "sleeping", "ok": 1}, {"t": "running"}, {"t": "eating"}, {"t": "hiding"}], "note": ""}, {"q": "Kostia Khudi was ___ years old.", "opts": [{"t": "ten", "ok": 1}, {"t": "one"}, {"t": "forty"}, {"t": "four"}], "note": ""}, {"q": "Yuri went to ask a friend for ___ .", "opts": [{"t": "advice", "ok": 1}, {"t": "money"}, {"t": "food"}, {"t": "a helicopter"}], "note": ""}, {"q": "When Yuri returned, the body had ___ .", "opts": [{"t": "disappeared", "ok": 1}, {"t": "imagined"}, {"t": "leaned"}, {"t": "frozen"}], "note": ""}, {"q": "The body was leaning against a ___ in a nearby town.", "opts": [{"t": "store", "ok": 1}, {"t": "museum"}, {"t": "river"}, {"t": "school"}], "note": ""}, {"q": "Dogs had eaten part of the ___ and ear.", "opts": [{"t": "tail", "ok": 1}, {"t": "tusk"}, {"t": "tooth"}, {"t": "hair"}], "note": ""}, {"q": "The body was taken by ___ to a museum.", "opts": [{"t": "helicopter", "ok": 1}, {"t": "reindeer"}, {"t": "boat"}, {"t": "train"}], "note": ""}, {"q": "The scientists named the mammoth after Yuri's ___ .", "opts": [{"t": "wife", "ok": 1}, {"t": "cousin"}, {"t": "brother"}, {"t": "friend"}], "note": ""}, {"q": "Scientists studied Lyuba ___ in the Netherlands and Japan.", "opts": [{"t": "in detail", "ok": 1}, {"t": "in danger"}, {"t": "in action"}, {"t": "in fact"}], "note": ""}, {"q": "Lyuba was just ___ old when she died.", "opts": [{"t": "one month", "ok": 1}, {"t": "ten years"}, {"t": "one year"}, {"t": "40,000 years"}], "note": ""}, {"q": "The mud helped keep her body ___ .", "opts": [{"t": "frozen", "ok": 1}, {"t": "perfect"}, {"t": "female"}, {"t": "nearby"}], "note": ""}, {"q": "“The body was taken to a museum” is a ___ sentence.", "opts": [{"t": "passive", "ok": 1}, {"t": "active"}, {"t": "future"}, {"t": "question"}], "note": ""}], "listen": [{"audio": "s_a4", "q": "What happened when the father came back?", "opts": [{"t": "The body was no longer there.", "ok": 1}, {"t": "The body was in a museum."}, {"t": "The dogs were sleeping."}, {"t": "The store was closed."}]}, {"audio": "s_b2", "q": "What did the cousin do?", "opts": [{"t": "He sold the body to a store owner.", "ok": 1}, {"t": "He took the body to Japan."}, {"t": "He asked a friend for advice."}, {"t": "He studied the teeth and tusks."}]}, {"audio": "s_b6", "q": "How did the body travel to the museum?", "opts": [{"t": "By helicopter.", "ok": 1}, {"t": "By reindeer."}, {"t": "By boat."}, {"t": "On foot."}]}, {"audio": "s_c3", "q": "How old was Lyuba when she died?", "opts": [{"t": "One month old.", "ok": 1}, {"t": "Ten years old."}, {"t": "One year old."}, {"t": "Four thousand years old."}]}, {"audio": "s_c6", "q": "How long was Lyuba's body frozen before she was found?", "opts": [{"t": "40,000 years.", "ok": 1}, {"t": "4,000 years."}, {"t": "400 years."}, {"t": "40 years."}]}], "examples": {"disappear": "When Yuri returned, the body had disappeared.", "further": "Scientists hope further studies will explain how mammoths lived.", "imagine": "It was as close to perfect as you can imagine.", "in detail": "Scientists studied the mammoth in detail.", "nearby": "Yuri found the body in a nearby town.", "owner": "His cousin had sold it to the store owner.", "perfect": "The body was in almost perfect condition.", "store": "The body was leaning against a store.", "mammoth": "Lyuba was a baby mammoth from the Ice Age.", "extinct": "Scientists want to know why mammoths became extinct.", "tusk": "Studies of her teeth and tusks showed her age.", "herder": "Yuri Khudi was a reindeer herder.", "advice": "He went to ask a friend for advice.", "condition": "The body was still in almost perfect condition.", "frozen": "The mud helped keep her body frozen.", "museum": "The body was taken by helicopter to a museum.", "helicopter": "The police helped take the body by helicopter.", "female": "The baby mammoth was female."}};
+window.__posLog=[];  /* QC: correct-option position per render */
+function shuffle(a){a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]];}return a;}
+const KEY='ref11a_stars';
+let stars=new Set(JSON.parse(localStorage.getItem(KEY)||'[]'));
+function award(id){if(!stars.has(id)){stars.add(id);localStorage.setItem(KEY,JSON.stringify([...stars]));document.getElementById('starCount').textContent=stars.size;}}
+document.getElementById('starCount').textContent=stars.size;
+let curAudio=null;
+function play(name){if(curAudio)curAudio.pause();curAudio=new Audio('assets/audio/'+name+'.mp3');curAudio.play().catch(()=>{});}
+document.addEventListener('click',e=>{
+  const s=e.target.closest('[data-audio]');
+  if(s&&!e.target.closest('button.w')){play(s.dataset.audio);
+    if(s.classList.contains('sent')){document.querySelectorAll('.sent.playing').forEach(x=>x.classList.remove('playing'));s.classList.add('playing');}}
+  const w=e.target.closest('button.w');
+  if(w){const p=document.getElementById('popup');p.style.display='block';
+    document.getElementById('popWord').textContent=w.dataset.lemma;
+    document.getElementById('popGloss').textContent=w.dataset.gloss;
+    document.getElementById('popFam').textContent=w.dataset.fam||'';
+    const ex=DATA.examples[w.dataset.lemma];
+    document.getElementById('popEx').textContent=ex||'';
+    document.getElementById('popAudio').onclick=()=>play('w_'+w.dataset.lemma.replace(/ /g,'_'));
+    play('w_'+w.dataset.lemma.replace(/ /g,'_'));}
+});
+window.showMode=function(id,btn){document.querySelectorAll('section.mode').forEach(s=>s.classList.remove('on'));
+  document.querySelectorAll('nav button').forEach(x=>x.classList.remove('on'));
+  document.getElementById(id).classList.add('on');if(btn)btn.classList.add('on');window.scrollTo(0,0);};
+window.addEventListener('error',function(e){var d=document.getElementById('diag');
+  if(d){d.style.display='block';d.style.background='#ffe3e3';d.textContent='程序出错：'+e.message+' 请截图发给老师。';}});
+/* ---- generic choice renderer: options shuffled EVERY render ---- */
+function renderChoice(box,q,starId,onDone){
+  const opts=shuffle(q.opts);
+  window.__posLog.push(opts.findIndex(o=>o.ok));
+  const wrap=document.createElement('div');
+  const qt=document.createElement('div');qt.className='q';qt.textContent=q.q;wrap.appendChild(qt);
+  const fb=document.createElement('div');fb.className='fb';
+  let done=false;
+  opts.forEach(o=>{const b=document.createElement('button');b.className='opt';b.textContent=o.t;
+    b.onclick=()=>{if(done)return;
+      if(o.ok){done=true;b.classList.add('right');fb.textContent='✅ 答对了！'+(q.note||'');play('fb_yes');award(starId);if(onDone)onDone(true);}
+      else{b.classList.add('wrong');fb.textContent='❌ 再想想';play('fb_try');}};
+    wrap.appendChild(b);});
+  wrap.appendChild(fb);box.appendChild(wrap);return wrap;
+}
+function renderQuiz(boxId,qs,prefix,shuffleQs=true){
+  const box=document.getElementById(boxId);
+  const order=shuffleQs?shuffle(qs.map((q,i)=>[q,i])):qs.map((q,i)=>[q,i]);
+  order.forEach(([q,i])=>renderChoice(box,q,prefix+i));
+}
+document.querySelectorAll('[data-check]').forEach((el,i)=>renderChoice(el,DATA.mainIdea[i],'mi'+i));
+renderQuiz('vocab1',DATA.vocab1,'v1_');
+renderQuiz('vocab2',DATA.vocab2,'v2_');
+renderQuiz('reading',DATA.reading,'r_');
+renderQuiz('numbers',DATA.numbers,'n_');
+renderQuiz('skill',DATA.skill,'sk_',false);
+renderQuiz('final',DATA.final,'f_');
+
+/* matching: definitions shuffled */
+(function(){
+  const box=document.getElementById('match');
+  const defs=shuffle(DATA.match.map((m,i)=>({d:m[1],i})));
+  window.__posLog.push(-1);
+  let sel=null;const solved=new Set();
+  const wrow=document.createElement('div'),drow=document.createElement('div');
+  DATA.match.forEach((m,i)=>{const c=document.createElement('button');c.className='chip';c.textContent=m[0];
+    c.onclick=()=>{if(solved.has(i))return;sel=i;wrow.querySelectorAll('.chip').forEach(x=>x.classList.remove('sel'));c.classList.add('sel');};
+    wrow.appendChild(c);});
+  defs.forEach(o=>{const b=document.createElement('button');b.className='opt';b.textContent=o.d;
+    b.onclick=()=>{if(sel===null||solved.has(o.i))return;
+      if(sel===o.i){solved.add(o.i);b.classList.add('right');award('m_'+o.i);play('fb_yes');
+        wrow.children[o.i].classList.add('used');sel=null;}
+      else{b.classList.add('wrong');play('fb_try');setTimeout(()=>b.classList.remove('wrong'),700);}};
+    drow.appendChild(b);});
+  box.appendChild(wrow);box.appendChild(drow);
+})();
+
+/* sentence rebuild: chips shuffled */
+(function(){
+  const box=document.getElementById('rebuild');
+  DATA.rebuild.forEach((item,idx)=>{
+    const [chunks,note]=item;
+    const wrap=document.createElement('div');wrap.className='card';
+    wrap.innerHTML='<div class="q">第 '+(idx+1)+' 句</div>';
+    const slot=document.createElement('div');slot.className='slot';
+    const pool=document.createElement('div');const fb=document.createElement('div');fb.className='fb';
+    let picked=[];
+    shuffle(chunks).forEach(c=>{const b=document.createElement('button');b.className='chip';b.textContent=c;
+      b.onclick=()=>{picked.push(c);b.classList.add('used');slot.textContent=picked.join(' ');
+        if(picked.length===chunks.length){
+          if(picked.join('|')===chunks.join('|')){fb.textContent='✅ 拼对了！'+note;play('fb_yes');award('rb'+idx);}
+          else{fb.textContent='❌ 顺序不对，已重置，再试一次';play('fb_try');
+            picked=[];slot.textContent='';pool.querySelectorAll('.chip').forEach(x=>x.classList.remove('used'));}}};
+      pool.appendChild(b);});
+    const reset=document.createElement('button');reset.className='act';reset.textContent='重来';
+    reset.onclick=()=>{picked=[];slot.textContent='';pool.querySelectorAll('.chip').forEach(x=>x.classList.remove('used'));};
+    wrap.appendChild(slot);wrap.appendChild(pool);wrap.appendChild(reset);wrap.appendChild(fb);
+    box.appendChild(wrap);
+  });
+})();
+
+/* ordering challenge: events shuffled */
+(function(){
+  const box=document.getElementById('order');
+  const fb=document.createElement('div');fb.className='fb';
+  let next=0;
+  shuffle(DATA.order.map((t,i)=>({t,i}))).forEach(o=>{
+    const b=document.createElement('button');b.className='opt';b.textContent=o.t;
+    b.onclick=()=>{if(o.i===next){b.classList.add('right');next++;
+        if(next===DATA.order.length){fb.textContent='✅ 顺序全对！';play('fb_done');
+          award('ord1');award('ord2');award('ord3');}}
+      else{b.classList.add('wrong');fb.textContent='❌ 顺序不对，从头再来';play('fb_try');
+        next=0;box.querySelectorAll('.opt').forEach(x=>x.classList.remove('right','wrong'));}};
+    box.appendChild(b);});
+  box.appendChild(fb);
+})();
+
+
+/* listening: options locked until audio ends; Next appears after correct */
+(function(){
+  const box=document.getElementById('listen');
+  let idx=0;
+  function render(){
+    box.innerHTML='';
+    if(idx>=DATA.listen.length){
+      box.innerHTML='<div class="fb">🎉 听力挑战完成！</div>';play('fb_done');return;}
+    const item=DATA.listen[idx];
+    const wrap=document.createElement('div');wrap.className='card';
+    const qt=document.createElement('div');qt.className='q';
+    qt.textContent='第 '+(idx+1)+' / '+DATA.listen.length+' 题：'+item.q;
+    const playBtn=document.createElement('button');playBtn.className='act';
+    playBtn.textContent='▶ 播放音频';
+    const fb=document.createElement('div');fb.className='fb';
+    const opts=shuffle(item.opts);
+    window.__posLog.push(opts.findIndex(o=>o.ok));
+    const btns=[];
+    let unlocked=false,done=false;
+    playBtn.onclick=()=>{
+      if(curAudio)curAudio.pause();
+      curAudio=new Audio('assets/audio/'+item.audio+'.mp3');
+      playBtn.textContent='🔊 播放中…';
+      curAudio.onended=()=>{unlocked=true;playBtn.textContent='▶ 再听一次';
+        btns.forEach(b=>b.disabled=false);};
+      curAudio.play().catch(()=>{unlocked=true;btns.forEach(b=>b.disabled=false);});
+    };
+    wrap.appendChild(qt);wrap.appendChild(playBtn);
+    opts.forEach(o=>{const b=document.createElement('button');b.className='opt';
+      b.textContent=o.t;b.disabled=true;
+      b.onclick=()=>{if(!unlocked||done)return;
+        if(o.ok){done=true;b.classList.add('right');fb.textContent='✅ 答对了！';
+          play('fb_yes');award('li'+idx);
+          const nx=document.createElement('button');nx.className='act';
+          nx.textContent=idx===DATA.listen.length-1?'完成':'下一题';
+          nx.onclick=()=>{idx++;render();};wrap.appendChild(nx);}
+        else{b.classList.add('wrong');fb.textContent='❌ 再听一次，想一想';play('fb_try');}};
+      btns.push(b);wrap.appendChild(b);});
+    wrap.appendChild(fb);box.appendChild(wrap);
+  }
+  render();
+})();
+
+/* speed challenge: 10s timer, options shuffled */
+(function(){
+  const box=document.getElementById('speed');
+  DATA.speed.forEach((q,i)=>{
+    const start=document.createElement('button');start.className='act';
+    start.textContent='开始第 '+(i+1)+' 题（10 秒）';
+    const holder=document.createElement('div');
+    start.onclick=()=>{start.remove();
+      const t=document.createElement('div');t.className='timer';let left=10;t.textContent='⏱ '+left;
+      holder.appendChild(t);
+      const iv=setInterval(()=>{left--;t.textContent='⏱ '+left;
+        if(left<=0){clearInterval(iv);t.textContent='⏱ 时间到！再点一次重来';
+          holder.querySelectorAll('.opt').forEach(b=>b.disabled=true);}},1000);
+      renderChoice(holder,q,'sp'+i,()=>clearInterval(iv));};
+    box.appendChild(start);box.appendChild(holder);
+  });
+})();
+var _d=document.getElementById('diag');if(_d)_d.style.display='none';
+</script></body></html>

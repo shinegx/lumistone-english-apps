@@ -1,0 +1,17 @@
+{
+ "renders": 40,
+ "samples": 2040,
+ "counts": {
+  "0": 469,
+  "1": 545,
+  "2": 507,
+  "3": 519
+ },
+ "percent": {
+  "0": 23.0,
+  "1": 26.7,
+  "2": 24.9,
+  "3": 25.4
+ },
+ "note": "correct-option index per choice render, 40 fresh page loads"
+}
