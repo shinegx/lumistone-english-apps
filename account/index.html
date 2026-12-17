@@ -8,7 +8,7 @@
   * { box-sizing: border-box; margin: 0; padding: 0; }
   body { font-family: -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif; background: linear-gradient(rgba(253,246,227,.45), rgba(232,244,255,.78) 55%, rgba(253,246,227,.92)), url("toronto-bg.jpg") center top / auto 360px no-repeat fixed, #e8f4ff; min-height: 100vh; padding: 24px 16px 40px; color: #243447; }
   .langbar { max-width: 480px; margin: 0 auto 6px; text-align: right; }
-  .langbtn { border: 2px solid rgba(255,255,255,.9); background: rgba(255,255,255,.85); border-radius: 999px; padding: 6px 14px; font-size: 14px; font-weight: 700; color: #243447; cursor: pointer; box-shadow: 0 2px 8px rgba(36,52,71,.15); }
+  .langbtn { background: rgba(11,42,91,.88); color: #fff; border: 1px solid rgba(255,201,60,.9); border-radius: 999px; padding: 6px 16px; font-size: 14px; font-weight: 800; cursor: pointer; box-shadow: 0 4px 14px rgba(11,42,91,.35); }
   .head { text-shadow: 0 1px 10px rgba(255,255,255,.9); }
   .wrap { max-width: 480px; margin: 0 auto; }
   .head { text-align: center; margin-bottom: 20px; }
@@ -47,7 +47,7 @@
 </style>
 </head>
 <body>
-<div class="langbar"><button class="langbtn" id="langBtn" type="button">EN</button></div>
+<div class="langbar"><button class="langbtn" id="langBtn" type="button">中文 | EN</button></div>
 <div class="wrap">
   <div class="head">
     <img src="mascot.png" alt="小光石">
@@ -128,7 +128,7 @@
     document.title = t("docTitle");
     document.querySelectorAll("[data-i18n]").forEach(function(el){ var k=el.getAttribute("data-i18n"); if(k==="footer") el.innerHTML=t(k); else el.textContent=t(k); });
     document.querySelectorAll("[data-i18n-ph]").forEach(function(el){ el.placeholder = t(el.getAttribute("data-i18n-ph")); });
-    $("langBtn").textContent = lang === "en" ? "中文" : "EN";
+    $("langBtn").textContent = "中文 | EN";
     $("submitBtn").textContent = mode === "login" ? t("login") : t("register");
     localStorage.setItem("lumi-lang", lang);
   }
