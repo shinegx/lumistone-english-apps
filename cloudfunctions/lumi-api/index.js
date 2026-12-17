@@ -67,7 +67,7 @@ exports.main = async (event) => {
   } catch (e) {}
   const headers = event.headers || {};
   const auth = headers.authorization || headers.Authorization || "";
-  body.token = auth.replace(/^Bearer\s+/i, "");
+  if (auth) body.token = auth.replace(/^Bearer\s+/i, "");
   const result = await api.handle(body);
   return {
     statusCode: 200,
