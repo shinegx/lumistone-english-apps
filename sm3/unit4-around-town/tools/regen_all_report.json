@@ -1,0 +1,44 @@
+{
+ "w_shop": {
+  "text": "shop",
+  "tts_text": "shop",
+  "speed": 0.85,
+  "gain_db": -1.5
+ },
+ "w_market": {
+  "text": "market",
+  "tts_text": "market",
+  "speed": 0.85,
+  "gain_db": -2.26
+ },
+ "t_bread": {
+  "text": "bread",
+  "tts_text": "bread",
+  "speed": 0.85,
+  "gain_db": -1.13
+ },
+ "t_money": {
+  "text": "money",
+  "tts_text": "money",
+  "speed": 0.85,
+  "gain_db": -1.46
+ },
+ "t_shop": {
+  "text": "shop",
+  "tts_text": "shop",
+  "speed": 0.85,
+  "copied_from": "w_shop.mp3"
+ },
+ "t_watch": {
+  "text": "watch",
+  "tts_text": "watch",
+  "speed": 0.85,
+  "gain_db": -1.53
+ },
+ "zo_8_2": {
+  "text": "market",
+  "tts_text": "market",
+  "speed": 0.85,
+  "copied_from": "w_market.mp3"
+ }
+}
