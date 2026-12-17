@@ -32,6 +32,14 @@ function verifyToken(secret, token) {
   } catch (e) { return null; }
 }
 function normPhone(p) { return String(p || "").replace(/[\s-]/g, ""); }
+// 区号上线前注册的账号存的是裸号码（无 +86/+1），登录/查重时一并匹配，避免老家长被锁在门外。
+function phoneVariants(phone) {
+  const out = [phone];
+  for (const cc of ["86", "60", "65", "1"]) {
+    if (phone.indexOf("+" + cc) === 0) { out.push(phone.slice(cc.length + 1)); break; }
+  }
+  return out;
+}
 
 // db 适配层接口：
 //   getUser(phone) / addUser(doc) / getBooks(phone) / addEntitlement(phone, book)
@@ -54,17 +62,20 @@ function createApi(db, secret) {
           if (!studentCn) return err("请填写学生中文姓名");
           if (!studentEn) return err("请填写学生英文姓名");
           if (!className) return err("请填写班级 / 课程");
-          if (await db.getUser(phone)) return err("该手机号已注册，请直接登录");
+          for (const v of phoneVariants(phone)) {
+            if (await db.getUser(v)) return err("该手机号已注册，请直接登录");
+          }
           const salt = crypto.randomBytes(16).toString("hex");
           await db.addUser({ phone, salt, hash: hashPassword(req.password, salt), studentCn, studentEn, className, createdAt: Date.now() });
           return { ok: true, token: signToken(secret, phone), phone };
         }
         if (action === "login") {
           const phone = normPhone(req.phone);
-          const user = await db.getUser(phone);
+          let user = null;
+          for (const v of phoneVariants(phone)) { user = await db.getUser(v); if (user) break; }
           if (!user) return err("该手机号尚未注册，请先注册");
           if (hashPassword(req.password || "", user.salt) !== user.hash) return err("密码不正确");
-          return { ok: true, token: signToken(secret, phone), phone };
+          return { ok: true, token: signToken(secret, user.phone), phone: user.phone };
         }
 
         const phone = verifyToken(secret, req.token);

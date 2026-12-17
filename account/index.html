@@ -22,6 +22,10 @@
   label { display: block; font-size: 14px; font-weight: 700; margin: 14px 0 6px; }
   input { width: 100%; padding: 13px 14px; border: 2px solid #e3ebf5; border-radius: 12px; font-size: 17px; outline: none; }
   input:focus { border-color: #ffb703; }
+  .phone-row { display: flex; gap: 8px; }
+  .phone-row select { flex: 0 0 204px; width: 204px; padding: 13px 4px; border: 2px solid #e3ebf5; border-radius: 12px; font-size: 13px; font-weight: 700; color: #0b2a5b; background: #fff8e6; outline: none; }
+  .phone-row select:focus { border-color: #ffb703; }
+  .phone-row input { flex: 1 1 auto; min-width: 0; padding: 13px 6px; font-size: 14px; letter-spacing: 0; }
   .btn { width: 100%; margin-top: 20px; padding: 14px; border: none; border-radius: 14px; background: #ffb703; color: #5a3d00; font-size: 17px; font-weight: 800; cursor: pointer; }
   .btn:active { transform: scale(.98); }
   .btn:disabled { opacity: .55; }
@@ -64,7 +68,15 @@
       <button class="tab" id="tabRegister" type="button" data-i18n="registerTab">注册新账号</button>
     </div>
     <label for="phone" data-i18n="phone">家长手机号</label>
-    <input id="phone" type="tel" inputmode="tel" autocomplete="username" data-i18n-ph="phonePh" placeholder="请输入手机号">
+    <div class="phone-row">
+      <select id="countryCode" aria-label="国家区号 / Country code">
+        <option value="86" selected>+86 中国</option>
+        <option value="1">+1 加拿大/美国 Canada/US</option>
+        <option value="60">+60 马来西亚</option>
+        <option value="65">+65 新加坡</option>
+      </select>
+      <input id="phone" type="tel" inputmode="tel" autocomplete="username" placeholder="请输入11位手机号">
+    </div>
     <label for="password" data-i18n="password">密码</label>
     <input id="password" type="password" autocomplete="current-password" data-i18n-ph="passwordPh" placeholder="请输入密码">
     <div id="regFields" class="hidden">
@@ -112,7 +124,7 @@
   var $ = function (id) { return document.getElementById(id); };
   var I18N = {
     zh: { title:"我的课程", sub:"LumiStone 光石语言学苑 · 加拿大多伦多", slogan:"语言之中，遇见文化根脉", login:"登录", registerTab:"注册新账号", register:"注册并登录",
-      phone:"家长手机号", phonePh:"请输入手机号", password:"密码", passwordPh:"请输入密码", studentCn:"学生中文姓名", studentCnPh:"例如：王小明", studentEn:"学生英文姓名", studentEnPh:"例如：Ming Wang", className:"班级 / 课程", classNamePh:"例如：Super Minds 2", needStudent:"请填写学生中英文姓名和班级 / 课程",
+      phone:"家长手机号", cc86:"+86 中国", cc1:"+1 加拿大/美国 Canada/US", cc60:"+60 马来西亚", cc65:"+65 新加坡", phonePh86:"请输入11位手机号", phonePh1:"请输入10位手机号", phonePh60:"请输入9-10位手机号（不带首位0）", phonePh65:"请输入8位手机号", badPhone86:"请输入正确的11位中国手机号", badPhone1:"请输入正确的10位加拿大/美国手机号", badPhone60:"请输入正确的马来西亚手机号（9-10位，不带首位0）", badPhone65:"请输入正确的8位新加坡手机号", password:"密码", passwordPh:"请输入密码", studentCn:"学生中文姓名", studentCnPh:"例如：王小明", studentEn:"学生英文姓名", studentEnPh:"例如：Ming Wang", className:"班级 / 课程", classNamePh:"例如：Super Minds 2", needStudent:"请填写学生中英文姓名和班级 / 课程",
       hint:"登录一次即可，之后打开本页自动进入我的课程。忘记密码请联系老师人工重置。",
       logout:"退出登录", redeemTitle:"激活新课程", redeemDesc:"购买后老师会发激活码，输入后课程会出现在这里。",
       code:"激活码", codePh:"例如 LUMI-XXXX-XXXX", redeemBtn:"激活", footer:"LumiStone语言学苑出品 · 加拿大多伦多<br>© 2026 LumiStone Language Academy. All rights reserved.<br><a href='https://lumistone.ca' target='_blank' rel='noopener' style='color:#1a73e8;text-decoration:none;font-weight:700;'>lumistone.ca</a>",
@@ -121,7 +133,7 @@
       empty:"你的课程还没有开通。购买后输入老师发的激活码，课程就会出现在这里。",
       redeemOk:function(n){return "激活成功：" + n + " 已加入你的课程";}, docTitle:"我的课程 · LumiStone" },
     en: { title:"My Courses", sub:"LumiStone Language Academy · Toronto, Canada", slogan:"Where Language Meets Heritage", login:"Sign In", registerTab:"Create Account", register:"Register & Sign In",
-      phone:"Parent Mobile Number", phonePh:"Enter your mobile number", password:"Password", passwordPh:"Enter your password", studentCn:"Student Chinese Name", studentCnPh:"e.g. 王小明", studentEn:"Student English Name", studentEnPh:"e.g. Ming Wang", className:"Class / Course", classNamePh:"e.g. Super Minds 2", needStudent:"Please enter the student Chinese name, English name and class / course",
+      phone:"Parent Mobile Number", cc86:"+86 China", cc1:"+1 加拿大/美国 Canada/US", cc60:"+60 Malaysia", cc65:"+65 Singapore", phonePh86:"11-digit mobile number", phonePh1:"10-digit mobile number", phonePh60:"9-10 digit mobile (no leading 0)", phonePh65:"8-digit mobile number", badPhone86:"Please enter a valid 11-digit China mobile number", badPhone1:"Please enter a valid 10-digit Canada / US mobile number", badPhone60:"Please enter a valid Malaysia mobile number (9-10 digits, no leading 0)", badPhone65:"Please enter a valid 8-digit Singapore mobile number", password:"Password", passwordPh:"Enter your password", studentCn:"Student Chinese Name", studentCnPh:"e.g. 王小明", studentEn:"Student English Name", studentEnPh:"e.g. Ming Wang", className:"Class / Course", classNamePh:"e.g. Super Minds 2", needStudent:"Please enter the student Chinese name, English name and class / course",
       hint:"Sign in once and this page will open your courses automatically. Forgot your password? Contact your teacher to reset it.",
       logout:"Sign Out", redeemTitle:"Activate a New Course", redeemDesc:"After purchase, your teacher will send an activation code. Enter it here and the course will appear above.",
       code:"Activation Code", codePh:"e.g. LUMI-XXXX-XXXX", redeemBtn:"Activate", footer:"By LumiStone Language Academy · Toronto, Canada<br>© 2026 LumiStone Language Academy. All rights reserved.<br><a href='https://lumistone.ca' target='_blank' rel='noopener' style='color:#1a73e8;text-decoration:none;font-weight:700;'>lumistone.ca</a>",
@@ -139,6 +151,12 @@
     document.querySelectorAll("[data-i18n]").forEach(function(el){ var k=el.getAttribute("data-i18n"); if(k==="footer") el.innerHTML=t(k); else el.textContent=t(k); });
     document.querySelectorAll("[data-i18n-ph]").forEach(function(el){ el.placeholder = t(el.getAttribute("data-i18n-ph")); });
     $("langBtn").textContent = "中文 | EN";
+    var ccSel = $("countryCode");
+    ccSel.options[0].textContent = t("cc86");
+    ccSel.options[1].textContent = t("cc1");
+    ccSel.options[2].textContent = t("cc60");
+    ccSel.options[3].textContent = t("cc65");
+    $("phone").placeholder = t("phonePh" + ccSel.value);
     $("submitBtn").textContent = mode === "login" ? t("login") : t("register");
     localStorage.setItem("lumi-lang", lang);
   }
@@ -176,18 +194,24 @@
   $("tabRegister").onclick = function () { setMode("register"); };
 
   $("submitBtn").onclick = function () {
-    var phone = $("phone").value.replace(/[\s-]/g, "");
+    var cc = $("countryCode").value;
+    var digits = $("phone").value.replace(/[\s\-()]/g, "");
+    if (digits.indexOf("+" + cc) === 0) digits = digits.slice(cc.length + 1);
+    else if (digits.charAt(0) === "+") digits = digits.slice(1);
+    if (cc === "60" && digits.charAt(0) === "0") digits = digits.slice(1);
+    var lenOk = cc === "86" ? /^\d{11}$/ : cc === "1" ? /^\d{10}$/ : cc === "60" ? /^\d{9,10}$/ : /^\d{8}$/;
+    if (!lenOk.test(digits)) return showMsg("authMsg", t("badPhone" + cc), "err");
+    var phone = "+" + cc + digits;
     var pw = $("password").value;
-    if (!/^\+?\d{7,15}$/.test(phone)) return showMsg("authMsg", t("badPhone"), "err");
     if (pw.length < 6) return showMsg("authMsg", t("badPw"), "err");
-    var btn = $("submitBtn");
-    btn.disabled = true;
-    btn.textContent = t("wait");
     var extra = null;
     if (mode === "register") {
       extra = { studentCn: $("studentCn").value.trim(), studentEn: $("studentEn").value.trim(), className: $("className").value.trim() };
       if (!extra.studentCn || !extra.studentEn || !extra.className) return showMsg("authMsg", t("needStudent"), "err");
     }
+    var btn = $("submitBtn");
+    btn.disabled = true;
+    btn.textContent = t("wait");
     var fn = mode === "login" ? LumiAccount.login : LumiAccount.register;
     fn(phone, pw, extra).then(function () {
       enterCourses();
@@ -263,6 +287,14 @@
     });
   }
 
+  var savedCc = "";
+  try { savedCc = localStorage.getItem("lumi-cc") || ""; } catch (e) {}
+  if (["86","1","60","65"].indexOf(savedCc) >= 0) $("countryCode").value = savedCc;
+  $("countryCode").onchange = function () {
+    try { localStorage.setItem("lumi-cc", $("countryCode").value); } catch (e) {}
+    $("phone").placeholder = t("phonePh" + $("countryCode").value);
+    showMsg("authMsg", "", "");
+  };
   applyLang();
   if (LumiAccount.isLoggedIn()) enterCourses();
 })();
