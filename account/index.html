@@ -44,6 +44,7 @@
   .redeem input { text-transform: uppercase; letter-spacing: 1px; text-align: center; font-weight: 700; }
   footer { text-align: center; color: #8a99ad; font-size: 13px; margin-top: 28px; line-height: 1.8; }
   .hidden { display: none !important; }
+  .slogan { color: #0b2a5b; font-size: 16px; font-weight: 800; letter-spacing: 3px; margin: 12px 0 0; text-shadow: 0 1px 0 rgba(255,255,255,.9); }
 </style>
 </head>
 <body>
@@ -53,6 +54,7 @@
     <img src="mascot.png" alt="小光石">
     <h1 data-i18n="title">我的课程</h1>
     <p class="sub" data-i18n="sub">LumiStone 光石语言学苑 · 加拿大多伦多</p>
+    <p class="slogan" data-i18n="slogan">语言之中，遇见文化根脉</p>
   </div>
 
   <!-- 登录 / 注册 -->
@@ -101,7 +103,7 @@
   var mode = "login";
   var $ = function (id) { return document.getElementById(id); };
   var I18N = {
-    zh: { title:"我的课程", sub:"LumiStone 光石语言学苑 · 加拿大多伦多", login:"登录", registerTab:"注册新账号", register:"注册并登录",
+    zh: { title:"我的课程", sub:"LumiStone 光石语言学苑 · 加拿大多伦多", slogan:"语言之中，遇见文化根脉", login:"登录", registerTab:"注册新账号", register:"注册并登录",
       phone:"家长手机号", phonePh:"请输入手机号", password:"密码", passwordPh:"请输入密码",
       hint:"登录一次即可，之后打开本页自动进入我的课程。忘记密码请联系老师人工重置。",
       logout:"退出登录", redeemTitle:"激活新课程", redeemDesc:"购买后老师会发激活码，输入后课程会出现在这里。",
@@ -110,7 +112,7 @@
       expired:"登录已过期，请重新登录", who:"家长账号 ", go:"进入 →",
       empty:"你的课程还没有开通。购买后输入老师发的激活码，课程就会出现在这里。",
       redeemOk:function(n){return "激活成功：" + n + " 已加入你的课程";}, docTitle:"我的课程 · LumiStone" },
-    en: { title:"My Courses", sub:"LumiStone Language Academy · Toronto, Canada", login:"Sign In", registerTab:"Create Account", register:"Register & Sign In",
+    en: { title:"My Courses", sub:"LumiStone Language Academy · Toronto, Canada", slogan:"Where Language Meets Heritage", login:"Sign In", registerTab:"Create Account", register:"Register & Sign In",
       phone:"Parent Mobile Number", phonePh:"Enter your mobile number", password:"Password", passwordPh:"Enter your password",
       hint:"Sign in once and this page will open your courses automatically. Forgot your password? Contact your teacher to reset it.",
       logout:"Sign Out", redeemTitle:"Activate a New Course", redeemDesc:"After purchase, your teacher will send an activation code. Enter it here and the course will appear above.",
