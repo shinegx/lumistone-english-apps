@@ -4,7 +4,7 @@
 const cloudbase = require("@cloudbase/node-sdk");
 const { createApi } = require("./core");
 
-const app = cloudbase.init({ env: cloudbase.SYMBOL_CURRENT_ENV });
+const app = cloudbase.init({ env: "lumistone-d9gz80tdj8935b3a5" });
 const db = app.database();
 
 const adapter = {
