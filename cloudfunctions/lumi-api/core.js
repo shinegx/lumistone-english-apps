@@ -1,0 +1,99 @@
+// LumiStone 付费门一期核心逻辑（与数据库适配层分离，便于本地测试）
+// 集合：users / entitlements / activation_codes / progress
+// 密码 scrypt 加盐哈希；登录 token 为 HMAC 签名，密钥来自环境变量 LUMI_SECRET。
+const crypto = require("crypto");
+
+const BOOK_NAMES = {
+  sm2: "Super Minds 2 互动系列",
+  sm3: "Super Minds 3 互动系列",
+  re2: "Reading Explorer 2 精读系列",
+  ref: "Reading Explorer Foundations 精读系列"
+};
+const TOKEN_DAYS = 180;
+
+function hashPassword(pw, salt) {
+  return crypto.scryptSync(pw, salt, 64).toString("hex");
+}
+function signToken(secret, phone) {
+  const exp = Date.now() + TOKEN_DAYS * 24 * 3600 * 1000;
+  const payload = Buffer.from(JSON.stringify({ phone, exp })).toString("base64url");
+  const sig = crypto.createHmac("sha256", secret).update(payload).digest("base64url");
+  return payload + "." + sig;
+}
+function verifyToken(secret, token) {
+  if (!token || token.indexOf(".") < 0) return null;
+  const [payload, sig] = token.split(".");
+  const expect = crypto.createHmac("sha256", secret).update(payload).digest("base64url");
+  if (!crypto.timingSafeEqual(Buffer.from(sig), Buffer.from(expect))) return null;
+  try {
+    const data = JSON.parse(Buffer.from(payload, "base64url").toString());
+    if (!data.phone || data.exp < Date.now()) return null;
+    return data.phone;
+  } catch (e) { return null; }
+}
+function normPhone(p) { return String(p || "").replace(/[\s-]/g, ""); }
+
+// db 适配层接口：
+//   getUser(phone) / addUser(doc) / getBooks(phone) / addEntitlement(phone, book)
+//   getCode(code) / markCodeUsed(code, phone) / upsertProgress(phone, unitId, stars)
+//   getProgress(phone) -> {unitId: {stars, updatedAt}}
+function createApi(db, secret) {
+  async function ownedBooks(phone) { return db.getBooks(phone); }
+
+  return {
+    async handle(req) {
+      const action = req.action;
+      try {
+        if (action === "register") {
+          const phone = normPhone(req.phone);
+          if (!/^\+?\d{7,15}$/.test(phone)) return err("请输入正确的手机号");
+          if (!req.password || req.password.length < 6) return err("密码至少 6 位");
+          if (await db.getUser(phone)) return err("该手机号已注册，请直接登录");
+          const salt = crypto.randomBytes(16).toString("hex");
+          await db.addUser({ phone, salt, hash: hashPassword(req.password, salt), createdAt: Date.now() });
+          return { ok: true, token: signToken(secret, phone), phone };
+        }
+        if (action === "login") {
+          const phone = normPhone(req.phone);
+          const user = await db.getUser(phone);
+          if (!user) return err("该手机号尚未注册，请先注册");
+          if (hashPassword(req.password || "", user.salt) !== user.hash) return err("密码不正确");
+          return { ok: true, token: signToken(secret, phone), phone };
+        }
+
+        const phone = verifyToken(secret, req.token);
+        if (!phone) return err("登录已过期，请重新登录");
+
+        if (action === "me") {
+          return { ok: true, phone, books: await ownedBooks(phone) };
+        }
+        if (action === "redeem") {
+          const code = String(req.code || "").trim().toUpperCase();
+          const rec = await db.getCode(code);
+          if (!rec) return err("激活码不正确，请核对后重试");
+          if (rec.usedBy && rec.usedBy !== phone) return err("该激活码已被使用");
+          const books = await ownedBooks(phone);
+          if (books.indexOf(rec.book) >= 0) return err("你已开通这门课程，无需重复激活");
+          await db.markCodeUsed(code, phone);
+          await db.addEntitlement(phone, rec.book);
+          return { ok: true, book: rec.book, bookName: BOOK_NAMES[rec.book] || rec.book };
+        }
+        if (action === "report") {
+          const stars = Math.max(0, Math.floor(Number(req.stars) || 0));
+          if (!req.unitId) return err("缺少单元");
+          await db.upsertProgress(phone, String(req.unitId), stars);
+          return { ok: true };
+        }
+        if (action === "progress") {
+          return { ok: true, progress: await db.getProgress(phone) };
+        }
+        return err("未知操作");
+      } catch (e) {
+        return err("服务器出错，请稍后再试");
+      }
+    }
+  };
+  function err(message) { return { ok: false, error: message }; }
+}
+
+module.exports = { createApi, BOOK_NAMES, _test: { hashPassword, signToken, verifyToken } };

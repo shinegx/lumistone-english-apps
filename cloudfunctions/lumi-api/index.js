@@ -1,0 +1,74 @@
+// 腾讯云 CloudBase 云函数 lumi-api（HTTP 访问服务触发）
+// 部署前在控制台：建集合 users/entitlements/activation_codes/progress；
+// 云函数环境变量设置 LUMI_SECRET 为随机长字符串；开通 HTTP 访问服务路径 /lumi-api。
+const cloudbase = require("@cloudbase/node-sdk");
+const { createApi } = require("./core");
+
+const app = cloudbase.init({ env: cloudbase.SYMBOL_CURRENT_ENV });
+const db = app.database();
+
+const adapter = {
+  async getUser(phone) {
+    const r = await db.collection("users").where({ phone }).limit(1).get();
+    return r.data[0] || null;
+  },
+  async addUser(doc) { await db.collection("users").add(doc); },
+  async getBooks(phone) {
+    const r = await db.collection("entitlements").where({ phone }).get();
+    return r.data.map((d) => d.book);
+  },
+  async addEntitlement(phone, book) {
+    await db.collection("entitlements").add({ phone, book, createdAt: Date.now() });
+  },
+  async getCode(code) {
+    const r = await db.collection("activation_codes").where({ code }).limit(1).get();
+    return r.data[0] || null;
+  },
+  async markCodeUsed(code, phone) {
+    await db.collection("activation_codes").where({ code }).update({ usedBy: phone, usedAt: Date.now() });
+  },
+  async upsertProgress(phone, unitId, stars) {
+    const col = db.collection("progress");
+    const r = await col.where({ phone, unitId }).limit(1).get();
+    if (r.data[0]) {
+      if (stars > (r.data[0].stars || 0)) {
+        await col.doc(r.data[0]._id).update({ stars, updatedAt: Date.now() });
+      } else {
+        await col.doc(r.data[0]._id).update({ updatedAt: Date.now() });
+      }
+    } else {
+      await col.add({ phone, unitId, stars, updatedAt: Date.now() });
+    }
+  },
+  async getProgress(phone) {
+    const r = await col_get(phone);
+    const out = {};
+    r.forEach((d) => { out[d.unitId] = { stars: d.stars, updatedAt: d.updatedAt }; });
+    return out;
+    async function col_get(p) {
+      const res = await db.collection("progress").where({ phone: p }).get();
+      return res.data;
+    }
+  }
+};
+
+const api = createApi(adapter, process.env.LUMI_SECRET || "");
+
+exports.main = async (event) => {
+  let body = {};
+  try { body = JSON.parse(event.body || "{}"); } catch (e) {}
+  const headers = event.headers || {};
+  const auth = headers.authorization || headers.Authorization || "";
+  body.token = auth.replace(/^Bearer\s+/i, "");
+  const result = await api.handle(body);
+  return {
+    statusCode: 200,
+    headers: {
+      "Content-Type": "application/json",
+      "Access-Control-Allow-Origin": "*",
+      "Access-Control-Allow-Headers": "Content-Type, Authorization",
+      "Access-Control-Allow-Methods": "POST, OPTIONS"
+    },
+    body: JSON.stringify(result)
+  };
+};

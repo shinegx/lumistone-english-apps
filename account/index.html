@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>我的课程 · LumiStone</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif; background: linear-gradient(160deg, #fdf6e3, #e8f4ff); min-height: 100vh; padding: 24px 16px 40px; color: #243447; }
+  .wrap { max-width: 480px; margin: 0 auto; }
+  .head { text-align: center; margin-bottom: 20px; }
+  .head img { width: 84px; height: 84px; object-fit: contain; }
+  h1 { font-size: 26px; margin: 8px 0 4px; }
+  .sub { color: #5a6b80; font-size: 14px; }
+  .card { background: #fff; border-radius: 20px; padding: 22px 20px; box-shadow: 0 4px 16px rgba(36,52,71,.10); margin-bottom: 16px; }
+  .tabs { display: flex; gap: 8px; margin-bottom: 18px; }
+  .tab { flex: 1; padding: 11px; border: 2px solid #e3ebf5; background: #fff; border-radius: 12px; font-size: 16px; font-weight: 700; color: #5a6b80; cursor: pointer; }
+  .tab.on { border-color: #ffb703; background: #fff8e6; color: #5a3d00; }
+  label { display: block; font-size: 14px; font-weight: 700; margin: 14px 0 6px; }
+  input { width: 100%; padding: 13px 14px; border: 2px solid #e3ebf5; border-radius: 12px; font-size: 17px; outline: none; }
+  input:focus { border-color: #ffb703; }
+  .btn { width: 100%; margin-top: 20px; padding: 14px; border: none; border-radius: 14px; background: #ffb703; color: #5a3d00; font-size: 17px; font-weight: 800; cursor: pointer; }
+  .btn:active { transform: scale(.98); }
+  .btn:disabled { opacity: .55; }
+  .btn.ghost { background: #fff; border: 2px solid #e3ebf5; color: #5a6b80; }
+  .msg { margin-top: 14px; font-size: 14px; line-height: 1.6; display: none; }
+  .msg.err { display: block; color: #c0392b; }
+  .msg.ok { display: block; color: #1e8449; }
+  .hint { margin-top: 14px; color: #8a99ad; font-size: 13px; line-height: 1.7; text-align: center; }
+  .who { display: flex; justify-content: space-between; align-items: center; margin-bottom: 16px; }
+  .who b { font-size: 16px; }
+  .logout { border: none; background: none; color: #1a73e8; font-size: 15px; font-weight: 700; cursor: pointer; }
+  .tag { display: inline-block; background: #ffb703; color: #5a3d00; font-size: 12px; font-weight: 700; padding: 3px 10px; border-radius: 999px; margin-bottom: 8px; }
+  .book h2 { font-size: 20px; margin-bottom: 12px; }
+  .unit { display: flex; justify-content: space-between; align-items: center; padding: 13px 4px; border-top: 1px solid #eef3f9; text-decoration: none; color: inherit; }
+  .unit:first-of-type { border-top: none; }
+  .unit .name { font-size: 16px; font-weight: 600; }
+  .unit .stars { color: #e67e22; font-size: 14px; font-weight: 700; white-space: nowrap; margin-left: 10px; }
+  .unit .go { color: #1a73e8; font-weight: 700; font-size: 15px; white-space: nowrap; margin-left: 10px; }
+  .empty { text-align: center; color: #5a6b80; line-height: 1.8; font-size: 15px; padding: 8px 0; }
+  .redeem input { text-transform: uppercase; letter-spacing: 1px; text-align: center; font-weight: 700; }
+  footer { text-align: center; color: #8a99ad; font-size: 13px; margin-top: 28px; line-height: 1.8; }
+  .hidden { display: none !important; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="head">
+    <img src="mascot.png" alt="小光石">
+    <h1>我的课程</h1>
+    <p class="sub">LumiStone 光石语言学苑 · 互动练习</p>
+  </div>
+
+  <!-- 登录 / 注册 -->
+  <div class="card" id="authCard">
+    <div class="tabs">
+      <button class="tab on" id="tabLogin" type="button">登录</button>
+      <button class="tab" id="tabRegister" type="button">注册新账号</button>
+    </div>
+    <label for="phone">家长手机号</label>
+    <input id="phone" type="tel" inputmode="tel" autocomplete="username" placeholder="请输入手机号">
+    <label for="password">密码</label>
+    <input id="password" type="password" autocomplete="current-password" placeholder="请输入密码">
+    <button class="btn" id="submitBtn" type="button">登录</button>
+    <div class="msg" id="authMsg"></div>
+    <p class="hint" id="authHint">登录一次即可，之后打开本页自动进入我的课程。<br>忘记密码请联系老师人工重置。</p>
+  </div>
+
+  <!-- 我的课程：只显示已购书目，未购书目不出现 -->
+  <div id="courseArea" class="hidden">
+    <div class="who">
+      <b id="whoText"></b>
+      <button class="logout" id="logoutBtn" type="button">退出登录</button>
+    </div>
+    <div id="bookList"></div>
+    <div class="card redeem">
+      <h2 style="font-size:18px;margin-bottom:6px;">激活新课程</h2>
+      <p style="color:#5a6b80;font-size:14px;line-height:1.6;">购买后老师会发激活码，输入后课程会出现在这里。</p>
+      <label for="code">激活码</label>
+      <input id="code" type="text" placeholder="例如 LUMI-XXXX-XXXX" autocomplete="off">
+      <button class="btn" id="redeemBtn" type="button">激活</button>
+      <div class="msg" id="redeemMsg"></div>
+    </div>
+  </div>
+
+  <noscript>
+    <div class="card"><p class="empty">请开启浏览器脚本后登录，<br>登录后这里会显示你的课程。</p></div>
+  </noscript>
+
+  <footer>LumiStone语言学苑出品</footer>
+</div>
+
+<script src="../shared/catalog.js"></script>
+<script src="../shared/lumi-account.js"></script>
+<script>
+(function () {
+  var mode = "login";
+  var $ = function (id) { return document.getElementById(id); };
+
+  function setMode(m) {
+    mode = m;
+    $("tabLogin").classList.toggle("on", m === "login");
+    $("tabRegister").classList.toggle("on", m === "register");
+    $("submitBtn").textContent = m === "login" ? "登录" : "注册并登录";
+    $("password").autocomplete = m === "login" ? "current-password" : "new-password";
+    showMsg("authMsg", "", "");
+  }
+  function showMsg(id, text, cls) {
+    var el = $(id);
+    el.textContent = text;
+    el.className = "msg" + (cls ? " " + cls : "");
+  }
+
+  $("tabLogin").onclick = function () { setMode("login"); };
+  $("tabRegister").onclick = function () { setMode("register"); };
+
+  $("submitBtn").onclick = function () {
+    var phone = $("phone").value.replace(/[\s-]/g, "");
+    var pw = $("password").value;
+    if (!/^\+?\d{7,15}$/.test(phone)) return showMsg("authMsg", "请输入正确的手机号", "err");
+    if (pw.length < 6) return showMsg("authMsg", "密码至少 6 位", "err");
+    var btn = $("submitBtn");
+    btn.disabled = true;
+    btn.textContent = "请稍候…";
+    var fn = mode === "login" ? LumiAccount.login : LumiAccount.register;
+    fn(phone, pw).then(function () {
+      enterCourses();
+    }).catch(function (e) {
+      showMsg("authMsg", e.message, "err");
+    }).then(function () {
+      btn.disabled = false;
+      btn.textContent = mode === "login" ? "登录" : "注册并登录";
+    });
+  };
+
+  $("logoutBtn").onclick = function () {
+    LumiAccount.logout();
+    $("courseArea").classList.add("hidden");
+    $("authCard").classList.remove("hidden");
+  };
+
+  $("redeemBtn").onclick = function () {
+    var code = $("code").value.trim().toUpperCase();
+    if (!code) return showMsg("redeemMsg", "请输入激活码", "err");
+    var btn = $("redeemBtn");
+    btn.disabled = true;
+    LumiAccount.redeem(code).then(function (j) {
+      showMsg("redeemMsg", "激活成功：" + j.bookName + " 已加入你的课程", "ok");
+      $("code").value = "";
+      enterCourses(true);
+    }).catch(function (e) {
+      showMsg("redeemMsg", e.message, "err");
+    }).then(function () { btn.disabled = false; });
+  };
+
+  function enterCourses(keepMsg) {
+    Promise.all([LumiAccount.me(), LumiAccount.progress().catch(function () { return { progress: {} }; })])
+      .then(function (res) {
+        var me = res[0], prog = res[1].progress || {};
+        $("authCard").classList.add("hidden");
+        $("courseArea").classList.remove("hidden");
+        $("whoText").textContent = "家长账号 " + me.phone;
+        renderBooks(me.books || [], prog);
+      })
+      .catch(function () {
+        // 登录过期：回到登录页
+        LumiAccount.logout();
+        $("courseArea").classList.add("hidden");
+        $("authCard").classList.remove("hidden");
+        showMsg("authMsg", "登录已过期，请重新登录", "err");
+      });
+  }
+
+  function renderBooks(ownedIds, prog) {
+    var list = $("bookList");
+    list.innerHTML = "";
+    // 只显示已购书目；未购书目不出现在课程页
+    var owned = window.LUMI_CATALOG.filter(function (b) { return ownedIds.indexOf(b.id) >= 0; });
+    if (!owned.length) {
+      list.innerHTML = '<div class="card"><p class="empty">你的课程还没有开通。<br>购买后输入老师发的激活码，<br>课程就会出现在这里。</p></div>';
+      return;
+    }
+    owned.forEach(function (book) {
+      var card = document.createElement("div");
+      card.className = "card book";
+      var html = '<span class="tag">' + book.tag + '</span><h2>' + book.name + "</h2>";
+      book.units.filter(function (u) { return !u.trial; }).forEach(function (u) {
+        var p = prog[u.id];
+        var stars = p && p.stars ? '<span class="stars">★ ' + p.stars + "</span>" : "";
+        html += '<a class="unit" href="' + u.path + '"><span class="name">' + u.name + "</span>" + stars + '<span class="go">进入 →</span></a>';
+      });
+      card.innerHTML = html;
+      list.appendChild(card);
+    });
+  }
+
+  if (LumiAccount.isLoggedIn()) enterCourses();
+})();
+</script>
+</body>
+</html>
