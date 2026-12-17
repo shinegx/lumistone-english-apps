@@ -56,7 +56,15 @@ const api = createApi(adapter, process.env.LUMI_SECRET || "");
 
 exports.main = async (event) => {
   let body = {};
-  try { body = JSON.parse(event.body || "{}"); } catch (e) {}
+  try {
+    if (event && event.action) body = event;
+    else if (event && typeof event.body === "object" && event.body) body = event.body;
+    else {
+      let raw = (event && event.body) || "{}";
+      if (event && event.isBase64Encoded) raw = Buffer.from(raw, "base64").toString("utf8");
+      body = JSON.parse(raw || "{}");
+    }
+  } catch (e) {}
   const headers = event.headers || {};
   const auth = headers.authorization || headers.Authorization || "";
   body.token = auth.replace(/^Bearer\s+/i, "");

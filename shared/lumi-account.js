@@ -3,7 +3,7 @@
 // API 地址：腾讯云 CloudBase HTTP 访问服务触发的云函数 lumi-api。
 // 部署后如域名不同，只改下面一行。
 (function () {
-  var API = "https://lumistone-d9gz80tdj8935b3a5.ap-shanghai.app.tcloudbase.com/lumi-api";
+  var API = "https://lumistone-d9gz80tdj8935b3a5-1557146750.ap-shanghai.app.tcloudbase.com/lumi-api";
   var TOKEN_KEY = "lumi_token_v1";
   var PHONE_KEY = "lumi_phone_v1";
 
