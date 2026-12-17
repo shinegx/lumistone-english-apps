@@ -1,0 +1,514 @@
+{
+ "scanning_evidence": [
+  {
+   "where": "vocmeaning-0",
+   "evidence": "help the bride prepare for the ceremony",
+   "found": true
+  },
+  {
+   "where": "vocmeaning-1",
+   "evidence": "her face is wrapped in a golden silk veil",
+   "found": true
+  },
+  {
+   "where": "vocmeaning-2",
+   "evidence": "a symbol of generosity",
+   "found": true
+  },
+  {
+   "where": "vocmeaning-3",
+   "evidence": "UNESCO had approved more than 300 diverse practices",
+   "found": true
+  },
+  {
+   "where": "vocmeaning-4",
+   "evidence": "the Tlemcen wedding ritual in Algeria",
+   "found": true
+  },
+  {
+   "where": "vocmeaning-5",
+   "evidence": "famous UNESCO World Heritage sites",
+   "found": true
+  },
+  {
+   "where": "vocmeaning-6",
+   "evidence": "more than 300 diverse practices",
+   "found": true
+  },
+  {
+   "where": "vocmeaning-7",
+   "evidence": "music, dance, and craft-making",
+   "found": true
+  },
+  {
+   "where": "readq-1",
+   "evidence": "The Beijing opera? Or the art of pizza-making in Naples?",
+   "found": true
+  },
+  {
+   "where": "readq-2",
+   "evidence": "UNESCO began to identify cultural traditions in 2008",
+   "found": true
+  },
+  {
+   "where": "readq-3",
+   "evidence": "UNESCO had approved more than 300 diverse practices",
+   "found": true
+  },
+  {
+   "where": "readq-4",
+   "evidence": "Arabic coffee was included in 2015",
+   "found": true
+  },
+  {
+   "where": "readq-5",
+   "evidence": "are dying out and in need of protection",
+   "found": true
+  },
+  {
+   "where": "readq-6",
+   "evidence": "many Bedouin have now moved to cities",
+   "found": true
+  },
+  {
+   "where": "readq-7",
+   "evidence": "The main goal of UNESCO is to promote peace through respect",
+   "found": true
+  },
+  {
+   "where": "skillfact-0",
+   "evidence": "intangible heritage does not include buildings like palaces and temples",
+   "found": true
+  },
+  {
+   "where": "skillfact-1",
+   "evidence": "an important aspect of Arab hospitality",
+   "found": true
+  },
+  {
+   "where": "skillfact-2",
+   "evidence": "are dying out and in need of protection",
+   "found": true
+  },
+  {
+   "where": "skillfact-3",
+   "evidence": "marks the community's cultural identity",
+   "found": true
+  },
+  {
+   "where": "skillfact-4",
+   "evidence": "not to lose these traditional roots",
+   "found": true
+  },
+  {
+   "where": "skillsignal-0",
+   "evidence": "starting with French and Mexican food",
+   "found": true
+  },
+  {
+   "where": "skillsignal-1",
+   "evidence": "her face is wrapped in a golden silk veil",
+   "found": true
+  },
+  {
+   "where": "skillsignal-2",
+   "evidence": "more than 300 diverse practices",
+   "found": true
+  },
+  {
+   "where": "skillsignal-3",
+   "evidence": "In contrast to UNESCO World Heritage sites",
+   "found": true
+  },
+  {
+   "where": "listenq-0",
+   "evidence": "Traditions like these are known as “intangible cultural heri",
+   "found": true
+  },
+  {
+   "where": "listenq-1",
+   "evidence": "By 2017, UNESCO had approved more than 300 diverse practices",
+   "found": true
+  },
+  {
+   "where": "listenq-2",
+   "evidence": "Arabic coffee was included in 2015.",
+   "found": true
+  },
+  {
+   "where": "listenq-3",
+   "evidence": "Before leaving the house for the ceremony, her face is wrapp",
+   "found": true
+  },
+  {
+   "where": "listenq-4",
+   "evidence": "Today, Al Sadu is mostly practiced by older women whose numb",
+   "found": true
+  },
+  {
+   "where": "selfq-0",
+   "evidence": "UNESCO began to identify cultural traditions in 2008",
+   "found": true
+  },
+  {
+   "where": "selfq-1",
+   "evidence": "Arabic coffee was included in 2015",
+   "found": true
+  },
+  {
+   "where": "selfq-2",
+   "evidence": "the Tlemcen wedding ritual in Algeria",
+   "found": true
+  },
+  {
+   "where": "selfq-3",
+   "evidence": "dressed in a golden silk dress",
+   "found": true
+  },
+  {
+   "where": "selfq-4",
+   "evidence": "Al Sadu—traditional weaving in the United Arab Emirates",
+   "found": true
+  },
+  {
+   "where": "selfq-5",
+   "evidence": "to promote peace through respect",
+   "found": true
+  }
+ ],
+ "answer_words": [
+  {
+   "where": "mainidea-A",
+   "answer": "Besides famous sites, traditions like opera and pizza-making may also be treasures.",
+   "in_options": true
+  },
+  {
+   "where": "mainidea-B",
+   "answer": "Intangible heritage means living traditions, not buildings.",
+   "in_options": true
+  },
+  {
+   "where": "mainidea-C",
+   "answer": "Since 2008, UNESCO has listed hundreds of diverse cultural practices.",
+   "in_options": true
+  },
+  {
+   "where": "mainidea-D",
+   "answer": "Food and drink traditions, like kimchi and Arabic coffee, also joined the list.",
+   "in_options": true
+  },
+  {
+   "where": "mainidea-E",
+   "answer": "The Tlemcen wedding ritual shows how a tradition marks cultural identity.",
+   "in_options": true
+  },
+  {
+   "where": "mainidea-F",
+   "answer": "Some traditions like Al Sadu are dying out and need protection.",
+   "in_options": true
+  },
+  {
+   "where": "mainidea-G",
+   "answer": "UNESCO wants to protect traditions to promote peace and respect.",
+   "in_options": true
+  },
+  {
+   "where": "vocmeaning-0",
+   "answer": "ceremony",
+   "in_options": true
+  },
+  {
+   "where": "vocmeaning-1",
+   "answer": "wrapped",
+   "in_options": true
+  },
+  {
+   "where": "vocmeaning-2",
+   "answer": "symbol",
+   "in_options": true
+  },
+  {
+   "where": "vocmeaning-3",
+   "answer": "approved",
+   "in_options": true
+  },
+  {
+   "where": "vocmeaning-4",
+   "answer": "wedding",
+   "in_options": true
+  },
+  {
+   "where": "vocmeaning-5",
+   "answer": "sites",
+   "in_options": true
+  },
+  {
+   "where": "vocmeaning-6",
+   "answer": "diverse",
+   "in_options": true
+  },
+  {
+   "where": "vocmeaning-7",
+   "answer": "craft",
+   "in_options": true
+  },
+  {
+   "where": "vocfill-0",
+   "answer": "identity",
+   "in_options": true
+  },
+  {
+   "where": "vocfill-1",
+   "answer": "promote",
+   "in_options": true
+  },
+  {
+   "where": "vocfill-2",
+   "answer": "intangible",
+   "in_options": true
+  },
+  {
+   "where": "vocfill-3",
+   "answer": "heritage",
+   "in_options": true
+  },
+  {
+   "where": "vocfill-4",
+   "answer": "tradition",
+   "in_options": true
+  },
+  {
+   "where": "vocfill-5",
+   "answer": "ritual",
+   "in_options": true
+  },
+  {
+   "where": "vocfill-6",
+   "answer": "bride",
+   "in_options": true
+  },
+  {
+   "where": "vocfill-7",
+   "answer": "veil",
+   "in_options": true
+  },
+  {
+   "where": "readq-0",
+   "answer": "UNESCO's list of living cultural traditions and why they matter.",
+   "in_options": true
+  },
+  {
+   "where": "readq-1",
+   "answer": "The Beijing opera.",
+   "in_options": true
+  },
+  {
+   "where": "readq-2",
+   "answer": "In 2008.",
+   "in_options": true
+  },
+  {
+   "where": "readq-3",
+   "answer": "More than 300.",
+   "in_options": true
+  },
+  {
+   "where": "readq-4",
+   "answer": "In 2015.",
+   "in_options": true
+  },
+  {
+   "where": "readq-5",
+   "answer": "disappearing",
+   "in_options": true
+  },
+  {
+   "where": "readq-6",
+   "answer": "Many Bedouin moved to cities and fewer women practice it.",
+   "in_options": true
+  },
+  {
+   "where": "readq-7",
+   "answer": "To promote peace through respect for cultures.",
+   "in_options": true
+  },
+  {
+   "where": "skillfact-0",
+   "answer": "not a building you can touch",
+   "in_options": true
+  },
+  {
+   "where": "skillfact-1",
+   "answer": "being welcoming to guests",
+   "in_options": true
+  },
+  {
+   "where": "skillfact-2",
+   "answer": "disappearing",
+   "in_options": true
+  },
+  {
+   "where": "skillfact-3",
+   "answer": "who the community is",
+   "in_options": true
+  },
+  {
+   "where": "skillfact-4",
+   "answer": "the origins of a culture",
+   "in_options": true
+  },
+  {
+   "where": "skillsignal-0",
+   "answer": "French and Mexican food",
+   "in_options": true
+  },
+  {
+   "where": "skillsignal-1",
+   "answer": "her face is wrapped in it",
+   "in_options": true
+  },
+  {
+   "where": "skillsignal-2",
+   "answer": "many different kinds of practices",
+   "in_options": true
+  },
+  {
+   "where": "skillsignal-3",
+   "answer": "look at the words around it",
+   "in_options": true
+  },
+  {
+   "where": "listenq-0",
+   "answer": "Intangible cultural heritage.",
+   "in_options": true
+  },
+  {
+   "where": "listenq-1",
+   "answer": "More than 300.",
+   "in_options": true
+  },
+  {
+   "where": "listenq-2",
+   "answer": "Arabic coffee.",
+   "in_options": true
+  },
+  {
+   "where": "listenq-3",
+   "answer": "A golden silk veil.",
+   "in_options": true
+  },
+  {
+   "where": "listenq-4",
+   "answer": "Older women.",
+   "in_options": true
+  },
+  {
+   "where": "selfq-0",
+   "answer": "2008",
+   "in_options": true
+  },
+  {
+   "where": "selfq-1",
+   "answer": "2015",
+   "in_options": true
+  },
+  {
+   "where": "selfq-2",
+   "answer": "Algeria",
+   "in_options": true
+  },
+  {
+   "where": "selfq-3",
+   "answer": "silk",
+   "in_options": true
+  },
+  {
+   "where": "selfq-4",
+   "answer": "weaving",
+   "in_options": true
+  },
+  {
+   "where": "selfq-5",
+   "answer": "peace",
+   "in_options": true
+  },
+  {
+   "where": "chunks-a2",
+   "answer": "You probably know them as famous UNESCO ",
+   "in_options": true
+  },
+  {
+   "where": "chunks-b3",
+   "answer": "Instead, it includes traditional art for",
+   "in_options": true
+  },
+  {
+   "where": "chunks-c4",
+   "answer": "These include cultural events like the C",
+   "in_options": true
+  },
+  {
+   "where": "chunks-d4",
+   "answer": "The sharing of coffee has been an import",
+   "in_options": true
+  },
+  {
+   "where": "chunks-e3",
+   "answer": "The ritual begins in the bride's parents",
+   "in_options": true
+  },
+  {
+   "where": "chunks-e8",
+   "answer": "The tradition has passed from one genera",
+   "in_options": true
+  },
+  {
+   "where": "chunks-g1",
+   "answer": "The main goal of UNESCO is to promote pe",
+   "in_options": true
+  }
+ ],
+ "numbers": [
+  {
+   "label": "Year UNESCO began to identify cultural traditions",
+   "value": 2008
+  },
+  {
+   "label": "Year regional cuisines began to be included",
+   "value": 2010
+  },
+  {
+   "label": "Year Arabic coffee was included",
+   "value": 2015
+  },
+  {
+   "label": "Year by which over 300 practices were approved",
+   "value": 2017
+  },
+  {
+   "label": "Diverse practices approved by 2017 (more than ___)",
+   "value": 300
+  }
+ ],
+ "star_breakdown": {
+  "main_idea": 7,
+  "voc_meaning": 8,
+  "voc_fill": 8,
+  "voc_match": 6,
+  "chunks": 7,
+  "read_q": 8,
+  "numbers": 5,
+  "number_rank": 1,
+  "skill_fact": 5,
+  "skill_signal": 4,
+  "listen_q": 5,
+  "self_q": 6
+ },
+ "star_total": 70,
+ "stored_answer_position_counts_mod3": {
+  "0": 16,
+  "1": 17,
+  "2": 18
+ },
+ "passage_sentences": 32
+}
