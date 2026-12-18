@@ -6,7 +6,7 @@
 //             + 中文读写（本地华裔孩子学中文，马立平《中文》体系）
 // RE 系列同时在两条线：lines 数组标明；cover 为完整教材封面图。
 // 只列已上线单元；在建单元上线后往对应书目 units 里加一行即可。
-// trial: true 的单元是免费试玩，走独立直达链接，不进课程页目录。
+// trial: true 的单元是免费试玩，可走独立直达链接；已购该书时账号页照常显示全部单元（含 trial）。
 window.LUMI_CATALOG = [
   { id: "sm2", name: "Super Minds 2 互动系列", tag: "SUPER MINDS 2", lines: ["cn-sm"], cover: "../shared/covers/sm2.jpg", stage: "小学 · 原版主线", units: [
     { id: "sm2-unit4", name: "Unit 4 · The Market", path: "../sm2/unit4-the-market/" },

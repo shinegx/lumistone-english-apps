@@ -331,7 +331,7 @@ input:focus{ border-color:#FFB703; box-shadow:0 0 0 3px rgba(255,201,60,.35); }
         '<div class="meta"><span class="tag">' + book.tag + '</span><h2>' + bookName(book.name) + "</h2>" +
         (book.stage ? '<div class="stage">' + book.stage + (also ? " · " + also : "") + "</div>" : "") +
         "</div></div>";
-      book.units.filter(function (u) { return !u.trial; }).forEach(function (u) {
+      book.units.forEach(function (u) {
         var p = prog[u.id];
         var stars = p && p.stars ? '<span class="stars">★ ' + p.stars + "</span>" : "";
         html += '<a class="unit" href="' + u.path + '"><span class="name">' + u.name + "</span>" + stars + '<span class="go">' + t("go") + '</span></a>';
