@@ -1,0 +1,513 @@
+{
+ "scanning_evidence": [
+  {
+   "where": "vocmeaning-0",
+   "evidence": "became the basis for the style of fighting",
+   "found": true
+  },
+  {
+   "where": "vocmeaning-1",
+   "evidence": "a series of exercises",
+   "found": true
+  },
+  {
+   "where": "vocmeaning-2",
+   "evidence": "skills that will ensure good jobs",
+   "found": true
+  },
+  {
+   "where": "vocmeaning-3",
+   "evidence": "good publicity for his school",
+   "found": true
+  },
+  {
+   "where": "vocmeaning-4",
+   "evidence": "However, he did not accept",
+   "found": true
+  },
+  {
+   "where": "vocmeaning-5",
+   "evidence": "they show too much violence",
+   "found": true
+  },
+  {
+   "where": "vocmeaning-6",
+   "evidence": "inspired by the movements of animals",
+   "found": true
+  },
+  {
+   "where": "vocmeaning-7",
+   "evidence": "they must learn respect",
+   "found": true
+  },
+  {
+   "where": "readq-1",
+   "evidence": "an Indian master taught some monks at the Shaolin Temple",
+   "found": true
+  },
+  {
+   "where": "readq-2",
+   "evidence": "ten kilometers (six miles) from the Shaolin Temple",
+   "found": true
+  },
+  {
+   "where": "readq-3",
+   "evidence": "sent by their parents to learn self-control and hard work",
+   "found": true
+  },
+  {
+   "where": "readq-4",
+   "evidence": "He feels they show too much violence",
+   "found": true
+  },
+  {
+   "where": "readq-5",
+   "evidence": "his art will soon die out",
+   "found": true
+  },
+  {
+   "where": "readq-6",
+   "evidence": "hoping to attract new students",
+   "found": true
+  },
+  {
+   "where": "readq-7",
+   "evidence": "sitting on each other's shoulders to build leg strength",
+   "found": true
+  },
+  {
+   "where": "skillfact-0",
+   "evidence": "They come to the schools for a variety of reasons",
+   "found": true
+  },
+  {
+   "where": "skillfact-1",
+   "evidence": "he was offered an important role in a kung fu movie",
+   "found": true
+  },
+  {
+   "where": "skillfact-2",
+   "evidence": "they must learn respect, and how to",
+   "found": true
+  },
+  {
+   "where": "skillfact-3",
+   "evidence": "Some hope to become movie stars",
+   "found": true
+  },
+  {
+   "where": "skillfact-4",
+   "evidence": "hoping to attract new students",
+   "found": true
+  },
+  {
+   "where": "skillsignal-0",
+   "evidence": "They come to the schools for a variety of reasons",
+   "found": true
+  },
+  {
+   "where": "skillsignal-1",
+   "evidence": "Some hope to become movie stars",
+   "found": true
+  },
+  {
+   "where": "skillsignal-2",
+   "evidence": "over 60 martial arts schools with more than 50,000 students",
+   "found": true
+  },
+  {
+   "where": "skillsignal-3",
+   "evidence": "They come to the schools for a variety of reasons",
+   "found": true
+  },
+  {
+   "where": "listenq-0",
+   "evidence": "These forms became the basis for the style of fighting known",
+   "found": true
+  },
+  {
+   "where": "listenq-1",
+   "evidence": "Some hope to become movie stars.",
+   "found": true
+  },
+  {
+   "where": "listenq-2",
+   "evidence": "He feels they show too much violence.",
+   "found": true
+  },
+  {
+   "where": "listenq-3",
+   "evidence": "To master kung fu, they must learn respect, and how to “eat ",
+   "found": true
+  },
+  {
+   "where": "listenq-4",
+   "evidence": "Gradually, he has begun offering a few courses in kickboxing",
+   "found": true
+  },
+  {
+   "where": "selfq-0",
+   "evidence": "inspired by the movements of animals",
+   "found": true
+  },
+  {
+   "where": "selfq-1",
+   "evidence": "over 60 martial arts schools",
+   "found": true
+  },
+  {
+   "where": "selfq-2",
+   "evidence": "they show too much violence",
+   "found": true
+  },
+  {
+   "where": "selfq-3",
+   "evidence": "They hit trees with their bare hands",
+   "found": true
+  },
+  {
+   "where": "selfq-4",
+   "evidence": "to endure suffering",
+   "found": true
+  },
+  {
+   "where": "selfq-5",
+   "evidence": "hoping to attract new students",
+   "found": true
+  }
+ ],
+ "answer_words": [
+  {
+   "where": "mainidea-A",
+   "answer": "Kung fu began at the Shaolin Temple, inspired by animal movements, and monks used it for centuries.",
+   "in_options": true
+  },
+  {
+   "where": "mainidea-B",
+   "answer": "Students come to Dengfeng's many martial arts schools for different reasons.",
+   "in_options": true
+  },
+  {
+   "where": "mainidea-C",
+   "answer": "Master Hu refuses movie fame and worries traditional kung fu may die out.",
+   "in_options": true
+  },
+  {
+   "where": "mainidea-D",
+   "answer": "Hu's students endure hardship to learn respect and to “eat bitterness.”",
+   "in_options": true
+  },
+  {
+   "where": "mainidea-E",
+   "answer": "To save the tradition, Hu offers some popular courses, hoping students will then learn traditional kung fu.",
+   "in_options": true
+  },
+  {
+   "where": "vocmeaning-0",
+   "answer": "basis",
+   "in_options": true
+  },
+  {
+   "where": "vocmeaning-1",
+   "answer": "series",
+   "in_options": true
+  },
+  {
+   "where": "vocmeaning-2",
+   "answer": "ensure",
+   "in_options": true
+  },
+  {
+   "where": "vocmeaning-3",
+   "answer": "publicity",
+   "in_options": true
+  },
+  {
+   "where": "vocmeaning-4",
+   "answer": "accept",
+   "in_options": true
+  },
+  {
+   "where": "vocmeaning-5",
+   "answer": "violence",
+   "in_options": true
+  },
+  {
+   "where": "vocmeaning-6",
+   "answer": "inspired",
+   "in_options": true
+  },
+  {
+   "where": "vocmeaning-7",
+   "answer": "respect",
+   "in_options": true
+  },
+  {
+   "where": "vocfill-0",
+   "answer": "remind",
+   "in_options": true
+  },
+  {
+   "where": "vocfill-1",
+   "answer": "convince",
+   "in_options": true
+  },
+  {
+   "where": "vocfill-2",
+   "answer": "legend",
+   "in_options": true
+  },
+  {
+   "where": "vocfill-3",
+   "answer": "monks",
+   "in_options": true
+  },
+  {
+   "where": "vocfill-4",
+   "answer": "martial",
+   "in_options": true
+  },
+  {
+   "where": "vocfill-5",
+   "answer": "hardship",
+   "in_options": true
+  },
+  {
+   "where": "vocfill-6",
+   "answer": "endure",
+   "in_options": true
+  },
+  {
+   "where": "vocfill-7",
+   "answer": "entertain",
+   "in_options": true
+  },
+  {
+   "where": "readq-0",
+   "answer": "How kung fu is changing, and one master's fight to keep the tradition alive.",
+   "in_options": true
+  },
+  {
+   "where": "readq-1",
+   "answer": "An Indian master.",
+   "in_options": true
+  },
+  {
+   "where": "readq-2",
+   "answer": "Ten kilometers (six miles).",
+   "in_options": true
+  },
+  {
+   "where": "readq-3",
+   "answer": "To learn self-control and hard work.",
+   "in_options": true
+  },
+  {
+   "where": "readq-4",
+   "answer": "He feels movies show too much violence.",
+   "in_options": true
+  },
+  {
+   "where": "readq-5",
+   "answer": "disappear forever",
+   "in_options": true
+  },
+  {
+   "where": "readq-6",
+   "answer": "To attract new students, then convince them to learn the traditional way.",
+   "in_options": true
+  },
+  {
+   "where": "readq-7",
+   "answer": "They sit on each other's shoulders.",
+   "in_options": true
+  },
+  {
+   "where": "skillfact-0",
+   "answer": "Students come to the schools for a variety of reasons.",
+   "in_options": true
+  },
+  {
+   "where": "skillfact-1",
+   "answer": "He was offered an important role in a kung fu movie.",
+   "in_options": true
+  },
+  {
+   "where": "skillfact-2",
+   "answer": "Hard training teaches students respect and how to endure suffering.",
+   "in_options": true
+  },
+  {
+   "where": "skillfact-3",
+   "answer": "Some hope to become movie stars.",
+   "in_options": true
+  },
+  {
+   "where": "skillfact-4",
+   "answer": "Hu compromises to attract students and save the tradition.",
+   "in_options": true
+  },
+  {
+   "where": "skillsignal-0",
+   "answer": "What is the whole paragraph mostly about?",
+   "in_options": true
+  },
+  {
+   "where": "skillsignal-1",
+   "answer": "supporting details that give examples",
+   "in_options": true
+  },
+  {
+   "where": "skillsignal-2",
+   "answer": "supporting details",
+   "in_options": true
+  },
+  {
+   "where": "skillsignal-3",
+   "answer": "Does it cover most sentences in the paragraph?",
+   "in_options": true
+  },
+  {
+   "where": "listenq-0",
+   "answer": "The style of fighting known as kung fu.",
+   "in_options": true
+  },
+  {
+   "where": "listenq-1",
+   "answer": "Movie stars.",
+   "in_options": true
+  },
+  {
+   "where": "listenq-2",
+   "answer": "Violence.",
+   "in_options": true
+  },
+  {
+   "where": "listenq-3",
+   "answer": "To endure suffering.",
+   "in_options": true
+  },
+  {
+   "where": "listenq-4",
+   "answer": "Kickboxing and acrobatic kung fu forms.",
+   "in_options": true
+  },
+  {
+   "where": "selfq-0",
+   "answer": "animals",
+   "in_options": true
+  },
+  {
+   "where": "selfq-1",
+   "answer": "60",
+   "in_options": true
+  },
+  {
+   "where": "selfq-2",
+   "answer": "violence",
+   "in_options": true
+  },
+  {
+   "where": "selfq-3",
+   "answer": "trees",
+   "in_options": true
+  },
+  {
+   "where": "selfq-4",
+   "answer": "suffering",
+   "in_options": true
+  },
+  {
+   "where": "selfq-5",
+   "answer": "attract",
+   "in_options": true
+  },
+  {
+   "where": "chunks-a1",
+   "answer": "According to legend, in the fifth centur",
+   "in_options": true
+  },
+  {
+   "where": "chunks-b4",
+   "answer": "Others come to learn skills that will en",
+   "in_options": true
+  },
+  {
+   "where": "chunks-c7",
+   "answer": "Unlike many large schools, which teach a",
+   "in_options": true
+  },
+  {
+   "where": "chunks-c8",
+   "answer": "He teaches them the way his master—a Sha",
+   "in_options": true
+  },
+  {
+   "where": "chunks-d2",
+   "answer": "They hit trees with their bare hands and",
+   "in_options": true
+  },
+  {
+   "where": "chunks-d4",
+   "answer": "To master kung fu, they must learn respe",
+   "in_options": true
+  },
+  {
+   "where": "chunks-e3",
+   "answer": "Gradually, he has begun offering a few c",
+   "in_options": true
+  },
+  {
+   "where": "chunks-e4",
+   "answer": "Then, maybe, he'll be able to convince t",
+   "in_options": true
+  }
+ ],
+ "numbers": [
+  {
+   "label": "Century of the legend (the fifth = ___)",
+   "value": 5
+  },
+  {
+   "label": "Miles from Dengfeng to the Shaolin Temple",
+   "value": 6
+  },
+  {
+   "label": "Kilometers from Dengfeng to the Shaolin Temple",
+   "value": 10
+  },
+  {
+   "label": "Centuries monks have used kung fu (over ___)",
+   "value": 16
+  },
+  {
+   "label": "Martial arts schools in Dengfeng (over ___)",
+   "value": 60
+  },
+  {
+   "label": "Students in Dengfeng schools (more than ___)",
+   "value": 50000
+  }
+ ],
+ "star_breakdown": {
+  "main_idea": 5,
+  "voc_meaning": 8,
+  "voc_fill": 8,
+  "voc_match": 6,
+  "chunks": 8,
+  "read_q": 8,
+  "numbers": 6,
+  "number_rank": 1,
+  "skill_fact": 5,
+  "skill_signal": 4,
+  "listen_q": 5,
+  "self_q": 6
+ },
+ "star_total": 70,
+ "stored_answer_position_counts_mod3": {
+  "0": 14,
+  "1": 25,
+  "2": 10
+ },
+ "passage_sentences": 28
+}
