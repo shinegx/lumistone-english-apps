@@ -36,7 +36,8 @@ window.LUMI_CATALOG = [
     { id: "ref-unit9b", name: "Unit 9B · The Great Dome of Florence", path: "../ref/unit9b/", trial: true },
     { id: "ref-unit10a", name: "Unit 10A · Wild Weather", path: "../ref/unit10a/" },
     { id: "ref-unit10b", name: "Unit 10B · When Weird Weather Strikes", path: "../ref/unit10b/" },
-    { id: "ref-unit11a", name: "Unit 11A · The Mammoth's Tale", path: "../ref/unit11a/" }
+    { id: "ref-unit11a", name: "Unit 11A · The Mammoth's Tale", path: "../ref/unit11a/" },
+    { id: "ref-unit11b", name: "Unit 11B · Monsters of the Deep", path: "../ref/unit11b/" }
   ]}
 ];
 

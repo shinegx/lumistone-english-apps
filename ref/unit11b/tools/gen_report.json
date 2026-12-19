@@ -1,0 +1,32 @@
+{
+ "p_b": {
+  "text": "The first group was the ichthyosaurs, which means “fish lizards.” They appeared about 240 million years ago. They evolved from land reptiles that went back toward the sea. Their smooth, streamlined bodies helped them swim very fast. The largest, Shonisaurus, was as long as two school buses. Their fins and tail had one main function: to move them through the water quickly.",
+  "tts": "The first group was the ichthyosaurs, which means fish lizards. They appeared about two hundred forty million years ago. They evolved from land reptiles that went back toward the sea. Their smooth, streamlined bodies helped them swim very fast. The largest, show-nih-sore-us, was as long as two school buses. Their fins and tail had one main function: to move them through the water quickly.",
+  "speed": 0.8,
+  "gain_db": 0.78
+ },
+ "s_b1": {
+  "text": "The first group was the ichthyosaurs, which means “fish lizards.”",
+  "tts": "The first group was the ichthyosaurs, which means fish lizards.",
+  "speed": 0.85,
+  "gain_db": 0.78
+ },
+ "w_ichthyosaur": {
+  "text": "ichthyosaur",
+  "tts": "Ichthyosaur.",
+  "speed": 0.95,
+  "gain_db": -0.53
+ },
+ "x_means": {
+  "text": "Ichthyosaur means fish lizard.",
+  "tts": "Ichthyosaur means fish lizard.",
+  "speed": 0.85,
+  "gain_db": 0.58
+ },
+ "x_ichthyosaur": {
+  "text": "Ichthyosaurs appeared about 240 million years ago.",
+  "tts": "Ichthyosaurs appeared about two hundred forty million years ago.",
+  "speed": 0.85,
+  "gain_db": 1.65
+ }
+}

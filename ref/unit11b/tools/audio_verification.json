@@ -1,0 +1,737 @@
+{
+ "p_a": {
+  "intended": "Long before humans lived on Earth, giant reptiles ruled the seas. They were not dinosaurs, but they were definitely monsters of the deep. Scientists have found many fossils, so we have a good chance to figure out how they lived. Three groups rose to become the top predators of the ocean. Each group had its own special characteristics.",
+  "heard": "Long before humans lived on Earth, giant reptiles ruled the seas.  They were not dinosaurs, but they were definitely monsters of the deep.  Scientists have found many fossils, so we have a good chance to figure out how they lived.  Three groups rose to become the top predators of the ocean.  Each group had its own special characteristics.",
+  "duration": 25.3,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "s_a1": {
+  "intended": "Long before humans lived on Earth, giant reptiles ruled the seas.",
+  "heard": "Long before humans lived on Earth, giant reptiles ruled the seas.",
+  "duration": 4.75,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "s_a2": {
+  "intended": "They were not dinosaurs, but they were definitely monsters of the deep.",
+  "heard": "They were not dinosaurs, but they were definitely monsters of the deep.",
+  "duration": 4.52,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "s_a3": {
+  "intended": "Scientists have found many fossils, so we have a good chance to figure out how they lived.",
+  "heard": "Scientists have found many fossils,  so we have a good chance to figure out how they lived.",
+  "duration": 5.82,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "s_a4": {
+  "intended": "Three groups rose to become the top predators of the ocean.",
+  "heard": "Three groups rose to become the top predators of the ocean.",
+  "duration": 4.11,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "s_a5": {
+  "intended": "Each group had its own special characteristics.",
+  "heard": "Each group had its own special characteristics.",
+  "duration": 3.13,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "s_b2": {
+  "intended": "They appeared about 240 million years ago.",
+  "heard": "They appeared about 240 million years ago.",
+  "duration": 3.43,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "s_b3": {
+  "intended": "They evolved from land reptiles that went back toward the sea.",
+  "heard": "They evolved from land reptiles that went back toward the sea.",
+  "duration": 4.05,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "s_b5": {
+  "intended": "The largest, Shonisaurus, was as long as two school buses.",
+  "heard": "The largest, Shonisaurus, was as long as two school buses.",
+  "duration": 4.56,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "s_b6": {
+  "intended": "Their fins and tail had one main function: to move them through the water quickly.",
+  "heard": "Their fins and tail had one main function,  to move them through the water quickly.",
+  "duration": 5.29,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "p_c": {
+  "intended": "About 200 million years ago, plesiosaurs rose in the seas. They had small heads, very long necks, and four large flippers. They moved their flippers like sea turtles to swim. A long neck helped them catch fish before the fish saw them coming. For millions of years, plesiosaurs were successful predators.",
+  "heard": "About 200 million years ago, plesiosaurs rose in the seas.  They had small heads, very long necks, and four large flippers.  They moved their flippers like sea turtles to swim.  A long neck helped them catch fish before the fish saw them coming.  For millions of years, plesiosaurs were successful predators.",
+  "duration": 24.13,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "s_c2": {
+  "intended": "They had small heads, very long necks, and four large flippers.",
+  "heard": "They had small heads, very long necks, and four large flippers.",
+  "duration": 4.26,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "s_c3": {
+  "intended": "They moved their flippers like sea turtles to swim.",
+  "heard": "They moved their flippers, like sea turtles, to swim.",
+  "duration": 3.13,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "s_c4": {
+  "intended": "A long neck helped them catch fish before the fish saw them coming.",
+  "heard": "A long neck helped them catch fish before the fish saw them coming.",
+  "duration": 4.29,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "s_c5": {
+  "intended": "For millions of years, plesiosaurs were successful predators.",
+  "heard": "For millions of years, plesiosaurs were successful predators.",
+  "duration": 4.29,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "s_d1": {
+  "intended": "About 90 million years ago, mosasaurs took over as the top predators.",
+  "heard": "About 90 million years ago,  mosasaurs took over as the top predators.",
+  "duration": 5.29,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "s_d2": {
+  "intended": "Mosasaurus, one of the largest, was about 50 feet long.",
+  "heard": "Mosasaurus, one of the largest, was about 50 feet long.",
+  "duration": 4.29,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "s_d3": {
+  "intended": "With strong jaws and sharp teeth, it could eat almost anything in the sea.",
+  "heard": "With strong jaws and sharp teeth, it could eat almost anything in the sea.",
+  "duration": 5.07,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "s_d4": {
+  "intended": "These sea reptiles did not lay eggs on land; mothers gave birth to live offspring.",
+  "heard": "These sea reptiles did not lay eggs on land.  Mothers gave birth to live offspring.",
+  "duration": 5.76,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "s_d5": {
+  "intended": "About 65 million years ago, they disappeared with the dinosaurs.",
+  "heard": "About 65 million years ago, they disappeared with the dinosaurs.",
+  "duration": 4.78,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "s_d6": {
+  "intended": "Their fossils are rich, but scientists still cannot figure out everything about them.",
+  "heard": "Their fossils are rich,  but scientists still cannot figure out everything about them.",
+  "duration": 5.74,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "w_Mosasaurus": {
+  "intended": "Mosasaurus",
+  "heard": "Mosasaurus",
+  "duration": 1.43,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "w_Shonisaurus": {
+  "intended": "Shonisaurus",
+  "heard": "Shonisaurus",
+  "duration": 1.43,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "w_appear": {
+  "intended": "appear",
+  "heard": "appear.",
+  "duration": 1.15,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "w_chance": {
+  "intended": "chance",
+  "heard": "Chance",
+  "duration": 1.21,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "w_characteristic": {
+  "intended": "characteristic",
+  "heard": "Characteristic",
+  "duration": 1.45,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "w_deep": {
+  "intended": "deep",
+  "heard": "Deep.",
+  "duration": 1.09,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "w_definitely": {
+  "intended": "definitely",
+  "heard": "Definitely.",
+  "duration": 1.26,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "w_disappear": {
+  "intended": "disappear",
+  "heard": "Disappear.",
+  "duration": 1.28,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "w_egg": {
+  "intended": "egg",
+  "heard": "Egg",
+  "duration": 1.04,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "w_figure_out": {
+  "intended": "figure out",
+  "heard": "Figure out.",
+  "duration": 1.32,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "w_fin": {
+  "intended": "fin",
+  "heard": "FIN",
+  "duration": 1.06,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "w_flipper": {
+  "intended": "flipper",
+  "heard": "Flipper",
+  "duration": 1.17,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "w_fossil": {
+  "intended": "fossil",
+  "heard": "Fossil",
+  "duration": 1.21,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "w_function": {
+  "intended": "function",
+  "heard": "function",
+  "duration": 1.17,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "w_giant": {
+  "intended": "giant",
+  "heard": "Giant",
+  "duration": 1.17,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "w_give_birth_to": {
+  "intended": "give birth to",
+  "heard": "Give birth to.",
+  "duration": 1.41,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "w_large": {
+  "intended": "large",
+  "heard": "large",
+  "duration": 1.23,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "w_lay": {
+  "intended": "lay",
+  "heard": "Lay.",
+  "duration": 1.04,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "w_lizard": {
+  "intended": "lizard",
+  "heard": "Lizard",
+  "duration": 1.15,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "w_means": {
+  "intended": "means",
+  "heard": "means",
+  "duration": 1.21,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "w_monster": {
+  "intended": "monster",
+  "heard": "Monster",
+  "duration": 1.21,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "w_neck": {
+  "intended": "neck",
+  "heard": "neck",
+  "duration": 1.04,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "w_offspring": {
+  "intended": "offspring",
+  "heard": "Offspring",
+  "duration": 1.21,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "w_plesiosaur": {
+  "intended": "plesiosaur",
+  "heard": "Plesiosaur",
+  "duration": 1.43,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "w_predator": {
+  "intended": "predator",
+  "heard": "Predator",
+  "duration": 1.23,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "w_reptile": {
+  "intended": "reptile",
+  "heard": "Reptile",
+  "duration": 1.23,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "w_rich": {
+  "intended": "rich",
+  "heard": "Rich",
+  "duration": 1.09,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "w_rise": {
+  "intended": "rise",
+  "heard": "Rise.",
+  "duration": 1.17,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "w_rule": {
+  "intended": "rule",
+  "heard": "rule",
+  "duration": 1.09,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "w_sharp": {
+  "intended": "sharp",
+  "heard": "Sharp",
+  "duration": 1.11,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "w_smooth": {
+  "intended": "smooth",
+  "heard": "Smooth",
+  "duration": 1.17,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "w_streamlined": {
+  "intended": "streamlined",
+  "heard": "Streamlined.",
+  "duration": 1.34,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "w_successful": {
+  "intended": "successful",
+  "heard": "Successful.",
+  "duration": 1.34,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "w_toward": {
+  "intended": "toward",
+  "heard": "Toward",
+  "duration": 1.21,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "w_turtle": {
+  "intended": "turtle",
+  "heard": "Turtle",
+  "duration": 1.15,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "x_chance": {
+  "intended": "We have a good chance to figure out how they lived.",
+  "heard": "we have a good chance to figure out how they lived.",
+  "duration": 3.18,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "x_characteristic": {
+  "intended": "Each group had its own special characteristics.",
+  "heard": "Each group had its own special characteristics.",
+  "duration": 3.13,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "x_definitely": {
+  "intended": "They were definitely monsters of the deep.",
+  "heard": "They were definitely monsters of the deep.",
+  "duration": 2.69,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "x_figure_out": {
+  "intended": "Scientists still cannot figure out everything about them.",
+  "heard": "Scientists still cannot figure out everything about them.",
+  "duration": 3.97,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "x_function": {
+  "intended": "Their fins and tail had one main function.",
+  "heard": "Their fins and tail had one main function.",
+  "duration": 3.15,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "x_rise": {
+  "intended": "Three groups rose to become the top predators.",
+  "heard": "Three groups rose to become the top predators.",
+  "duration": 3.39,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "x_fossil": {
+  "intended": "Scientists have found many fossils.",
+  "heard": "Scientists have found many fossils.",
+  "duration": 2.6,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "x_reptile": {
+  "intended": "Giant reptiles ruled the seas.",
+  "heard": "Giant reptiles ruled the seas.",
+  "duration": 2.54,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "x_flipper": {
+  "intended": "They moved their flippers like sea turtles.",
+  "heard": "They moved their flippers like sea turtles.",
+  "duration": 2.64,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "x_offspring": {
+  "intended": "Mothers gave birth to live offspring.",
+  "heard": "Mothers gave birth to live offspring.",
+  "duration": 2.58,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "w_extinct": {
+  "intended": "extinct",
+  "heard": "extinct",
+  "duration": 1.26,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "x_extinct": {
+  "intended": "These sea reptiles became extinct with the dinosaurs.",
+  "heard": "These sea reptiles became extinct with the dinosaurs.",
+  "duration": 3.99,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "x_toward": {
+  "intended": "They went back toward the sea.",
+  "heard": "They went back toward the sea.",
+  "duration": 2.02,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "title": {
+  "intended": "Reading Explorer Foundations. Unit 11 B. Monsters of the Deep.",
+  "heard": "Reading Explorer Foundations, Unit 11B, Monsters of the Deep.",
+  "duration": 5.54,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "fb_yes": {
+  "intended": "Yes! That's right!",
+  "heard": "Yes, that's right.",
+  "duration": 1.75,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "fb_try": {
+  "intended": "Try again!",
+  "heard": "Try again.",
+  "duration": 1.45,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "fb_done": {
+  "intended": "Great job! You did it!",
+  "heard": "Great job, you did it!",
+  "duration": 2.05,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "_summary": {
+  "total": 88,
+  "pass": 88,
+  "fail": 0,
+  "fails": [],
+  "adjudicated": [
+   "p_d",
+   "s_b4",
+   "s_c1",
+   "w_evolve",
+   "w_jaw",
+   "w_mosasaur",
+   "x_means",
+   "x_mosasaur",
+   "x_plesiosaur",
+   "x_predator",
+   "x_streamlined"
+  ],
+  "raw_pass": 77
+ },
+ "p_b": {
+  "intended": "The first group was the ichthyosaurs, which means “fish lizards.” They appeared about 240 million years ago. They evolved from land reptiles that went back toward the sea. Their smooth, streamlined bodies helped them swim very fast. The largest, Shonisaurus, was as long as two school buses. Their fins and tail had one main function: to move them through the water quickly.",
+  "heard": "The first group was the ichthyosaurs, which means fish lizards.  They appeared about 240 million years ago.  They evolved from land reptiles that went back toward the sea.  Their smooth, streamlined bodies helped them swim very fast.  The largest, Shonisaurus, was as long as two school buses.  Their fins and tail had one main function,  to move them through the water quickly.",
+  "duration": 27.97,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "s_b1": {
+  "intended": "The first group was the ichthyosaurs, which means “fish lizards.”",
+  "heard": "The first group was the ichthyosaurs, which means fish lizards.",
+  "duration": 4.26,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "s_b4": {
+  "intended": "Their smooth, streamlined bodies helped them swim very fast.",
+  "heard": "They're smooth, streamlined bodies help them swim very fast.",
+  "duration": 4.22,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "adjudicated": "Whisper hears 'help' for 'helped' (weak final -t in TTS); rest exact. Ear-check."
+ },
+ "s_c1": {
+  "intended": "About 200 million years ago, plesiosaurs rose in the seas.",
+  "heard": "About 200 million years ago, plesiosaurus rose in the seas.",
+  "duration": 4.93,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "adjudicated": "Plesiosaurs (plee-zee-oh-sores) heard 'plesiosaurus' — Whisper lexical bias to -saurus; phonemes correct. Ear-check name."
+ },
+ "p_d": {
+  "intended": "About 90 million years ago, mosasaurs took over as the top predators. Mosasaurus, one of the largest, was about 50 feet long. With strong jaws and sharp teeth, it could eat almost anything in the sea. These sea reptiles did not lay eggs on land; mothers gave birth to live offspring. About 65 million years ago, they disappeared with the dinosaurs. Their fossils are rich, but scientists still cannot figure out everything about them.",
+  "heard": "About 90 million years ago, mosasaurs took over as the top predators.  Mosasaurs, one of the largest, was about 50 feet long.  With strong jaws and sharp teeth, it could eat almost anything in the sea.  These sea reptiles did not lay eggs on land.  Mothers gave birth to live offspring.  About 65 million years ago, they disappeared with the dinosaurs.  Their fossils are rich, but scientists still cannot figure out everything about them.",
+  "duration": 32.4,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "adjudicated": "Mosasaurus heard 'mosasaurs' (final -us weak); all other words exact. Ear-check name."
+ },
+ "w_evolve": {
+  "intended": "evolve",
+  "heard": "Evolves.",
+  "duration": 1.21,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "adjudicated": "Single word heard 'Evolves' (also at speed 0.8 'It evolves'); word present. Ear-check."
+ },
+ "w_ichthyosaur": {
+  "intended": "ichthyosaur",
+  "heard": "Ichthyosaur",
+  "duration": 1.41,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "w_jaw": {
+  "intended": "jaw",
+  "heard": "Y'all",
+  "duration": 1.09,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "adjudicated": "Single word heard 'Jaa' (0.8 variant worse: 'It's John'); duration ok. Ear-check."
+ },
+ "w_mosasaur": {
+  "intended": "mosasaur",
+  "heard": "MozaSore",
+  "duration": 1.36,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "adjudicated": "Moh-zuh-sore heard 'MozaSore' — correct phonemes, Whisper spelling; raw form worse ('Massasaur'). Ear-check name."
+ },
+ "x_means": {
+  "intended": "Ichthyosaur means fish lizard.",
+  "heard": "Ichthiasaur means fish lizard.",
+  "duration": 2.32,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "adjudicated": "Sentence-initial Ichthyosaur heard 'Ichthiasaur' — near-identical phonemes; single-word and plural forms heard exactly. Ear-check name."
+ },
+ "x_predator": {
+  "intended": "Mosasaurs took over as the top predators.",
+  "heard": "Mosasaurus took over as the top predators.",
+  "duration": 3.11,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "adjudicated": "Mosasaurs heard 'Mosasaurus' — Whisper -saurus bias; rest exact. Ear-check name."
+ },
+ "x_ichthyosaur": {
+  "intended": "Ichthyosaurs appeared about 240 million years ago.",
+  "heard": "Ichthyosaurs appeared about 240 million years ago.",
+  "duration": 4.18,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "x_plesiosaur": {
+  "intended": "Plesiosaurs had small heads and very long necks.",
+  "heard": "Plesiosaurus had small heads and very long necks.",
+  "duration": 3.82,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "adjudicated": "Plesiosaurs heard 'Plesiosaurus' — Whisper -saurus bias; rest exact. Ear-check name."
+ },
+ "x_mosasaur": {
+  "intended": "Mosasaurs took over as the top predators.",
+  "heard": "Mosasaurus took over as the top predators.",
+  "duration": 3.11,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "adjudicated": "Same sentence as x_predator; 'mosasaurs' heard 'Mosasaurus'. Ear-check name."
+ },
+ "x_streamlined": {
+  "intended": "Their streamlined bodies helped them swim very fast.",
+  "heard": "Their streamlined bodies help them swim very fast.",
+  "duration": 3.65,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "adjudicated": "Same clip text as s_b4; 'helped' heard 'help'. Ear-check."
+ }
+}

@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Reading Explorer Foundations · Unit 11B — Monsters of the Deep</title>
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:-apple-system,'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif;background:#fdf6ec;color:#33302b}
+header{background:linear-gradient(135deg,#f2c48d,#e8875a);color:#4a2c14;padding:18px 16px 12px;text-align:center;position:relative}
+header h1{margin:0;font-size:20px;padding:0 44px}header p{margin:4px 0 0;font-size:14px}
+.logo{position:absolute;top:10px;right:12px;width:46px;height:46px}
+.stars{font-size:15px;font-weight:700;margin-top:6px}
+nav{display:flex;flex-wrap:wrap;gap:6px;justify-content:center;padding:10px;background:#fff;position:sticky;top:0;z-index:5;box-shadow:0 1px 6px rgba(0,0,0,.08)}
+nav button{border:2px solid #c96f2e;background:#fdf0e2;border-radius:999px;padding:7px 12px;font-size:14px;cursor:pointer}
+nav button.on{background:#c96f2e;color:#fff;font-weight:700}
+main{max-width:760px;margin:0 auto;padding:14px}
+section.mode{display:none}section.mode.on{display:block}
+.card,.para{background:#fff;border-radius:16px;padding:16px;margin:12px 0;box-shadow:0 2px 10px rgba(0,0,0,.06)}
+.para-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:8px}
+.para-tag{background:#c96f2e;color:#fff;border-radius:8px;padding:3px 10px;font-weight:700;font-size:13px}
+.play-para,.speak,.act{background:#c96f2e;color:#fff;border:0;border-radius:999px;padding:8px 14px;font-size:14px;cursor:pointer}
+.speak{padding:6px 12px;font-size:13px;margin-top:6px}
+.ptext{font-size:18px;line-height:1.75}
+.sent{cursor:pointer;border-radius:6px;padding:1px 2px}.sent:hover{background:#fff3cd}.sent.playing{background:#d3f9d8}
+button.w{background:#ffe9a8;border:0;border-bottom:2px solid #ffb703;border-radius:4px;font:inherit;cursor:pointer;padding:0 3px;color:#7a4a00}
+.check{margin-top:12px;border-top:1px dashed #ddd;padding-top:10px}
+.q{font-weight:700;margin:14px 0 8px;font-size:16px}
+.opt{display:block;width:100%;text-align:left;background:#fdf6ec;border:2px solid #e8b06a;border-radius:12px;padding:11px 13px;margin:6px 0;font-size:16px;cursor:pointer}
+.opt.right{background:#d3f9d8;border-color:#2b8a3e}.opt.wrong{background:#ffe3e3;border-color:#e63946}
+.fb{font-weight:700;margin-top:6px;min-height:20px}
+.wordgrid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.wcard{background:#fff;border:2px solid #f0d3ae;border-radius:14px;padding:12px}
+.wcard b{font-size:18px}.gloss{font-size:14px;margin:4px 0}.fam{font-size:12px;color:#666}.ex{font-size:13px;color:#555;margin-top:4px}
+.chip{display:inline-block;background:#e7f5ff;border:2px solid #4dabf7;border-radius:999px;padding:8px 13px;margin:4px;font-size:15px;cursor:pointer}
+.chip.used{opacity:.35;pointer-events:none}.chip.sel{background:#4dabf7;color:#fff}
+.slot{min-height:44px;border:2px dashed #e8b06a;border-radius:12px;padding:8px;margin:8px 0;font-size:16px;background:#fffdf7}
+.tier{background:#fff;border-left:5px solid #e8875a;border-radius:10px;padding:10px 14px;margin:10px 0}
+.tier p{margin:4px 0;font-size:15px}
+.info{width:100%;height:auto;background:#fffdf7;border-radius:12px}
+#popup{position:fixed;left:50%;bottom:18px;transform:translateX(-50%);background:#fff;border:2px solid #e8875a;border-radius:16px;padding:14px 18px;box-shadow:0 8px 30px rgba(0,0,0,.2);display:none;z-index:50;max-width:92vw}
+#popup b{font-size:20px}#popup .close{float:right;border:0;background:none;font-size:18px;cursor:pointer}
+footer{text-align:center;padding:22px 10px 30px;color:#8a6d4b;font-size:14px}
+.timer{font-weight:800;color:#c0392b;font-size:18px}
+h2{font-size:20px}h3{font-size:17px;margin-top:22px}
+
+/* ===== Bright redesign (style only) ===== */
+body{ background:
+    radial-gradient(420px 300px at 110% -60px, rgba(255,201,60,.55), rgba(255,201,60,0) 70%),
+    radial-gradient(380px 280px at -80px 320px, rgba(78,168,255,.35), rgba(78,168,255,0) 70%),
+    radial-gradient(360px 260px at 115% 720px, rgba(255,107,107,.28), rgba(255,107,107,0) 70%),
+    linear-gradient(180deg,#FFF3D6 0%,#FFF9EE 45%,#FFF6E3 100%); color:#12315E; }
+header h1{color:#0B2A5B; font-weight:900;}
+nav{background:rgba(255,249,238,.96); box-shadow:0 4px 0 rgba(255,201,60,.45), 0 10px 22px rgba(18,49,94,.12);}
+nav button{border-color:#FFC93C; background:#FFFDF7; color:#12315E; font-weight:700;}
+nav button.on{background:linear-gradient(180deg,#FFC93C,#FFB703); color:#0B2A5B;}
+.card,.para,.food{border:3px solid #FFE1A8; box-shadow:0 6px 0 rgba(255,201,60,.45), 0 14px 28px rgba(18,49,94,.12);}
+.para:nth-of-type(even){border-color:#BDEBFF; box-shadow:0 6px 0 rgba(78,168,255,.4), 0 14px 28px rgba(18,49,94,.12);}
+.wcard{border:3px solid #FFD9E8; box-shadow:0 5px 0 rgba(255,107,107,.35);}
+.wcard .pos,.wcard .fam,.wcard .ex,.hint{color:#4A6390;}
+.opt{border-color:#FFC93C; background:#FFFDF7; color:#12315E;}
+.chip{background:#D6EBFF; border-color:#4EA8FF; color:#0B2A5B; font-weight:700;}
+.built{border-color:#FFC93C; background:#FFF9EE;}
+.speak,.play-para{box-shadow:0 4px 0 rgba(18,49,94,.35);}
+footer,.built-by,.final{color:#4A6390;}
+</style><noscript><style>#diag{display:none}section.mode{display:block}</style></noscript></head><body>
+<header><svg class="logo" viewBox="0 0 100 100" aria-label="小光石"><polygon points="50,6 88,38 50,94 12,38" fill="#f5a623"/><polygon points="50,6 88,38 50,38" fill="#ffd98a"/><polygon points="50,6 50,38 12,38" fill="#f7c65c"/><circle cx="41" cy="52" r="3.4" fill="#5b3a00"/><circle cx="59" cy="52" r="3.4" fill="#5b3a00"/><path d="M42 63 Q50 70 58 63" stroke="#5b3a00" stroke-width="3" fill="none" stroke-linecap="round"/><circle cx="34" cy="60" r="4" fill="#ffb3a0" opacity=".8"/><circle cx="66" cy="60" r="4" fill="#ffb3a0" opacity=".8"/></svg><h1>🌊 Monsters of the Deep</h1>
+<p>Reading Explorer Foundations · Unit 11B · Giants of the Past</p><p>LumiStone 光石语言学苑</p>
+<div class="stars">⭐ <span id="starCount">0</span> / 75</div>
+<button class="speak" data-audio="title">🔊 听标题</button></header>
+<div id="diag" style="background:#fff3cd;color:#7a4a00;text-align:center;padding:8px;font-size:14px">正在加载训练程序…如果长时间停在这里，请截图发给老师。</div>
+<nav id="nav">
+<button class="on" onclick="showMode('m-read',this)">课文精读</button>
+<button onclick="showMode('m-vocab',this)">词汇工坊</button>
+<button onclick="showMode('m-rebuild',this)">拆句训练</button>
+<button onclick="showMode('m-comp',this)">阅读理解</button>
+<button onclick="showMode('m-skill',this)">技能攻略</button>
+<button onclick="showMode('m-check',this)">分层自查</button>
+</nav>
+<main>
+<section class="mode on" id="m-read"><h2>课文精读</h2>
+<p>点句子听朗读，点黄色生词看意思，每段听完做一道主旨题。</p>
+<div class="card"><b>读前想一想</b><p>恐龙统治陆地的时候，谁统治海洋？本课讲三类史前海洋爬行动物：鱼龙、蛇颈龙和沧龙。</p><p class="fam">注：课文为多源重构版（按课本事实重写），非逐字原文；生词、句型与事实与课本一致。</p></div>
+<div class="para"><div class="para-head"><span class="para-tag">Paragraph A</span>
+<button class="play-para" data-audio="p_a">▶ 整段跟读</button></div>
+<p class="ptext"><span class="sent" data-audio="s_a1">Long before humans lived on Earth, <button class="w" data-lemma="giant" data-gloss="adj. 巨大的" data-fam="giant reptiles 巨大的爬行动物">giant</button> <button class="w" data-lemma="reptile" data-gloss="n. 爬行动物" data-fam="land reptiles 陆地爬行动物">reptiles</button> <button class="w" data-lemma="rule" data-gloss="v. 统治" data-fam="ruled the seas 统治海洋">ruled</button> the seas.</span> <span class="sent" data-audio="s_a2">They were not dinosaurs, but they were <button class="w" data-lemma="definitely" data-gloss="adv. 肯定；无疑" data-fam="definitely monsters 肯定是怪兽">definitely</button> <button class="w" data-lemma="monster" data-gloss="n. 怪兽；怪物" data-fam="monsters of the deep 深海怪兽">monsters</button> of the <button class="w" data-lemma="deep" data-gloss="n. 深海；adj. 深的" data-fam="the deep 深海">deep.</button></span> <span class="sent" data-audio="s_a3">Scientists have found many <button class="w" data-lemma="fossil" data-gloss="n. 化石" data-fam="many fossils 许多化石">fossils,</button> so we have a good <button class="w" data-lemma="chance" data-gloss="n. 机会" data-fam="a good chance to … 很好的机会去……">chance</button> to <button class="w" data-lemma="figure out" data-gloss="弄清楚；搞明白" data-fam="figure out how they lived 弄清它们如何生活">figure</button> out how they lived.</span> <span class="sent" data-audio="s_a4">Three groups <button class="w" data-lemma="rise" data-gloss="v. 崛起；上升" data-fam="rise–rose–risen；rose to become 崛起成为">rose</button> to become the top <button class="w" data-lemma="predator" data-gloss="n. 掠食者；捕食者" data-fam="top predators 顶级掠食者">predators</button> of the ocean.</span> <span class="sent" data-audio="s_a5">Each group had its own special <button class="w" data-lemma="characteristic" data-gloss="n. 特征；特点" data-fam="special characteristics 特殊的特征">characteristics.</button></span></p><div class="check" data-check="A"></div></div><div class="para"><div class="para-head"><span class="para-tag">Paragraph B</span>
+<button class="play-para" data-audio="p_b">▶ 整段跟读</button></div>
+<p class="ptext"><span class="sent" data-audio="s_b1">The first group was the <button class="w" data-lemma="ichthyosaur" data-gloss="n. 鱼龙" data-fam="means “fish lizards” 意为“鱼蜥蜴”">ichthyosaurs,</button> which <button class="w" data-lemma="means" data-gloss="v. 意思是" data-fam="which means … 意为……">means</button> “fish lizards.”</span> <span class="sent" data-audio="s_b2">They <button class="w" data-lemma="appear" data-gloss="v. 出现" data-fam="appeared about 240 million years ago 约2.4亿年前出现">appeared</button> about 240 million years ago.</span> <span class="sent" data-audio="s_b3">They <button class="w" data-lemma="evolve" data-gloss="v. 演化；进化" data-fam="evolved from land reptiles 由陆地爬行动物演化而来">evolved</button> from land <button class="w" data-lemma="reptile" data-gloss="n. 爬行动物" data-fam="land reptiles 陆地爬行动物">reptiles</button> that went back <button class="w" data-lemma="toward" data-gloss="prep. 向；朝" data-fam="toward the sea 朝向大海（-ward = 向……方向）">toward</button> the sea.</span> <span class="sent" data-audio="s_b4">Their <button class="w" data-lemma="smooth" data-gloss="adj. 光滑的；流畅的" data-fam="smooth bodies 光滑的身体">smooth,</button> <button class="w" data-lemma="streamlined" data-gloss="adj. 流线型的" data-fam="streamlined bodies 流线型的身体">streamlined</button> bodies helped them swim very fast.</span> <span class="sent" data-audio="s_b5">The <button class="w" data-lemma="large" data-gloss="adj. 大的" data-fam="the largest 最大的">largest,</button> <button class="w" data-lemma="Shonisaurus" data-gloss="n. 肖尼龙（最大鱼龙）" data-fam="as long as two school buses 如两辆校车长">Shonisaurus,</button> was as long as two school buses.</span> <span class="sent" data-audio="s_b6">Their <button class="w" data-lemma="fin" data-gloss="n. 鳍" data-fam="fins and tail 鳍和尾巴">fins</button> and tail had one main function: to move them through the water quickly.</span></p><div class="check" data-check="B"></div></div><div class="para"><div class="para-head"><span class="para-tag">Paragraph C</span>
+<button class="play-para" data-audio="p_c">▶ 整段跟读</button></div>
+<p class="ptext"><span class="sent" data-audio="s_c1">About 200 million years ago, <button class="w" data-lemma="plesiosaur" data-gloss="n. 蛇颈龙" data-fam="very long necks 很长的脖子">plesiosaurs</button> <button class="w" data-lemma="rise" data-gloss="v. 崛起；上升" data-fam="rise–rose–risen；rose to become 崛起成为">rose</button> in the seas.</span> <span class="sent" data-audio="s_c2">They had small heads, very long <button class="w" data-lemma="neck" data-gloss="n. 脖子" data-fam="a long neck 长脖子">necks,</button> and four large <button class="w" data-lemma="flipper" data-gloss="n. 鳍状肢" data-fam="four large flippers 四个大鳍状肢">flippers.</button></span> <span class="sent" data-audio="s_c3">They moved their <button class="w" data-lemma="flipper" data-gloss="n. 鳍状肢" data-fam="four large flippers 四个大鳍状肢">flippers</button> like sea <button class="w" data-lemma="turtle" data-gloss="n. 海龟" data-fam="like sea turtles 像海龟一样">turtles</button> to swim.</span> <span class="sent" data-audio="s_c4">A long neck helped them catch fish before the fish saw them coming.</span> <span class="sent" data-audio="s_c5">For millions of years, <button class="w" data-lemma="plesiosaur" data-gloss="n. 蛇颈龙" data-fam="very long necks 很长的脖子">plesiosaurs</button> were <button class="w" data-lemma="successful" data-gloss="adj. 成功的" data-fam="successful predators 成功的掠食者">successful</button> <button class="w" data-lemma="predator" data-gloss="n. 掠食者；捕食者" data-fam="top predators 顶级掠食者">predators.</button></span></p><div class="check" data-check="C"></div></div><div class="para"><div class="para-head"><span class="para-tag">Paragraph D</span>
+<button class="play-para" data-audio="p_d">▶ 整段跟读</button></div>
+<p class="ptext"><span class="sent" data-audio="s_d1">About 90 million years ago, <button class="w" data-lemma="mosasaur" data-gloss="n. 沧龙" data-fam="took over as the top predators 接替成为顶级掠食者">mosasaurs</button> took over as the top <button class="w" data-lemma="predator" data-gloss="n. 掠食者；捕食者" data-fam="top predators 顶级掠食者">predators.</button></span> <span class="sent" data-audio="s_d2"><button class="w" data-lemma="Mosasaurus" data-gloss="n. 沧龙属（大型沧龙）" data-fam="about 50 feet long 约50英尺长">Mosasaurus,</button> one of the <button class="w" data-lemma="large" data-gloss="adj. 大的" data-fam="the largest 最大的">largest,</button> was about 50 feet long.</span> <span class="sent" data-audio="s_d3">With strong <button class="w" data-lemma="jaw" data-gloss="n. 颌；下巴" data-fam="strong jaws 强壮的颌">jaws</button> and <button class="w" data-lemma="sharp" data-gloss="adj. 锋利的" data-fam="sharp teeth 锋利的牙齿">sharp</button> teeth, it could eat almost anything in the sea.</span> <span class="sent" data-audio="s_d4">These sea <button class="w" data-lemma="reptile" data-gloss="n. 爬行动物" data-fam="land reptiles 陆地爬行动物">reptiles</button> did not <button class="w" data-lemma="lay" data-gloss="v. 下（蛋）" data-fam="lay eggs 下蛋">lay</button> <button class="w" data-lemma="egg" data-gloss="n. 蛋" data-fam="lay eggs on land 在陆地上产卵">eggs</button> on land; mothers gave <button class="w" data-lemma="give birth to" data-gloss="生；产下" data-fam="gave birth to live offspring 产下活的后代">birth</button> to live <button class="w" data-lemma="offspring" data-gloss="n. 后代；幼崽" data-fam="live offspring 活的幼崽（胎生）">offspring.</button></span> <span class="sent" data-audio="s_d5">About 65 million years ago, they <button class="w" data-lemma="disappear" data-gloss="v. 消失" data-fam="disappeared with the dinosaurs 与恐龙一起消失">disappeared</button> with the dinosaurs.</span> <span class="sent" data-audio="s_d6">Their <button class="w" data-lemma="fossil" data-gloss="n. 化石" data-fam="many fossils 许多化石">fossils</button> are <button class="w" data-lemma="rich" data-gloss="adj. 丰富的" data-fam="fossils are rich 化石很丰富">rich,</button> but scientists still cannot <button class="w" data-lemma="figure out" data-gloss="弄清楚；搞明白" data-fam="figure out how they lived 弄清它们如何生活">figure</button> out everything about them.</span></p><div class="check" data-check="D"></div></div></section>
+
+<section class="mode" id="m-vocab"><h2>词汇工坊</h2><h3>生词卡片</h3>
+<div class="wordgrid"><div class="wcard"><b>chance</b><div class="gloss">n. 机会</div><div class="fam">a good chance to … 很好的机会去……</div><div class="ex">We have a good chance to figure out how they lived.</div><button class="speak" data-audio="w_chance">🔊 单词</button> <button class="speak" data-audio="x_chance">🔊 例句</button></div><div class="wcard"><b>characteristic</b><div class="gloss">n. 特征；特点</div><div class="fam">special characteristics 特殊的特征</div><div class="ex">Each group had its own special characteristics.</div><button class="speak" data-audio="w_characteristic">🔊 单词</button> <button class="speak" data-audio="x_characteristic">🔊 例句</button></div><div class="wcard"><b>definitely</b><div class="gloss">adv. 肯定；无疑</div><div class="fam">definitely monsters 肯定是怪兽</div><div class="ex">They were definitely monsters of the deep.</div><button class="speak" data-audio="w_definitely">🔊 单词</button> <button class="speak" data-audio="x_definitely">🔊 例句</button></div><div class="wcard"><b>figure out</b><div class="gloss">弄清楚；搞明白</div><div class="fam">figure out how they lived 弄清它们如何生活</div><div class="ex">Scientists still cannot figure out everything about them.</div><button class="speak" data-audio="w_figure_out">🔊 单词</button> <button class="speak" data-audio="x_figure_out">🔊 例句</button></div><div class="wcard"><b>function</b><div class="gloss">n. 功能；作用</div><div class="fam">one main function 一个主要功能</div><div class="ex">Their fins and tail had one main function.</div><button class="speak" data-audio="w_function">🔊 单词</button> <button class="speak" data-audio="x_function">🔊 例句</button></div><div class="wcard"><b>means</b><div class="gloss">v. 意思是</div><div class="fam">which means … 意为……</div><div class="ex">Ichthyosaur means fish lizard.</div><button class="speak" data-audio="w_means">🔊 单词</button> <button class="speak" data-audio="x_means">🔊 例句</button></div><div class="wcard"><b>predator</b><div class="gloss">n. 掠食者；捕食者</div><div class="fam">top predators 顶级掠食者</div><div class="ex">Mosasaurs took over as the top predators.</div><button class="speak" data-audio="w_predator">🔊 单词</button> <button class="speak" data-audio="x_predator">🔊 例句</button></div><div class="wcard"><b>rise</b><div class="gloss">v. 崛起；上升</div><div class="fam">rise–rose–risen</div><div class="ex">Three groups rose to become the top predators.</div><button class="speak" data-audio="w_rise">🔊 单词</button> <button class="speak" data-audio="x_rise">🔊 例句</button></div><div class="wcard"><b>ichthyosaur</b><div class="gloss">n. 鱼龙</div><div class="fam">means “fish lizards” 意为“鱼蜥蜴”</div><div class="ex">Ichthyosaurs appeared about 240 million years ago.</div><button class="speak" data-audio="w_ichthyosaur">🔊 单词</button> <button class="speak" data-audio="x_ichthyosaur">🔊 例句</button></div><div class="wcard"><b>plesiosaur</b><div class="gloss">n. 蛇颈龙</div><div class="fam">very long necks 很长的脖子</div><div class="ex">Plesiosaurs had small heads and very long necks.</div><button class="speak" data-audio="w_plesiosaur">🔊 单词</button> <button class="speak" data-audio="x_plesiosaur">🔊 例句</button></div><div class="wcard"><b>mosasaur</b><div class="gloss">n. 沧龙</div><div class="fam">took over as the top predators 接替成为顶级掠食者</div><div class="ex">Mosasaurs took over as the top predators.</div><button class="speak" data-audio="w_mosasaur">🔊 单词</button> <button class="speak" data-audio="x_mosasaur">🔊 例句</button></div><div class="wcard"><b>fossil</b><div class="gloss">n. 化石</div><div class="fam">many fossils 许多化石</div><div class="ex">Scientists have found many fossils.</div><button class="speak" data-audio="w_fossil">🔊 单词</button> <button class="speak" data-audio="x_fossil">🔊 例句</button></div><div class="wcard"><b>reptile</b><div class="gloss">n. 爬行动物</div><div class="fam">giant reptiles 巨大的爬行动物</div><div class="ex">Giant reptiles ruled the seas.</div><button class="speak" data-audio="w_reptile">🔊 单词</button> <button class="speak" data-audio="x_reptile">🔊 例句</button></div><div class="wcard"><b>streamlined</b><div class="gloss">adj. 流线型的</div><div class="fam">streamlined bodies 流线型的身体</div><div class="ex">Their streamlined bodies helped them swim very fast.</div><button class="speak" data-audio="w_streamlined">🔊 单词</button> <button class="speak" data-audio="x_streamlined">🔊 例句</button></div><div class="wcard"><b>flipper</b><div class="gloss">n. 鳍状肢</div><div class="fam">four large flippers 四个大鳍状肢</div><div class="ex">They moved their flippers like sea turtles.</div><button class="speak" data-audio="w_flipper">🔊 单词</button> <button class="speak" data-audio="x_flipper">🔊 例句</button></div><div class="wcard"><b>offspring</b><div class="gloss">n. 后代；幼崽</div><div class="fam">live offspring 活的幼崽（胎生）</div><div class="ex">Mothers gave birth to live offspring.</div><button class="speak" data-audio="w_offspring">🔊 单词</button> <button class="speak" data-audio="x_offspring">🔊 例句</button></div><div class="wcard"><b>extinct</b><div class="gloss">adj. 灭绝的</div><div class="fam">became extinct 灭绝了</div><div class="ex">These sea reptiles became extinct with the dinosaurs.</div><button class="speak" data-audio="w_extinct">🔊 单词</button> <button class="speak" data-audio="x_extinct">🔊 例句</button></div><div class="wcard"><b>toward</b><div class="gloss">prep. 向；朝</div><div class="fam">-ward 后缀：向……方向</div><div class="ex">They went back toward the sea.</div><button class="speak" data-audio="w_toward">🔊 单词</button> <button class="speak" data-audio="x_toward">🔊 例句</button></div></div>
+<div class="card"><b>词汇策略：后缀 -ward（向……方向）</b><p>toward 向着 · forward 向前 · backward 向后 · upward 向上 · downward 向下 · outward 向外</p><p class="fam">看到 -ward，先想方向：back（后）+ ward = 向后；up（上）+ ward = 向上。</p></div>
+<h3>练习 1：选词填空</h3><div id="vocab1"></div>
+<h3>练习 2：词库填空</h3><div id="vocab2"></div>
+<h3>练习 3：配对（词 ↔ 英文解释）</h3><p>先点左边的词，再点右边的解释。</p><div id="match"></div>
+</section>
+
+<section class="mode" id="m-rebuild"><h2>拆句训练</h2>
+<p>点语块，按正确顺序拼成课文原句。</p><div id="rebuild"></div></section>
+
+<section class="mode" id="m-comp"><h2>阅读理解</h2><div id="reading"></div>
+<h3>🎧 听力挑战：先听音频，再答题</h3><p>点播放听一句课文，音频播完选项才会解锁；答对后点「下一题」。</p><div id="listen"></div>
+<h3>🔢 数字侦探：课文里的数字</h3><div id="numbers"></div>
+<h3>⏳ 时间排序挑战</h3><p>按时间先后顺序，依次点击五件事。</p><div id="order"></div></section>
+
+<section class="mode" id="m-skill"><h2>技能攻略：Organizing Information — A Chart（用图表整理信息）</h2>
+<div class="card"><p>信息很多时，把它放进<b>图表（chart）</b>：每一<b>行（row）</b>是一个对象，每一<b>列（column）</b>是一类信息。比较时横着看一行，找同类信息时竖着看一列——不用重读全文，答案就在行与列交叉的格子里。</p></div>
+<div class="card"><svg viewBox="0 0 700 320" class="info" role="img" aria-label="Organizing information chart">
+<text x="4" y="20" font-size="16" font-weight="700" fill="#4a2c14">A Chart — Monsters of the Deep at a Glance</text><text x="8" y="48" font-size="14" font-weight="700" fill="#4a2c14">Group</text><text x="150" y="48" font-size="14" font-weight="700" fill="#4a2c14">When</text><text x="300" y="48" font-size="14" font-weight="700" fill="#4a2c14">Body</text><text x="470" y="48" font-size="14" font-weight="700" fill="#4a2c14">How it swam</text><rect x="4" y="56" width="692" height="68" rx="12" fill="#1971c2" opacity="0.12"/><text x="12" y="86" font-size="16" font-weight="700" fill="#1971c2">Ichthyosaurs</text><text x="150" y="86" font-size="14" fill="#333">240M years ago</text><text x="300" y="78" font-size="14" fill="#333">streamlined</text><text x="470" y="78" font-size="14" fill="#333">fast, fins + tail</text><text x="12" y="110" font-size="14" fill="#555">★ largest = 2 school buses</text><rect x="4" y="132" width="692" height="68" rx="12" fill="#2b8a3e" opacity="0.12"/><text x="12" y="162" font-size="16" font-weight="700" fill="#2b8a3e">Plesiosaurs</text><text x="150" y="162" font-size="14" fill="#333">200M years ago</text><text x="300" y="154" font-size="14" fill="#333">small head, long neck</text><text x="470" y="154" font-size="14" fill="#333">flippers, like turtles</text><text x="12" y="186" font-size="14" fill="#555">★ caught fish unseen</text><rect x="4" y="208" width="692" height="68" rx="12" fill="#e8590c" opacity="0.12"/><text x="12" y="238" font-size="16" font-weight="700" fill="#e8590c">Mosasaurs</text><text x="150" y="238" font-size="14" fill="#333">90M years ago</text><text x="300" y="230" font-size="14" fill="#333">strong jaws</text><text x="470" y="230" font-size="14" fill="#333">powerful tail</text><text x="12" y="262" font-size="14" fill="#555">★ ate almost anything</text></svg></div>
+<div class="card"><svg viewBox="0 0 700 300" class="info" role="img" aria-label="Timeline of sea reptiles">
+<text x="4" y="20" font-size="16" font-weight="700" fill="#4a2c14">Timeline — Who Ruled the Seas, and When?</text>
+<line x1="30" y1="150" x2="670" y2="150" stroke="#e8875a" stroke-width="5" stroke-linecap="round"/>
+<circle cx="90" cy="150" r="14" fill="#1971c2"/><text x="40" y="105" font-size="15" font-weight="700" fill="#1971c2">240M years ago</text><text x="30" y="195" font-size="14" fill="#333">Ichthyosaurs appear</text>
+<circle cx="280" cy="150" r="14" fill="#2b8a3e"/><text x="225" y="105" font-size="15" font-weight="700" fill="#2b8a3e">200M years ago</text><text x="225" y="195" font-size="14" fill="#333">Plesiosaurs rise</text>
+<circle cx="470" cy="150" r="14" fill="#e8590c"/><text x="425" y="105" font-size="15" font-weight="700" fill="#e8590c">90M years ago</text><text x="400" y="195" font-size="14" fill="#333">Mosasaurs take over</text>
+<circle cx="630" cy="150" r="14" fill="#862e9c"/><text x="565" y="105" font-size="15" font-weight="700" fill="#862e9c">65M years ago</text><text x="540" y="195" font-size="14" fill="#333">All disappear</text>
+<text x="30" y="260" font-size="15" fill="#666">M = million（百万）· All three groups gave birth to live offspring.</text></svg></div>
+<h3>图表侦探练习</h3><div id="skill"></div>
+<h3>⚡ 10 秒速读挑战</h3>
+<div class="card"><b>速读卡：Monsters Numbers</b><p>Ichthyosaurs: 240M years ago · Shonisaurus: two school buses · Mosasaurus: 50 feet</p></div>
+<div id="speed"></div></section>
+
+<section class="mode" id="m-check"><h2>分层自查</h2><h3>知识点分层</h3><div class="tier"><b>必须掌握（目标词）</b><p>chance · characteristic · definitely · figure out · function · means · predator · rise</p></div><div class="tier"><b>中考高频</b><p>appear · disappear · evolve · fossil · giant · reptile · sharp · successful · toward</p></div><div class="tier"><b>先认识，不强求</b><p>ichthyosaur · plesiosaur · mosasaur · Shonisaurus · Mosasaurus · streamlined · flipper · offspring</p></div>
+<h3>句型宝库</h3><div class="tier"><b>toward / forward / backward / upward / downward</b><p>后缀 -ward：向……方向（toward 向着，backward 向后，upward 向上）</p></div><div class="tier"><b>which means “fish lizards”</b><p>mean：意思是；which 引导补充说明</p></div><div class="tier"><b>figure out how they lived</b><p>figure out + 疑问词从句：弄清楚……</p></div><div class="tier"><b>a good chance to figure out …</b><p>a chance to do sth.：做某事的机会</p></div><div class="tier"><b>rose to become the top predators</b><p>rise to become：崛起成为……</p></div><div class="tier"><b>evolved from land reptiles</b><p>evolve from：由……演化而来</p></div><div class="tier"><b>as long as two school buses</b><p>as + 形容词 + as：和……一样……</p></div><div class="tier"><b>took over as the top predators</b><p>take over as：接替成为……</p></div><div class="tier"><b>gave birth to live offspring</b><p>give birth to：产下；live offspring 活的后代（胎生）</p></div><div class="tier"><b>helped them swim very fast</b><p>help sb. do sth.：帮助某人做某事</p></div>
+<h3>终极自查（12 题）</h3><div id="final"></div></section>
+</main>
+<div id="popup"><button class="close" onclick="document.getElementById('popup').style.display='none'">✕</button>
+<b id="popWord"></b><div id="popGloss"></div><div id="popFam" class="fam"></div><div id="popEx" class="ex"></div>
+<button class="speak" id="popAudio">🔊 发音</button></div>
+<footer>LumiStone语言学苑出品<br>语言之中，遇见文化根脉 · Where Language Meets Heritage</footer>
+<script>
+const DATA={"mainIdea": [{"q": "Paragraph A is mainly about ___ .", "opts": [{"t": "three groups of giant sea reptiles ruled the ocean long ago", "ok": 1}, {"t": "mosasaurs were about 50 feet long"}, {"t": "plesiosaurs had very long necks"}, {"t": "scientists found one fossil in the sea"}], "note": ""}, {"q": "What does paragraph B mainly tell us?", "opts": [{"t": "Ichthyosaurs were fast swimmers that came from land reptiles", "ok": 1}, {"t": "Plesiosaurs swam like sea turtles"}, {"t": "Mosasaurs ate almost anything"}, {"t": "Sea reptiles gave birth to live young"}], "note": ""}, {"q": "Paragraph C is mainly about ___ .", "opts": [{"t": "plesiosaurs and how their long necks and flippers helped them", "ok": 1}, {"t": "the largest ichthyosaur, Shonisaurus"}, {"t": "why the sea reptiles disappeared"}, {"t": "how fossils are found today"}], "note": ""}, {"q": "Paragraph D is mainly about ___ .", "opts": [{"t": "mosasaurs took over, and later all these reptiles disappeared", "ok": 1}, {"t": "ichthyosaurs appeared 240 million years ago"}, {"t": "fish lizards had streamlined bodies"}, {"t": "sea turtles swim with flippers"}], "note": ""}], "cards": [["chance", "n. 机会", "a good chance to … 很好的机会去……"], ["characteristic", "n. 特征；特点", "special characteristics 特殊的特征"], ["definitely", "adv. 肯定；无疑", "definitely monsters 肯定是怪兽"], ["figure out", "弄清楚；搞明白", "figure out how they lived 弄清它们如何生活"], ["function", "n. 功能；作用", "one main function 一个主要功能"], ["means", "v. 意思是", "which means … 意为……"], ["predator", "n. 掠食者；捕食者", "top predators 顶级掠食者"], ["rise", "v. 崛起；上升", "rise–rose–risen"], ["ichthyosaur", "n. 鱼龙", "means “fish lizards” 意为“鱼蜥蜴”"], ["plesiosaur", "n. 蛇颈龙", "very long necks 很长的脖子"], ["mosasaur", "n. 沧龙", "took over as the top predators 接替成为顶级掠食者"], ["fossil", "n. 化石", "many fossils 许多化石"], ["reptile", "n. 爬行动物", "giant reptiles 巨大的爬行动物"], ["streamlined", "adj. 流线型的", "streamlined bodies 流线型的身体"], ["flipper", "n. 鳍状肢", "four large flippers 四个大鳍状肢"], ["offspring", "n. 后代；幼崽", "live offspring 活的幼崽（胎生）"], ["extinct", "adj. 灭绝的", "became extinct 灭绝了"], ["toward", "prep. 向；朝", "-ward 后缀：向……方向"]], "vocab1": [{"q": "We have a good ___ to figure out how they lived.", "opts": [{"t": "chance", "ok": 1}, {"t": "function"}, {"t": "predator"}, {"t": "flipper"}], "note": ""}, {"q": "Each group had its own special ___ .", "opts": [{"t": "characteristics", "ok": 1}, {"t": "offspring"}, {"t": "fossils"}, {"t": "jaws"}], "note": ""}, {"q": "They were ___ monsters of the deep.", "opts": [{"t": "definitely", "ok": 1}, {"t": "streamlined"}, {"t": "successful"}, {"t": "smooth"}], "note": ""}, {"q": "Scientists still cannot ___ everything about them.", "opts": [{"t": "figure out", "ok": 1}, {"t": "give birth to"}, {"t": "take over"}, {"t": "lay eggs"}], "note": ""}, {"q": "Their fins and tail had one main ___ : to move them through the water.", "opts": [{"t": "function", "ok": 1}, {"t": "chance"}, {"t": "neck"}, {"t": "lizard"}], "note": ""}, {"q": "Ichthyosaurs — the name ___ “fish lizards.”", "opts": [{"t": "means", "ok": 1}, {"t": "rules"}, {"t": "rises"}, {"t": "evolves"}], "note": ""}, {"q": "Mosasaurs took over as the top ___ of the sea.", "opts": [{"t": "predators", "ok": 1}, {"t": "reptiles"}, {"t": "turtles"}, {"t": "offspring"}], "note": ""}, {"q": "Three groups ___ to become the top predators of the ocean.", "opts": [{"t": "rose", "ok": 1}, {"t": "laid"}, {"t": "ruled"}, {"t": "caught"}], "note": ""}], "vocab2": [{"q": "Scientists have found many ___ of these sea reptiles.", "opts": [{"t": "fossils", "ok": 1}, {"t": "flippers"}, {"t": "necks"}, {"t": "eggs"}], "note": ""}, {"q": "They moved their ___ like sea turtles to swim.", "opts": [{"t": "flippers", "ok": 1}, {"t": "jaws"}, {"t": "fossils"}, {"t": "lizards"}], "note": ""}, {"q": "Mothers gave birth to live ___ .", "opts": [{"t": "offspring", "ok": 1}, {"t": "predators"}, {"t": "reptiles"}, {"t": "monsters"}], "note": ""}, {"q": "Land reptiles went back ___ the sea. (-ward = in the direction of)", "opts": [{"t": "toward", "ok": 1}, {"t": "backward"}, {"t": "upward"}, {"t": "downward"}], "note": ""}, {"q": "The fish swam ___ , away from the mosasaur's jaws. (-ward)", "opts": [{"t": "backward", "ok": 1}, {"t": "toward"}, {"t": "upward"}, {"t": "forward"}], "note": ""}, {"q": "The plesiosaur lifted its long neck ___ , out of the water. (-ward)", "opts": [{"t": "upward", "ok": 1}, {"t": "downward"}, {"t": "backward"}, {"t": "toward"}], "note": ""}], "match": [["chance", "an opportunity to do something"], ["characteristic", "a special quality of a person or thing"], ["definitely", "certainly; without any doubt"], ["figure out", "to understand or solve something"], ["function", "the job or purpose of something"], ["predator", "an animal that hunts and eats other animals"]], "rebuild": [[["They were not dinosaurs,", "but they were definitely", "monsters of the deep."], "but 转折：不是恐龙，但肯定是深海怪兽"], [["They evolved from land reptiles", "that went back", "toward the sea."], "evolve from：由……演化而来；toward 向……"], [["Their smooth, streamlined bodies", "helped them", "swim very fast."], "help sb. do sth.：帮助某人做某事"], [["The largest, Shonisaurus,", "was as long as", "two school buses."], "as long as：和……一样长"], [["They moved their flippers", "like sea turtles", "to swim."], "like：像……一样"], [["About 90 million years ago,", "mosasaurs took over", "as the top predators."], "take over as：接替成为……"], [["These sea reptiles did not lay eggs on land;", "mothers gave birth", "to live offspring."], "give birth to：产下（胎生）"]], "reading": [{"q": "What ruled the seas long before humans lived on Earth?", "opts": [{"t": "Giant reptiles", "ok": 1}, {"t": "Dinosaurs"}, {"t": "Sea turtles"}, {"t": "Humans"}], "note": ""}, {"q": "Were these sea monsters dinosaurs?", "opts": [{"t": "No, they were reptiles, but not dinosaurs", "ok": 1}, {"t": "Yes, they were sea dinosaurs"}, {"t": "Yes, but only the mosasaurs"}, {"t": "The passage does not say"}], "note": ""}, {"q": "What does “ichthyosaur” mean?", "opts": [{"t": "Fish lizard", "ok": 1}, {"t": "Long neck"}, {"t": "Top predator"}, {"t": "Sea turtle"}], "note": ""}, {"q": "Where did ichthyosaurs come from?", "opts": [{"t": "Land reptiles that went back toward the sea", "ok": 1}, {"t": "Fish that grew legs"}, {"t": "Dinosaurs that learned to swim"}, {"t": "Sea turtles with long necks"}], "note": ""}, {"q": "What helped ichthyosaurs swim very fast?", "opts": [{"t": "Their smooth, streamlined bodies", "ok": 1}, {"t": "Their very long necks"}, {"t": "Their strong jaws"}, {"t": "Their four large flippers"}], "note": ""}, {"q": "How long was Shonisaurus?", "opts": [{"t": "As long as two school buses", "ok": 1}, {"t": "About 50 feet"}, {"t": "As long as one school bus"}, {"t": "As long as a sea turtle"}], "note": ""}, {"q": "How did plesiosaurs swim?", "opts": [{"t": "They moved their flippers like sea turtles", "ok": 1}, {"t": "They used a streamlined tail"}, {"t": "They walked on the sea floor"}, {"t": "They jumped out of the water"}], "note": ""}, {"q": "When did mosasaurs take over as the top predators?", "opts": [{"t": "About 90 million years ago", "ok": 1}, {"t": "About 240 million years ago"}, {"t": "About 200 million years ago"}, {"t": "About 65 million years ago"}], "note": ""}, {"q": "How did these sea reptiles have babies?", "opts": [{"t": "Mothers gave birth to live offspring", "ok": 1}, {"t": "They laid eggs on land"}, {"t": "They laid eggs in the sea"}, {"t": "Their babies grew inside fossils"}], "note": ""}, {"q": "What happened about 65 million years ago?", "opts": [{"t": "They disappeared with the dinosaurs", "ok": 1}, {"t": "Ichthyosaurs first appeared"}, {"t": "Mosasaurs took over the sea"}, {"t": "Scientists found the first fossil"}], "note": ""}], "numbers": [{"q": "240 million — What happened about this many years ago?", "opts": [{"t": "Ichthyosaurs appeared", "ok": 1}, {"t": "Plesiosaurs rose in the seas"}, {"t": "Mosasaurs took over"}, {"t": "The sea reptiles disappeared"}], "note": ""}, {"q": "200 million — What is true about this time?", "opts": [{"t": "Plesiosaurs rose in the seas", "ok": 1}, {"t": "Ichthyosaurs evolved from land reptiles"}, {"t": "Mosasaurus lived in the sea"}, {"t": "Dinosaurs disappeared"}], "note": ""}, {"q": "90 million — What happened about this many years ago?", "opts": [{"t": "Mosasaurs took over as the top predators", "ok": 1}, {"t": "Shonisaurus was alive"}, {"t": "Plesiosaurs first appeared"}, {"t": "Humans lived on Earth"}], "note": ""}, {"q": "65 million — What does this number tell us?", "opts": [{"t": "The sea reptiles disappeared with the dinosaurs", "ok": 1}, {"t": "Mosasaurs became top predators"}, {"t": "Ichthyosaurs appeared"}, {"t": "Fossils were first found"}], "note": ""}, {"q": "50 feet — What was about this long?", "opts": [{"t": "Mosasaurus, one of the largest mosasaurs", "ok": 1}, {"t": "A plesiosaur's neck"}, {"t": "Shonisaurus"}, {"t": "A school bus"}], "note": ""}], "order": ["Ichthyosaurs appear (about 240 million years ago)", "Plesiosaurs rise in the seas (about 200 million years ago)", "Mosasaurs take over as top predators (about 90 million years ago)", "Sea reptiles disappear with the dinosaurs (about 65 million years ago)", "Scientists study their fossils today"], "skill": [{"q": "In a chart, the rows and columns help you ___ .", "opts": [{"t": "organize information so you can compare quickly", "ok": 1}, {"t": "read every word of the passage again"}, {"t": "find the longest sentence"}, {"t": "learn new words only"}], "note": ""}, {"q": "You want to compare when each group appeared. In the chart, look at ___ .", "opts": [{"t": "the “When” column", "ok": 1}, {"t": "the “Body” column"}, {"t": "the title only"}, {"t": "the last row only"}], "note": ""}, {"q": "In the chart, which cell tells you how plesiosaurs swam?", "opts": [{"t": "The cell where the plesiosaur row meets the “How it swam” column", "ok": 1}, {"t": "The cell where the mosasaur row meets the “When” column"}, {"t": "The title cell"}, {"t": "The ichthyosaur “Body” cell"}], "note": ""}, {"q": "From the chart, which group appeared first?", "opts": [{"t": "Ichthyosaurs — about 240 million years ago", "ok": 1}, {"t": "Plesiosaurs — about 200 million years ago"}, {"t": "Mosasaurs — about 90 million years ago"}, {"t": "Dinosaurs — 65 million years ago"}], "note": ""}, {"q": "From the chart, which group had a very long neck?", "opts": [{"t": "Plesiosaurs", "ok": 1}, {"t": "Ichthyosaurs"}, {"t": "Mosasaurs"}, {"t": "Sea turtles"}], "note": ""}, {"q": "You read that mosasaurs had strong jaws and sharp teeth. In the chart, this goes in ___ .", "opts": [{"t": "the mosasaur row, “Special characteristic” column", "ok": 1}, {"t": "the ichthyosaur row, “When” column"}, {"t": "the plesiosaur row, “How it swam” column"}, {"t": "the title row"}], "note": ""}], "speed": [{"q": "When did ichthyosaurs appear?", "opts": [{"t": "About 240 million years ago", "ok": 1}, {"t": "About 200 million years ago"}, {"t": "About 90 million years ago"}, {"t": "About 65 million years ago"}], "note": ""}, {"q": "Shonisaurus was as long as ___ .", "opts": [{"t": "two school buses", "ok": 1}, {"t": "50 feet"}, {"t": "one school bus"}, {"t": "a long neck"}], "note": ""}, {"q": "How long was Mosasaurus?", "opts": [{"t": "About 50 feet", "ok": 1}, {"t": "Two school buses"}, {"t": "240 feet"}, {"t": "65 feet"}], "note": ""}], "final": [{"q": "Long before humans, giant ___ ruled the seas.", "opts": [{"t": "reptiles", "ok": 1}, {"t": "dinosaurs"}, {"t": "turtles"}, {"t": "humans"}], "note": ""}, {"q": "They were ___ monsters of the deep.", "opts": [{"t": "definitely", "ok": 1}, {"t": "streamlined"}, {"t": "successful"}, {"t": "smooth"}], "note": ""}, {"q": "We have a good ___ to figure out how they lived.", "opts": [{"t": "chance", "ok": 1}, {"t": "function"}, {"t": "flipper"}, {"t": "neck"}], "note": ""}, {"q": "Ichthyosaur ___ “fish lizard.”", "opts": [{"t": "means", "ok": 1}, {"t": "rules"}, {"t": "rises"}, {"t": "evolves"}], "note": ""}, {"q": "Ichthyosaurs appeared about ___ years ago.", "opts": [{"t": "240 million", "ok": 1}, {"t": "200 million"}, {"t": "90 million"}, {"t": "65 million"}], "note": ""}, {"q": "Their streamlined bodies helped them swim ___ .", "opts": [{"t": "very fast", "ok": 1}, {"t": "very slowly"}, {"t": "backward only"}, {"t": "on land"}], "note": ""}, {"q": "Plesiosaurs had small heads and very long ___ .", "opts": [{"t": "necks", "ok": 1}, {"t": "jaws"}, {"t": "tails"}, {"t": "eggs"}], "note": ""}, {"q": "They moved their flippers like ___ to swim.", "opts": [{"t": "sea turtles", "ok": 1}, {"t": "school buses"}, {"t": "dinosaurs"}, {"t": "lizards"}], "note": ""}, {"q": "Mosasaurs took over as the top ___ .", "opts": [{"t": "predators", "ok": 1}, {"t": "reptiles"}, {"t": "offspring"}, {"t": "fossils"}], "note": ""}, {"q": "Mothers gave birth to live ___ .", "opts": [{"t": "offspring", "ok": 1}, {"t": "eggs"}, {"t": "fossils"}, {"t": "flippers"}], "note": ""}, {"q": "Land reptiles went back ___ the sea.", "opts": [{"t": "toward", "ok": 1}, {"t": "upward"}, {"t": "downward"}, {"t": "forward"}], "note": ""}, {"q": "The suffix -ward in “backward” means ___ .", "opts": [{"t": "in the direction of", "ok": 1}, {"t": "very large"}, {"t": "long ago"}, {"t": "in the sea"}], "note": ""}], "listen": [{"audio": "s_b5", "q": "How big was the largest animal in this group?", "opts": [{"t": "As long as two school buses.", "ok": 1}, {"t": "About 50 feet long."}, {"t": "As long as one school bus."}, {"t": "As long as a sea turtle."}]}, {"audio": "s_c3", "q": "How did this animal swim?", "opts": [{"t": "It moved its flippers like a sea turtle.", "ok": 1}, {"t": "It used a long tail like a fish."}, {"t": "It walked on the sea floor."}, {"t": "It jumped out of the water."}]}, {"audio": "s_d2", "q": "How long was this animal?", "opts": [{"t": "About 50 feet.", "ok": 1}, {"t": "About 15 feet."}, {"t": "About 90 feet."}, {"t": "About 240 feet."}]}, {"audio": "s_d4", "q": "How did mothers have their babies?", "opts": [{"t": "They gave birth to live young.", "ok": 1}, {"t": "They laid eggs on land."}, {"t": "They laid eggs in the sea."}, {"t": "They hid eggs in fossils."}]}, {"audio": "s_a4", "q": "How many groups became the top predators?", "opts": [{"t": "Three groups.", "ok": 1}, {"t": "Two groups."}, {"t": "Four groups."}, {"t": "One group."}]}], "examples": {"chance": "We have a good chance to figure out how they lived.", "characteristic": "Each group had its own special characteristics.", "definitely": "They were definitely monsters of the deep.", "figure out": "Scientists still cannot figure out everything about them.", "function": "Their fins and tail had one main function.", "means": "Ichthyosaur means fish lizard.", "predator": "Mosasaurs took over as the top predators.", "rise": "Three groups rose to become the top predators.", "ichthyosaur": "Ichthyosaurs appeared about 240 million years ago.", "plesiosaur": "Plesiosaurs had small heads and very long necks.", "mosasaur": "Mosasaurs took over as the top predators.", "fossil": "Scientists have found many fossils.", "reptile": "Giant reptiles ruled the seas.", "streamlined": "Their streamlined bodies helped them swim very fast.", "flipper": "They moved their flippers like sea turtles.", "offspring": "Mothers gave birth to live offspring.", "extinct": "These sea reptiles became extinct with the dinosaurs.", "toward": "They went back toward the sea."}};
+window.__posLog=[];  /* QC: correct-option position per render */
+function shuffle(a){a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]];}return a;}
+const KEY='ref11b_stars';
+let _saved=JSON.parse(localStorage.getItem(KEY)||'[]');
+let stars=new Set(Array.isArray(_saved)?_saved:(_saved.ids||[]));
+function award(id){if(!stars.has(id)){stars.add(id);localStorage.setItem(KEY,JSON.stringify({count:stars.size,ids:[...stars]}));document.getElementById('starCount').textContent=stars.size;}}
+document.getElementById('starCount').textContent=stars.size;
+let curAudio=null;
+function play(name){if(curAudio)curAudio.pause();curAudio=new Audio('assets/audio/'+name+'.mp3');curAudio.play().catch(()=>{});}
+document.addEventListener('click',e=>{
+  const s=e.target.closest('[data-audio]');
+  if(s&&!e.target.closest('button.w')){play(s.dataset.audio);
+    if(s.classList.contains('sent')){document.querySelectorAll('.sent.playing').forEach(x=>x.classList.remove('playing'));s.classList.add('playing');}}
+  const w=e.target.closest('button.w');
+  if(w){const p=document.getElementById('popup');p.style.display='block';
+    document.getElementById('popWord').textContent=w.dataset.lemma;
+    document.getElementById('popGloss').textContent=w.dataset.gloss;
+    document.getElementById('popFam').textContent=w.dataset.fam||'';
+    const ex=DATA.examples[w.dataset.lemma];
+    document.getElementById('popEx').textContent=ex||'';
+    document.getElementById('popAudio').onclick=()=>play('w_'+w.dataset.lemma.replace(/ /g,'_'));
+    play('w_'+w.dataset.lemma.replace(/ /g,'_'));}
+});
+window.showMode=function(id,btn){document.querySelectorAll('section.mode').forEach(s=>s.classList.remove('on'));
+  document.querySelectorAll('nav button').forEach(x=>x.classList.remove('on'));
+  document.getElementById(id).classList.add('on');if(btn)btn.classList.add('on');window.scrollTo(0,0);};
+window.addEventListener('error',function(e){var d=document.getElementById('diag');
+  if(d){d.style.display='block';d.style.background='#ffe3e3';d.textContent='程序出错：'+e.message+' 请截图发给老师。';}});
+/* ---- generic choice renderer: options shuffled EVERY render ---- */
+function renderChoice(box,q,starId,onDone){
+  const opts=shuffle(q.opts);
+  window.__posLog.push(opts.findIndex(o=>o.ok));
+  const wrap=document.createElement('div');
+  const qt=document.createElement('div');qt.className='q';qt.textContent=q.q;wrap.appendChild(qt);
+  const fb=document.createElement('div');fb.className='fb';
+  let done=false;
+  opts.forEach(o=>{const b=document.createElement('button');b.className='opt';b.textContent=o.t;
+    b.onclick=()=>{if(done)return;
+      if(o.ok){done=true;b.classList.add('right');fb.textContent='✅ 答对了！'+(q.note||'');play('fb_yes');award(starId);if(onDone)onDone(true);}
+      else{b.classList.add('wrong');fb.textContent='❌ 再想想';play('fb_try');}};
+    wrap.appendChild(b);});
+  wrap.appendChild(fb);box.appendChild(wrap);return wrap;
+}
+function renderQuiz(boxId,qs,prefix,shuffleQs=true){
+  const box=document.getElementById(boxId);
+  const order=shuffleQs?shuffle(qs.map((q,i)=>[q,i])):qs.map((q,i)=>[q,i]);
+  order.forEach(([q,i])=>renderChoice(box,q,prefix+i));
+}
+document.querySelectorAll('[data-check]').forEach((el,i)=>renderChoice(el,DATA.mainIdea[i],'mi'+i));
+renderQuiz('vocab1',DATA.vocab1,'v1_');
+renderQuiz('vocab2',DATA.vocab2,'v2_');
+renderQuiz('reading',DATA.reading,'r_');
+renderQuiz('numbers',DATA.numbers,'n_');
+renderQuiz('skill',DATA.skill,'sk_',false);
+renderQuiz('final',DATA.final,'f_');
+
+/* matching: definitions shuffled */
+(function(){
+  const box=document.getElementById('match');
+  const defs=shuffle(DATA.match.map((m,i)=>({d:m[1],i})));
+  window.__posLog.push(-1);
+  let sel=null;const solved=new Set();
+  const wrow=document.createElement('div'),drow=document.createElement('div');
+  DATA.match.forEach((m,i)=>{const c=document.createElement('button');c.className='chip';c.textContent=m[0];
+    c.onclick=()=>{if(solved.has(i))return;sel=i;wrow.querySelectorAll('.chip').forEach(x=>x.classList.remove('sel'));c.classList.add('sel');};
+    wrow.appendChild(c);});
+  defs.forEach(o=>{const b=document.createElement('button');b.className='opt';b.textContent=o.d;
+    b.onclick=()=>{if(sel===null||solved.has(o.i))return;
+      if(sel===o.i){solved.add(o.i);b.classList.add('right');award('m_'+o.i);play('fb_yes');
+        wrow.children[o.i].classList.add('used');sel=null;}
+      else{b.classList.add('wrong');play('fb_try');setTimeout(()=>b.classList.remove('wrong'),700);}};
+    drow.appendChild(b);});
+  box.appendChild(wrow);box.appendChild(drow);
+})();
+
+/* sentence rebuild: chips shuffled */
+(function(){
+  const box=document.getElementById('rebuild');
+  DATA.rebuild.forEach((item,idx)=>{
+    const [chunks,note]=item;
+    const wrap=document.createElement('div');wrap.className='card';
+    wrap.innerHTML='<div class="q">第 '+(idx+1)+' 句</div>';
+    const slot=document.createElement('div');slot.className='slot';
+    const pool=document.createElement('div');const fb=document.createElement('div');fb.className='fb';
+    let picked=[];
+    shuffle(chunks).forEach(c=>{const b=document.createElement('button');b.className='chip';b.textContent=c;
+      b.onclick=()=>{picked.push(c);b.classList.add('used');slot.textContent=picked.join(' ');
+        if(picked.length===chunks.length){
+          if(picked.join('|')===chunks.join('|')){fb.textContent='✅ 拼对了！'+note;play('fb_yes');award('rb'+idx);}
+          else{fb.textContent='❌ 顺序不对，已重置，再试一次';play('fb_try');
+            picked=[];slot.textContent='';pool.querySelectorAll('.chip').forEach(x=>x.classList.remove('used'));}}};
+      pool.appendChild(b);});
+    const reset=document.createElement('button');reset.className='act';reset.textContent='重来';
+    reset.onclick=()=>{picked=[];slot.textContent='';pool.querySelectorAll('.chip').forEach(x=>x.classList.remove('used'));};
+    wrap.appendChild(slot);wrap.appendChild(pool);wrap.appendChild(reset);wrap.appendChild(fb);
+    box.appendChild(wrap);
+  });
+})();
+
+/* ordering challenge: events shuffled */
+(function(){
+  const box=document.getElementById('order');
+  const fb=document.createElement('div');fb.className='fb';
+  let next=0;
+  shuffle(DATA.order.map((t,i)=>({t,i}))).forEach(o=>{
+    const b=document.createElement('button');b.className='opt';b.textContent=o.t;
+    b.onclick=()=>{if(o.i===next){b.classList.add('right');next++;
+        if(next===DATA.order.length){fb.textContent='✅ 顺序全对！';play('fb_done');
+          award('ord1');award('ord2');award('ord3');}}
+      else{b.classList.add('wrong');fb.textContent='❌ 顺序不对，从头再来';play('fb_try');
+        next=0;box.querySelectorAll('.opt').forEach(x=>x.classList.remove('right','wrong'));}};
+    box.appendChild(b);});
+  box.appendChild(fb);
+})();
+
+
+/* listening: options locked until audio ends; Next appears after correct */
+(function(){
+  const box=document.getElementById('listen');
+  let idx=0;
+  function render(){
+    box.innerHTML='';
+    if(idx>=DATA.listen.length){
+      box.innerHTML='<div class="fb">🎉 听力挑战完成！</div>';play('fb_done');return;}
+    const item=DATA.listen[idx];
+    const wrap=document.createElement('div');wrap.className='card';
+    const qt=document.createElement('div');qt.className='q';
+    qt.textContent='第 '+(idx+1)+' / '+DATA.listen.length+' 题：'+item.q;
+    const playBtn=document.createElement('button');playBtn.className='act';
+    playBtn.textContent='▶ 播放音频';
+    const fb=document.createElement('div');fb.className='fb';
+    const opts=shuffle(item.opts);
+    window.__posLog.push(opts.findIndex(o=>o.ok));
+    const btns=[];
+    let unlocked=false,done=false;
+    playBtn.onclick=()=>{
+      if(curAudio)curAudio.pause();
+      curAudio=new Audio('assets/audio/'+item.audio+'.mp3');
+      playBtn.textContent='🔊 播放中…';
+      curAudio.onended=()=>{unlocked=true;playBtn.textContent='▶ 再听一次';
+        btns.forEach(b=>b.disabled=false);};
+      curAudio.play().catch(()=>{unlocked=true;btns.forEach(b=>b.disabled=false);});
+    };
+    wrap.appendChild(qt);wrap.appendChild(playBtn);
+    opts.forEach(o=>{const b=document.createElement('button');b.className='opt';
+      b.textContent=o.t;b.disabled=true;
+      b.onclick=()=>{if(!unlocked||done)return;
+        if(o.ok){done=true;b.classList.add('right');fb.textContent='✅ 答对了！';
+          play('fb_yes');award('li'+idx);
+          const nx=document.createElement('button');nx.className='act';
+          nx.textContent=idx===DATA.listen.length-1?'完成':'下一题';
+          nx.onclick=()=>{idx++;render();};wrap.appendChild(nx);}
+        else{b.classList.add('wrong');fb.textContent='❌ 再听一次，想一想';play('fb_try');}};
+      btns.push(b);wrap.appendChild(b);});
+    wrap.appendChild(fb);box.appendChild(wrap);
+  }
+  render();
+})();
+
+/* speed challenge: 10s timer, options shuffled */
+(function(){
+  const box=document.getElementById('speed');
+  DATA.speed.forEach((q,i)=>{
+    const start=document.createElement('button');start.className='act';
+    start.textContent='开始第 '+(i+1)+' 题（10 秒）';
+    const holder=document.createElement('div');
+    start.onclick=()=>{start.remove();
+      const t=document.createElement('div');t.className='timer';let left=10;t.textContent='⏱ '+left;
+      holder.appendChild(t);
+      const iv=setInterval(()=>{left--;t.textContent='⏱ '+left;
+        if(left<=0){clearInterval(iv);t.textContent='⏱ 时间到！再点一次重来';
+          holder.querySelectorAll('.opt').forEach(b=>b.disabled=true);}},1000);
+      renderChoice(holder,q,'sp'+i,()=>clearInterval(iv));};
+    box.appendChild(start);box.appendChild(holder);
+  });
+})();
+var _d=document.getElementById('diag');if(_d)_d.style.display='none';
+</script><script src="../../shared/lumi-account.js"></script><script>if(window.LumiAccount)LumiAccount.watchUnit("ref-unit11b");</script></body></html>
