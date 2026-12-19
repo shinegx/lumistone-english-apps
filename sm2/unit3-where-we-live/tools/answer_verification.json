@@ -1,0 +1,1732 @@
+{
+ "total": 345,
+ "pass": 345,
+ "fail": 0,
+ "results": [
+  {
+   "check": "places1 core 9",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "places2 six",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "town words 6",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "core 11 places all present",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "has-your-town-got in train station example",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "between example is textbook frame",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "transport ids unique",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "transport example contains word: train station",
+   "pass": true,
+   "detail": "Has your town got a train station?"
+  },
+  {
+   "check": "transport example contains word: hospital",
+   "pass": true,
+   "detail": "The hospital is next to the park."
+  },
+  {
+   "check": "transport example contains word: cinema",
+   "pass": true,
+   "detail": "The cinema is between the toy shop and Green Street."
+  },
+  {
+   "check": "transport example contains word: playground",
+   "pass": true,
+   "detail": "Has your town got a playground?"
+  },
+  {
+   "check": "transport example contains word: café",
+   "pass": true,
+   "detail": "The café is next to the cinema."
+  },
+  {
+   "check": "transport example contains word: shop",
+   "pass": true,
+   "detail": "Has your town got a shop?"
+  },
+  {
+   "check": "transport example contains word: street",
+   "pass": true,
+   "detail": "Green Street is a long street."
+  },
+  {
+   "check": "transport example contains word: bus stop",
+   "pass": true,
+   "detail": "The bus stop is in front of the school."
+  },
+  {
+   "check": "transport example contains word: park",
+   "pass": true,
+   "detail": "Has your town got a park?"
+  },
+  {
+   "check": "actions ids unique",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "actions example contains word: school",
+   "pass": true,
+   "detail": "The school is next to the park."
+  },
+  {
+   "check": "actions example contains word: swimming pool",
+   "pass": true,
+   "detail": "Has your town got a swimming pool?"
+  },
+  {
+   "check": "actions example contains word: toy shop",
+   "pass": true,
+   "detail": "The toy shop is next to the cinema."
+  },
+  {
+   "check": "actions example contains word: library",
+   "pass": true,
+   "detail": "The library is behind the café."
+  },
+  {
+   "check": "actions example contains word: museum",
+   "pass": true,
+   "detail": "Has your town got a museum?"
+  },
+  {
+   "check": "actions example contains word: zoo",
+   "pass": true,
+   "detail": "The zoo is next to the river."
+  },
+  {
+   "check": "places ids unique",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "places example contains word: town",
+   "pass": true,
+   "detail": "I live in a small town."
+  },
+  {
+   "check": "places example contains word: map",
+   "pass": true,
+   "detail": "Look at the map of our town."
+  },
+  {
+   "check": "places example contains word: road",
+   "pass": true,
+   "detail": "The road is next to the river."
+  },
+  {
+   "check": "places example contains word: bridge",
+   "pass": true,
+   "detail": "The bridge is over the river."
+  },
+  {
+   "check": "places example contains word: river",
+   "pass": true,
+   "detail": "The park is next to the river."
+  },
+  {
+   "check": "places example contains word: corner",
+   "pass": true,
+   "detail": "The café is on the corner."
+  },
+  {
+   "check": "phonics ids unique",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "phonics example contains word: train",
+   "pass": true,
+   "detail": "The train is at the train station."
+  },
+  {
+   "check": "phonics example contains word: tree",
+   "pass": true,
+   "detail": "The tree is on the track."
+  },
+  {
+   "check": "phonics example contains word: truck",
+   "pass": true,
+   "detail": "The truck is on the road."
+  },
+  {
+   "check": "phonics example contains word: green",
+   "pass": true,
+   "detail": "Green Street is next to the park."
+  },
+  {
+   "check": "phonics example contains word: grapes",
+   "pass": true,
+   "detail": "I like green grapes."
+  },
+  {
+   "check": "phonics example contains word: grass",
+   "pass": true,
+   "detail": "The grass in the park is green."
+  },
+  {
+   "check": "phonics example contains word: dress",
+   "pass": true,
+   "detail": "She has got a red dress."
+  },
+  {
+   "check": "phonics example contains word: drum",
+   "pass": true,
+   "detail": "I can play the drum."
+  },
+  {
+   "check": "phonics example contains word: dragon",
+   "pass": true,
+   "detail": "The dragon is in the story."
+  },
+  {
+   "check": "all vocab ids unique across sets",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "phonics patterns are tr/gr/dr",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "phonics train has tr",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "phonics tree has tr",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "phonics truck has tr",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "phonics green has gr",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "phonics grapes has gr",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "phonics grass has gr",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "phonics dress has dr",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "phonics drum has dr",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "phonics dragon has dr",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "phonics 3 per pattern",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "spelling train answer in options once",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "spelling train options distinct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "spelling train answer has tr",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "spelling train is a phonics word",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "spelling tree answer in options once",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "spelling tree options distinct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "spelling tree answer has tr",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "spelling tree is a phonics word",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "spelling green answer in options once",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "spelling green options distinct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "spelling green answer has gr",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "spelling green is a phonics word",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "spelling grapes answer in options once",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "spelling grapes options distinct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "spelling grapes answer has gr",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "spelling grapes is a phonics word",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "spelling dress answer in options once",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "spelling dress options distinct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "spelling dress answer has dr",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "spelling dress is a phonics word",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "spelling drum answer in options once",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "spelling drum options distinct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "spelling drum answer has dr",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "spelling drum is a phonics word",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "spelling dragon answer in options once",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "spelling dragon options distinct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "spelling dragon answer has dr",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "spelling dragon is a phonics word",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "like builder reconstructs: 'Has your town got a park?'",
+   "pass": true,
+   "detail": "Has your town got a park?"
+  },
+  {
+   "check": "has-your-town-got builder form: 'Has your town got a park?'",
+   "pass": true,
+   "detail": "Has your town got a park?"
+  },
+  {
+   "check": "like builder distractor not in sentence: 'Has your town got a park?'",
+   "pass": true,
+   "detail": "Does"
+  },
+  {
+   "check": "like builder reconstructs: 'Has your town got a cinema?'",
+   "pass": true,
+   "detail": "Has your town got a cinema?"
+  },
+  {
+   "check": "has-your-town-got builder form: 'Has your town got a cinema?'",
+   "pass": true,
+   "detail": "Has your town got a cinema?"
+  },
+  {
+   "check": "like builder distractor not in sentence: 'Has your town got a cinema?'",
+   "pass": true,
+   "detail": "Is"
+  },
+  {
+   "check": "like builder reconstructs: 'Has your town got a hospital?'",
+   "pass": true,
+   "detail": "Has your town got a hospital?"
+  },
+  {
+   "check": "has-your-town-got builder form: 'Has your town got a hospital?'",
+   "pass": true,
+   "detail": "Has your town got a hospital?"
+  },
+  {
+   "check": "like builder distractor not in sentence: 'Has your town got a hospital?'",
+   "pass": true,
+   "detail": "Have"
+  },
+  {
+   "check": "like builder reconstructs: 'Has your town got a swimming pool?'",
+   "pass": true,
+   "detail": "Has your town got a swimming pool?"
+  },
+  {
+   "check": "has-your-town-got builder form: 'Has your town got a swimming pool?'",
+   "pass": true,
+   "detail": "Has your town got a swimming pool?"
+  },
+  {
+   "check": "like builder distractor not in sentence: 'Has your town got a swimming pool?'",
+   "pass": true,
+   "detail": "Do"
+  },
+  {
+   "check": "like builder reconstructs: 'Has your town got a library?'",
+   "pass": true,
+   "detail": "Has your town got a library?"
+  },
+  {
+   "check": "has-your-town-got builder form: 'Has your town got a library?'",
+   "pass": true,
+   "detail": "Has your town got a library?"
+  },
+  {
+   "check": "like builder distractor not in sentence: 'Has your town got a library?'",
+   "pass": true,
+   "detail": "Are"
+  },
+  {
+   "check": "like builder reconstructs: 'Has your town got a toy shop?'",
+   "pass": true,
+   "detail": "Has your town got a toy shop?"
+  },
+  {
+   "check": "has-your-town-got builder form: 'Has your town got a toy shop?'",
+   "pass": true,
+   "detail": "Has your town got a toy shop?"
+  },
+  {
+   "check": "like builder distractor not in sentence: 'Has your town got a toy shop?'",
+   "pass": true,
+   "detail": "Can"
+  },
+  {
+   "check": "doing builder reconstructs: 'The cinema is between the toy shop and Green Street.'",
+   "pass": true,
+   "detail": "The cinema is between the toy shop and Green Street."
+  },
+  {
+   "check": "position/answer builder form: 'The cinema is between the toy shop and Green Street.'",
+   "pass": true,
+   "detail": "The cinema is between the toy shop and Green Street."
+  },
+  {
+   "check": "doing builder distractor not in sentence: 'The cinema is between the toy shop and Green Street.'",
+   "pass": true,
+   "detail": "behind"
+  },
+  {
+   "check": "doing builder reconstructs: 'The park is behind the school.'",
+   "pass": true,
+   "detail": "The park is behind the school."
+  },
+  {
+   "check": "position/answer builder form: 'The park is behind the school.'",
+   "pass": true,
+   "detail": "The park is behind the school."
+  },
+  {
+   "check": "doing builder distractor not in sentence: 'The park is behind the school.'",
+   "pass": true,
+   "detail": "front"
+  },
+  {
+   "check": "doing builder reconstructs: 'The bus stop is in front of the school.'",
+   "pass": true,
+   "detail": "The bus stop is in front of the school."
+  },
+  {
+   "check": "position/answer builder form: 'The bus stop is in front of the school.'",
+   "pass": true,
+   "detail": "The bus stop is in front of the school."
+  },
+  {
+   "check": "doing builder distractor not in sentence: 'The bus stop is in front of the school.'",
+   "pass": true,
+   "detail": "behind"
+  },
+  {
+   "check": "doing builder reconstructs: 'The library is next to the café.'",
+   "pass": true,
+   "detail": "The library is next to the café."
+  },
+  {
+   "check": "position/answer builder form: 'The library is next to the café.'",
+   "pass": true,
+   "detail": "The library is next to the café."
+  },
+  {
+   "check": "doing builder distractor not in sentence: 'The library is next to the café.'",
+   "pass": true,
+   "detail": "between"
+  },
+  {
+   "check": "doing builder reconstructs: 'Yes, it has.'",
+   "pass": true,
+   "detail": "Yes, it has."
+  },
+  {
+   "check": "position/answer builder form: 'Yes, it has.'",
+   "pass": true,
+   "detail": "Yes, it has."
+  },
+  {
+   "check": "doing builder distractor not in sentence: 'Yes, it has.'",
+   "pass": true,
+   "detail": "haven't"
+  },
+  {
+   "check": "doing builder reconstructs: 'No, it hasn't.'",
+   "pass": true,
+   "detail": "No, it hasn't."
+  },
+  {
+   "check": "position/answer builder form: 'No, it hasn't.'",
+   "pass": true,
+   "detail": "No, it hasn't."
+  },
+  {
+   "check": "doing builder distractor not in sentence: 'No, it hasn't.'",
+   "pass": true,
+   "detail": "has"
+  },
+  {
+   "check": "story scenes 6",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "story p1 answer in options once",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "story p1 options distinct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "story p1 answer_word in answer",
+   "pass": true,
+   "detail": "station"
+  },
+  {
+   "check": "story p1 answer_word supported by page text",
+   "pass": true,
+   "detail": "station"
+  },
+  {
+   "check": "story p2 answer in options once",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "story p2 options distinct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "story p2 answer_word in answer",
+   "pass": true,
+   "detail": "tree"
+  },
+  {
+   "check": "story p2 answer_word supported by page text",
+   "pass": true,
+   "detail": "tree"
+  },
+  {
+   "check": "story p3 answer in options once",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "story p3 options distinct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "story p3 answer_word in answer",
+   "pass": true,
+   "detail": "heavy"
+  },
+  {
+   "check": "story p3 answer_word supported by page text",
+   "pass": true,
+   "detail": "heavy"
+  },
+  {
+   "check": "story p4 answer in options once",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "story p4 options distinct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "story p4 answer_word in answer",
+   "pass": true,
+   "detail": "trying"
+  },
+  {
+   "check": "story p4 answer_word supported by page text",
+   "pass": true,
+   "detail": "trying"
+  },
+  {
+   "check": "story p5 answer in options once",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "story p5 options distinct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "story p5 answer_word in answer",
+   "pass": true,
+   "detail": "everyone"
+  },
+  {
+   "check": "story p5 answer_word supported by page text",
+   "pass": true,
+   "detail": "everyone"
+  },
+  {
+   "check": "story p6 answer in options once",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "story p6 options distinct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "story p6 answer_word in answer",
+   "pass": true,
+   "detail": "station"
+  },
+  {
+   "check": "story p6 answer_word supported by page text",
+   "pass": true,
+   "detail": "station"
+  },
+  {
+   "check": "story element present: train station",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "story element present: tree is on the track",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "story element present: too heavy",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "story element present: keep trying",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "story element present: everyone pushes together",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "story element present: do not give up",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "vocabcheck target in options once: train_station",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "vocabcheck options all from transport set: train_station",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "vocabcheck audio speaks target word: train_station",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "vocabcheck target in options once: playground",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "vocabcheck options all from transport set: playground",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "vocabcheck audio speaks target word: playground",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "vocabcheck target in options once: school",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "vocabcheck options all from actions set: school",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "vocabcheck audio speaks target word: school",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "vocabcheck target in options once: bridge",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "vocabcheck options all from places set: bridge",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "vocabcheck audio speaks target word: bridge",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "vocabcheck target in options once: dragon",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "vocabcheck options all from phonics set: dragon",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "vocabcheck audio speaks target word: dragon",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "vocabcheck target in options once: cafe",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "vocabcheck options all from transport set: cafe",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "vocabcheck audio speaks target word: cafe",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "listen target in options once: hospital",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "listen options all from transport set: hospital",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "listen audio speaks target word: hospital",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "listen target in options once: swimming_pool",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "listen options all from actions set: swimming_pool",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "listen audio speaks target word: swimming_pool",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "listen target in options once: map",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "listen options all from places set: map",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "listen audio speaks target word: map",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "listen target in options once: green",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "listen options all from phonics set: green",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "listen audio speaks target word: green",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "listen target in options once: bus_stop",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "listen options all from transport set: bus_stop",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "listen audio speaks target word: bus_stop",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "listen target in options once: library",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "listen options all from actions set: library",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "listen audio speaks target word: library",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "scramble park single word length>=4, letters only",
+   "pass": true,
+   "detail": "park"
+  },
+  {
+   "check": "scramble shop single word length>=4, letters only",
+   "pass": true,
+   "detail": "shop"
+  },
+  {
+   "check": "scramble cinema single word length>=4, letters only",
+   "pass": true,
+   "detail": "cinema"
+  },
+  {
+   "check": "scramble street single word length>=4, letters only",
+   "pass": true,
+   "detail": "street"
+  },
+  {
+   "check": "scramble school single word length>=4, letters only",
+   "pass": true,
+   "detail": "school"
+  },
+  {
+   "check": "scramble bridge single word length>=4, letters only",
+   "pass": true,
+   "detail": "bridge"
+  },
+  {
+   "check": "memory set is 6 places1 words",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "quiz q1 answer in options once",
+   "pass": true,
+   "detail": "cinema"
+  },
+  {
+   "check": "quiz q1 answer_word in answer",
+   "pass": true,
+   "detail": "cinema"
+  },
+  {
+   "check": "quiz q1 options distinct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "quiz q2 answer in options once",
+   "pass": true,
+   "detail": "park"
+  },
+  {
+   "check": "quiz q2 answer_word in answer",
+   "pass": true,
+   "detail": "park"
+  },
+  {
+   "check": "quiz q2 options distinct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "quiz q3 answer in options once",
+   "pass": true,
+   "detail": "has"
+  },
+  {
+   "check": "quiz q3 answer_word in answer",
+   "pass": true,
+   "detail": "has"
+  },
+  {
+   "check": "quiz q3 options distinct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "quiz q4 answer in options once",
+   "pass": true,
+   "detail": "hasn't"
+  },
+  {
+   "check": "quiz q4 answer_word in answer",
+   "pass": true,
+   "detail": "hasn't"
+  },
+  {
+   "check": "quiz q4 options distinct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "quiz q5 answer in options once",
+   "pass": true,
+   "detail": "between"
+  },
+  {
+   "check": "quiz q5 answer_word in answer",
+   "pass": true,
+   "detail": "between"
+  },
+  {
+   "check": "quiz q5 options distinct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "quiz q6 answer in options once",
+   "pass": true,
+   "detail": "school"
+  },
+  {
+   "check": "quiz q6 answer_word in answer",
+   "pass": true,
+   "detail": "school"
+  },
+  {
+   "check": "quiz q6 options distinct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "quiz q7 answer in options once",
+   "pass": true,
+   "detail": "front"
+  },
+  {
+   "check": "quiz q7 answer_word in answer",
+   "pass": true,
+   "detail": "front"
+  },
+  {
+   "check": "quiz q7 options distinct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "quiz q8 answer in options once",
+   "pass": true,
+   "detail": "to"
+  },
+  {
+   "check": "quiz q8 answer_word in answer",
+   "pass": true,
+   "detail": "to"
+  },
+  {
+   "check": "quiz q8 options distinct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "quiz q9 answer in options once",
+   "pass": true,
+   "detail": "train"
+  },
+  {
+   "check": "quiz q9 answer_word in answer",
+   "pass": true,
+   "detail": "train"
+  },
+  {
+   "check": "quiz q9 options distinct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "quiz q10 answer in options once",
+   "pass": true,
+   "detail": "dragon"
+  },
+  {
+   "check": "quiz q10 answer_word in answer",
+   "pass": true,
+   "detail": "dragon"
+  },
+  {
+   "check": "quiz q10 options distinct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "quiz q11 answer in options once",
+   "pass": true,
+   "detail": "map"
+  },
+  {
+   "check": "quiz q11 answer_word in answer",
+   "pass": true,
+   "detail": "map"
+  },
+  {
+   "check": "quiz q11 options distinct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "quiz q12 answer in options once",
+   "pass": true,
+   "detail": "up"
+  },
+  {
+   "check": "quiz q12 answer_word in answer",
+   "pass": true,
+   "detail": "up"
+  },
+  {
+   "check": "quiz q12 options distinct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "quiz q1 pic cinema",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "quiz q2 audio park",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "quiz q3 Yes it has",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "quiz q4 No it hasn't",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "quiz q5 only between completes frame",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "quiz q6 pic school",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "quiz q7 in front of",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "quiz q8 next to",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "quiz q9 only train has tr",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "quiz q10 audio dragon",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "quiz q11 find places with map",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "quiz q12 do not give up in story",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "mode star totals 6+14+6+15+12=53",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "workshop rounds 5 like + 4 doing + 5 spelling = 14",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "builder pools >= play counts",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "vocab check 6, story 6, scramble 6, listen 6, quiz 12",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists w_train_station",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists x_train_station",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists w_playground",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists x_playground",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists w_school",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists x_school",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists w_bridge",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists x_bridge",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists w_dragon",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists x_dragon",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists w_cafe",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists x_cafe",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists w_hospital",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists x_hospital",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists w_swimming_pool",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists x_swimming_pool",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists w_map",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists x_map",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists w_green",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists x_green",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists w_bus_stop",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists x_bus_stop",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists w_library",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists x_library",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists w_park",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists w_shop",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists w_cinema",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists w_street",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists w_school",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists w_bridge",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists w_park",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists w_cinema",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists w_hospital",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists w_playground",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists w_cafe",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists w_street",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists w_train",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists w_tree",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists w_green",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists w_grapes",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists w_dress",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists w_drum",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists w_dragon",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clips exist w_/x_ train_station",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "single-word clip Capitalized+period: w_train_station",
+   "pass": true,
+   "detail": "Train station."
+  },
+  {
+   "check": "clips exist w_/x_ hospital",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "single-word clip Capitalized+period: w_hospital",
+   "pass": true,
+   "detail": "Hospital."
+  },
+  {
+   "check": "clips exist w_/x_ cinema",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "single-word clip Capitalized+period: w_cinema",
+   "pass": true,
+   "detail": "Cinema."
+  },
+  {
+   "check": "clips exist w_/x_ playground",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "single-word clip Capitalized+period: w_playground",
+   "pass": true,
+   "detail": "Playground."
+  },
+  {
+   "check": "clips exist w_/x_ cafe",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "single-word clip Capitalized+period: w_cafe",
+   "pass": true,
+   "detail": "Café."
+  },
+  {
+   "check": "clips exist w_/x_ shop",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "single-word clip Capitalized+period: w_shop",
+   "pass": true,
+   "detail": "Shop."
+  },
+  {
+   "check": "clips exist w_/x_ street",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "single-word clip Capitalized+period: w_street",
+   "pass": true,
+   "detail": "Street."
+  },
+  {
+   "check": "clips exist w_/x_ bus_stop",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "single-word clip Capitalized+period: w_bus_stop",
+   "pass": true,
+   "detail": "Bus stop."
+  },
+  {
+   "check": "clips exist w_/x_ park",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "single-word clip Capitalized+period: w_park",
+   "pass": true,
+   "detail": "Park."
+  },
+  {
+   "check": "clips exist w_/x_ school",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "single-word clip Capitalized+period: w_school",
+   "pass": true,
+   "detail": "School."
+  },
+  {
+   "check": "clips exist w_/x_ swimming_pool",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "single-word clip Capitalized+period: w_swimming_pool",
+   "pass": true,
+   "detail": "Swimming pool."
+  },
+  {
+   "check": "clips exist w_/x_ toy_shop",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "single-word clip Capitalized+period: w_toy_shop",
+   "pass": true,
+   "detail": "Toy shop."
+  },
+  {
+   "check": "clips exist w_/x_ library",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "single-word clip Capitalized+period: w_library",
+   "pass": true,
+   "detail": "Library."
+  },
+  {
+   "check": "clips exist w_/x_ museum",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "single-word clip Capitalized+period: w_museum",
+   "pass": true,
+   "detail": "Museum."
+  },
+  {
+   "check": "clips exist w_/x_ zoo",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "single-word clip Capitalized+period: w_zoo",
+   "pass": true,
+   "detail": "Zoo."
+  },
+  {
+   "check": "clips exist w_/x_ town",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "single-word clip Capitalized+period: w_town",
+   "pass": true,
+   "detail": "Town."
+  },
+  {
+   "check": "clips exist w_/x_ map",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "single-word clip Capitalized+period: w_map",
+   "pass": true,
+   "detail": "Map."
+  },
+  {
+   "check": "clips exist w_/x_ road",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "single-word clip Capitalized+period: w_road",
+   "pass": true,
+   "detail": "Road."
+  },
+  {
+   "check": "clips exist w_/x_ bridge",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "single-word clip Capitalized+period: w_bridge",
+   "pass": true,
+   "detail": "Bridge."
+  },
+  {
+   "check": "clips exist w_/x_ river",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "single-word clip Capitalized+period: w_river",
+   "pass": true,
+   "detail": "River."
+  },
+  {
+   "check": "clips exist w_/x_ corner",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "single-word clip Capitalized+period: w_corner",
+   "pass": true,
+   "detail": "Corner."
+  },
+  {
+   "check": "clips exist w_/x_ train",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "single-word clip Capitalized+period: w_train",
+   "pass": true,
+   "detail": "Train."
+  },
+  {
+   "check": "clips exist w_/x_ tree",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "single-word clip Capitalized+period: w_tree",
+   "pass": true,
+   "detail": "Tree."
+  },
+  {
+   "check": "clips exist w_/x_ truck",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "single-word clip Capitalized+period: w_truck",
+   "pass": true,
+   "detail": "Truck."
+  },
+  {
+   "check": "clips exist w_/x_ green",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "single-word clip Capitalized+period: w_green",
+   "pass": true,
+   "detail": "Green."
+  },
+  {
+   "check": "clips exist w_/x_ grapes",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "single-word clip Capitalized+period: w_grapes",
+   "pass": true,
+   "detail": "Grapes."
+  },
+  {
+   "check": "clips exist w_/x_ grass",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "single-word clip Capitalized+period: w_grass",
+   "pass": true,
+   "detail": "Grass."
+  },
+  {
+   "check": "clips exist w_/x_ dress",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "single-word clip Capitalized+period: w_dress",
+   "pass": true,
+   "detail": "Dress."
+  },
+  {
+   "check": "clips exist w_/x_ drum",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "single-word clip Capitalized+period: w_drum",
+   "pass": true,
+   "detail": "Drum."
+  },
+  {
+   "check": "clips exist w_/x_ dragon",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "single-word clip Capitalized+period: w_dragon",
+   "pass": true,
+   "detail": "Dragon."
+  }
+ ]
+}

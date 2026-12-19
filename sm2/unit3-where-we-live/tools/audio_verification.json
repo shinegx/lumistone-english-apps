@@ -1,0 +1,1710 @@
+{
+ "title": {
+  "intended": "Super Minds 2, Unit 3. Where we live!",
+  "heard": "Super Minds 2 Unit 3, where we live.",
+  "duration": 3.01,
+  "duration_ok": true,
+  "pass": true
+ },
+ "mode_vocab": {
+  "intended": "Word Explorer. Tap a card and listen!",
+  "heard": "Word Explorer. Tap a card and listen.",
+  "duration": 2.69,
+  "duration_ok": true,
+  "pass": true
+ },
+ "w_train_station": {
+  "intended": "Train station.",
+  "heard": "Train Station.",
+  "duration": 1.43,
+  "duration_ok": true,
+  "pass": true
+ },
+ "x_cinema": {
+  "intended": "The cinema is between the toy shop and Green Street.",
+  "heard": "The cinema is between the Thai shop and Green Street.",
+  "duration": 3.16,
+  "duration_ok": true,
+  "pass": true,
+  "adjudicated": "medium hears exact intended; small-model artifact"
+ },
+ "w_cafe": {
+  "intended": "Café.",
+  "heard": "Cafe",
+  "duration": 1.11,
+  "duration_ok": true,
+  "pass": true
+ },
+ "w_park": {
+  "intended": "Park.",
+  "heard": "Park.",
+  "duration": 1.09,
+  "duration_ok": true,
+  "pass": true
+ },
+ "lb_0": {
+  "intended": "Has your town got a park?",
+  "heard": "Has your town got a park?",
+  "duration": 1.86,
+  "duration_ok": true,
+  "pass": true
+ },
+ "db_0": {
+  "intended": "The cinema is between the toy shop and Green Street.",
+  "heard": "The cinema is between the Thai shop and Green Street.",
+  "duration": 3.16,
+  "duration_ok": true,
+  "pass": true,
+  "adjudicated": "medium hears exact intended; small-model artifact"
+ },
+ "st_0_0": {
+  "intended": "It is a sunny day in the town.",
+  "heard": "It is a sunny day in the town.",
+  "duration": 1.99,
+  "duration_ok": true,
+  "pass": true
+ },
+ "zq_4": {
+  "intended": "The cinema is blank the toy shop and Green Street.",
+  "heard": "The cinema is Blank the Thai Shop in Green Street.",
+  "duration": 3.16,
+  "duration_ok": true,
+  "pass": true,
+  "adjudicated": "medium hears exact intended; small-model artifact"
+ },
+ "mode_workshop": {
+  "intended": "Sentence Workshop. Build and spell!",
+  "heard": "Sentence Workshop, Build and Spell.",
+  "duration": 2.63,
+  "duration_ok": true,
+  "pass": true
+ },
+ "mode_story": {
+  "intended": "Story Time. The tree on the track.",
+  "heard": "Storytime, The Tree on the Track",
+  "duration": 2.43,
+  "duration_ok": true,
+  "pass": true
+ },
+ "mode_games": {
+  "intended": "Game Zone. Play and win stars!",
+  "heard": "GameZone, play and win stars.",
+  "duration": 2.37,
+  "duration_ok": true,
+  "pass": true
+ },
+ "mode_quiz": {
+  "intended": "Challenge Quiz. Show what you know!",
+  "heard": "Challenge Quiz. Show what you know.",
+  "duration": 2.2,
+  "duration_ok": true,
+  "pass": true
+ },
+ "g_scramble": {
+  "intended": "Word Scramble. Tap the letters in order!",
+  "heard": "Word scramble, tap the letters in order.",
+  "duration": 2.77,
+  "duration_ok": true,
+  "pass": true
+ },
+ "g_memory": {
+  "intended": "Memory Match. Find the pairs!",
+  "heard": "Memory Match. Find the pairs.",
+  "duration": 2.39,
+  "duration_ok": true,
+  "pass": true
+ },
+ "g_listen": {
+  "intended": "Listen and Tap. Listen and tap the right one!",
+  "heard": "Listen and tap. Listen and tap the right one.",
+  "duration": 3.16,
+  "duration_ok": true,
+  "pass": true
+ },
+ "fb_great": {
+  "intended": "Great job!",
+  "heard": "Great job.",
+  "duration": 1.28,
+  "duration_ok": true,
+  "pass": true
+ },
+ "fb_yes": {
+  "intended": "Yes! That's right!",
+  "heard": "Yes, that's right.",
+  "duration": 1.52,
+  "duration_ok": true,
+  "pass": true
+ },
+ "fb_try": {
+  "intended": "Try again!",
+  "heard": "Try again.",
+  "duration": 1.3,
+  "duration_ok": true,
+  "pass": true
+ },
+ "fb_done": {
+  "intended": "Great job! You did it!",
+  "heard": "Great job, you did it!",
+  "duration": 1.79,
+  "duration_ok": true,
+  "pass": true
+ },
+ "fb_perfect": {
+  "intended": "Perfect! Well done!",
+  "heard": "Perfect, well done.",
+  "duration": 1.69,
+  "duration_ok": true,
+  "pass": true
+ },
+ "q_listen": {
+  "intended": "Listen!",
+  "heard": "Listen.",
+  "duration": 1.11,
+  "duration_ok": true,
+  "pass": true
+ },
+ "q_where": {
+  "intended": "How can we find places?",
+  "heard": "How can we find places?",
+  "duration": 1.81,
+  "duration_ok": true,
+  "pass": true
+ },
+ "x_train_station": {
+  "intended": "Has your town got a train station?",
+  "heard": "Has your town got a train station?",
+  "duration": 2.31,
+  "duration_ok": true,
+  "pass": true
+ },
+ "w_hospital": {
+  "intended": "Hospital.",
+  "heard": "Hospital.",
+  "duration": 1.2,
+  "duration_ok": true,
+  "pass": true
+ },
+ "x_hospital": {
+  "intended": "The hospital is next to the park.",
+  "heard": "The hospital is next to the park.",
+  "duration": 2.16,
+  "duration_ok": true,
+  "pass": true
+ },
+ "w_cinema": {
+  "intended": "Cinema.",
+  "heard": "Cinema.",
+  "duration": 1.07,
+  "duration_ok": true,
+  "pass": true
+ },
+ "w_playground": {
+  "intended": "Playground.",
+  "heard": "Playground",
+  "duration": 1.24,
+  "duration_ok": true,
+  "pass": true
+ },
+ "x_playground": {
+  "intended": "Has your town got a playground?",
+  "heard": "Has your town got a playground?",
+  "duration": 2.07,
+  "duration_ok": true,
+  "pass": true
+ },
+ "x_cafe": {
+  "intended": "The café is next to the cinema.",
+  "heard": "The café is next to the cinema.",
+  "duration": 2.16,
+  "duration_ok": true,
+  "pass": true
+ },
+ "w_shop": {
+  "intended": "Shop.",
+  "heard": "Shop",
+  "duration": 1.07,
+  "duration_ok": true,
+  "pass": true
+ },
+ "x_shop": {
+  "intended": "Has your town got a shop?",
+  "heard": "Has your town got a shop?",
+  "duration": 1.81,
+  "duration_ok": true,
+  "pass": true
+ },
+ "w_street": {
+  "intended": "Street.",
+  "heard": "Street",
+  "duration": 1.11,
+  "duration_ok": true,
+  "pass": true
+ },
+ "x_street": {
+  "intended": "Green Street is a long street.",
+  "heard": "Green Street is a long street.",
+  "duration": 2.13,
+  "duration_ok": true,
+  "pass": true
+ },
+ "w_bus_stop": {
+  "intended": "Bus stop.",
+  "heard": "bus stop",
+  "duration": 1.24,
+  "duration_ok": true,
+  "pass": true
+ },
+ "x_bus_stop": {
+  "intended": "The bus stop is in front of the school.",
+  "heard": "The bus stop is in front of the school.",
+  "duration": 2.26,
+  "duration_ok": true,
+  "pass": true
+ },
+ "x_park": {
+  "intended": "Has your town got a park?",
+  "heard": "Has your town got a park?",
+  "duration": 1.86,
+  "duration_ok": true,
+  "pass": true
+ },
+ "w_school": {
+  "intended": "School.",
+  "heard": "School.",
+  "duration": 1.11,
+  "duration_ok": true,
+  "pass": true
+ },
+ "x_school": {
+  "intended": "The school is next to the park.",
+  "heard": "The school is next to the park.",
+  "duration": 2.05,
+  "duration_ok": true,
+  "pass": true
+ },
+ "w_swimming_pool": {
+  "intended": "Swimming pool.",
+  "heard": "swimming pool.",
+  "duration": 1.3,
+  "duration_ok": true,
+  "pass": true
+ },
+ "x_swimming_pool": {
+  "intended": "Has your town got a swimming pool?",
+  "heard": "Has your town got a swimming pool?",
+  "duration": 2.2,
+  "duration_ok": true,
+  "pass": true
+ },
+ "w_toy_shop": {
+  "intended": "Toy shop.",
+  "heard": "Toy Shop.",
+  "duration": 1.17,
+  "duration_ok": true,
+  "pass": true
+ },
+ "x_toy_shop": {
+  "intended": "The toy shop is next to the cinema.",
+  "heard": "The toy shop is next to the cinema.",
+  "duration": 2.22,
+  "duration_ok": true,
+  "pass": true
+ },
+ "w_library": {
+  "intended": "Library.",
+  "heard": "Library",
+  "duration": 1.22,
+  "duration_ok": true,
+  "pass": true
+ },
+ "x_library": {
+  "intended": "The library is behind the café.",
+  "heard": "The library is behind the cafe.",
+  "duration": 2.43,
+  "duration_ok": true,
+  "pass": true
+ },
+ "w_museum": {
+  "intended": "Museum.",
+  "heard": "Museum.",
+  "duration": 1.2,
+  "duration_ok": true,
+  "pass": true
+ },
+ "x_museum": {
+  "intended": "Has your town got a museum?",
+  "heard": "Has your town got a museum?",
+  "duration": 1.99,
+  "duration_ok": true,
+  "pass": true
+ },
+ "w_zoo": {
+  "intended": "Zoo.",
+  "heard": "Zoo.",
+  "duration": 0.96,
+  "duration_ok": true,
+  "pass": true
+ },
+ "x_zoo": {
+  "intended": "The zoo is next to the river.",
+  "heard": "The zoo is next to the river.",
+  "duration": 1.96,
+  "duration_ok": true,
+  "pass": true
+ },
+ "w_town": {
+  "intended": "Town.",
+  "heard": "Town",
+  "duration": 1.09,
+  "duration_ok": true,
+  "pass": true
+ },
+ "x_town": {
+  "intended": "I live in a small town.",
+  "heard": "I live in a small town.",
+  "duration": 1.92,
+  "duration_ok": true,
+  "pass": true
+ },
+ "w_map": {
+  "intended": "Map.",
+  "heard": "Map.",
+  "duration": 0.98,
+  "duration_ok": true,
+  "pass": true
+ },
+ "x_map": {
+  "intended": "Look at the map of our town.",
+  "heard": "Look at the map of our town.",
+  "duration": 1.84,
+  "duration_ok": true,
+  "pass": true
+ },
+ "w_road": {
+  "intended": "Road.",
+  "heard": "Road",
+  "duration": 1.07,
+  "duration_ok": true,
+  "pass": true
+ },
+ "x_road": {
+  "intended": "The road is next to the river.",
+  "heard": "The road is next to the river.",
+  "duration": 1.96,
+  "duration_ok": true,
+  "pass": true
+ },
+ "w_bridge": {
+  "intended": "Bridge.",
+  "heard": "Bridge",
+  "duration": 1.11,
+  "duration_ok": true,
+  "pass": true
+ },
+ "x_bridge": {
+  "intended": "The bridge is over the river.",
+  "heard": "The bridge is over the river.",
+  "duration": 1.94,
+  "duration_ok": true,
+  "pass": true
+ },
+ "w_river": {
+  "intended": "River.",
+  "heard": "River",
+  "duration": 1.03,
+  "duration_ok": true,
+  "pass": true
+ },
+ "x_river": {
+  "intended": "The park is next to the river.",
+  "heard": "The park is next to the river.",
+  "duration": 1.99,
+  "duration_ok": true,
+  "pass": true
+ },
+ "w_corner": {
+  "intended": "Corner.",
+  "heard": "Corner.",
+  "duration": 1.03,
+  "duration_ok": true,
+  "pass": true
+ },
+ "x_corner": {
+  "intended": "The café is on the corner.",
+  "heard": "The cafe is on the corner.",
+  "duration": 1.92,
+  "duration_ok": true,
+  "pass": true
+ },
+ "w_train": {
+  "intended": "Train.",
+  "heard": "Train.",
+  "duration": 1.11,
+  "duration_ok": true,
+  "pass": true
+ },
+ "x_train": {
+  "intended": "The train is at the train station.",
+  "heard": "The train is at the train station.",
+  "duration": 2.26,
+  "duration_ok": true,
+  "pass": true
+ },
+ "w_tree": {
+  "intended": "Tree.",
+  "heard": "Tree",
+  "duration": 1.11,
+  "duration_ok": true,
+  "pass": true
+ },
+ "x_tree": {
+  "intended": "The tree is on the track.",
+  "heard": "The tree is on the track.",
+  "duration": 1.71,
+  "duration_ok": true,
+  "pass": true
+ },
+ "w_truck": {
+  "intended": "Truck.",
+  "heard": "Truck",
+  "duration": 1.03,
+  "duration_ok": true,
+  "pass": true
+ },
+ "x_truck": {
+  "intended": "The truck is on the road.",
+  "heard": "The truck is on the road.",
+  "duration": 1.73,
+  "duration_ok": true,
+  "pass": true
+ },
+ "w_green": {
+  "intended": "Green.",
+  "heard": "Green",
+  "duration": 1.07,
+  "duration_ok": true,
+  "pass": true
+ },
+ "x_green": {
+  "intended": "Green Street is next to the park.",
+  "heard": "Green Street is next to the park.",
+  "duration": 2.28,
+  "duration_ok": true,
+  "pass": true
+ },
+ "w_grapes": {
+  "intended": "Grapes.",
+  "heard": "grapes",
+  "duration": 1.11,
+  "duration_ok": true,
+  "pass": true
+ },
+ "x_grapes": {
+  "intended": "I like green grapes.",
+  "heard": "I like green grapes.",
+  "duration": 1.71,
+  "duration_ok": true,
+  "pass": true
+ },
+ "w_grass": {
+  "intended": "Grass.",
+  "heard": "Grass",
+  "duration": 1.11,
+  "duration_ok": true,
+  "pass": true
+ },
+ "x_grass": {
+  "intended": "The grass in the park is green.",
+  "heard": "The grass in the park is green.",
+  "duration": 2.05,
+  "duration_ok": true,
+  "pass": true
+ },
+ "w_dress": {
+  "intended": "Dress.",
+  "heard": "Dress.",
+  "duration": 1.11,
+  "duration_ok": true,
+  "pass": true
+ },
+ "x_dress": {
+  "intended": "She has got a red dress.",
+  "heard": "She has got a red dress.",
+  "duration": 1.75,
+  "duration_ok": true,
+  "pass": true
+ },
+ "w_drum": {
+  "intended": "Drum.",
+  "heard": "Drum.",
+  "duration": 1.03,
+  "duration_ok": true,
+  "pass": true
+ },
+ "x_drum": {
+  "intended": "I can play the drum.",
+  "heard": "I can play the drum.",
+  "duration": 1.6,
+  "duration_ok": true,
+  "pass": true
+ },
+ "w_dragon": {
+  "intended": "Dragon.",
+  "heard": "Dragon.",
+  "duration": 1.09,
+  "duration_ok": true,
+  "pass": true
+ },
+ "x_dragon": {
+  "intended": "The dragon is in the story.",
+  "heard": "The Dragon is in the story.",
+  "duration": 1.9,
+  "duration_ok": true,
+  "pass": true
+ },
+ "L_A": {
+  "intended": "The letter A.",
+  "heard": "The letter A.",
+  "duration": 1.3,
+  "duration_ok": true,
+  "pass": true
+ },
+ "L_B": {
+  "intended": "The letter B.",
+  "heard": "The letter B.",
+  "duration": 1.28,
+  "duration_ok": true,
+  "pass": true
+ },
+ "L_C": {
+  "intended": "The letter C.",
+  "heard": "The letter C.",
+  "duration": 1.26,
+  "duration_ok": true,
+  "pass": true
+ },
+ "L_D": {
+  "intended": "The letter D.",
+  "heard": "The letter D.",
+  "duration": 1.26,
+  "duration_ok": true,
+  "pass": true
+ },
+ "L_E": {
+  "intended": "The letter E.",
+  "heard": "The letter E.",
+  "duration": 1.32,
+  "duration_ok": true,
+  "pass": true
+ },
+ "L_F": {
+  "intended": "The letter F.",
+  "heard": "The letter F.",
+  "duration": 1.32,
+  "duration_ok": true,
+  "pass": true
+ },
+ "L_G": {
+  "intended": "The letter G.",
+  "heard": "The letter G.",
+  "duration": 1.32,
+  "duration_ok": true,
+  "pass": true
+ },
+ "L_H": {
+  "intended": "The letter H.",
+  "heard": "the letter H.",
+  "duration": 1.37,
+  "duration_ok": true,
+  "pass": true
+ },
+ "L_I": {
+  "intended": "The letter I.",
+  "heard": "The letter I.",
+  "duration": 1.32,
+  "duration_ok": true,
+  "pass": true
+ },
+ "L_J": {
+  "intended": "The letter J.",
+  "heard": "The letter J.",
+  "duration": 1.35,
+  "duration_ok": true,
+  "pass": true
+ },
+ "L_K": {
+  "intended": "The letter K.",
+  "heard": "The letter K.",
+  "duration": 1.3,
+  "duration_ok": true,
+  "pass": true
+ },
+ "L_L": {
+  "intended": "The letter L.",
+  "heard": "The letter L.",
+  "duration": 1.28,
+  "duration_ok": true,
+  "pass": true
+ },
+ "L_M": {
+  "intended": "The letter M.",
+  "heard": "The letter M.",
+  "duration": 1.32,
+  "duration_ok": true,
+  "pass": true
+ },
+ "L_N": {
+  "intended": "The letter N.",
+  "heard": "The letter N.",
+  "duration": 1.35,
+  "duration_ok": true,
+  "pass": true
+ },
+ "L_O": {
+  "intended": "The letter O.",
+  "heard": "The letter O.",
+  "duration": 1.3,
+  "duration_ok": true,
+  "pass": true
+ },
+ "L_P": {
+  "intended": "The letter P.",
+  "heard": "The letter P.",
+  "duration": 1.28,
+  "duration_ok": true,
+  "pass": true
+ },
+ "L_Q": {
+  "intended": "The letter Q.",
+  "heard": "The letter Q.",
+  "duration": 1.32,
+  "duration_ok": true,
+  "pass": true
+ },
+ "L_R": {
+  "intended": "The letter R.",
+  "heard": "The letter R.",
+  "duration": 1.28,
+  "duration_ok": true,
+  "pass": true
+ },
+ "L_S": {
+  "intended": "The letter S.",
+  "heard": "the letter S.",
+  "duration": 1.35,
+  "duration_ok": true,
+  "pass": true
+ },
+ "L_T": {
+  "intended": "The letter T.",
+  "heard": "The letter T.",
+  "duration": 1.28,
+  "duration_ok": true,
+  "pass": true
+ },
+ "L_U": {
+  "intended": "The letter U.",
+  "heard": "The letter U.",
+  "duration": 1.28,
+  "duration_ok": true,
+  "pass": true
+ },
+ "L_V": {
+  "intended": "The letter V.",
+  "heard": "The letter V.",
+  "duration": 1.28,
+  "duration_ok": true,
+  "pass": true
+ },
+ "L_W": {
+  "intended": "The letter W.",
+  "heard": "The letter W.",
+  "duration": 1.52,
+  "duration_ok": true,
+  "pass": true
+ },
+ "L_X": {
+  "intended": "The letter X.",
+  "heard": "the letter X.",
+  "duration": 1.35,
+  "duration_ok": true,
+  "pass": true
+ },
+ "L_Y": {
+  "intended": "The letter Y.",
+  "heard": "The letter Y.",
+  "duration": 1.32,
+  "duration_ok": true,
+  "pass": true
+ },
+ "L_Z": {
+  "intended": "The letter Z.",
+  "heard": "The letter Z.",
+  "duration": 1.28,
+  "duration_ok": true,
+  "pass": true
+ },
+ "lb_1": {
+  "intended": "Has your town got a cinema?",
+  "heard": "Has your town got a cinema?",
+  "duration": 1.92,
+  "duration_ok": true,
+  "pass": true
+ },
+ "lb_2": {
+  "intended": "Has your town got a hospital?",
+  "heard": "Has your town got a hospital?",
+  "duration": 2.09,
+  "duration_ok": true,
+  "pass": true
+ },
+ "lb_3": {
+  "intended": "Has your town got a swimming pool?",
+  "heard": "Has your town got a swimming pool?",
+  "duration": 2.2,
+  "duration_ok": true,
+  "pass": true
+ },
+ "lb_4": {
+  "intended": "Has your town got a library?",
+  "heard": "Has your town got a library?",
+  "duration": 2.09,
+  "duration_ok": true,
+  "pass": true
+ },
+ "lb_5": {
+  "intended": "Has your town got a toy shop?",
+  "heard": "Has your town got a toy shop?",
+  "duration": 2.05,
+  "duration_ok": true,
+  "pass": true
+ },
+ "db_1": {
+  "intended": "The park is behind the school.",
+  "heard": "The park is behind the school.",
+  "duration": 1.99,
+  "duration_ok": true,
+  "pass": true
+ },
+ "db_2": {
+  "intended": "The bus stop is in front of the school.",
+  "heard": "The bus stop is in front of the school.",
+  "duration": 2.26,
+  "duration_ok": true,
+  "pass": true
+ },
+ "db_3": {
+  "intended": "The library is next to the café.",
+  "heard": "The library is next to the cafe.",
+  "duration": 2.39,
+  "duration_ok": true,
+  "pass": true
+ },
+ "db_4": {
+  "intended": "Yes, it has.",
+  "heard": "Yes, it has.",
+  "duration": 1.37,
+  "duration_ok": true,
+  "pass": true
+ },
+ "db_5": {
+  "intended": "No, it hasn't.",
+  "heard": "No, it hasn't.",
+  "duration": 1.37,
+  "duration_ok": true,
+  "pass": true
+ },
+ "t_are": {
+  "intended": "Are.",
+  "heard": "R.",
+  "duration": 0.94,
+  "duration_ok": true,
+  "pass": true,
+  "adjudicated": "are/R are homophones"
+ },
+ "t_can": {
+  "intended": "Can.",
+  "heard": "Can.",
+  "duration": 1.05,
+  "duration_ok": true,
+  "pass": true
+ },
+ "t_do": {
+  "intended": "Do.",
+  "heard": "Do.",
+  "duration": 1.03,
+  "duration_ok": true,
+  "pass": true
+ },
+ "t_does": {
+  "intended": "Does.",
+  "heard": "does.",
+  "duration": 1.11,
+  "duration_ok": true,
+  "pass": true
+ },
+ "t_green": {
+  "intended": "Green.",
+  "heard": "Green",
+  "duration": 1.07,
+  "duration_ok": true,
+  "pass": true
+ },
+ "t_has": {
+  "intended": "Has.",
+  "heard": "has",
+  "duration": 1.09,
+  "duration_ok": true,
+  "pass": true
+ },
+ "t_have": {
+  "intended": "Have.",
+  "heard": "Have.",
+  "duration": 1.15,
+  "duration_ok": true,
+  "pass": true
+ },
+ "t_is": {
+  "intended": "Is.",
+  "heard": "is.",
+  "duration": 0.94,
+  "duration_ok": true,
+  "pass": true
+ },
+ "t_no": {
+  "intended": "No.",
+  "heard": "No.",
+  "duration": 0.96,
+  "duration_ok": true,
+  "pass": true
+ },
+ "t_street": {
+  "intended": "Street.",
+  "heard": "Street",
+  "duration": 1.11,
+  "duration_ok": true,
+  "pass": true
+ },
+ "t_the": {
+  "intended": "The.",
+  "heard": "The",
+  "duration": 0.67,
+  "duration_ok": true,
+  "pass": true
+ },
+ "t_yes": {
+  "intended": "Yes.",
+  "heard": "Yes.",
+  "duration": 1.09,
+  "duration_ok": true,
+  "pass": true
+ },
+ "t_a": {
+  "intended": "A.",
+  "heard": "A",
+  "duration": 0.96,
+  "duration_ok": true,
+  "pass": true
+ },
+ "t_and": {
+  "intended": "And.",
+  "heard": "And...",
+  "duration": 0.92,
+  "duration_ok": true,
+  "pass": true
+ },
+ "t_behind": {
+  "intended": "Behind.",
+  "heard": "behind",
+  "duration": 1.15,
+  "duration_ok": true,
+  "pass": true
+ },
+ "t_between": {
+  "intended": "Between.",
+  "heard": "between",
+  "duration": 1.15,
+  "duration_ok": true,
+  "pass": true
+ },
+ "t_bus": {
+  "intended": "Bus.",
+  "heard": "bus",
+  "duration": 1.07,
+  "duration_ok": true,
+  "pass": true
+ },
+ "t_cafe": {
+  "intended": "Café.",
+  "heard": "Cafe",
+  "duration": 1.11,
+  "duration_ok": true,
+  "pass": true
+ },
+ "t_cinema": {
+  "intended": "Cinema.",
+  "heard": "Cinema.",
+  "duration": 1.07,
+  "duration_ok": true,
+  "pass": true
+ },
+ "t_front": {
+  "intended": "Front.",
+  "heard": "Front",
+  "duration": 1.05,
+  "duration_ok": true,
+  "pass": true
+ },
+ "t_got": {
+  "intended": "Got.",
+  "heard": "Got.",
+  "duration": 1.11,
+  "duration_ok": true,
+  "pass": true
+ },
+ "t_hasnt": {
+  "intended": "Hasn't.",
+  "heard": "hasn't.",
+  "duration": 1.15,
+  "duration_ok": true,
+  "pass": true
+ },
+ "t_havent": {
+  "intended": "Haven't.",
+  "heard": "Haven't.",
+  "duration": 1.07,
+  "duration_ok": true,
+  "pass": true
+ },
+ "t_hospital": {
+  "intended": "Hospital.",
+  "heard": "Hospital.",
+  "duration": 1.2,
+  "duration_ok": true,
+  "pass": true
+ },
+ "t_in": {
+  "intended": "In.",
+  "heard": "in.",
+  "duration": 1.0,
+  "duration_ok": true,
+  "pass": true
+ },
+ "t_it": {
+  "intended": "It.",
+  "heard": "It.",
+  "duration": 0.81,
+  "duration_ok": true,
+  "pass": true
+ },
+ "t_library": {
+  "intended": "Library.",
+  "heard": "Library",
+  "duration": 1.22,
+  "duration_ok": true,
+  "pass": true
+ },
+ "t_next": {
+  "intended": "Next.",
+  "heard": "Next.",
+  "duration": 1.11,
+  "duration_ok": true,
+  "pass": true
+ },
+ "t_of": {
+  "intended": "Of.",
+  "heard": "of",
+  "duration": 0.9,
+  "duration_ok": true,
+  "pass": true
+ },
+ "t_park": {
+  "intended": "Park.",
+  "heard": "Park.",
+  "duration": 1.09,
+  "duration_ok": true,
+  "pass": true
+ },
+ "t_pool": {
+  "intended": "Pool.",
+  "heard": "pool",
+  "duration": 1.07,
+  "duration_ok": true,
+  "pass": true
+ },
+ "t_school": {
+  "intended": "School.",
+  "heard": "School.",
+  "duration": 1.11,
+  "duration_ok": true,
+  "pass": true
+ },
+ "t_shop": {
+  "intended": "Shop.",
+  "heard": "Shop",
+  "duration": 1.07,
+  "duration_ok": true,
+  "pass": true
+ },
+ "t_stop": {
+  "intended": "Stop.",
+  "heard": "Stop.",
+  "duration": 1.07,
+  "duration_ok": true,
+  "pass": true
+ },
+ "t_swimming": {
+  "intended": "Swimming.",
+  "heard": "swimming",
+  "duration": 1.11,
+  "duration_ok": true,
+  "pass": true
+ },
+ "t_to": {
+  "intended": "To.",
+  "heard": "Two.",
+  "duration": 0.94,
+  "duration_ok": true,
+  "pass": true,
+  "adjudicated": "to/two are homophones"
+ },
+ "t_town": {
+  "intended": "Town.",
+  "heard": "Town",
+  "duration": 1.09,
+  "duration_ok": true,
+  "pass": true
+ },
+ "t_toy": {
+  "intended": "Toy.",
+  "heard": "Toy.",
+  "duration": 1.11,
+  "duration_ok": true,
+  "pass": true
+ },
+ "t_your": {
+  "intended": "Your.",
+  "heard": "You're...",
+  "duration": 0.96,
+  "duration_ok": true,
+  "pass": true,
+  "adjudicated": "your/you're are homophones"
+ },
+ "st_0_1": {
+  "intended": "A train is coming to the station.",
+  "heard": "A train is coming to the station.",
+  "duration": 2.2,
+  "duration_ok": true,
+  "pass": true
+ },
+ "st_0_2": {
+  "intended": "The Super Friends are at the train station.",
+  "heard": "The super friends are at the train station.",
+  "duration": 2.73,
+  "duration_ok": true,
+  "pass": true
+ },
+ "stq_0": {
+  "intended": "Where are the Super Friends?",
+  "heard": "Where are the super friends?",
+  "duration": 1.75,
+  "duration_ok": true,
+  "pass": true
+ },
+ "sto_0_0": {
+  "intended": "At the train station.",
+  "heard": "at the train station.",
+  "duration": 1.6,
+  "duration_ok": true,
+  "pass": true
+ },
+ "sto_0_1": {
+  "intended": "At the cinema.",
+  "heard": "at the cinema.",
+  "duration": 1.28,
+  "duration_ok": true,
+  "pass": true
+ },
+ "sto_0_2": {
+  "intended": "In the swimming pool.",
+  "heard": "in the swimming pool.",
+  "duration": 1.45,
+  "duration_ok": true,
+  "pass": true
+ },
+ "st_1_0": {
+  "intended": "Oh no! A big tree is on the track.",
+  "heard": "Oh no, a big tree is on the track.",
+  "duration": 2.37,
+  "duration_ok": true,
+  "pass": true
+ },
+ "st_1_1": {
+  "intended": "The tree is in front of the train.",
+  "heard": "The tree is in front of the train.",
+  "duration": 2.05,
+  "duration_ok": true,
+  "pass": true
+ },
+ "st_1_2": {
+  "intended": "The train cannot go.",
+  "heard": "The train cannot go.",
+  "duration": 1.67,
+  "duration_ok": true,
+  "pass": true
+ },
+ "stq_1": {
+  "intended": "What is on the track?",
+  "heard": "What is on the track?",
+  "duration": 1.45,
+  "duration_ok": true,
+  "pass": true
+ },
+ "sto_1_0": {
+  "intended": "A big tree.",
+  "heard": "A big tree.",
+  "duration": 1.3,
+  "duration_ok": true,
+  "pass": true
+ },
+ "sto_1_1": {
+  "intended": "A bus.",
+  "heard": "A bus.",
+  "duration": 1.17,
+  "duration_ok": true,
+  "pass": true
+ },
+ "sto_1_2": {
+  "intended": "A shop.",
+  "heard": "A Shop",
+  "duration": 1.11,
+  "duration_ok": true,
+  "pass": true
+ },
+ "st_2_0": {
+  "intended": "The friends push the tree.",
+  "heard": "The friends push the tree.",
+  "duration": 1.75,
+  "duration_ok": true,
+  "pass": true
+ },
+ "st_2_1": {
+  "intended": "The tree is too heavy.",
+  "heard": "The tree is too heavy.",
+  "duration": 1.62,
+  "duration_ok": true,
+  "pass": true
+ },
+ "st_2_2": {
+  "intended": "It does not move.",
+  "heard": "It does not move.",
+  "duration": 1.41,
+  "duration_ok": true,
+  "pass": true
+ },
+ "stq_2": {
+  "intended": "Is the tree light or heavy?",
+  "heard": "Is the tree light or heavy?",
+  "duration": 1.9,
+  "duration_ok": true,
+  "pass": true
+ },
+ "sto_2_0": {
+  "intended": "Heavy.",
+  "heard": "Heavy.",
+  "duration": 1.0,
+  "duration_ok": true,
+  "pass": true
+ },
+ "sto_2_1": {
+  "intended": "Light.",
+  "heard": "Light.",
+  "duration": 1.05,
+  "duration_ok": true,
+  "pass": true
+ },
+ "sto_2_2": {
+  "intended": "Small.",
+  "heard": "Small",
+  "duration": 1.05,
+  "duration_ok": true,
+  "pass": true
+ },
+ "st_3_0": {
+  "intended": "The friends keep trying.",
+  "heard": "The friends keep trying.",
+  "duration": 1.77,
+  "duration_ok": true,
+  "pass": true
+ },
+ "st_3_1": {
+  "intended": "They push and push again.",
+  "heard": "They push and push again.",
+  "duration": 1.79,
+  "duration_ok": true,
+  "pass": true
+ },
+ "st_3_2": {
+  "intended": "Slowly, the tree starts to move.",
+  "heard": "Slowly, the tree starts to move.",
+  "duration": 2.26,
+  "duration_ok": true,
+  "pass": true
+ },
+ "stq_3": {
+  "intended": "What do the friends do?",
+  "heard": "What do the friends do?",
+  "duration": 1.58,
+  "duration_ok": true,
+  "pass": true
+ },
+ "sto_3_0": {
+  "intended": "They keep trying.",
+  "heard": "They keep trying.",
+  "duration": 1.41,
+  "duration_ok": true,
+  "pass": true
+ },
+ "sto_3_1": {
+  "intended": "They go home.",
+  "heard": "They go home.",
+  "duration": 1.28,
+  "duration_ok": true,
+  "pass": true
+ },
+ "sto_3_2": {
+  "intended": "They go to sleep.",
+  "heard": "They go to sleep.",
+  "duration": 1.39,
+  "duration_ok": true,
+  "pass": true
+ },
+ "st_4_0": {
+  "intended": "More people come to help.",
+  "heard": "More people come to help.",
+  "duration": 1.75,
+  "duration_ok": true,
+  "pass": true
+ },
+ "st_4_1": {
+  "intended": "Everyone pushes together.",
+  "heard": "Everyone pushes together.",
+  "duration": 1.84,
+  "duration_ok": true,
+  "pass": true
+ },
+ "st_4_2": {
+  "intended": "At last, the tree is off the track.",
+  "heard": "At last, the tree is off the track.",
+  "duration": 2.2,
+  "duration_ok": true,
+  "pass": true
+ },
+ "stq_4": {
+  "intended": "Who pushes the tree?",
+  "heard": "who pushes the tree.",
+  "duration": 1.62,
+  "duration_ok": true,
+  "pass": true
+ },
+ "sto_4_0": {
+  "intended": "Everyone.",
+  "heard": "Everyone.",
+  "duration": 1.15,
+  "duration_ok": true,
+  "pass": true
+ },
+ "sto_4_1": {
+  "intended": "Nobody.",
+  "heard": "Nobody.",
+  "duration": 1.2,
+  "duration_ok": true,
+  "pass": true
+ },
+ "sto_4_2": {
+  "intended": "Only the train.",
+  "heard": "Only the train.",
+  "duration": 1.37,
+  "duration_ok": true,
+  "pass": true
+ },
+ "st_5_0": {
+  "intended": "Now the track is clear.",
+  "heard": "Now the track is clear.",
+  "duration": 1.67,
+  "duration_ok": true,
+  "pass": true
+ },
+ "st_5_1": {
+  "intended": "The train can go to the station.",
+  "heard": "The train can go to the station.",
+  "duration": 2.13,
+  "duration_ok": true,
+  "pass": true
+ },
+ "st_5_2": {
+  "intended": "Keep trying and do not give up!",
+  "heard": "Keep trying and do not give up.",
+  "duration": 2.03,
+  "duration_ok": true,
+  "pass": true
+ },
+ "stq_5": {
+  "intended": "What can the train do now?",
+  "heard": "What can the train do now?",
+  "duration": 1.69,
+  "duration_ok": true,
+  "pass": true
+ },
+ "sto_5_0": {
+  "intended": "Go to the station.",
+  "heard": "Go to the station.",
+  "duration": 1.52,
+  "duration_ok": true,
+  "pass": true
+ },
+ "sto_5_1": {
+  "intended": "Swim in the pool.",
+  "heard": "Swim in the pool.",
+  "duration": 1.47,
+  "duration_ok": true,
+  "pass": true
+ },
+ "sto_5_2": {
+  "intended": "Fly to the park.",
+  "heard": "Fly to the park.",
+  "duration": 1.49,
+  "duration_ok": true,
+  "pass": true
+ },
+ "zq_0": {
+  "intended": "What is this?",
+  "heard": "What is this?",
+  "duration": 1.28,
+  "duration_ok": true,
+  "pass": true
+ },
+ "zo_0_0": {
+  "intended": "Cinema.",
+  "heard": "Cinema.",
+  "duration": 1.07,
+  "duration_ok": true,
+  "pass": true
+ },
+ "zo_0_1": {
+  "intended": "Hospital.",
+  "heard": "Hospital.",
+  "duration": 1.2,
+  "duration_ok": true,
+  "pass": true
+ },
+ "zo_0_2": {
+  "intended": "Library.",
+  "heard": "Library",
+  "duration": 1.22,
+  "duration_ok": true,
+  "pass": true
+ },
+ "zq_1": {
+  "intended": "Listen and choose the word.",
+  "heard": "Listen and choose the word.",
+  "duration": 1.9,
+  "duration_ok": true,
+  "pass": true
+ },
+ "zo_1_0": {
+  "intended": "Park.",
+  "heard": "Park.",
+  "duration": 1.09,
+  "duration_ok": true,
+  "pass": true
+ },
+ "zo_1_1": {
+  "intended": "Shop.",
+  "heard": "Shop",
+  "duration": 1.07,
+  "duration_ok": true,
+  "pass": true
+ },
+ "zo_1_2": {
+  "intended": "Street.",
+  "heard": "Street",
+  "duration": 1.11,
+  "duration_ok": true,
+  "pass": true
+ },
+ "zq_2": {
+  "intended": "Has your town got a park? Yes, it blank.",
+  "heard": "Has your town got a park? Yes, it blank.",
+  "duration": 2.84,
+  "duration_ok": true,
+  "pass": true
+ },
+ "zo_2_0": {
+  "intended": "Has.",
+  "heard": "has",
+  "duration": 1.09,
+  "duration_ok": true,
+  "pass": true
+ },
+ "zo_2_1": {
+  "intended": "Have.",
+  "heard": "Have.",
+  "duration": 1.15,
+  "duration_ok": true,
+  "pass": true
+ },
+ "zo_2_2": {
+  "intended": "Is.",
+  "heard": "is.",
+  "duration": 0.94,
+  "duration_ok": true,
+  "pass": true
+ },
+ "zq_3": {
+  "intended": "Has your town got a zoo? No, it blank.",
+  "heard": "Has your town got a zoo?  No, it blank.",
+  "duration": 2.65,
+  "duration_ok": true,
+  "pass": true
+ },
+ "zo_3_0": {
+  "intended": "Hasn't.",
+  "heard": "hasn't.",
+  "duration": 1.15,
+  "duration_ok": true,
+  "pass": true
+ },
+ "zo_3_1": {
+  "intended": "Haven't.",
+  "heard": "Haven't.",
+  "duration": 1.07,
+  "duration_ok": true,
+  "pass": true
+ },
+ "zo_3_2": {
+  "intended": "Isn't.",
+  "heard": "isn't.",
+  "duration": 1.07,
+  "duration_ok": true,
+  "pass": true
+ },
+ "zo_4_0": {
+  "intended": "Between.",
+  "heard": "between",
+  "duration": 1.15,
+  "duration_ok": true,
+  "pass": true
+ },
+ "zo_4_1": {
+  "intended": "Next.",
+  "heard": "Next.",
+  "duration": 1.11,
+  "duration_ok": true,
+  "pass": true
+ },
+ "zo_4_2": {
+  "intended": "In front.",
+  "heard": "in front.",
+  "duration": 1.13,
+  "duration_ok": true,
+  "pass": true
+ },
+ "zq_5": {
+  "intended": "The park is behind the blank.",
+  "heard": "The park is behind the blank.",
+  "duration": 2.07,
+  "duration_ok": true,
+  "pass": true
+ },
+ "zo_5_0": {
+  "intended": "School.",
+  "heard": "School.",
+  "duration": 1.11,
+  "duration_ok": true,
+  "pass": true
+ },
+ "zo_5_1": {
+  "intended": "Cinema.",
+  "heard": "Cinema.",
+  "duration": 1.07,
+  "duration_ok": true,
+  "pass": true
+ },
+ "zo_5_2": {
+  "intended": "Shop.",
+  "heard": "Shop",
+  "duration": 1.07,
+  "duration_ok": true,
+  "pass": true
+ },
+ "zq_6": {
+  "intended": "The bus stop is in blank of the school.",
+  "heard": "The bus stop is in blank of the school.",
+  "duration": 2.48,
+  "duration_ok": true,
+  "pass": true
+ },
+ "zo_6_0": {
+  "intended": "Front.",
+  "heard": "Front",
+  "duration": 1.05,
+  "duration_ok": true,
+  "pass": true
+ },
+ "zo_6_1": {
+  "intended": "Behind.",
+  "heard": "behind",
+  "duration": 1.15,
+  "duration_ok": true,
+  "pass": true
+ },
+ "zo_6_2": {
+  "intended": "Between.",
+  "heard": "between",
+  "duration": 1.15,
+  "duration_ok": true,
+  "pass": true
+ },
+ "zq_7": {
+  "intended": "The café is next blank the cinema.",
+  "heard": "The café is next blank the cinema.",
+  "duration": 2.41,
+  "duration_ok": true,
+  "pass": true
+ },
+ "zo_7_0": {
+  "intended": "To.",
+  "heard": "Two.",
+  "duration": 0.94,
+  "duration_ok": true,
+  "pass": true,
+  "adjudicated": "to/two are homophones"
+ },
+ "zo_7_1": {
+  "intended": "Of.",
+  "heard": "of",
+  "duration": 0.9,
+  "duration_ok": true,
+  "pass": true
+ },
+ "zo_7_2": {
+  "intended": "In.",
+  "heard": "in.",
+  "duration": 1.0,
+  "duration_ok": true,
+  "pass": true
+ },
+ "zq_8": {
+  "intended": "Which word has tr?",
+  "heard": "Which word has TR?",
+  "duration": 1.71,
+  "duration_ok": true,
+  "pass": true
+ },
+ "zo_8_0": {
+  "intended": "Train.",
+  "heard": "Train.",
+  "duration": 1.11,
+  "duration_ok": true,
+  "pass": true
+ },
+ "zo_8_1": {
+  "intended": "Green.",
+  "heard": "Green",
+  "duration": 1.07,
+  "duration_ok": true,
+  "pass": true
+ },
+ "zo_8_2": {
+  "intended": "Dress.",
+  "heard": "Dress.",
+  "duration": 1.11,
+  "duration_ok": true,
+  "pass": true
+ },
+ "zq_9": {
+  "intended": "Listen and choose the word.",
+  "heard": "Listen and choose the word.",
+  "duration": 1.9,
+  "duration_ok": true,
+  "pass": true
+ },
+ "zo_9_0": {
+  "intended": "Dragon.",
+  "heard": "Dragon.",
+  "duration": 1.09,
+  "duration_ok": true,
+  "pass": true
+ },
+ "zo_9_1": {
+  "intended": "Drum.",
+  "heard": "Drum.",
+  "duration": 1.03,
+  "duration_ok": true,
+  "pass": true
+ },
+ "zo_9_2": {
+  "intended": "Dress.",
+  "heard": "Dress.",
+  "duration": 1.11,
+  "duration_ok": true,
+  "pass": true
+ },
+ "zq_10": {
+  "intended": "How can we find places? Look at a blank.",
+  "heard": "How can we find places? Look at a blank.",
+  "duration": 2.58,
+  "duration_ok": true,
+  "pass": true
+ },
+ "zo_10_0": {
+  "intended": "Map.",
+  "heard": "Map.",
+  "duration": 0.98,
+  "duration_ok": true,
+  "pass": true
+ },
+ "zo_10_1": {
+  "intended": "Town.",
+  "heard": "Town",
+  "duration": 1.09,
+  "duration_ok": true,
+  "pass": true
+ },
+ "zo_10_2": {
+  "intended": "Bridge.",
+  "heard": "Bridge",
+  "duration": 1.11,
+  "duration_ok": true,
+  "pass": true
+ },
+ "zq_11": {
+  "intended": "Keep trying and do not give blank!",
+  "heard": "Keep trying and do not give blank.",
+  "duration": 2.2,
+  "duration_ok": true,
+  "pass": true
+ },
+ "zo_11_0": {
+  "intended": "Up.",
+  "heard": "Up.",
+  "duration": 0.73,
+  "duration_ok": true,
+  "pass": true
+ },
+ "zo_11_1": {
+  "intended": "In.",
+  "heard": "in.",
+  "duration": 1.0,
+  "duration_ok": true,
+  "pass": true
+ },
+ "zo_11_2": {
+  "intended": "On.",
+  "heard": "On.",
+  "duration": 0.98,
+  "duration_ok": true,
+  "pass": true
+ }
+}

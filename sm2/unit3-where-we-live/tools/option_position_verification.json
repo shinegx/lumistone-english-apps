@@ -1,0 +1,211 @@
+{
+ "loads": 20,
+ "method": "Playwright fresh load x20, click through every mode; correct-answer display position per round, aggregated by type. Fisher-Yates shuffle at every render, judged by option identity.",
+ "types": {
+  "vocab_check": {
+   "n_options": 4,
+   "positions": {
+    "1": 26,
+    "2": 37,
+    "0": 28,
+    "3": 29
+   },
+   "samples": 120,
+   "expected_per_position": 30.0,
+   "max_deviation_ratio": 0.233,
+   "chi2": 2.33,
+   "df": 3
+  },
+  "workshop_builder_first_tile_of_8": {
+   "n_options": 8,
+   "positions": {
+    "4": 9,
+    "1": 10,
+    "3": 9,
+    "6": 8,
+    "7": 15,
+    "5": 8,
+    "2": 7,
+    "0": 11
+   },
+   "samples": 77,
+   "expected_per_position": 9.6,
+   "max_deviation_ratio": 0.558,
+   "chi2": 4.56,
+   "df": 7
+  },
+  "workshop_spelling": {
+   "n_options": 3,
+   "positions": {
+    "0": 42,
+    "1": 32,
+    "2": 26
+   },
+   "samples": 100,
+   "expected_per_position": 33.3,
+   "max_deviation_ratio": 0.26,
+   "chi2": 3.92,
+   "df": 2
+  },
+  "workshop_builder_first_tile_of_9": {
+   "n_options": 9,
+   "positions": {
+    "6": 5,
+    "4": 6,
+    "7": 6,
+    "5": 6,
+    "2": 8,
+    "8": 4,
+    "0": 4,
+    "3": 6,
+    "1": 1
+   },
+   "samples": 46,
+   "expected_per_position": 5.1,
+   "max_deviation_ratio": 0.804,
+   "chi2": 6.04,
+   "df": 8
+  },
+  "workshop_builder_first_tile_of_5": {
+   "n_options": 5,
+   "positions": {
+    "0": 3,
+    "4": 4,
+    "1": 6,
+    "3": 10,
+    "2": 3
+   },
+   "samples": 26,
+   "expected_per_position": 5.2,
+   "max_deviation_ratio": 0.923,
+   "chi2": 6.69,
+   "df": 4
+  },
+  "workshop_builder_first_tile_of_12": {
+   "n_options": 12,
+   "positions": {
+    "7": 2,
+    "6": 2,
+    "10": 3,
+    "11": 2,
+    "8": 2,
+    "3": 2,
+    "5": 2
+   },
+   "samples": 15,
+   "expected_per_position": 1.2,
+   "max_deviation_ratio": 1.4,
+   "chi2": 11.4,
+   "df": 11
+  },
+  "workshop_builder_first_tile_of_11": {
+   "n_options": 11,
+   "positions": {
+    "10": 3,
+    "2": 2,
+    "6": 1,
+    "7": 2,
+    "4": 1,
+    "1": 2,
+    "9": 2,
+    "8": 1,
+    "5": 1,
+    "0": 1
+   },
+   "samples": 16,
+   "expected_per_position": 1.5,
+   "max_deviation_ratio": 1.062,
+   "chi2": 4.62,
+   "df": 10
+  },
+  "story": {
+   "n_options": 3,
+   "positions": {
+    "1": 43,
+    "2": 44,
+    "0": 33
+   },
+   "samples": 120,
+   "expected_per_position": 40.0,
+   "max_deviation_ratio": 0.175,
+   "chi2": 1.85,
+   "df": 2
+  },
+  "scramble_first_letter_of_6": {
+   "n_options": 6,
+   "positions": {
+    "0": 13,
+    "4": 15,
+    "2": 16,
+    "3": 13,
+    "5": 10,
+    "1": 13
+   },
+   "samples": 80,
+   "expected_per_position": 13.3,
+   "max_deviation_ratio": 0.25,
+   "chi2": 1.6,
+   "df": 5
+  },
+  "scramble_first_letter_of_4": {
+   "n_options": 4,
+   "positions": {
+    "1": 6,
+    "2": 16,
+    "0": 7,
+    "3": 11
+   },
+   "samples": 40,
+   "expected_per_position": 10.0,
+   "max_deviation_ratio": 0.6,
+   "chi2": 6.2,
+   "df": 3
+  },
+  "memory_park_word_card": {
+   "n_options": 12,
+   "positions": {
+    "7": 2,
+    "4": 2,
+    "0": 4,
+    "10": 4,
+    "8": 1,
+    "2": 3,
+    "5": 1,
+    "3": 2,
+    "9": 1
+   },
+   "samples": 20,
+   "expected_per_position": 1.7,
+   "max_deviation_ratio": 1.4,
+   "chi2": 13.6,
+   "df": 11
+  },
+  "games_listen": {
+   "n_options": 4,
+   "positions": {
+    "3": 22,
+    "0": 39,
+    "1": 27,
+    "2": 32
+   },
+   "samples": 120,
+   "expected_per_position": 30.0,
+   "max_deviation_ratio": 0.3,
+   "chi2": 5.27,
+   "df": 3
+  },
+  "quiz": {
+   "n_options": 3,
+   "positions": {
+    "0": 83,
+    "2": 85,
+    "1": 72
+   },
+   "samples": 240,
+   "expected_per_position": 80.0,
+   "max_deviation_ratio": 0.1,
+   "chi2": 1.23,
+   "df": 2
+  }
+ }
+}
