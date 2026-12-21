@@ -266,6 +266,24 @@ body{
 .confetti{position:fixed;top:0;left:0;width:100%;height:100%;pointer-events:none;overflow:hidden;z-index:50;}
 .confetti i{position:absolute;top:-4vh;display:block;animation:fallDown linear both;}
 
+.brand{display:flex;align-items:center;justify-content:center;gap:10px;font-weight:900;font-size:19px;color:var(--ink);}
+.brand img{width:46px;height:46px;border-radius:50%;object-fit:cover;}
+.mascot-hero{width:150px;height:150px;margin:2px auto 0;cursor:pointer;animation:bounceSoft 3.2s ease-in-out infinite;}
+.mascot-hero img{width:100%;height:100%;border-radius:50%;object-fit:cover;box-shadow:var(--shadow);}
+.finish{margin-top:30px;text-align:center;color:#6B7A99;font-weight:800;font-size:15px;line-height:1.7;}
+.finish img{width:72px;height:72px;border-radius:50%;object-fit:cover;}
+.finish p{margin:2px 0;}
+.site-foot{text-align:center;color:#93A3C0;font-size:14px;font-weight:800;margin:6px auto 26px;line-height:1.7;max-width:480px;padding:0 14px;}
+.site-foot img{width:56px;height:56px;border-radius:50%;object-fit:cover;}
+.site-foot p{margin:2px 0;}
+.bld-clue{font-size:26px;font-weight:900;text-align:center;}
+.quiz-pic{display:flex;justify-content:center;background:var(--soft);border-radius:18px;padding:10px;margin-bottom:12px;}
+.quiz-pic .picbox{width:118px;height:118px;}
+.quiz-pic .picbox svg{width:100%;height:100%;}
+.pat-chip{display:inline-block;background:#FFF3D6;color:#8A5A00;border-radius:999px;padding:3px 14px;font-weight:900;font-size:17px;}
+.diag-banner{max-width:560px;margin:0 auto 16px;padding:12px 18px;border-radius:16px;background:#FFF3D6;border:2px dashed #E8A90C;color:#8A5A00;font-weight:800;font-size:15px;line-height:1.6;text-align:center;word-break:break-word;}
+.diag-banner.err{background:#FFE3E3;border-color:#FF6B6B;color:#B3261E;}
+
 /* ===== Bright redesign (style only) ===== */
 body{ background:
     radial-gradient(420px 300px at 110% -60px, rgba(255,201,60,.55), rgba(255,201,60,0) 70%),
@@ -306,17 +324,54 @@ body{ background:
 <body>
 <div id="app">
   <section id="screen-home" class="screen active">
-    <div class="logo-corner" id="logoCorner" title="LumiStone"></div>
     <div class="home-top">
-      <div class="owl-wrap" id="owlBtn" title="Tap me!"></div>
+      <div class="brand"><img src="assets/mascot.png" alt="LumiStone mascot"><span>LumiStone 光石语言学苑</span></div>
+      <div class="mascot-hero" id="mascotBtn" title="Tap me!"><img src="assets/mascot.png" alt="LumiStone mascot"></div>
       <div class="home-sub">SUPER MINDS 3 · UNIT 1</div>
       <h1 class="home-title">Our <span class="hl">School</span></h1>
       <div class="home-cn">我们的学校 · 科目、喜好与校规</div>
       <div class="stars-row">
-        <span class="chip"><span id="homeStarIcon"></span><span id="homeStars">0</span>&nbsp;/ 57 stars</span>
+        <span class="chip"><span id="homeStarIcon"><svg viewBox="0 0 24 24"><path fill="#FFC93C" stroke="#E8A90C" stroke-width="1.4" d="M12 2.2l2.9 6.2 6.8.8-5 4.7 1.3 6.7L12 17.3l-6 3.3 1.3-6.7-5-4.7 6.8-.8z"/></svg></span><span id="homeStars">0</span>&nbsp;/ 57 stars</span>
       </div>
     </div>
-    <div class="mode-grid" id="modeGrid"></div>
+    <div class="diag-banner" id="diagBanner">正在加载训练程序…如果长时间看到这行字，请截图发给老师。</div>
+    <div class="mode-grid" id="modeGrid">
+      <div class="mode-card" data-mode="vocab" onclick="if(event.target.closest&&event.target.closest('[data-audio]'))return;if(window.startMode)window.startMode('vocab')">
+        <button class="spk small" data-audio="mode_vocab" aria-label="Listen"><svg viewBox="0 0 24 24"><path d="M3 9v6h4l6 5V4L7 9H3z"/><path d="M16 8.5a5 5 0 010 7M18.5 6a8.5 8.5 0 010 12" stroke="#fff" stroke-width="2" fill="none" stroke-linecap="round"/></svg></button>
+        <div class="m-icon" style="background:#E3F0FF"><svg viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="3" fill="#4EA8FF"/><text x="12" y="16.5" font-size="10" font-weight="bold" fill="#fff" text-anchor="middle">A</text></svg></div>
+        <h3>Word Explorer</h3>
+        <div class="m-cn">词汇点读</div>
+        <div class="m-stars"><svg viewBox="0 0 24 24"><path fill="#FFC93C" stroke="#E8A90C" stroke-width="1.4" d="M12 2.2l2.9 6.2 6.8.8-5 4.7 1.3 6.7L12 17.3l-6 3.3 1.3-6.7-5-4.7 6.8-.8z"/></svg> 0 / 6</div>
+      </div>
+      <div class="mode-card" data-mode="workshop" onclick="if(event.target.closest&&event.target.closest('[data-audio]'))return;if(window.startMode)window.startMode('workshop')">
+        <button class="spk small" data-audio="mode_workshop" aria-label="Listen"><svg viewBox="0 0 24 24"><path d="M3 9v6h4l6 5V4L7 9H3z"/><path d="M16 8.5a5 5 0 010 7M18.5 6a8.5 8.5 0 010 12" stroke="#fff" stroke-width="2" fill="none" stroke-linecap="round"/></svg></button>
+        <div class="m-icon" style="background:#E3F6F3"><svg viewBox="0 0 24 24"><rect x="3" y="13" width="8" height="8" rx="2" fill="#FF6B6B"/><rect x="13" y="13" width="8" height="8" rx="2" fill="#2EC4B6"/><rect x="8" y="4" width="8" height="8" rx="2" fill="#FFC93C"/><text x="7" y="19.5" font-size="6" font-weight="bold" fill="#fff" text-anchor="middle">A</text><text x="17" y="19.5" font-size="6" font-weight="bold" fill="#fff" text-anchor="middle">B</text><text x="12" y="10.5" font-size="6" font-weight="bold" fill="#fff" text-anchor="middle">C</text></svg></div>
+        <h3>Sentence Workshop</h3>
+        <div class="m-cn">句型工坊</div>
+        <div class="m-stars"><svg viewBox="0 0 24 24"><path fill="#FFC93C" stroke="#E8A90C" stroke-width="1.4" d="M12 2.2l2.9 6.2 6.8.8-5 4.7 1.3 6.7L12 17.3l-6 3.3 1.3-6.7-5-4.7 6.8-.8z"/></svg> 0 / 16</div>
+      </div>
+      <div class="mode-card" data-mode="story" onclick="if(event.target.closest&&event.target.closest('[data-audio]'))return;if(window.startMode)window.startMode('story')">
+        <button class="spk small" data-audio="mode_story" aria-label="Listen"><svg viewBox="0 0 24 24"><path d="M3 9v6h4l6 5V4L7 9H3z"/><path d="M16 8.5a5 5 0 010 7M18.5 6a8.5 8.5 0 010 12" stroke="#fff" stroke-width="2" fill="none" stroke-linecap="round"/></svg></button>
+        <div class="m-icon" style="background:#EFE9FF"><svg viewBox="0 0 24 24"><path d="M12 5 Q8 3 4 4 V19 Q8 18 12 20 Q16 18 20 19 V4 Q16 3 12 5Z" fill="#7B61C9"/><path d="M12 5 V20" stroke="#5E48A8" stroke-width="1.6"/><path d="M12 8 l1.2 2.6 2.8.3 -2.1 1.9.6 2.8 -2.5 -1.4 -2.5 1.4.6 -2.8 -2.1 -1.9 2.8 -.3z" fill="#FFC93C"/></svg></div>
+        <h3>Story Time</h3>
+        <div class="m-cn">故事时间</div>
+        <div class="m-stars"><svg viewBox="0 0 24 24"><path fill="#FFC93C" stroke="#E8A90C" stroke-width="1.4" d="M12 2.2l2.9 6.2 6.8.8-5 4.7 1.3 6.7L12 17.3l-6 3.3 1.3-6.7-5-4.7 6.8-.8z"/></svg> 0 / 6</div>
+      </div>
+      <div class="mode-card" data-mode="games" onclick="if(event.target.closest&&event.target.closest('[data-audio]'))return;if(window.startMode)window.startMode('games')">
+        <button class="spk small" data-audio="mode_games" aria-label="Listen"><svg viewBox="0 0 24 24"><path d="M3 9v6h4l6 5V4L7 9H3z"/><path d="M16 8.5a5 5 0 010 7M18.5 6a8.5 8.5 0 010 12" stroke="#fff" stroke-width="2" fill="none" stroke-linecap="round"/></svg></button>
+        <div class="m-icon" style="background:#FFE3E3"><svg viewBox="0 0 24 24"><path d="M7 8h10a5 5 0 014.9 6.2c-.4 2-2.4 3-4.2 2.3L15 15H9l-2.7 1.5C4.5 17.2 2.5 16.2 2.1 14.2A5 5 0 017 8z" fill="#FF6B6B"/><path d="M8 10.5v3M6.5 12h3" stroke="#fff" stroke-width="1.8" stroke-linecap="round"/><circle cx="16" cy="11" r="1.3" fill="#FFC93C"/><circle cx="18.2" cy="13.2" r="1.3" fill="#2EC4B6"/></svg></div>
+        <h3>Game Zone</h3>
+        <div class="m-cn">游戏区</div>
+        <div class="m-stars"><svg viewBox="0 0 24 24"><path fill="#FFC93C" stroke="#E8A90C" stroke-width="1.4" d="M12 2.2l2.9 6.2 6.8.8-5 4.7 1.3 6.7L12 17.3l-6 3.3 1.3-6.7-5-4.7 6.8-.8z"/></svg> 0 / 17</div>
+      </div>
+      <div class="mode-card wide" data-mode="quiz" onclick="if(event.target.closest&&event.target.closest('[data-audio]'))return;if(window.startMode)window.startMode('quiz')">
+        <button class="spk small" data-audio="mode_quiz" aria-label="Listen"><svg viewBox="0 0 24 24"><path d="M3 9v6h4l6 5V4L7 9H3z"/><path d="M16 8.5a5 5 0 010 7M18.5 6a8.5 8.5 0 010 12" stroke="#fff" stroke-width="2" fill="none" stroke-linecap="round"/></svg></button>
+        <div class="m-icon" style="background:#FFF3D6"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="#FFC93C"/><path d="M9.5 9.2A2.8 2.8 0 1112 12.6v1.2" stroke="#26324D" stroke-width="2.2" fill="none" stroke-linecap="round"/><circle cx="12" cy="17.2" r="1.5" fill="#26324D"/></svg></div>
+        <h3>Challenge Quiz</h3>
+        <div class="m-cn">自查挑战</div>
+        <div class="m-stars"><svg viewBox="0 0 24 24"><path fill="#FFC93C" stroke="#E8A90C" stroke-width="1.4" d="M12 2.2l2.9 6.2 6.8.8-5 4.7 1.3 6.7L12 17.3l-6 3.3 1.3-6.7-5-4.7 6.8-.8z"/></svg> 0 / 12</div>
+      </div>
+    </div>
     <div class="home-foot">
       <div class="slogan">语言之中，遇见文化根脉</div>
       <div>Where Language Meets Heritage</div>
@@ -328,7 +383,7 @@ body{ background:
     <div class="game-head">
       <button class="back-btn" id="backBtn">‹ Home</button>
       <div class="game-title" id="gameTitle">Game</div>
-      <span class="chip"><span class="runStarIcon"></span><span id="runStars">0</span></span>
+      <span class="chip"><span class="runStarIcon"><svg viewBox="0 0 24 24"><path fill="#FFC93C" stroke="#E8A90C" stroke-width="1.4" d="M12 2.2l2.9 6.2 6.8.8-5 4.7 1.3 6.7L12 17.3l-6 3.3 1.3-6.7-5-4.7 6.8-.8z"/></svg></span><span id="runStars">0</span></span>
     </div>
     <div class="progress-wrap">
       <div class="progress-bar"><div class="progress-fill" id="progFill"></div></div>
@@ -349,12 +404,35 @@ body{ background:
         <button class="btn" id="againBtn">Play again</button>
         <button class="btn ghost" id="homeBtn">Home</button>
       </div>
+      <div class="finish"><img src="assets/mascot.png" alt="LumiStone mascot">
+      <p><b>LumiStone语言学苑出品</b></p><p>语言之中，遇见文化根脉 / Where Language Meets Heritage</p></div>
     </div>
   </section>
 </div>
+<footer class="site-foot"><img src="assets/mascot.png" alt="LumiStone mascot">
+<p><b>LumiStone语言学苑出品</b></p><p>语言之中，遇见文化根脉 / Where Language Meets Heritage</p></footer>
 <div class="confetti" id="confetti"></div>
+<noscript><p style="padding:16px;text-align:center;font-weight:800">练习需要开启 JavaScript。Please turn on JavaScript to play.</p></noscript>
+<script>
+(function(){
+  function show(msg){
+    var b=document.getElementById("diagBanner");
+    if(b){ b.className="diag-banner err"; b.style.display="block";
+      b.textContent="程序出错了，请截图发给老师："+msg; }
+  }
+  window.__diagError=show;
+  window.onerror=function(msg,src,line,col,err){
+    show((err&&err.message)||msg||"unknown error");
+    return false;
+  };
+  window.addEventListener("unhandledrejection",function(e){
+    show((e.reason&&e.reason.message)||String(e.reason||"unknown error"));
+  });
+})();
+</script>
 <script>
 "use strict";
+(function(){ var b=document.getElementById("diagBanner"); if(b) b.style.display="none"; })();
 const DATA = {"subjects": [{"id": "english", "word": "English", "cn": "英语", "icon": "english", "ex": "We learn new words in English."}, {"id": "maths", "word": "Maths", "cn": "数学", "icon": "maths", "ex": "I like doing number puzzles in Maths."}, {"id": "geography", "word": "Geography", "cn": "地理", "icon": "geography", "ex": "We learn about mountains and rivers in Geography."}, {"id": "science", "word": "Science", "cn": "科学", "icon": "science", "ex": "We do experiments in Science."}, {"id": "it", "word": "I.T.", "cn": "信息技术", "icon": "it", "ex": "We use computers in I.T."}, {"id": "music", "word": "Music", "cn": "音乐", "icon": "music", "ex": "We sing songs in Music."}, {"id": "art", "word": "Art", "cn": "美术", "icon": "art", "ex": "I love drawing pictures in Art."}, {"id": "pe", "word": "P.E.", "cn": "体育", "icon": "pe", "ex": "We play football in P.E."}, {"id": "history", "word": "History", "cn": "历史", "icon": "history", "ex": "We learn about old castles in History."}], "schoolLife": [{"id": "uniform", "word": "school uniform", "cn": "校服", "icon": "uniform", "ex": "You have to wear a school uniform."}, {"id": "homeworkbook", "word": "homework book", "cn": "作业本", "icon": "homeworkbook", "ex": "Put your homework book on the teacher's desk."}, {"id": "teachersdesk", "word": "teacher's desk", "cn": "讲台", "icon": "teachersdesk", "ex": "The teacher's desk is at the front of the classroom."}, {"id": "favourite", "word": "favourite subject", "cn": "最喜欢的科目", "icon": "favourite", "ex": "Science is my favourite subject."}, {"id": "timetable", "word": "timetable", "cn": "课程表", "icon": "timetable", "ex": "Look at the timetable. Maths is at nine o'clock."}, {"id": "library", "word": "library", "cn": "图书馆", "icon": "library", "ex": "We read books in the library."}, {"id": "breaktime", "word": "break time", "cn": "课间休息", "icon": "breaktime", "ex": "We play with friends at break time."}, {"id": "classroom", "word": "classroom", "cn": "教室", "icon": "classroom", "ex": "Our classroom has a big board."}], "activities": [{"id": "listeningmusic", "phrase": "listening to music", "cn": "听音乐", "icon": "music", "ex": "I like listening to music."}, {"id": "drawingpictures", "phrase": "drawing pictures", "cn": "画画", "icon": "art", "ex": "She loves drawing pictures."}, {"id": "numberpuzzles", "phrase": "doing number puzzles", "cn": "做数字谜题", "icon": "maths", "ex": "He likes doing number puzzles."}, {"id": "writingstories", "phrase": "writing stories", "cn": "写故事", "icon": "english", "ex": "I love writing stories."}, {"id": "playingfootball", "phrase": "playing football", "cn": "踢足球", "icon": "pe", "ex": "They love playing football."}, {"id": "readingbooks", "phrase": "reading books", "cn": "读书", "icon": "library", "ex": "We like reading books."}, {"id": "singingsongs", "phrase": "singing songs", "cn": "唱歌", "icon": "music", "ex": "She likes singing songs."}, {"id": "experiments", "phrase": "doing experiments", "cn": "做实验", "icon": "science", "ex": "I love doing experiments."}, {"id": "animals", "phrase": "learning about animals", "cn": "了解动物", "icon": "animals", "ex": "He likes learning about animals."}, {"id": "climbingtrees", "phrase": "climbing trees", "cn": "爬树", "icon": "tree", "ex": "They don't like climbing trees."}, {"id": "computergames", "phrase": "playing computer games", "cn": "玩电脑游戏", "icon": "it", "ex": "I like playing computer games."}, {"id": "projects", "phrase": "doing projects", "cn": "做项目", "icon": "projects", "ex": "We love doing projects."}], "likeBuilder": [{"pic": "art", "sent": "I like drawing pictures.", "tiles": ["I", "like", "drawing", "pictures", "."], "wordAudio": ["t_i", "t_like", "t_drawing", "t_pictures", null], "audio": "lb_0", "distractor": {"tile": "likes", "audio": "t_likes"}}, {"pic": "music", "sent": "She loves singing songs.", "tiles": ["She", "loves", "singing", "songs", "."], "wordAudio": ["t_she", "t_loves", "t_singing", "t_songs", null], "audio": "lb_1", "distractor": {"tile": "love", "audio": "t_love"}}, {"pic": "maths", "sent": "He doesn't like doing number puzzles.", "tiles": ["He", "doesn't", "like", "doing", "number", "puzzles", "."], "wordAudio": ["t_he", "t_doesnt", "t_like", "t_doing", "t_number", "t_puzzles", null], "audio": "lb_2", "distractor": {"tile": "don't", "audio": "t_dont"}}, {"pic": "pe", "sent": "They love playing football.", "tiles": ["They", "love", "playing", "football", "."], "wordAudio": ["t_they", "t_love", "t_playing", "t_football", null], "audio": "lb_3", "distractor": null}, {"pic": "library", "sent": "We like reading books.", "tiles": ["We", "like", "reading", "books", "."], "wordAudio": ["t_we", "t_like", "t_reading", "t_books", null], "audio": "lb_4", "distractor": {"tile": "likes", "audio": "t_likes"}}, {"pic": "animals", "sent": "Lucy loves learning about animals.", "tiles": ["Lucy", "loves", "learning", "about", "animals", "."], "wordAudio": ["t_lucy", "t_loves", "t_learning", "t_about", "t_animals", null], "audio": "lb_5", "distractor": {"tile": "love", "audio": "t_love"}}], "haveToBuilder": [{"pic": "uniform", "sent": "You have to wear a school uniform.", "tiles": ["You", "have", "to", "wear", "a", "school", "uniform", "."], "wordAudio": ["t_you", "t_have", "t_to", "t_wear", "t_a", "t_school", "t_uniform", null], "audio": "hb_0", "distractor": {"tile": "has", "audio": "t_has"}}, {"pic": "hands", "sent": "We have to wash our hands before lunch.", "tiles": ["We", "have", "to", "wash", "our", "hands", "before", "lunch", "."], "wordAudio": ["t_we", "t_have", "t_to", "t_wash", "t_our", "t_hands", "t_before", "t_lunch", null], "audio": "hb_1", "distractor": {"tile": "has", "audio": "t_has"}}, {"pic": "homeworkbook", "sent": "I have to do my homework after dinner.", "tiles": ["I", "have", "to", "do", "my", "homework", "after", "dinner", "."], "wordAudio": ["t_i", "t_have", "t_to", "t_do", "t_my", "t_homework", "t_after", "t_dinner", null], "audio": "hb_2", "distractor": {"tile": "has", "audio": "t_has"}}, {"pic": "library", "sent": "We have to be quiet in the library.", "tiles": ["We", "have", "to", "be", "quiet", "in", "the", "library", "."], "wordAudio": ["t_we", "t_have", "t_to", "t_be", "t_quiet", "t_in", "t_the", "t_library", null], "audio": "hb_3", "distractor": {"tile": "has", "audio": "t_has"}}], "spelling": [{"verb": "swim", "ing": "swimming", "options": ["swiming", "swimming", "swimeing"], "rule": "swim → swimming: double the last letter, then add -ing."}, {"verb": "make", "ing": "making", "options": ["makeing", "making", "makking"], "rule": "make → making: drop the e, then add -ing."}, {"verb": "run", "ing": "running", "options": ["runing", "running", "runnning"], "rule": "run → running: double the last letter, then add -ing."}, {"verb": "write", "ing": "writing", "options": ["writeing", "writing", "writting"], "rule": "write → writing: drop the e, then add -ing."}, {"verb": "play", "ing": "playing", "options": ["plaing", "playing", "playying"], "rule": "play → playing: just add -ing."}, {"verb": "sing", "ing": "singing", "options": ["singging", "singing", "singeing"], "rule": "sing → singing: just add -ing."}, {"verb": "dance", "ing": "dancing", "options": ["danceing", "dancing", "dancging"], "rule": "dance → dancing: drop the e, then add -ing."}, {"verb": "stop", "ing": "stopping", "options": ["stoping", "stopping", "stoppping"], "rule": "stop → stopping: double the last letter, then add -ing."}, {"verb": "read", "ing": "reading", "options": ["readding", "reading", "readng"], "rule": "read → reading: just add -ing."}, {"verb": "draw", "ing": "drawing", "options": ["drawwing", "drawing", "drawng"], "rule": "draw → drawing: just add -ing."}], "beforeAfter": [{"sent": "Brush your teeth before you go to bed.", "blank": "Brush your teeth ___ you go to bed.", "answer": "before"}, {"sent": "Put your homework book on the teacher's desk before the lesson.", "blank": "Put your homework book on the teacher's desk ___ the lesson.", "answer": "before"}, {"sent": "We play football after school.", "blank": "We play football ___ school.", "answer": "after"}, {"sent": "I do my homework after dinner.", "blank": "I do my homework ___ dinner.", "answer": "after"}], "story": [{"scene": "book", "title": "The old book", "lines": ["Ben and Lucy have an old book.", "It is a treasure book.", "But they cannot read it. The words are in a secret code."], "q": "Why can't Ben and Lucy read the book?", "options": ["It is in a secret code.", "It is too big.", "It is in the library."], "answer": "It is in a secret code.", "answer_word": "secret code"}, {"scene": "library", "title": "In the library", "lines": ["Ben and Lucy go to the library.", "Mr Williams is the librarian.", "\"Please help us,\" says Lucy."], "q": "Who do Ben and Lucy ask for help?", "options": ["Mr Williams, the librarian.", "Their maths teacher.", "Horax."], "answer": "Mr Williams, the librarian.", "answer_word": "Mr Williams"}, {"scene": "desk", "title": "A kind offer", "lines": ["Mr Williams looks at the book.", "\"This is interesting! Can I keep it tonight?\" he asks.", "\"No, sorry. We have to keep it safe,\" says Ben."], "q": "What does Mr Williams want to do?", "options": ["Keep the book tonight.", "Sell the book.", "Read it to the class."], "answer": "Keep the book tonight.", "answer_word": "Keep the book tonight"}, {"scene": "dark", "title": "Lights out!", "lines": ["Suddenly, the lights go out.", "The hall is dark.", "Horax and Zelda are in the school! They want the book."], "q": "Who is in the school in the dark?", "options": ["Horax and Zelda.", "Ben's friends.", "The head teacher."], "answer": "Horax and Zelda.", "answer_word": "Horax and Zelda"}, {"scene": "paper", "title": "A small paper", "lines": ["Ben and Lucy run.", "A small paper falls from the book.", "Lucy picks it up. \"Look! It is the key to the code!\""], "q": "What falls from the book?", "options": ["A small paper.", "A key made of metal.", "A photo."], "answer": "A small paper.", "answer_word": "small paper"}, {"scene": "clues", "title": "Now they can read!", "lines": ["Now Ben and Lucy can read the clues.", "Horax and Zelda cannot read the code.", "\"We have to follow them!\" says Zelda."], "q": "What can Ben and Lucy do now?", "options": ["Read the clues.", "Fly home.", "Open a shop."], "answer": "Read the clues.", "answer_word": "Read the clues"}], "vocabCheck": [{"audio": "w_science", "target": "science", "options": ["science", "art", "music", "history"]}, {"audio": "w_geography", "target": "geography", "options": ["geography", "english", "maths", "pe"]}, {"audio": "w_history", "target": "history", "options": ["history", "science", "it", "art"]}, {"audio": "w_pe", "target": "pe", "options": ["pe", "music", "english", "maths"]}, {"audio": "w_library", "target": "library", "options": ["library", "classroom", "timetable", "uniform"]}, {"audio": "w_timetable", "target": "timetable", "options": ["timetable", "breaktime", "homeworkbook", "favourite"]}], "scramble": ["english", "maths", "science", "history", "music", "geography"], "memorySubjects": ["english", "maths", "science", "music", "art", "history"], "listenGame": [{"audio": "L_K", "kind": "letter", "target": "K", "options": ["K", "H", "R", "B"]}, {"audio": "w_art", "kind": "subject", "target": "art", "options": ["art", "music", "maths", "pe"]}, {"audio": "L_B", "kind": "letter", "target": "B", "options": ["B", "D", "P", "E"]}, {"audio": "w_music", "kind": "subject", "target": "music", "options": ["music", "english", "history", "science"]}, {"audio": "L_G", "kind": "letter", "target": "G", "options": ["G", "J", "C", "Q"]}, {"audio": "w_maths", "kind": "subject", "target": "maths", "options": ["maths", "geography", "it", "art"]}, {"audio": "L_S", "kind": "letter", "target": "S", "options": ["S", "F", "X", "Z"]}, {"audio": "w_english", "kind": "subject", "target": "english", "options": ["english", "history", "pe", "music"]}], "quiz": [{"q": "In which subject do you learn about numbers?", "options": ["Maths", "Art", "Music"], "answer": "Maths", "answer_word": "Maths"}, {"q": "Listen and choose the subject.", "audio": "w_geography", "options": ["Geography", "Science", "History"], "answer": "Geography", "answer_word": "Geography"}, {"q": "She ___ singing songs.", "options": ["loves", "love", "loving"], "answer": "loves", "answer_word": "loves"}, {"q": "I don't like ___.", "options": ["drawing pictures", "draw pictures", "draws pictures"], "answer": "drawing pictures", "answer_word": "drawing pictures"}, {"q": "swim + -ing = ___", "options": ["swimming", "swiming", "swimeing"], "answer": "swimming", "answer_word": "swimming"}, {"q": "We have to ___ a school uniform.", "options": ["wear", "wears", "wearing"], "answer": "wear", "answer_word": "wear"}, {"q": "Put your book on the desk ___ the lesson.", "options": ["before", "after"], "answer": "before", "answer_word": "before"}, {"q": "Why can't Ben and Lucy read the book?", "options": ["It is in a secret code.", "It is too big.", "It is in the library."], "answer": "It is in a secret code.", "answer_word": "secret code"}, {"q": "Who is Mr Williams?", "options": ["The librarian.", "A maths teacher.", "A treasure hunter."], "answer": "The librarian.", "answer_word": "librarian"}, {"q": "What falls from the book?", "options": ["A small paper.", "A metal key.", "A photo."], "answer": "A small paper.", "answer_word": "small paper"}, {"q": "Listen and choose the letter.", "audio": "L_K", "options": ["K", "H", "R"], "answer": "K", "answer_word": "K"}, {"q": "My favourite subject is ___. I love doing experiments.", "options": ["Science", "History", "Art"], "answer": "Science", "answer_word": "Science"}], "letters": ["A", "B", "C", "D", "E", "F", "G", "H", "I", "J", "K", "L", "M", "N", "O", "P", "Q", "R", "S", "T", "U", "V", "W", "X", "Y", "Z"]};
 
 const SVG = {
@@ -464,11 +542,9 @@ function showScreen(name){
   window.scrollTo(0,0);
 }
 function renderHome(){
-  $("#logoCorner").innerHTML=SVG.logo;
   $("#homeStarIcon").innerHTML=SVG.star;
   document.querySelectorAll(".runStarIcon").forEach(el=>el.innerHTML=SVG.star);
   $("#homeStars").textContent=totalStars();
-  $("#owlBtn").innerHTML=SVG.owl;
   const grid=$("#modeGrid"); grid.innerHTML="";
   MODES.forEach(m=>{
     const card=document.createElement("div");
@@ -479,11 +555,11 @@ function renderHome(){
       <h3>${m.name}</h3>
       <div class="m-cn">${m.cn}</div>
       <div class="m-stars">${SVG.star} ${modeStars(m.id)} / ${m.max}</div>`;
-    card.addEventListener("click", ()=>startMode(m.id));
+    card.setAttribute("onclick", "if(event.target.closest&&event.target.closest('[data-audio]'))return;if(window.startMode)window.startMode('"+m.id+"')");
     grid.appendChild(card);
   });
 }
-$("#owlBtn").addEventListener("click", ()=>play("title", null));
+$("#mascotBtn").addEventListener("click", ()=>play("title", null));
 $("#backBtn").addEventListener("click", ()=>{ stopAudio(); renderHome(); showScreen("home"); });
 $("#homeBtn").addEventListener("click", ()=>{ renderHome(); showScreen("home"); });
 $("#againBtn").addEventListener("click", ()=>startMode(run.mode));
@@ -1180,7 +1256,8 @@ function renderQuizRound(){
     });
   });
 }
-renderHome();
+window.startMode=startMode;
+try{ renderHome(); }catch(e){ if(window.__diagError) window.__diagError(e&&e.message||String(e)); throw e; }
 
 </script>
 <script src="../../shared/lumi-account.js"></script><script>if(window.LumiAccount)LumiAccount.watchUnit("sm3-unit1");</script></body>
