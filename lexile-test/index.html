@@ -55,6 +55,18 @@ h1{font-size:27px;text-align:center;margin:10px 0 4px;line-height:1.3;color:var(
 .lvl.l4{background:var(--purple);} .lvl.l5{background:var(--coral);}
 .passage{font-size:23px;line-height:1.75;font-weight:700;color:#22314f;background:#FFFDF4;border:3px solid #FFE3A3;border-radius:18px;padding:18px;}
 .passage .ptitle{font-size:25px;color:var(--navy);margin-bottom:8px;}
+.player{display:flex;align-items:center;gap:10px;background:#fff;border:2px solid #FFE3A3;border-radius:14px;padding:10px 12px;margin-bottom:12px;}
+.player button{border:none;cursor:pointer;font-family:inherit;font-weight:900;border-radius:999px;color:#fff;background:var(--teal);box-shadow:0 4px 0 rgba(0,0,0,.15);}
+.player button:active{transform:translateY(2px);}
+.player button:disabled{opacity:.4;cursor:default;transform:none;}
+#btn-play{width:54px;height:54px;font-size:24px;flex:none;}
+#btn-replay{padding:10px 14px;font-size:15px;background:var(--blue);white-space:nowrap;flex:none;line-height:1.3;}
+.player .pstat{font-size:14px;font-weight:800;color:#5a6a8a;line-height:1.45;}
+.sent{border-radius:6px;padding:0 1px;}
+.sent.unlocked{cursor:pointer;}
+.sent.unlocked:hover{background:#FFF3D6;}
+.sent.playing{background:#FFE3A3;}
+#btn-unlock{margin-top:12px;}
 .meta{color:#5a6a8a;font-weight:800;font-size:14px;margin:8px 2px;}
 .teacher{background:var(--soft);border:2px solid #CFE2FF;border-radius:18px;padding:14px;margin:12px 0;}
 .teacher h3{margin:0 0 4px;font-size:16px;color:var(--navy);}
@@ -183,6 +195,11 @@ noscript .card{border:3px dashed var(--coral);}
     <p class="sub" id="read-hint">读给大人听，慢慢读没关系，你可以的！<span class="en">Read it to a grown-up — take your time, you can do it!</span></p>
     <div class="passage">
       <div class="ptitle" id="read-title"></div>
+      <div class="player">
+        <button id="btn-play" disabled aria-label="播放或暂停录音 Play or pause">▶</button>
+        <button id="btn-replay" disabled>↺ 重播<span class="en">Replay</span></button>
+        <span class="pstat" id="player-stat">🔒 先自己大声读，读完请大人解锁录音跟读。<span class="en">Read aloud by yourself first. After reading, a grown-up unlocks the recording for read-along practice.</span></span>
+      </div>
       <div id="read-text"></div>
     </div>
     <p class="meta" id="read-meta"></p>
@@ -202,6 +219,8 @@ noscript .card{border:3px dashed var(--coral);}
         <button class="chip" data-err="8">6 个以上 · 6+</button>
       </div>
       <div class="acc" id="acc-show"></div>
+      <p class="center"><button class="btn navy" id="btn-unlock">🔓 孩子读完了，解锁录音<span class="en">Reading done — unlock the recording</span></button></p>
+      <p>录音供读完后跟读、家长对照；先听再读会让认词测评不准，所以默认锁定。解锁后可整篇播放，也可点任意一句听该句。<span class="en">The recording is for read-along practice and parent checking after the child reads. Listening first would make the word-reading check inaccurate, so it starts locked. Once unlocked, play the whole passage or tap any sentence to hear it.</span></p>
     </div>
 
     <p class="center"><button class="btn teal" id="btn-toquiz">读完啦，选一选<span class="en">Done reading — pick your answers ▶</span></button></p>
@@ -443,6 +462,60 @@ function renderAcc(){
   });
 }
 
+/* ===== 文章录音：读完解锁，整篇播放 + 逐句点读 ===== */
+var recAudio = new Audio();
+var recUnlocked = false, recPlaying = false, recSentEl = null;
+function splitSents(text){
+  var parts = text.split(/(?<=[.!?])\s+(?=[A-Z"])/);
+  var out = [];
+  parts.forEach(function(part){
+    if(out.length && /^[a-z]/.test(part)) out[out.length-1] += " " + part;
+    else out.push(part);
+  });
+  return out;
+}
+function recFile(kind, sentIdx){
+  var n = state.idx + 1;
+  if(kind === "full") return "audio/p" + n + "_full.mp3";
+  return "audio/p" + n + "_s" + (sentIdx < 9 ? "0" : "") + (sentIdx + 1) + ".mp3";
+}
+function setPlayerStat(){
+  var el = document.getElementById("player-stat");
+  if(!recUnlocked){
+    el.innerHTML = "🔒 先自己大声读，读完请大人解锁录音跟读。<span class=\"en\">Read aloud by yourself first. After reading, a grown-up unlocks the recording for read-along practice.</span>";
+  } else if(recPlaying){
+    el.innerHTML = "🔊 正在播放，听完或暂停后可做理解题。<span class=\"en\">Playing — finish or pause to continue to the questions.</span>";
+  } else {
+    el.innerHTML = "🎧 点 ▶ 听整篇，或点任意一句听该句，跟读一遍吧！<span class=\"en\">Tap ▶ for the whole passage, or tap any sentence to hear it. Read along!</span>";
+  }
+  document.getElementById("btn-play").textContent = recPlaying ? "⏸" : "▶";
+  document.getElementById("btn-play").disabled = !recUnlocked;
+  document.getElementById("btn-replay").disabled = !recUnlocked;
+  document.getElementById("btn-toquiz").disabled = recPlaying;
+}
+function stopRec(){
+  recAudio.pause(); recPlaying = false;
+  if(recSentEl){ recSentEl.classList.remove("playing"); recSentEl = null; }
+  setPlayerStat();
+}
+function playRec(src, sentEl){
+  if(recSentEl) recSentEl.classList.remove("playing");
+  recSentEl = sentEl || null;
+  if(recSentEl) recSentEl.classList.add("playing");
+  recAudio.src = src;
+  recAudio.play();
+  recPlaying = true;
+  setPlayerStat();
+}
+recAudio.addEventListener("ended", stopRec);
+recAudio.addEventListener("pause", function(){ if(recPlaying){ recPlaying = false; setPlayerStat(); } });
+function resetRec(){
+  recUnlocked = false;
+  recAudio.pause(); recAudio.removeAttribute("src"); recPlaying = false; recSentEl = null;
+  document.getElementById("btn-unlock").style.display = "";
+  setPlayerStat();
+}
+
 function startPassage(i){
   state.idx = i; state.errors = 0; state.qIdx = 0; state.qRight = 0;
   var p = PASSAGES[i];
@@ -450,7 +523,16 @@ function startPassage(i){
   lvl.textContent = "第 " + (i+1) + " 篇 Passage " + (i+1) + " · 约 " + p.lexile + "L（校准区间 " + p.range + "）";
   lvl.className = "lvl l" + (i+1);
   document.getElementById("read-title").textContent = p.title;
-  document.getElementById("read-text").textContent = p.text;
+  var rt = document.getElementById("read-text");
+  rt.innerHTML = "";
+  splitSents(p.text).forEach(function(sent, si){
+    var sp = document.createElement("span");
+    sp.className = "sent"; sp.textContent = sent; sp.dataset.i = si;
+    sp.onclick = function(){ if(recUnlocked) playRec(recFile("sent", si), sp); };
+    rt.appendChild(sp);
+    rt.appendChild(document.createTextNode(" "));
+  });
+  resetRec();
   document.getElementById("read-meta").textContent = "全文 " + p.words + " 个词 · 校准难度约 " + p.lexile + "L（" + p.range + "）· " + p.words + " words · calibrated level about " + p.lexile + "L (" + p.range + ")";
   document.getElementById("prog-read").style.width = (i/PASSAGES.length*100) + "%";
   setStars(); renderAcc();
@@ -458,6 +540,7 @@ function startPassage(i){
 }
 
 function startQuiz(){
+  stopRec();
   state.qIdx = 0; state.qRight = 0;
   show("scr-quiz");
   renderQuestion();
@@ -578,6 +661,21 @@ document.querySelectorAll("#err-chips .chip").forEach(function(c){
   c.onclick = function(){ state.errors = parseInt(c.dataset.err,10); renderAcc(); };
 });
 document.getElementById("btn-toquiz").onclick = startQuiz;
+document.getElementById("btn-unlock").onclick = function(){
+  recUnlocked = true;
+  this.style.display = "none";
+  document.querySelectorAll("#read-text .sent").forEach(function(sp){ sp.classList.add("unlocked"); });
+  setPlayerStat();
+};
+document.getElementById("btn-play").onclick = function(){
+  if(!recUnlocked) return;
+  if(recPlaying){ recAudio.pause(); }
+  else if(recAudio.src && recAudio.currentTime > 0 && !recAudio.ended){ recAudio.play(); recPlaying = true; setPlayerStat(); }
+  else playRec(recFile("full"), null);
+};
+document.getElementById("btn-replay").onclick = function(){
+  if(recUnlocked) playRec(recFile("full"), null);
+};
 document.getElementById("btn-nextq").onclick = function(){
   if(state.qIdx < PASSAGES[state.idx].qs.length-1){ state.qIdx++; renderQuestion(); }
   else finishPassage();
