@@ -1,0 +1,1782 @@
+{
+ "total": 355,
+ "pass": 355,
+ "fail": 0,
+ "results": [
+  {
+   "check": "core animals 9 (2nd ed list)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "extension animals 6",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "habitat words 6",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "transport ids unique",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "transport example contains word: zebra",
+   "pass": true,
+   "detail": "The zebra likes grass."
+  },
+  {
+   "check": "transport example contains word: monkey",
+   "pass": true,
+   "detail": "The monkey likes bananas."
+  },
+  {
+   "check": "transport example contains word: hippo",
+   "pass": true,
+   "detail": "The hippo likes water."
+  },
+  {
+   "check": "transport example contains word: parrot",
+   "pass": true,
+   "detail": "The parrot likes fruit."
+  },
+  {
+   "check": "transport example contains word: snake",
+   "pass": true,
+   "detail": "The snake doesn't like snow."
+  },
+  {
+   "check": "transport example contains word: bear",
+   "pass": true,
+   "detail": "The bear likes fish."
+  },
+  {
+   "check": "transport example contains word: tiger",
+   "pass": true,
+   "detail": "The tiger doesn't like bananas."
+  },
+  {
+   "check": "transport example contains word: crocodile",
+   "pass": true,
+   "detail": "The crocodile likes meat."
+  },
+  {
+   "check": "transport example contains word: polar bear",
+   "pass": true,
+   "detail": "The polar bear likes snow."
+  },
+  {
+   "check": "actions ids unique",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "actions example contains word: elephant",
+   "pass": true,
+   "detail": "The elephant likes fruit."
+  },
+  {
+   "check": "actions example contains word: lion",
+   "pass": true,
+   "detail": "The lion likes meat."
+  },
+  {
+   "check": "actions example contains word: giraffe",
+   "pass": true,
+   "detail": "The giraffe likes leaves."
+  },
+  {
+   "check": "actions example contains word: penguin",
+   "pass": true,
+   "detail": "The penguin doesn't like hot weather."
+  },
+  {
+   "check": "actions example contains word: kangaroo",
+   "pass": true,
+   "detail": "The kangaroo likes grass."
+  },
+  {
+   "check": "actions example contains word: panda",
+   "pass": true,
+   "detail": "The panda likes bamboo."
+  },
+  {
+   "check": "places ids unique",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "places example contains word: zoo",
+   "pass": true,
+   "detail": "We see animals at the zoo."
+  },
+  {
+   "check": "places example contains word: grassland",
+   "pass": true,
+   "detail": "Zebras live in the grassland."
+  },
+  {
+   "check": "places example contains word: jungle",
+   "pass": true,
+   "detail": "Tigers live in the jungle."
+  },
+  {
+   "check": "places example contains word: ocean",
+   "pass": true,
+   "detail": "Polar bears swim in the ocean."
+  },
+  {
+   "check": "places example contains word: river",
+   "pass": true,
+   "detail": "Crocodiles swim in the river."
+  },
+  {
+   "check": "places example contains word: snow",
+   "pass": true,
+   "detail": "Polar bears play in the snow."
+  },
+  {
+   "check": "phonics ids unique",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "phonics example contains word: pie",
+   "pass": true,
+   "detail": "I like apple pie."
+  },
+  {
+   "check": "phonics example contains word: tie",
+   "pass": true,
+   "detail": "He has got a blue tie."
+  },
+  {
+   "check": "phonics example contains word: fries",
+   "pass": true,
+   "detail": "I like fries."
+  },
+  {
+   "check": "phonics example contains word: fly",
+   "pass": true,
+   "detail": "The parrot can fly."
+  },
+  {
+   "check": "phonics example contains word: sky",
+   "pass": true,
+   "detail": "Look at the blue sky."
+  },
+  {
+   "check": "phonics example contains word: cry",
+   "pass": true,
+   "detail": "Don't cry!"
+  },
+  {
+   "check": "phonics example contains word: my",
+   "pass": true,
+   "detail": "This is my book."
+  },
+  {
+   "check": "phonics example contains word: dry",
+   "pass": true,
+   "detail": "The towel is dry."
+  },
+  {
+   "check": "phonics example contains word: try",
+   "pass": true,
+   "detail": "Try again!"
+  },
+  {
+   "check": "all vocab ids unique across sets",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "likes frame in zebra example",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "doesn't like frame in tiger example",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "phonics patterns are ie/y",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "phonics pie contains ie",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "phonics tie contains ie",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "phonics fries contains ie",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "phonics fly contains y",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "phonics sky contains y",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "phonics cry contains y",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "phonics my contains y",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "phonics dry contains y",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "phonics try contains y",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "phonics ie x3, y x6",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "spelling pie answer in options once",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "spelling pie options distinct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "spelling pie answer contains ie",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "spelling pie is a phonics word",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "spelling tie answer in options once",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "spelling tie options distinct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "spelling tie answer contains ie",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "spelling tie is a phonics word",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "spelling fries answer in options once",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "spelling fries options distinct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "spelling fries answer contains ie",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "spelling fries is a phonics word",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "spelling fly answer in options once",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "spelling fly options distinct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "spelling fly answer contains y",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "spelling fly is a phonics word",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "spelling sky answer in options once",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "spelling sky options distinct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "spelling sky answer contains y",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "spelling sky is a phonics word",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "spelling cry answer in options once",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "spelling cry options distinct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "spelling cry answer contains y",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "spelling cry is a phonics word",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "spelling dry answer in options once",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "spelling dry options distinct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "spelling dry answer contains y",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "spelling dry is a phonics word",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "like builder reconstructs: 'The monkey likes bananas.'",
+   "pass": true,
+   "detail": "The monkey likes bananas."
+  },
+  {
+   "check": "likes/doesn't-like builder form: 'The monkey likes bananas.'",
+   "pass": true,
+   "detail": "The monkey likes bananas."
+  },
+  {
+   "check": "like builder distractor not in sentence: 'The monkey likes bananas.'",
+   "pass": true,
+   "detail": "doesn't"
+  },
+  {
+   "check": "like builder reconstructs: 'The zebra likes grass.'",
+   "pass": true,
+   "detail": "The zebra likes grass."
+  },
+  {
+   "check": "likes/doesn't-like builder form: 'The zebra likes grass.'",
+   "pass": true,
+   "detail": "The zebra likes grass."
+  },
+  {
+   "check": "like builder distractor not in sentence: 'The zebra likes grass.'",
+   "pass": true,
+   "detail": "doesn't"
+  },
+  {
+   "check": "like builder reconstructs: 'The tiger doesn't like bananas.'",
+   "pass": true,
+   "detail": "The tiger doesn't like bananas."
+  },
+  {
+   "check": "likes/doesn't-like builder form: 'The tiger doesn't like bananas.'",
+   "pass": true,
+   "detail": "The tiger doesn't like bananas."
+  },
+  {
+   "check": "like builder distractor not in sentence: 'The tiger doesn't like bananas.'",
+   "pass": true,
+   "detail": "likes"
+  },
+  {
+   "check": "like builder reconstructs: 'The parrot likes fruit.'",
+   "pass": true,
+   "detail": "The parrot likes fruit."
+  },
+  {
+   "check": "likes/doesn't-like builder form: 'The parrot likes fruit.'",
+   "pass": true,
+   "detail": "The parrot likes fruit."
+  },
+  {
+   "check": "like builder distractor not in sentence: 'The parrot likes fruit.'",
+   "pass": true,
+   "detail": "don't"
+  },
+  {
+   "check": "like builder reconstructs: 'The snake doesn't like snow.'",
+   "pass": true,
+   "detail": "The snake doesn't like snow."
+  },
+  {
+   "check": "likes/doesn't-like builder form: 'The snake doesn't like snow.'",
+   "pass": true,
+   "detail": "The snake doesn't like snow."
+  },
+  {
+   "check": "like builder distractor not in sentence: 'The snake doesn't like snow.'",
+   "pass": true,
+   "detail": "likes"
+  },
+  {
+   "check": "like builder reconstructs: 'Emma likes zebras.'",
+   "pass": true,
+   "detail": "Emma likes zebras."
+  },
+  {
+   "check": "likes/doesn't-like builder form: 'Emma likes zebras.'",
+   "pass": true,
+   "detail": "Emma likes zebras."
+  },
+  {
+   "check": "like builder distractor not in sentence: 'Emma likes zebras.'",
+   "pass": true,
+   "detail": "doesn't"
+  },
+  {
+   "check": "doing builder reconstructs: 'Does the hippo like water?'",
+   "pass": true,
+   "detail": "Does the hippo like water?"
+  },
+  {
+   "check": "Does-like Q/A builder form: 'Does the hippo like water?'",
+   "pass": true,
+   "detail": "Does the hippo like water?"
+  },
+  {
+   "check": "doing builder distractor not in sentence: 'Does the hippo like water?'",
+   "pass": true,
+   "detail": "Do"
+  },
+  {
+   "check": "doing builder reconstructs: 'Does Mark like snakes?'",
+   "pass": true,
+   "detail": "Does Mark like snakes?"
+  },
+  {
+   "check": "Does-like Q/A builder form: 'Does Mark like snakes?'",
+   "pass": true,
+   "detail": "Does Mark like snakes?"
+  },
+  {
+   "check": "doing builder distractor not in sentence: 'Does Mark like snakes?'",
+   "pass": true,
+   "detail": "Do"
+  },
+  {
+   "check": "doing builder reconstructs: 'Does Emma like parrots?'",
+   "pass": true,
+   "detail": "Does Emma like parrots?"
+  },
+  {
+   "check": "Does-like Q/A builder form: 'Does Emma like parrots?'",
+   "pass": true,
+   "detail": "Does Emma like parrots?"
+  },
+  {
+   "check": "doing builder distractor not in sentence: 'Does Emma like parrots?'",
+   "pass": true,
+   "detail": "Do"
+  },
+  {
+   "check": "doing builder reconstructs: 'Yes, he does.'",
+   "pass": true,
+   "detail": "Yes, he does."
+  },
+  {
+   "check": "Does-like Q/A builder form: 'Yes, he does.'",
+   "pass": true,
+   "detail": "Yes, he does."
+  },
+  {
+   "check": "doing builder distractor not in sentence: 'Yes, he does.'",
+   "pass": true,
+   "detail": "do"
+  },
+  {
+   "check": "doing builder reconstructs: 'Yes, she does.'",
+   "pass": true,
+   "detail": "Yes, she does."
+  },
+  {
+   "check": "Does-like Q/A builder form: 'Yes, she does.'",
+   "pass": true,
+   "detail": "Yes, she does."
+  },
+  {
+   "check": "doing builder distractor not in sentence: 'Yes, she does.'",
+   "pass": true,
+   "detail": "do"
+  },
+  {
+   "check": "doing builder reconstructs: 'No, it doesn't.'",
+   "pass": true,
+   "detail": "No, it doesn't."
+  },
+  {
+   "check": "Does-like Q/A builder form: 'No, it doesn't.'",
+   "pass": true,
+   "detail": "No, it doesn't."
+  },
+  {
+   "check": "doing builder distractor not in sentence: 'No, it doesn't.'",
+   "pass": true,
+   "detail": "does"
+  },
+  {
+   "check": "story scenes 6",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "story p1 answer in options once",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "story p1 options distinct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "story p1 answer_word in answer",
+   "pass": true,
+   "detail": "bananas"
+  },
+  {
+   "check": "story p1 answer_word supported by page text",
+   "pass": true,
+   "detail": "bananas"
+  },
+  {
+   "check": "story p2 answer in options once",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "story p2 options distinct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "story p2 answer_word in answer",
+   "pass": true,
+   "detail": "zebra"
+  },
+  {
+   "check": "story p2 answer_word supported by page text",
+   "pass": true,
+   "detail": "zebra"
+  },
+  {
+   "check": "story p3 answer in options once",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "story p3 options distinct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "story p3 answer_word in answer",
+   "pass": true,
+   "detail": "keeper"
+  },
+  {
+   "check": "story p3 answer_word supported by page text",
+   "pass": true,
+   "detail": "keeper"
+  },
+  {
+   "check": "story p4 answer in options once",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "story p4 options distinct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "story p4 answer_word in answer",
+   "pass": true,
+   "detail": "grassland"
+  },
+  {
+   "check": "story p4 answer_word supported by page text",
+   "pass": true,
+   "detail": "grassland"
+  },
+  {
+   "check": "story p5 answer in options once",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "story p5 options distinct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "story p5 answer_word in answer",
+   "pass": true,
+   "detail": "water"
+  },
+  {
+   "check": "story p5 answer_word supported by page text",
+   "pass": true,
+   "detail": "water"
+  },
+  {
+   "check": "story p6 answer in options once",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "story p6 options distinct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "story p6 answer_word in answer",
+   "pass": true,
+   "detail": "safe"
+  },
+  {
+   "check": "story p6 answer_word supported by page text",
+   "pass": true,
+   "detail": "safe"
+  },
+  {
+   "check": "story element present: zoo keeper",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "story element present: baby zebra is lost",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "story element present: helping animals is good",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "story element present: safe with its mum",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "story element present: monkeys like bananas",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "vocabcheck target in options once: zebra",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "vocabcheck options all from transport set: zebra",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "vocabcheck audio speaks target word: zebra",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "vocabcheck target in options once: crocodile",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "vocabcheck options all from transport set: crocodile",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "vocabcheck audio speaks target word: crocodile",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "vocabcheck target in options once: elephant",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "vocabcheck options all from actions set: elephant",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "vocabcheck audio speaks target word: elephant",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "vocabcheck target in options once: jungle",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "vocabcheck options all from places set: jungle",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "vocabcheck audio speaks target word: jungle",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "vocabcheck target in options once: pie",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "vocabcheck options all from phonics set: pie",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "vocabcheck audio speaks target word: pie",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "vocabcheck target in options once: polar_bear",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "vocabcheck options all from transport set: polar_bear",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "vocabcheck audio speaks target word: polar_bear",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "listen target in options once: monkey",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "listen options all from transport set: monkey",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "listen audio speaks target word: monkey",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "listen target in options once: parrot",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "listen options all from transport set: parrot",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "listen audio speaks target word: parrot",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "listen target in options once: penguin",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "listen options all from actions set: penguin",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "listen audio speaks target word: penguin",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "listen target in options once: grassland",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "listen options all from places set: grassland",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "listen audio speaks target word: grassland",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "listen target in options once: fries",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "listen options all from phonics set: fries",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "listen audio speaks target word: fries",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "listen target in options once: tiger",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "listen options all from transport set: tiger",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "listen audio speaks target word: tiger",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "scramble zebra single word length>=4, letters only",
+   "pass": true,
+   "detail": "zebra"
+  },
+  {
+   "check": "scramble monkey single word length>=4, letters only",
+   "pass": true,
+   "detail": "monkey"
+  },
+  {
+   "check": "scramble tiger single word length>=4, letters only",
+   "pass": true,
+   "detail": "tiger"
+  },
+  {
+   "check": "scramble snake single word length>=4, letters only",
+   "pass": true,
+   "detail": "snake"
+  },
+  {
+   "check": "scramble hippo single word length>=4, letters only",
+   "pass": true,
+   "detail": "hippo"
+  },
+  {
+   "check": "scramble panda single word length>=4, letters only",
+   "pass": true,
+   "detail": "panda"
+  },
+  {
+   "check": "memory set is 6 core animals",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "quiz q1 answer in options once",
+   "pass": true,
+   "detail": "tiger"
+  },
+  {
+   "check": "quiz q1 answer_word in answer",
+   "pass": true,
+   "detail": "tiger"
+  },
+  {
+   "check": "quiz q1 options distinct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "quiz q1 stem does not leak answer word",
+   "pass": true,
+   "detail": "What is this?"
+  },
+  {
+   "check": "quiz q2 answer in options once",
+   "pass": true,
+   "detail": "monkey"
+  },
+  {
+   "check": "quiz q2 answer_word in answer",
+   "pass": true,
+   "detail": "monkey"
+  },
+  {
+   "check": "quiz q2 options distinct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "quiz q2 stem does not leak answer word",
+   "pass": true,
+   "detail": "Listen and choose the word."
+  },
+  {
+   "check": "quiz q3 answer in options once",
+   "pass": true,
+   "detail": "likes"
+  },
+  {
+   "check": "quiz q3 answer_word in answer",
+   "pass": true,
+   "detail": "likes"
+  },
+  {
+   "check": "quiz q3 options distinct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "quiz q3 stem does not leak answer word",
+   "pass": true,
+   "detail": "Emma ___ bananas."
+  },
+  {
+   "check": "quiz q4 answer in options once",
+   "pass": true,
+   "detail": "doesn't"
+  },
+  {
+   "check": "quiz q4 answer_word in answer",
+   "pass": true,
+   "detail": "doesn't"
+  },
+  {
+   "check": "quiz q4 options distinct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "quiz q4 stem does not leak answer word",
+   "pass": true,
+   "detail": "The tiger ___ like bananas."
+  },
+  {
+   "check": "quiz q5 answer in options once",
+   "pass": true,
+   "detail": "Does"
+  },
+  {
+   "check": "quiz q5 answer_word in answer",
+   "pass": true,
+   "detail": "Does"
+  },
+  {
+   "check": "quiz q5 options distinct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "quiz q5 stem does not leak answer word",
+   "pass": true,
+   "detail": "___ Mark like snakes?"
+  },
+  {
+   "check": "quiz q6 answer in options once",
+   "pass": true,
+   "detail": "does"
+  },
+  {
+   "check": "quiz q6 answer_word in answer",
+   "pass": true,
+   "detail": "does"
+  },
+  {
+   "check": "quiz q6 options distinct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "quiz q6 stem does not leak answer word",
+   "pass": true,
+   "detail": "Yes, he ___."
+  },
+  {
+   "check": "quiz q7 answer in options once",
+   "pass": true,
+   "detail": "doesn't"
+  },
+  {
+   "check": "quiz q7 answer_word in answer",
+   "pass": true,
+   "detail": "doesn't"
+  },
+  {
+   "check": "quiz q7 options distinct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "quiz q7 stem does not leak answer word",
+   "pass": true,
+   "detail": "No, she ___."
+  },
+  {
+   "check": "quiz q8 answer in options once",
+   "pass": true,
+   "detail": "crocodile"
+  },
+  {
+   "check": "quiz q8 answer_word in answer",
+   "pass": true,
+   "detail": "crocodile"
+  },
+  {
+   "check": "quiz q8 options distinct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "quiz q8 stem does not leak answer word",
+   "pass": true,
+   "detail": "Listen and choose the word."
+  },
+  {
+   "check": "quiz q9 answer in options once",
+   "pass": true,
+   "detail": "pie"
+  },
+  {
+   "check": "quiz q9 answer_word in answer",
+   "pass": true,
+   "detail": "pie"
+  },
+  {
+   "check": "quiz q9 options distinct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "quiz q9 stem does not leak answer word",
+   "pass": true,
+   "detail": "Which word has ie?"
+  },
+  {
+   "check": "quiz q10 answer in options once",
+   "pass": true,
+   "detail": "fly"
+  },
+  {
+   "check": "quiz q10 answer_word in answer",
+   "pass": true,
+   "detail": "fly"
+  },
+  {
+   "check": "quiz q10 options distinct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "quiz q10 stem does not leak answer word",
+   "pass": true,
+   "detail": "Listen and choose the word."
+  },
+  {
+   "check": "quiz q11 answer in options once",
+   "pass": true,
+   "detail": "In the grassland."
+  },
+  {
+   "check": "quiz q11 answer_word in answer",
+   "pass": true,
+   "detail": "grassland"
+  },
+  {
+   "check": "quiz q11 options distinct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "quiz q11 stem does not leak answer word",
+   "pass": true,
+   "detail": "Where do zebras live?"
+  },
+  {
+   "check": "quiz q12 answer in options once",
+   "pass": true,
+   "detail": "animals"
+  },
+  {
+   "check": "quiz q12 answer_word in answer",
+   "pass": true,
+   "detail": "animals"
+  },
+  {
+   "check": "quiz q12 options distinct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "quiz q12 stem does not leak answer word",
+   "pass": true,
+   "detail": "The zoo keeper helps the ___."
+  },
+  {
+   "check": "quiz q1 pic tiger",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "quiz q2 audio monkey",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "quiz q3 Emma likes",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "quiz q4 tiger doesn't like",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "quiz q5 Does Mark like",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "quiz q6 Yes he does",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "quiz q7 No she doesn't",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "quiz q8 audio crocodile",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "quiz q9 only pie has ie",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "quiz q10 audio fly",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "quiz q11 zebras live in grassland",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "quiz q12 keeper helps animals",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "mode star totals 6+14+6+15+12=53",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "workshop rounds 5 like + 4 doing + 5 spelling = 14",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "builder pools >= play counts",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "vocab check 6, story 6, scramble 6, listen 6, quiz 12",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists w_zebra",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists x_zebra",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists w_crocodile",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists x_crocodile",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists w_elephant",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists x_elephant",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists w_jungle",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists x_jungle",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists w_pie",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists x_pie",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists w_polar_bear",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists x_polar_bear",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists w_monkey",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists x_monkey",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists w_parrot",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists x_parrot",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists w_penguin",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists x_penguin",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists w_grassland",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists x_grassland",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists w_fries",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists x_fries",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists w_tiger",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists x_tiger",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists w_zebra",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists w_monkey",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists w_tiger",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists w_snake",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists w_hippo",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists w_panda",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists w_zebra",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists w_monkey",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists w_tiger",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists w_bear",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists w_snake",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists w_parrot",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists w_pie",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists w_tie",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists w_fries",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists w_fly",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists w_sky",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists w_cry",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists w_dry",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clips exist w_/x_ zebra",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "single-word clip Capitalized+period: w_zebra",
+   "pass": true,
+   "detail": "Zebra."
+  },
+  {
+   "check": "clips exist w_/x_ monkey",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "single-word clip Capitalized+period: w_monkey",
+   "pass": true,
+   "detail": "Monkey."
+  },
+  {
+   "check": "clips exist w_/x_ hippo",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "single-word clip Capitalized+period: w_hippo",
+   "pass": true,
+   "detail": "Hippo."
+  },
+  {
+   "check": "clips exist w_/x_ parrot",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "single-word clip Capitalized+period: w_parrot",
+   "pass": true,
+   "detail": "Parrot."
+  },
+  {
+   "check": "clips exist w_/x_ snake",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "single-word clip Capitalized+period: w_snake",
+   "pass": true,
+   "detail": "Snake."
+  },
+  {
+   "check": "clips exist w_/x_ bear",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "single-word clip Capitalized+period: w_bear",
+   "pass": true,
+   "detail": "Bear."
+  },
+  {
+   "check": "clips exist w_/x_ tiger",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "single-word clip Capitalized+period: w_tiger",
+   "pass": true,
+   "detail": "Tiger."
+  },
+  {
+   "check": "clips exist w_/x_ crocodile",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "single-word clip Capitalized+period: w_crocodile",
+   "pass": true,
+   "detail": "Crocodile."
+  },
+  {
+   "check": "clips exist w_/x_ polar_bear",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "single-word clip Capitalized+period: w_polar_bear",
+   "pass": true,
+   "detail": "Polar bear."
+  },
+  {
+   "check": "clips exist w_/x_ elephant",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "single-word clip Capitalized+period: w_elephant",
+   "pass": true,
+   "detail": "Elephant."
+  },
+  {
+   "check": "clips exist w_/x_ lion",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "single-word clip Capitalized+period: w_lion",
+   "pass": true,
+   "detail": "Lion."
+  },
+  {
+   "check": "clips exist w_/x_ giraffe",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "single-word clip Capitalized+period: w_giraffe",
+   "pass": true,
+   "detail": "Giraffe."
+  },
+  {
+   "check": "clips exist w_/x_ penguin",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "single-word clip Capitalized+period: w_penguin",
+   "pass": true,
+   "detail": "Penguin."
+  },
+  {
+   "check": "clips exist w_/x_ kangaroo",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "single-word clip Capitalized+period: w_kangaroo",
+   "pass": true,
+   "detail": "Kangaroo."
+  },
+  {
+   "check": "clips exist w_/x_ panda",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "single-word clip Capitalized+period: w_panda",
+   "pass": true,
+   "detail": "Panda."
+  },
+  {
+   "check": "clips exist w_/x_ zoo",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "single-word clip Capitalized+period: w_zoo",
+   "pass": true,
+   "detail": "Zoo."
+  },
+  {
+   "check": "clips exist w_/x_ grassland",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "single-word clip Capitalized+period: w_grassland",
+   "pass": true,
+   "detail": "Grassland."
+  },
+  {
+   "check": "clips exist w_/x_ jungle",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "single-word clip Capitalized+period: w_jungle",
+   "pass": true,
+   "detail": "Jungle."
+  },
+  {
+   "check": "clips exist w_/x_ ocean",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "single-word clip Capitalized+period: w_ocean",
+   "pass": true,
+   "detail": "Ocean."
+  },
+  {
+   "check": "clips exist w_/x_ river",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "single-word clip Capitalized+period: w_river",
+   "pass": true,
+   "detail": "River."
+  },
+  {
+   "check": "clips exist w_/x_ snow",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "single-word clip Capitalized+period: w_snow",
+   "pass": true,
+   "detail": "Snow."
+  },
+  {
+   "check": "clips exist w_/x_ pie",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "single-word clip Capitalized+period: w_pie",
+   "pass": true,
+   "detail": "Pie."
+  },
+  {
+   "check": "clips exist w_/x_ tie",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "single-word clip Capitalized+period: w_tie",
+   "pass": true,
+   "detail": "Tie."
+  },
+  {
+   "check": "clips exist w_/x_ fries",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "single-word clip Capitalized+period: w_fries",
+   "pass": true,
+   "detail": "Fries."
+  },
+  {
+   "check": "clips exist w_/x_ fly",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "single-word clip Capitalized+period: w_fly",
+   "pass": true,
+   "detail": "Fly."
+  },
+  {
+   "check": "clips exist w_/x_ sky",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "single-word clip Capitalized+period: w_sky",
+   "pass": true,
+   "detail": "Sky."
+  },
+  {
+   "check": "clips exist w_/x_ cry",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "single-word clip Capitalized+period: w_cry",
+   "pass": true,
+   "detail": "Cry."
+  },
+  {
+   "check": "clips exist w_/x_ my",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "single-word clip Capitalized+period: w_my",
+   "pass": true,
+   "detail": "My."
+  },
+  {
+   "check": "clips exist w_/x_ dry",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "single-word clip Capitalized+period: w_dry",
+   "pass": true,
+   "detail": "Dry."
+  },
+  {
+   "check": "clips exist w_/x_ try",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "single-word clip Capitalized+period: w_try",
+   "pass": true,
+   "detail": "Try."
+  }
+ ]
+}

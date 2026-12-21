@@ -1,0 +1,14 @@
+{
+ "w_space": {
+  "text": "space",
+  "tts": "Space!",
+  "speed": 0.95,
+  "gain_db": -0.52
+ },
+ "w_wall": {
+  "text": "wall",
+  "tts": "Wall!",
+  "speed": 0.95,
+  "gain_db": -1.17
+ }
+}

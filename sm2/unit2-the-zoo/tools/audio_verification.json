@@ -1,0 +1,1628 @@
+{
+ "title": {
+  "intended": "Super Minds 2, Unit 2. The zoo!",
+  "heard": "SuperMinds 2 Unit 2. The Zoo.",
+  "duration": 2.8,
+  "duration_ok": true,
+  "pass": true
+ },
+ "mode_vocab": {
+  "intended": "Word Explorer. Tap a card and listen!",
+  "heard": "Word Explorer. Tap a card and listen.",
+  "duration": 2.71,
+  "duration_ok": true,
+  "pass": true
+ },
+ "mode_workshop": {
+  "intended": "Sentence Workshop. Build and spell!",
+  "heard": "Sentence Workshop, Build and Spell.",
+  "duration": 2.65,
+  "duration_ok": true,
+  "pass": true
+ },
+ "mode_story": {
+  "intended": "Story Time. The zoo keeper.",
+  "heard": "Storytime, The Zookeeper.",
+  "duration": 2.22,
+  "duration_ok": true,
+  "pass": true
+ },
+ "mode_games": {
+  "intended": "Game Zone. Play and win stars!",
+  "heard": "GameZone, play and win stars.",
+  "duration": 2.39,
+  "duration_ok": true,
+  "pass": true
+ },
+ "mode_quiz": {
+  "intended": "Challenge Quiz. Show what you know!",
+  "heard": "Challenge Quiz. Show what you know.",
+  "duration": 2.22,
+  "duration_ok": true,
+  "pass": true
+ },
+ "g_scramble": {
+  "intended": "Word Scramble. Tap the letters in order!",
+  "heard": "Word Scramble. Tap the letters in order.",
+  "duration": 2.8,
+  "duration_ok": true,
+  "pass": true
+ },
+ "g_memory": {
+  "intended": "Memory Match. Find the pairs!",
+  "heard": "Memory match. Find the pairs.",
+  "duration": 2.41,
+  "duration_ok": true,
+  "pass": true
+ },
+ "g_listen": {
+  "intended": "Listen and Tap. Listen and tap the right one!",
+  "heard": "Listen and tap. Listen and tap the right one.",
+  "duration": 3.18,
+  "duration_ok": true,
+  "pass": true
+ },
+ "fb_great": {
+  "intended": "Great job!",
+  "heard": "Great job!",
+  "duration": 1.3,
+  "duration_ok": true,
+  "pass": true
+ },
+ "fb_yes": {
+  "intended": "Yes! That's right!",
+  "heard": "Yes, that's right.",
+  "duration": 1.54,
+  "duration_ok": true,
+  "pass": true
+ },
+ "w_zoo": {
+  "intended": "Zoo.",
+  "heard": "Zoo.",
+  "duration": 0.96,
+  "duration_ok": true,
+  "pass": true
+ },
+ "w_river": {
+  "intended": "River.",
+  "heard": "River",
+  "duration": 1.03,
+  "duration_ok": true,
+  "pass": true
+ },
+ "x_try": {
+  "intended": "Try again!",
+  "heard": "Try again.",
+  "duration": 1.3,
+  "duration_ok": true,
+  "pass": true
+ },
+ "L_A": {
+  "intended": "The letter A.",
+  "heard": "The letter A.",
+  "duration": 1.3,
+  "duration_ok": true,
+  "pass": true
+ },
+ "L_B": {
+  "intended": "The letter B.",
+  "heard": "The letter B.",
+  "duration": 1.28,
+  "duration_ok": true,
+  "pass": true
+ },
+ "L_C": {
+  "intended": "The letter C.",
+  "heard": "The letter C.",
+  "duration": 1.26,
+  "duration_ok": true,
+  "pass": true
+ },
+ "L_D": {
+  "intended": "The letter D.",
+  "heard": "The letter D.",
+  "duration": 1.26,
+  "duration_ok": true,
+  "pass": true
+ },
+ "L_E": {
+  "intended": "The letter E.",
+  "heard": "The letter E.",
+  "duration": 1.32,
+  "duration_ok": true,
+  "pass": true
+ },
+ "L_F": {
+  "intended": "The letter F.",
+  "heard": "The letter F.",
+  "duration": 1.32,
+  "duration_ok": true,
+  "pass": true
+ },
+ "L_G": {
+  "intended": "The letter G.",
+  "heard": "The letter G.",
+  "duration": 1.32,
+  "duration_ok": true,
+  "pass": true
+ },
+ "L_H": {
+  "intended": "The letter H.",
+  "heard": "the letter H.",
+  "duration": 1.37,
+  "duration_ok": true,
+  "pass": true
+ },
+ "L_I": {
+  "intended": "The letter I.",
+  "heard": "The letter I.",
+  "duration": 1.32,
+  "duration_ok": true,
+  "pass": true
+ },
+ "L_J": {
+  "intended": "The letter J.",
+  "heard": "The letter J.",
+  "duration": 1.35,
+  "duration_ok": true,
+  "pass": true
+ },
+ "L_K": {
+  "intended": "The letter K.",
+  "heard": "The letter K.",
+  "duration": 1.3,
+  "duration_ok": true,
+  "pass": true
+ },
+ "L_L": {
+  "intended": "The letter L.",
+  "heard": "The letter L.",
+  "duration": 1.28,
+  "duration_ok": true,
+  "pass": true
+ },
+ "L_M": {
+  "intended": "The letter M.",
+  "heard": "The letter M.",
+  "duration": 1.32,
+  "duration_ok": true,
+  "pass": true
+ },
+ "L_N": {
+  "intended": "The letter N.",
+  "heard": "The letter N.",
+  "duration": 1.35,
+  "duration_ok": true,
+  "pass": true
+ },
+ "L_O": {
+  "intended": "The letter O.",
+  "heard": "The letter O.",
+  "duration": 1.3,
+  "duration_ok": true,
+  "pass": true
+ },
+ "L_P": {
+  "intended": "The letter P.",
+  "heard": "The letter P.",
+  "duration": 1.28,
+  "duration_ok": true,
+  "pass": true
+ },
+ "L_Q": {
+  "intended": "The letter Q.",
+  "heard": "The letter Q.",
+  "duration": 1.32,
+  "duration_ok": true,
+  "pass": true
+ },
+ "L_R": {
+  "intended": "The letter R.",
+  "heard": "The letter R.",
+  "duration": 1.28,
+  "duration_ok": true,
+  "pass": true
+ },
+ "L_S": {
+  "intended": "The letter S.",
+  "heard": "the letter S.",
+  "duration": 1.35,
+  "duration_ok": true,
+  "pass": true
+ },
+ "L_T": {
+  "intended": "The letter T.",
+  "heard": "The letter T.",
+  "duration": 1.28,
+  "duration_ok": true,
+  "pass": true
+ },
+ "L_U": {
+  "intended": "The letter U.",
+  "heard": "The letter U.",
+  "duration": 1.28,
+  "duration_ok": true,
+  "pass": true
+ },
+ "L_V": {
+  "intended": "The letter V.",
+  "heard": "The letter V.",
+  "duration": 1.28,
+  "duration_ok": true,
+  "pass": true
+ },
+ "L_W": {
+  "intended": "The letter W.",
+  "heard": "The letter W.",
+  "duration": 1.52,
+  "duration_ok": true,
+  "pass": true
+ },
+ "L_X": {
+  "intended": "The letter X.",
+  "heard": "the letter X.",
+  "duration": 1.35,
+  "duration_ok": true,
+  "pass": true
+ },
+ "L_Y": {
+  "intended": "The letter Y.",
+  "heard": "The letter Y.",
+  "duration": 1.32,
+  "duration_ok": true,
+  "pass": true
+ },
+ "L_Z": {
+  "intended": "The letter Z.",
+  "heard": "The letter Z.",
+  "duration": 1.28,
+  "duration_ok": true,
+  "pass": true
+ },
+ "t_do": {
+  "intended": "Do.",
+  "heard": "Do.",
+  "duration": 1.03,
+  "duration_ok": true,
+  "pass": true
+ },
+ "t_does": {
+  "intended": "Does.",
+  "heard": "does.",
+  "duration": 1.11,
+  "duration_ok": true,
+  "pass": true
+ },
+ "t_no": {
+  "intended": "No.",
+  "heard": "No.",
+  "duration": 0.96,
+  "duration_ok": true,
+  "pass": true
+ },
+ "t_the": {
+  "intended": "The.",
+  "heard": "The",
+  "duration": 0.67,
+  "duration_ok": true,
+  "pass": true
+ },
+ "t_yes": {
+  "intended": "Yes.",
+  "heard": "Yes.",
+  "duration": 1.09,
+  "duration_ok": true,
+  "pass": true
+ },
+ "t_grass": {
+  "intended": "Grass.",
+  "heard": "Grass",
+  "duration": 1.11,
+  "duration_ok": true,
+  "pass": true
+ },
+ "t_it": {
+  "intended": "It.",
+  "heard": "It.",
+  "duration": 0.81,
+  "duration_ok": true,
+  "pass": true
+ },
+ "sto_0_2": {
+  "intended": "Grass.",
+  "heard": "Grass",
+  "duration": 1.11,
+  "duration_ok": true,
+  "pass": true
+ },
+ "zq_0": {
+  "intended": "What is this?",
+  "heard": "What is this?",
+  "duration": 1.28,
+  "duration_ok": true,
+  "pass": true
+ },
+ "zq_1": {
+  "intended": "Listen and choose the word.",
+  "heard": "Listen and choose the word.",
+  "duration": 1.9,
+  "duration_ok": true,
+  "pass": true
+ },
+ "zo_3_2": {
+  "intended": "Isn't.",
+  "heard": "isn't.",
+  "duration": 1.07,
+  "duration_ok": true,
+  "pass": true
+ },
+ "zo_4_0": {
+  "intended": "Does.",
+  "heard": "does.",
+  "duration": 1.11,
+  "duration_ok": true,
+  "pass": true
+ },
+ "zo_4_1": {
+  "intended": "Do.",
+  "heard": "Do.",
+  "duration": 1.03,
+  "duration_ok": true,
+  "pass": true
+ },
+ "zo_4_2": {
+  "intended": "Is.",
+  "heard": "is.",
+  "duration": 0.94,
+  "duration_ok": true,
+  "pass": true
+ },
+ "zo_5_0": {
+  "intended": "Does.",
+  "heard": "does.",
+  "duration": 1.11,
+  "duration_ok": true,
+  "pass": true
+ },
+ "zo_5_1": {
+  "intended": "Do.",
+  "heard": "Do.",
+  "duration": 1.03,
+  "duration_ok": true,
+  "pass": true
+ },
+ "zo_5_2": {
+  "intended": "Is.",
+  "heard": "is.",
+  "duration": 0.94,
+  "duration_ok": true,
+  "pass": true
+ },
+ "zo_6_2": {
+  "intended": "Isn't.",
+  "heard": "isn't.",
+  "duration": 1.07,
+  "duration_ok": true,
+  "pass": true
+ },
+ "zq_7": {
+  "intended": "Listen and choose the word.",
+  "heard": "Listen and choose the word.",
+  "duration": 1.9,
+  "duration_ok": true,
+  "pass": true
+ },
+ "zq_9": {
+  "intended": "Listen and choose the word.",
+  "heard": "Listen and choose the word.",
+  "duration": 1.9,
+  "duration_ok": true,
+  "pass": true
+ },
+ "fb_try": {
+  "intended": "Try again!",
+  "heard": "Try again.",
+  "duration": 1.32,
+  "duration_ok": true,
+  "pass": true
+ },
+ "fb_done": {
+  "intended": "Great job! You did it!",
+  "heard": "Great job, you did it!",
+  "duration": 1.82,
+  "duration_ok": true,
+  "pass": true
+ },
+ "fb_perfect": {
+  "intended": "Perfect! Well done!",
+  "heard": "Perfect, well done.",
+  "duration": 1.71,
+  "duration_ok": true,
+  "pass": true
+ },
+ "q_listen": {
+  "intended": "Listen!",
+  "heard": "Listen.",
+  "duration": 1.13,
+  "duration_ok": true,
+  "pass": true
+ },
+ "q_where": {
+  "intended": "Where do animals live?",
+  "heard": "Where do animals live?",
+  "duration": 1.77,
+  "duration_ok": true,
+  "pass": true
+ },
+ "w_zebra": {
+  "intended": "Zebra.",
+  "heard": "Zebra",
+  "duration": 1.15,
+  "duration_ok": true,
+  "pass": true
+ },
+ "x_zebra": {
+  "intended": "The zebra likes grass.",
+  "heard": "The zebra likes grass.",
+  "duration": 1.77,
+  "duration_ok": true,
+  "pass": true
+ },
+ "w_monkey": {
+  "intended": "Monkey.",
+  "heard": "Monkey",
+  "duration": 1.07,
+  "duration_ok": true,
+  "pass": true
+ },
+ "x_monkey": {
+  "intended": "The monkey likes bananas.",
+  "heard": "The Monkey Likes Bananas",
+  "duration": 2.01,
+  "duration_ok": true,
+  "pass": true
+ },
+ "w_hippo": {
+  "intended": "Hippo.",
+  "heard": "Hippo.",
+  "duration": 1.11,
+  "duration_ok": true,
+  "pass": true
+ },
+ "x_hippo": {
+  "intended": "The hippo likes water.",
+  "heard": "The hippo likes water.",
+  "duration": 1.77,
+  "duration_ok": true,
+  "pass": true
+ },
+ "w_parrot": {
+  "intended": "Parrot.",
+  "heard": "parrot",
+  "duration": 1.13,
+  "duration_ok": true,
+  "pass": true
+ },
+ "x_parrot": {
+  "intended": "The parrot likes fruit.",
+  "heard": "The parrot likes fruit.",
+  "duration": 1.62,
+  "duration_ok": true,
+  "pass": true
+ },
+ "w_snake": {
+  "intended": "Snake.",
+  "heard": "Snake",
+  "duration": 1.13,
+  "duration_ok": true,
+  "pass": true
+ },
+ "x_snake": {
+  "intended": "The snake doesn't like snow.",
+  "heard": "The snake doesn't like snow.",
+  "duration": 1.96,
+  "duration_ok": true,
+  "pass": true
+ },
+ "w_bear": {
+  "intended": "Bear.",
+  "heard": "Bear.",
+  "duration": 1.03,
+  "duration_ok": true,
+  "pass": true
+ },
+ "x_bear": {
+  "intended": "The bear likes fish.",
+  "heard": "The bear likes fish.",
+  "duration": 1.52,
+  "duration_ok": true,
+  "pass": true
+ },
+ "w_tiger": {
+  "intended": "Tiger.",
+  "heard": "Tiger",
+  "duration": 1.09,
+  "duration_ok": true,
+  "pass": true
+ },
+ "x_tiger": {
+  "intended": "The tiger doesn't like bananas.",
+  "heard": "The tiger doesn't like bananas.",
+  "duration": 2.18,
+  "duration_ok": true,
+  "pass": true
+ },
+ "w_crocodile": {
+  "intended": "Crocodile.",
+  "heard": "Crocodile.",
+  "duration": 1.28,
+  "duration_ok": true,
+  "pass": true
+ },
+ "x_crocodile": {
+  "intended": "The crocodile likes meat.",
+  "heard": "The crocodile likes meat.",
+  "duration": 1.84,
+  "duration_ok": true,
+  "pass": true
+ },
+ "w_polar_bear": {
+  "intended": "Polar bear.",
+  "heard": "Polar Bear",
+  "duration": 1.28,
+  "duration_ok": true,
+  "pass": true
+ },
+ "x_polar_bear": {
+  "intended": "The polar bear likes snow.",
+  "heard": "The polar bear likes snow.",
+  "duration": 1.88,
+  "duration_ok": true,
+  "pass": true
+ },
+ "w_elephant": {
+  "intended": "Elephant.",
+  "heard": "Elephant",
+  "duration": 1.2,
+  "duration_ok": true,
+  "pass": true
+ },
+ "x_elephant": {
+  "intended": "The elephant likes fruit.",
+  "heard": "The elephant likes fruit.",
+  "duration": 1.77,
+  "duration_ok": true,
+  "pass": true
+ },
+ "w_lion": {
+  "intended": "Lion.",
+  "heard": "lion",
+  "duration": 0.56,
+  "duration_ok": true,
+  "pass": true
+ },
+ "x_lion": {
+  "intended": "The lion likes meat.",
+  "heard": "The lion likes meat.",
+  "duration": 1.64,
+  "duration_ok": true,
+  "pass": true
+ },
+ "w_giraffe": {
+  "intended": "Giraffe.",
+  "heard": "Giraffe.",
+  "duration": 1.22,
+  "duration_ok": true,
+  "pass": true
+ },
+ "x_giraffe": {
+  "intended": "The giraffe likes leaves.",
+  "heard": "The giraffe likes leaves.",
+  "duration": 1.79,
+  "duration_ok": true,
+  "pass": true
+ },
+ "w_penguin": {
+  "intended": "Penguin.",
+  "heard": "Penguin.",
+  "duration": 1.15,
+  "duration_ok": true,
+  "pass": true
+ },
+ "x_penguin": {
+  "intended": "The penguin doesn't like hot weather.",
+  "heard": "The penguin doesn't like hot weather.",
+  "duration": 2.26,
+  "duration_ok": true,
+  "pass": true
+ },
+ "w_kangaroo": {
+  "intended": "Kangaroo.",
+  "heard": "Kangaroo.",
+  "duration": 1.15,
+  "duration_ok": true,
+  "pass": true
+ },
+ "x_kangaroo": {
+  "intended": "The kangaroo likes grass.",
+  "heard": "The kangaroo likes grass.",
+  "duration": 1.79,
+  "duration_ok": true,
+  "pass": true
+ },
+ "w_panda": {
+  "intended": "Panda.",
+  "heard": "Panda.",
+  "duration": 1.11,
+  "duration_ok": true,
+  "pass": true
+ },
+ "x_panda": {
+  "intended": "The panda likes bamboo.",
+  "heard": "The Panda likes bamboo.",
+  "duration": 1.96,
+  "duration_ok": true,
+  "pass": true
+ },
+ "x_zoo": {
+  "intended": "We see animals at the zoo.",
+  "heard": "We see animals at the zoo.",
+  "duration": 1.92,
+  "duration_ok": true,
+  "pass": true
+ },
+ "w_grassland": {
+  "intended": "Grassland.",
+  "heard": "Grassland.",
+  "duration": 1.28,
+  "duration_ok": true,
+  "pass": true
+ },
+ "x_grassland": {
+  "intended": "Zebras live in the grassland.",
+  "heard": "Zebras live in the grassland.",
+  "duration": 2.03,
+  "duration_ok": true,
+  "pass": true
+ },
+ "w_jungle": {
+  "intended": "Jungle.",
+  "heard": "Jungle",
+  "duration": 1.11,
+  "duration_ok": true,
+  "pass": true
+ },
+ "x_jungle": {
+  "intended": "Tigers live in the jungle.",
+  "heard": "Tigers live in the jungle.",
+  "duration": 1.86,
+  "duration_ok": true,
+  "pass": true
+ },
+ "w_ocean": {
+  "intended": "Ocean.",
+  "heard": "Ocean.",
+  "duration": 1.13,
+  "duration_ok": true,
+  "pass": true
+ },
+ "x_ocean": {
+  "intended": "Polar bears swim in the ocean.",
+  "heard": "Polar bears swim in the ocean.",
+  "duration": 2.2,
+  "duration_ok": true,
+  "pass": true
+ },
+ "x_river": {
+  "intended": "Crocodiles swim in the river.",
+  "heard": "Crocodiles swim in the river.",
+  "duration": 2.07,
+  "duration_ok": true,
+  "pass": true
+ },
+ "w_snow": {
+  "intended": "Snow.",
+  "heard": "Snow.",
+  "duration": 1.07,
+  "duration_ok": true,
+  "pass": true
+ },
+ "x_snow": {
+  "intended": "Polar bears play in the snow.",
+  "heard": "Polar bears play in the snow.",
+  "duration": 2.03,
+  "duration_ok": true,
+  "pass": true
+ },
+ "w_pie": {
+  "intended": "Pie.",
+  "heard": "Pie.",
+  "duration": 1.3,
+  "duration_ok": true,
+  "pass": true
+ },
+ "x_pie": {
+  "intended": "I like apple pie.",
+  "heard": "I like Apple Pie.",
+  "duration": 1.64,
+  "duration_ok": true,
+  "pass": true
+ },
+ "w_tie": {
+  "intended": "Tie.",
+  "heard": "Tai",
+  "duration": 1.28,
+  "duration_ok": true,
+  "pass": true,
+  "adjudicated": "medium hears exact intended; small-model artifact"
+ },
+ "x_tie": {
+  "intended": "He has got a blue tie.",
+  "heard": "He has got a blue tie.",
+  "duration": 1.67,
+  "duration_ok": true,
+  "pass": true
+ },
+ "w_fries": {
+  "intended": "Fries.",
+  "heard": "Fries",
+  "duration": 1.15,
+  "duration_ok": true,
+  "pass": true
+ },
+ "x_fries": {
+  "intended": "I like fries.",
+  "heard": "I like fries.",
+  "duration": 1.45,
+  "duration_ok": true,
+  "pass": true
+ },
+ "w_fly": {
+  "intended": "Fly.",
+  "heard": "Fly.",
+  "duration": 1.07,
+  "duration_ok": true,
+  "pass": true
+ },
+ "x_fly": {
+  "intended": "The parrot can fly.",
+  "heard": "The parrot can fly.",
+  "duration": 1.58,
+  "duration_ok": true,
+  "pass": true
+ },
+ "w_sky": {
+  "intended": "Sky.",
+  "heard": "Sky",
+  "duration": 1.09,
+  "duration_ok": true,
+  "pass": true
+ },
+ "x_sky": {
+  "intended": "Look at the blue sky.",
+  "heard": "Look at the blue sky.",
+  "duration": 1.6,
+  "duration_ok": true,
+  "pass": true
+ },
+ "w_cry": {
+  "intended": "Cry.",
+  "heard": "Cry",
+  "duration": 1.05,
+  "duration_ok": true,
+  "pass": true
+ },
+ "x_cry": {
+  "intended": "Don't cry!",
+  "heard": "Don't cry.",
+  "duration": 1.2,
+  "duration_ok": true,
+  "pass": true
+ },
+ "w_my": {
+  "intended": "My.",
+  "heard": "my",
+  "duration": 1.0,
+  "duration_ok": true,
+  "pass": true
+ },
+ "x_my": {
+  "intended": "This is my book.",
+  "heard": "This is my book.",
+  "duration": 1.43,
+  "duration_ok": true,
+  "pass": true
+ },
+ "w_dry": {
+  "intended": "Dry.",
+  "heard": "Dry.",
+  "duration": 1.13,
+  "duration_ok": true,
+  "pass": true
+ },
+ "x_dry": {
+  "intended": "The towel is dry.",
+  "heard": "The towel is dry.",
+  "duration": 1.6,
+  "duration_ok": true,
+  "pass": true
+ },
+ "w_try": {
+  "intended": "Try.",
+  "heard": "Try.",
+  "duration": 1.13,
+  "duration_ok": true,
+  "pass": true
+ },
+ "lb_0": {
+  "intended": "The monkey likes bananas.",
+  "heard": "The Monkey Likes Bananas",
+  "duration": 2.01,
+  "duration_ok": true,
+  "pass": true
+ },
+ "lb_1": {
+  "intended": "The zebra likes grass.",
+  "heard": "The zebra likes grass.",
+  "duration": 1.77,
+  "duration_ok": true,
+  "pass": true
+ },
+ "lb_2": {
+  "intended": "The tiger doesn't like bananas.",
+  "heard": "The tiger doesn't like bananas.",
+  "duration": 2.18,
+  "duration_ok": true,
+  "pass": true
+ },
+ "lb_3": {
+  "intended": "The parrot likes fruit.",
+  "heard": "The parrot likes fruit.",
+  "duration": 1.62,
+  "duration_ok": true,
+  "pass": true
+ },
+ "lb_4": {
+  "intended": "The snake doesn't like snow.",
+  "heard": "The snake doesn't like snow.",
+  "duration": 1.96,
+  "duration_ok": true,
+  "pass": true
+ },
+ "lb_5": {
+  "intended": "Emma likes zebras.",
+  "heard": "Emma likes zebras.",
+  "duration": 1.64,
+  "duration_ok": true,
+  "pass": true
+ },
+ "db_0": {
+  "intended": "Does the hippo like water?",
+  "heard": "Does the hippo like water?",
+  "duration": 1.9,
+  "duration_ok": true,
+  "pass": true
+ },
+ "db_1": {
+  "intended": "Does Mark like snakes?",
+  "heard": "Does Mark like snakes?",
+  "duration": 1.77,
+  "duration_ok": true,
+  "pass": true
+ },
+ "db_2": {
+  "intended": "Does Emma like parrots?",
+  "heard": "Does Emma like parrots?",
+  "duration": 1.71,
+  "duration_ok": true,
+  "pass": true
+ },
+ "db_3": {
+  "intended": "Yes, he does.",
+  "heard": "Yes, he does.",
+  "duration": 1.43,
+  "duration_ok": true,
+  "pass": true
+ },
+ "db_4": {
+  "intended": "Yes, she does.",
+  "heard": "Yes, she does.",
+  "duration": 1.41,
+  "duration_ok": true,
+  "pass": true
+ },
+ "db_5": {
+  "intended": "No, it doesn't.",
+  "heard": "No it doesn't.",
+  "duration": 1.37,
+  "duration_ok": true,
+  "pass": true
+ },
+ "t_emma": {
+  "intended": "Emma.",
+  "heard": "Emma",
+  "duration": 0.64,
+  "duration_ok": true,
+  "pass": true
+ },
+ "t_mark": {
+  "intended": "Mark.",
+  "heard": "Mark.",
+  "duration": 1.09,
+  "duration_ok": true,
+  "pass": true
+ },
+ "t_bananas": {
+  "intended": "Bananas.",
+  "heard": "Bananas.",
+  "duration": 1.26,
+  "duration_ok": true,
+  "pass": true
+ },
+ "t_doesnt": {
+  "intended": "Doesn't.",
+  "heard": "Doesn't.",
+  "duration": 1.07,
+  "duration_ok": true,
+  "pass": true
+ },
+ "t_dont": {
+  "intended": "Don't.",
+  "heard": "Don't.",
+  "duration": 1.05,
+  "duration_ok": true,
+  "pass": true
+ },
+ "t_fruit": {
+  "intended": "Fruit.",
+  "heard": "Fruit.",
+  "duration": 1.09,
+  "duration_ok": true,
+  "pass": true
+ },
+ "t_he": {
+  "intended": "He.",
+  "heard": "He.",
+  "duration": 1.07,
+  "duration_ok": true,
+  "pass": true
+ },
+ "t_hippo": {
+  "intended": "Hippo.",
+  "heard": "Hippo.",
+  "duration": 1.11,
+  "duration_ok": true,
+  "pass": true
+ },
+ "t_like": {
+  "intended": "Like.",
+  "heard": "Like",
+  "duration": 1.03,
+  "duration_ok": true,
+  "pass": true
+ },
+ "t_likes": {
+  "intended": "Likes.",
+  "heard": "Likes",
+  "duration": 1.15,
+  "duration_ok": true,
+  "pass": true
+ },
+ "t_monkey": {
+  "intended": "Monkey.",
+  "heard": "Monkey",
+  "duration": 1.07,
+  "duration_ok": true,
+  "pass": true
+ },
+ "t_parrot": {
+  "intended": "Parrot.",
+  "heard": "parrot",
+  "duration": 1.13,
+  "duration_ok": true,
+  "pass": true
+ },
+ "t_parrots": {
+  "intended": "Parrots.",
+  "heard": "Parrots",
+  "duration": 1.2,
+  "duration_ok": true,
+  "pass": true
+ },
+ "t_she": {
+  "intended": "She.",
+  "heard": "She.",
+  "duration": 0.7,
+  "duration_ok": true,
+  "pass": true
+ },
+ "t_snake": {
+  "intended": "Snake.",
+  "heard": "Snake",
+  "duration": 1.13,
+  "duration_ok": true,
+  "pass": true
+ },
+ "t_snakes": {
+  "intended": "Snakes.",
+  "heard": "Snakes.",
+  "duration": 1.18,
+  "duration_ok": true,
+  "pass": true
+ },
+ "t_snow": {
+  "intended": "Snow.",
+  "heard": "Snow.",
+  "duration": 1.07,
+  "duration_ok": true,
+  "pass": true
+ },
+ "t_tiger": {
+  "intended": "Tiger.",
+  "heard": "Tiger",
+  "duration": 1.09,
+  "duration_ok": true,
+  "pass": true
+ },
+ "t_water": {
+  "intended": "Water.",
+  "heard": "Water.",
+  "duration": 1.11,
+  "duration_ok": true,
+  "pass": true
+ },
+ "t_zebra": {
+  "intended": "Zebra.",
+  "heard": "Zebra",
+  "duration": 1.15,
+  "duration_ok": true,
+  "pass": true
+ },
+ "t_zebras": {
+  "intended": "Zebras.",
+  "heard": "Zebras",
+  "duration": 1.24,
+  "duration_ok": true,
+  "pass": true
+ },
+ "st_0_0": {
+  "intended": "It is a sunny day at the zoo.",
+  "heard": "It is a sunny day at the zoo.",
+  "duration": 2.03,
+  "duration_ok": true,
+  "pass": true
+ },
+ "st_0_1": {
+  "intended": "The zoo keeper is feeding the animals.",
+  "heard": "The zookeeper is feeding the animals.",
+  "duration": 2.46,
+  "duration_ok": true,
+  "pass": true
+ },
+ "st_0_2": {
+  "intended": "The monkeys like bananas.",
+  "heard": "The monkeys like bananas.",
+  "duration": 2.05,
+  "duration_ok": true,
+  "pass": true
+ },
+ "stq_0": {
+  "intended": "What do the monkeys like?",
+  "heard": "What do the monkeys like?",
+  "duration": 1.67,
+  "duration_ok": true,
+  "pass": true
+ },
+ "sto_0_0": {
+  "intended": "Bananas.",
+  "heard": "Bananas.",
+  "duration": 1.26,
+  "duration_ok": true,
+  "pass": true
+ },
+ "sto_0_1": {
+  "intended": "Fish.",
+  "heard": "Fish.",
+  "duration": 0.73,
+  "duration_ok": true,
+  "pass": true
+ },
+ "st_1_0": {
+  "intended": "Oh no! The baby zebra is lost.",
+  "heard": "Oh no, the baby zebra is lost.",
+  "duration": 2.48,
+  "duration_ok": true,
+  "pass": true
+ },
+ "st_1_1": {
+  "intended": "It cannot find its mum.",
+  "heard": "It cannot find its mum.",
+  "duration": 1.79,
+  "duration_ok": true,
+  "pass": true
+ },
+ "st_1_2": {
+  "intended": "The baby zebra cries and cries.",
+  "heard": "The baby zebra cries and cries.",
+  "duration": 2.28,
+  "duration_ok": true,
+  "pass": true
+ },
+ "stq_1": {
+  "intended": "Who is lost?",
+  "heard": "who is lost.",
+  "duration": 1.35,
+  "duration_ok": true,
+  "pass": true
+ },
+ "sto_1_0": {
+  "intended": "The baby zebra.",
+  "heard": "The baby zebra.",
+  "duration": 1.5,
+  "duration_ok": true,
+  "pass": true
+ },
+ "sto_1_1": {
+  "intended": "The tiger.",
+  "heard": "The Tiger",
+  "duration": 1.24,
+  "duration_ok": true,
+  "pass": true
+ },
+ "sto_1_2": {
+  "intended": "The parrot.",
+  "heard": "The parrot",
+  "duration": 1.2,
+  "duration_ok": true,
+  "pass": true
+ },
+ "st_2_0": {
+  "intended": "The zoo keeper looks for the baby zebra.",
+  "heard": "The zookeeper looks for the baby zebra.",
+  "duration": 2.56,
+  "duration_ok": true,
+  "pass": true
+ },
+ "st_2_1": {
+  "intended": "She looks behind the trees.",
+  "heard": "She looks behind the trees.",
+  "duration": 1.86,
+  "duration_ok": true,
+  "pass": true
+ },
+ "st_2_2": {
+  "intended": "She looks next to the river.",
+  "heard": "She looks next to the river.",
+  "duration": 1.79,
+  "duration_ok": true,
+  "pass": true
+ },
+ "stq_2": {
+  "intended": "Who looks for the baby zebra?",
+  "heard": "Who looks for the baby zebra?",
+  "duration": 1.92,
+  "duration_ok": true,
+  "pass": true
+ },
+ "sto_2_0": {
+  "intended": "The zoo keeper.",
+  "heard": "The Zookeeper",
+  "duration": 1.35,
+  "duration_ok": true,
+  "pass": true
+ },
+ "sto_2_1": {
+  "intended": "The monkey.",
+  "heard": "The Monkey",
+  "duration": 1.15,
+  "duration_ok": true,
+  "pass": true
+ },
+ "sto_2_2": {
+  "intended": "The bear.",
+  "heard": "The Bear",
+  "duration": 1.11,
+  "duration_ok": true,
+  "pass": true
+ },
+ "st_3_0": {
+  "intended": "At last, she finds the mum.",
+  "heard": "At last, she finds the mum.",
+  "duration": 2.03,
+  "duration_ok": true,
+  "pass": true
+ },
+ "st_3_1": {
+  "intended": "The mum is in the grassland.",
+  "heard": "The mum is in the grassland.",
+  "duration": 2.01,
+  "duration_ok": true,
+  "pass": true
+ },
+ "st_3_2": {
+  "intended": "The baby zebra runs to its mum.",
+  "heard": "The baby zebra runs to its mom.",
+  "duration": 2.37,
+  "duration_ok": true,
+  "pass": true
+ },
+ "stq_3": {
+  "intended": "Where is the mum?",
+  "heard": "Where is the mum?",
+  "duration": 1.37,
+  "duration_ok": true,
+  "pass": true
+ },
+ "sto_3_0": {
+  "intended": "In the grassland.",
+  "heard": "in the grassland.",
+  "duration": 1.37,
+  "duration_ok": true,
+  "pass": true
+ },
+ "sto_3_1": {
+  "intended": "In the ocean.",
+  "heard": "in the ocean.",
+  "duration": 1.3,
+  "duration_ok": true,
+  "pass": true
+ },
+ "sto_3_2": {
+  "intended": "In the snow.",
+  "heard": "In the snow.",
+  "duration": 1.28,
+  "duration_ok": true,
+  "pass": true
+ },
+ "st_4_0": {
+  "intended": "The zoo keeper gives them water.",
+  "heard": "The zookeeper gives them water.",
+  "duration": 2.33,
+  "duration_ok": true,
+  "pass": true
+ },
+ "st_4_1": {
+  "intended": "The zebras drink the water.",
+  "heard": "The zebras drink the water.",
+  "duration": 2.03,
+  "duration_ok": true,
+  "pass": true
+ },
+ "st_4_2": {
+  "intended": "They are happy now.",
+  "heard": "They are happy now.",
+  "duration": 1.43,
+  "duration_ok": true,
+  "pass": true
+ },
+ "stq_4": {
+  "intended": "What does the keeper give them?",
+  "heard": "What does the keeper give them?",
+  "duration": 1.86,
+  "duration_ok": true,
+  "pass": true
+ },
+ "sto_4_0": {
+  "intended": "Water.",
+  "heard": "Water.",
+  "duration": 1.11,
+  "duration_ok": true,
+  "pass": true
+ },
+ "sto_4_1": {
+  "intended": "Bananas.",
+  "heard": "Bananas.",
+  "duration": 1.26,
+  "duration_ok": true,
+  "pass": true
+ },
+ "sto_4_2": {
+  "intended": "Fish.",
+  "heard": "Fish.",
+  "duration": 0.73,
+  "duration_ok": true,
+  "pass": true
+ },
+ "st_5_0": {
+  "intended": "Helping animals is good.",
+  "heard": "Helping animals is good.",
+  "duration": 1.9,
+  "duration_ok": true,
+  "pass": true
+ },
+ "st_5_1": {
+  "intended": "The zoo keeper smiles.",
+  "heard": "The Zookeeper smiles.",
+  "duration": 1.77,
+  "duration_ok": true,
+  "pass": true
+ },
+ "st_5_2": {
+  "intended": "The baby zebra is safe with its mum.",
+  "heard": "The baby zebra is safe with its mom.",
+  "duration": 2.52,
+  "duration_ok": true,
+  "pass": true
+ },
+ "stq_5": {
+  "intended": "How is the baby zebra now?",
+  "heard": "How is the baby zebra now?",
+  "duration": 2.07,
+  "duration_ok": true,
+  "pass": true
+ },
+ "sto_5_0": {
+  "intended": "Safe with its mum.",
+  "heard": "Safe with its mum.",
+  "duration": 1.54,
+  "duration_ok": true,
+  "pass": true
+ },
+ "sto_5_1": {
+  "intended": "Lost.",
+  "heard": "Lost.",
+  "duration": 1.13,
+  "duration_ok": true,
+  "pass": true
+ },
+ "sto_5_2": {
+  "intended": "In the river.",
+  "heard": "in the river.",
+  "duration": 1.22,
+  "duration_ok": true,
+  "pass": true
+ },
+ "zo_0_0": {
+  "intended": "Tiger.",
+  "heard": "Tiger",
+  "duration": 1.09,
+  "duration_ok": true,
+  "pass": true
+ },
+ "zo_0_1": {
+  "intended": "Zebra.",
+  "heard": "Zebra",
+  "duration": 1.15,
+  "duration_ok": true,
+  "pass": true
+ },
+ "zo_0_2": {
+  "intended": "Bear.",
+  "heard": "Bear.",
+  "duration": 1.03,
+  "duration_ok": true,
+  "pass": true
+ },
+ "zo_1_0": {
+  "intended": "Monkey.",
+  "heard": "Monkey",
+  "duration": 1.07,
+  "duration_ok": true,
+  "pass": true
+ },
+ "zo_1_1": {
+  "intended": "Hippo.",
+  "heard": "Hippo.",
+  "duration": 1.11,
+  "duration_ok": true,
+  "pass": true
+ },
+ "zo_1_2": {
+  "intended": "Snake.",
+  "heard": "Snake",
+  "duration": 1.13,
+  "duration_ok": true,
+  "pass": true
+ },
+ "zq_2": {
+  "intended": "Emma blank bananas.",
+  "heard": "Emma Blank Bananas",
+  "duration": 1.67,
+  "duration_ok": true,
+  "pass": true
+ },
+ "zo_2_0": {
+  "intended": "Likes.",
+  "heard": "Likes",
+  "duration": 1.15,
+  "duration_ok": true,
+  "pass": true
+ },
+ "zo_2_1": {
+  "intended": "Like.",
+  "heard": "Like",
+  "duration": 1.03,
+  "duration_ok": true,
+  "pass": true
+ },
+ "zo_2_2": {
+  "intended": "Liking.",
+  "heard": "Liking.",
+  "duration": 1.15,
+  "duration_ok": true,
+  "pass": true
+ },
+ "zq_3": {
+  "intended": "The tiger blank like bananas.",
+  "heard": "The tiger blank like bananas.",
+  "duration": 2.07,
+  "duration_ok": true,
+  "pass": true
+ },
+ "zo_3_0": {
+  "intended": "Doesn't.",
+  "heard": "Doesn't.",
+  "duration": 1.07,
+  "duration_ok": true,
+  "pass": true
+ },
+ "zo_3_1": {
+  "intended": "Don't.",
+  "heard": "Don't.",
+  "duration": 1.05,
+  "duration_ok": true,
+  "pass": true
+ },
+ "zq_4": {
+  "intended": "blank Mark like snakes?",
+  "heard": "Blank Mark like snakes.",
+  "duration": 1.77,
+  "duration_ok": true,
+  "pass": true
+ },
+ "zq_5": {
+  "intended": "Yes, he blank.",
+  "heard": "Yes, he blank.",
+  "duration": 1.39,
+  "duration_ok": true,
+  "pass": true
+ },
+ "zq_6": {
+  "intended": "No, she blank.",
+  "heard": "No, she blank.",
+  "duration": 1.43,
+  "duration_ok": true,
+  "pass": true
+ },
+ "zo_6_0": {
+  "intended": "Doesn't.",
+  "heard": "Doesn't.",
+  "duration": 1.07,
+  "duration_ok": true,
+  "pass": true
+ },
+ "zo_6_1": {
+  "intended": "Don't.",
+  "heard": "Don't.",
+  "duration": 1.05,
+  "duration_ok": true,
+  "pass": true
+ },
+ "zo_7_0": {
+  "intended": "Crocodile.",
+  "heard": "Crocodile.",
+  "duration": 1.28,
+  "duration_ok": true,
+  "pass": true
+ },
+ "zo_7_1": {
+  "intended": "Snake.",
+  "heard": "Snake",
+  "duration": 1.13,
+  "duration_ok": true,
+  "pass": true
+ },
+ "zo_7_2": {
+  "intended": "Hippo.",
+  "heard": "Hippo.",
+  "duration": 1.11,
+  "duration_ok": true,
+  "pass": true
+ },
+ "zq_8": {
+  "intended": "Which word has I E?",
+  "heard": "Which word has IE?",
+  "duration": 1.6,
+  "duration_ok": true,
+  "pass": true
+ },
+ "zo_8_0": {
+  "intended": "Pie.",
+  "heard": "Pie.",
+  "duration": 1.3,
+  "duration_ok": true,
+  "pass": true
+ },
+ "zo_8_1": {
+  "intended": "Fly.",
+  "heard": "Fly.",
+  "duration": 1.07,
+  "duration_ok": true,
+  "pass": true
+ },
+ "zo_8_2": {
+  "intended": "Sky.",
+  "heard": "Sky",
+  "duration": 1.09,
+  "duration_ok": true,
+  "pass": true
+ },
+ "zo_9_0": {
+  "intended": "Fly.",
+  "heard": "Fly.",
+  "duration": 1.07,
+  "duration_ok": true,
+  "pass": true
+ },
+ "zo_9_1": {
+  "intended": "Cry.",
+  "heard": "Cry",
+  "duration": 1.05,
+  "duration_ok": true,
+  "pass": true
+ },
+ "zo_9_2": {
+  "intended": "Dry.",
+  "heard": "Dry.",
+  "duration": 1.13,
+  "duration_ok": true,
+  "pass": true
+ },
+ "zq_10": {
+  "intended": "Where do zebras live?",
+  "heard": "Where do zebras live?",
+  "duration": 1.73,
+  "duration_ok": true,
+  "pass": true
+ },
+ "zo_10_0": {
+  "intended": "In the grassland.",
+  "heard": "in the grassland.",
+  "duration": 1.37,
+  "duration_ok": true,
+  "pass": true
+ },
+ "zo_10_1": {
+  "intended": "In the ocean.",
+  "heard": "in the ocean.",
+  "duration": 1.3,
+  "duration_ok": true,
+  "pass": true
+ },
+ "zo_10_2": {
+  "intended": "In the snow.",
+  "heard": "In the snow.",
+  "duration": 1.28,
+  "duration_ok": true,
+  "pass": true
+ },
+ "zq_11": {
+  "intended": "The zoo keeper helps the blank.",
+  "heard": "The Zookeeper helps the blank.",
+  "duration": 2.03,
+  "duration_ok": true,
+  "pass": true
+ },
+ "zo_11_0": {
+  "intended": "Animals.",
+  "heard": "animals.",
+  "duration": 1.18,
+  "duration_ok": true,
+  "pass": true
+ },
+ "zo_11_1": {
+  "intended": "Cars.",
+  "heard": "Cars.",
+  "duration": 1.18,
+  "duration_ok": true,
+  "pass": true
+ },
+ "zo_11_2": {
+  "intended": "Books.",
+  "heard": "Bucks",
+  "duration": 1.2,
+  "duration_ok": true,
+  "pass": true,
+  "adjudicated": "medium hears exact intended; small-model artifact"
+ }
+}

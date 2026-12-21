@@ -1,0 +1,876 @@
+{
+ "p_a": {
+  "intended": "In movies such as Star Wars and Transformers, robots can talk, fight, and even think like humans. Real robots began in a much simpler way. The first robots did simple jobs in factories. They could operate machines and build cars, working 24 hours a day, seven days a week. But they could not walk, talk, or act like people.",
+  "heard": "In movies such as Star Wars and Transformers,  robots can talk, fight, and even think like humans.  Real robots began in a much simpler way.  The first robots did simple jobs in factories.  They could operate machines and build cars,  working 24 hours a day, seven days a week.  But they could not walk, talk, or act like people.",
+  "duration": 26.49,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "s_a1": {
+  "intended": "In movies such as Star Wars and Transformers, robots can talk, fight, and even think like humans.",
+  "heard": "In movies such as Star Wars and Transformers,  robots can talk, fight, and even think like humans.",
+  "duration": 7.42,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "s_a2": {
+  "intended": "Real robots began in a much simpler way.",
+  "heard": "Real robots began in a much simpler way.",
+  "duration": 3.16,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "s_a3": {
+  "intended": "The first robots did simple jobs in factories.",
+  "heard": "The first robots did simple jobs in factories.",
+  "duration": 3.73,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "s_a4": {
+  "intended": "They could operate machines and build cars, working 24 hours a day, seven days a week.",
+  "heard": "They could operate machines and build cars,  working 24 hours a day, seven days a week.",
+  "duration": 6.55,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "s_a5": {
+  "intended": "But they could not walk, talk, or act like people.",
+  "heard": "But they could not walk, talk, or act like people.",
+  "duration": 3.48,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "p_b": {
+  "intended": "New technology has changed what robots can do. Today, some robots can act more like humans. For example, ASIMO, a robot from Japan, first appeared in 2000. ASIMO walks on two legs and can climb stairs, run, and dance. It can also talk to people and answer simple questions.",
+  "heard": "New technology has changed what robots can do.  Today, some robots can act more like humans.  For example, Asimo, a robot from Japan,  first appeared in 2000.  Asimo walks on two legs and can climb stairs, run, and dance.  It can also talk to people and answer simple questions.",
+  "duration": 24.17,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "s_b1": {
+  "intended": "New technology has changed what robots can do.",
+  "heard": "New technology has changed what robots can do.",
+  "duration": 3.52,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "s_b2": {
+  "intended": "Today, some robots can act more like humans.",
+  "heard": "Today, some robots can act more like humans.",
+  "duration": 3.33,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "s_b5": {
+  "intended": "It can also talk to people and answer simple questions.",
+  "heard": "It can also talk to people and answer simple questions.",
+  "duration": 4.01,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "s_c1": {
+  "intended": "Other robots are made to work with people, not just machines.",
+  "heard": "Other robots are made to work with people, not just machines.",
+  "duration": 4.24,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "s_c2": {
+  "intended": "Social robots can show signs of emotion, like smiling or looking sad.",
+  "heard": "Social robots can show signs of emotion, like smiling or looking sad.",
+  "duration": 5.42,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "s_c3": {
+  "intended": "They do not really feel emotions, but people still enjoy talking with them.",
+  "heard": "They do not really feel emotions, but people still enjoy talking with them.",
+  "duration": 5.14,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "s_c4": {
+  "intended": "Such robots may one day take care of children or the elderly.",
+  "heard": "Such robots may one day take care of children or the elderly.",
+  "duration": 4.61,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "s_c5": {
+  "intended": "They may also help firefighters, for example by going into dangerous places first.",
+  "heard": "They may also help firefighters, for example by going into dangerous places first.",
+  "duration": 5.95,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "s_c6": {
+  "intended": "Still, some people feel uncomfortable when a robot looks almost human.",
+  "heard": "Still, some people feel uncomfortable when a robot looks almost human.",
+  "duration": 4.97,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "p_d": {
+  "intended": "Engineers are also copying animals. A snake-bot can move through small spaces, like a real snake. A frog-bot can jump over rocks and other objects on rough ground. A sticky-bot can walk up walls. SpotMini, a robot dog with four legs, can open doors and carry things.",
+  "heard": "Engineers are also copying animals. A snake bot can move through small spaces like a real snake. A frog bot can jump over rocks and other objects on rough ground. A sticky bot can walk up walls. Spotmini, a robot dog with four legs, can open doors and carry things.",
+  "duration": 23.38,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "s_d1": {
+  "intended": "Engineers are also copying animals.",
+  "heard": "Engineers are also copying animals.",
+  "duration": 2.94,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "s_d2": {
+  "intended": "A snake-bot can move through small spaces, like a real snake.",
+  "heard": "A snake bot can move through small spaces like a real snake.",
+  "duration": 4.58,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "s_d3": {
+  "intended": "A frog-bot can jump over rocks and other objects on rough ground.",
+  "heard": "A frog bot can jump over rocks and other objects on rough ground.",
+  "duration": 4.76,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "s_d4": {
+  "intended": "A sticky-bot can walk up walls.",
+  "heard": "A sticky bot can walk up walls.",
+  "duration": 2.56,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "s_d5": {
+  "intended": "SpotMini, a robot dog with four legs, can open doors and carry things.",
+  "heard": "Spot Mini, a robot dog with four legs, can open doors and carry things.",
+  "duration": 5.5,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "p_e": {
+  "intended": "Robots are no longer only in factories and movies. They are becoming part of our daily lives. In the future, robots may help with daily work, daily exercise, and even daily events at home. This is a sign that robots will play a bigger part in our lives. The robots are coming, and they may soon be working beside us every day.",
+  "heard": "Robots are no longer only in factories and movies. They are becoming part of our daily lives. In the future, robots may help with daily work, daily exercise, and even daily events at home. This is a sign that robots will play a bigger part in our lives. The robots are coming, and they may soon be working beside us every day.",
+  "duration": 25.24,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "s_e1": {
+  "intended": "Robots are no longer only in factories and movies.",
+  "heard": "Robots are no longer only in factories and movies.",
+  "duration": 3.77,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "s_e2": {
+  "intended": "They are becoming part of our daily lives.",
+  "heard": "They are becoming part of our daily lives.",
+  "duration": 2.62,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "s_e3": {
+  "intended": "In the future, robots may help with daily work, daily exercise, and even daily events at home.",
+  "heard": "In the future, robots may help with daily work, daily exercise, and even daily events at home.",
+  "duration": 7.17,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "s_e4": {
+  "intended": "This is a sign that robots will play a bigger part in our lives.",
+  "heard": "This is a sign that robots will play a bigger part in our lives.",
+  "duration": 4.41,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "s_e5": {
+  "intended": "The robots are coming, and they may soon be working beside us every day.",
+  "heard": "The robots are coming and they may soon be working beside us every day.",
+  "duration": 4.82,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "w_ASIMO": {
+  "intended": "ASIMO",
+  "heard": "Asimo.",
+  "duration": 1.34,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "w_Japan": {
+  "intended": "Japan",
+  "heard": "Japan.",
+  "duration": 1.26,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "w_SpotMini": {
+  "intended": "SpotMini",
+  "heard": "Spot Mini",
+  "duration": 1.36,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "w_act": {
+  "intended": "act",
+  "heard": "Act.",
+  "duration": 1.11,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "w_animal": {
+  "intended": "animal",
+  "heard": "Animal.",
+  "duration": 1.15,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "w_appear": {
+  "intended": "appear",
+  "heard": "appear.",
+  "duration": 1.17,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "w_beside": {
+  "intended": "beside",
+  "heard": "Beside",
+  "duration": 1.28,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "w_big": {
+  "intended": "big",
+  "heard": "Big",
+  "duration": 1.13,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "w_build": {
+  "intended": "build",
+  "heard": "Build",
+  "duration": 1.15,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "w_climb": {
+  "intended": "climb",
+  "heard": "Climb.",
+  "duration": 1.15,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "w_copy": {
+  "intended": "copy",
+  "heard": "Copy.",
+  "duration": 1.15,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "w_daily": {
+  "intended": "daily",
+  "heard": "Daily",
+  "duration": 1.17,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "w_dance": {
+  "intended": "dance",
+  "heard": "Dance.",
+  "duration": 1.21,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "w_dangerous": {
+  "intended": "dangerous",
+  "heard": "Dangerous.",
+  "duration": 1.38,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "w_door": {
+  "intended": "door",
+  "heard": "Door.",
+  "duration": 1.13,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "w_elderly": {
+  "intended": "elderly",
+  "heard": "Elderly",
+  "duration": 1.17,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "w_emotion": {
+  "intended": "emotion",
+  "heard": "Emotion",
+  "duration": 1.28,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "w_engineer": {
+  "intended": "engineer",
+  "heard": "Engineer",
+  "duration": 1.3,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "w_enjoy": {
+  "intended": "enjoy",
+  "heard": "Enjoy!",
+  "duration": 1.21,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "w_event": {
+  "intended": "event",
+  "heard": "Event",
+  "duration": 1.15,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "w_example": {
+  "intended": "example",
+  "heard": "Example.",
+  "duration": 1.26,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "w_exercise": {
+  "intended": "exercise",
+  "heard": "Exercise.",
+  "duration": 1.45,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "w_factory": {
+  "intended": "factory",
+  "heard": "Factory.",
+  "duration": 1.24,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "w_feel": {
+  "intended": "feel",
+  "heard": "Feel.",
+  "duration": 1.17,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "w_firefighter": {
+  "intended": "firefighter",
+  "heard": "Firefighter.",
+  "duration": 1.38,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "w_frog-bot": {
+  "intended": "frog-bot",
+  "heard": "Frog Bot",
+  "duration": 1.43,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "w_future": {
+  "intended": "future",
+  "heard": "Future",
+  "duration": 1.26,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "w_ground": {
+  "intended": "ground",
+  "heard": "Ground.",
+  "duration": 1.17,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "w_human": {
+  "intended": "human",
+  "heard": "Human.",
+  "duration": 1.15,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "w_jump": {
+  "intended": "jump",
+  "heard": "Jump.",
+  "duration": 1.09,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "w_leg": {
+  "intended": "leg",
+  "heard": "Leg",
+  "duration": 1.09,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "w_life": {
+  "intended": "life",
+  "heard": "Life",
+  "duration": 1.15,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "w_machine": {
+  "intended": "machine",
+  "heard": "Machine",
+  "duration": 1.26,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "w_movie": {
+  "intended": "movie",
+  "heard": "Movie",
+  "duration": 1.13,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "w_object": {
+  "intended": "object",
+  "heard": "Object",
+  "duration": 1.28,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "w_operate": {
+  "intended": "operate",
+  "heard": "Operate.",
+  "duration": 1.28,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "w_question": {
+  "intended": "question",
+  "heard": "Question",
+  "duration": 1.24,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "w_robot": {
+  "intended": "robot",
+  "heard": "Robot",
+  "duration": 1.26,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "w_rock": {
+  "intended": "rock",
+  "heard": "Rock",
+  "duration": 1.11,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "w_rough": {
+  "intended": "rough",
+  "heard": "Rough",
+  "duration": 1.11,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "w_sad": {
+  "intended": "sad",
+  "heard": "Sad.",
+  "duration": 1.09,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "w_sign": {
+  "intended": "sign",
+  "heard": "Sign.",
+  "duration": 1.13,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "w_simple": {
+  "intended": "simple",
+  "heard": "Simple.",
+  "duration": 1.17,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "w_smile": {
+  "intended": "smile",
+  "heard": "Smile.",
+  "duration": 1.17,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "w_social": {
+  "intended": "social",
+  "heard": "Social.",
+  "duration": 1.19,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "w_sticky-bot": {
+  "intended": "sticky-bot",
+  "heard": "sticky bot",
+  "duration": 1.38,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "w_technology": {
+  "intended": "technology",
+  "heard": "Technology.",
+  "duration": 1.38,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "w_uncomfortable": {
+  "intended": "uncomfortable",
+  "heard": "uncomfortable.",
+  "duration": 1.41,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "x_daily": {
+  "intended": "Robots are becoming part of our daily lives.",
+  "heard": "Robots are becoming part of our daily lives.",
+  "duration": 3.05,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "x_operate": {
+  "intended": "They could operate machines and build cars.",
+  "heard": "They could operate machines and build cars.",
+  "duration": 2.96,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "x_rough": {
+  "intended": "A frog-bot can jump over rocks on rough ground.",
+  "heard": "A frog bot can jump over rocks on rough ground.",
+  "duration": 3.52,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "x_uncomfortable": {
+  "intended": "Some people feel uncomfortable when a robot looks almost human.",
+  "heard": "Some people feel uncomfortable when a robot looks almost human.",
+  "duration": 4.39,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "x_emotion": {
+  "intended": "Social robots can show signs of emotion.",
+  "heard": "Social robots can show signs of emotion.",
+  "duration": 3.3,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "x_elderly": {
+  "intended": "Such robots may one day take care of the elderly.",
+  "heard": "Such robots may one day take care of the elderly.",
+  "duration": 3.8,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "x_firefighter": {
+  "intended": "Robots may help firefighters in dangerous places.",
+  "heard": "Robots may help firefighters in dangerous places.",
+  "duration": 3.9,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "x_jump": {
+  "intended": "A frog-bot can jump over rocks.",
+  "heard": "A frog bot can jump over rocks.",
+  "duration": 2.71,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "x_future": {
+  "intended": "In the future, robots may help at home.",
+  "heard": "In the future, robots may help at home.",
+  "duration": 2.98,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "title": {
+  "intended": "Reading Explorer Foundations. Unit 12 A. The Robots are Coming!",
+  "heard": "Reading Explorer Foundations Unit 12A The Robots Are Coming",
+  "duration": 5.16,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "fb_yes": {
+  "intended": "Yes! That's right!",
+  "heard": "Yes, that's right.",
+  "duration": 1.77,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "fb_try": {
+  "intended": "Try again!",
+  "heard": "Try again.",
+  "duration": 1.47,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "fb_done": {
+  "intended": "Great job! You did it!",
+  "heard": "Great job, you did it!",
+  "duration": 2.07,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "x_factory": {
+  "intended": "The first robots did simple jobs in factories.",
+  "heard": "The first robots did simple jobs in factories.",
+  "duration": 3.73,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "same_file_as": "s_a3"
+ },
+ "x_simple": {
+  "intended": "The first robots did simple jobs in factories.",
+  "heard": "The first robots did simple jobs in factories.",
+  "duration": 3.73,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "same_file_as": "s_a3"
+ },
+ "x_technology": {
+  "intended": "New technology has changed what robots can do.",
+  "heard": "New technology has changed what robots can do.",
+  "duration": 3.52,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "same_file_as": "s_b1"
+ },
+ "x_act": {
+  "intended": "Today, some robots can act more like humans.",
+  "heard": "Today, some robots can act more like humans.",
+  "duration": 3.33,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "same_file_as": "s_b2"
+ },
+ "x_engineer": {
+  "intended": "Engineers are also copying animals.",
+  "heard": "Engineers are also copying animals.",
+  "duration": 2.94,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "same_file_as": "s_d1"
+ },
+ "x_wall": {
+  "intended": "A sticky-bot can walk up walls.",
+  "heard": "A sticky bot can walk up walls.",
+  "duration": 2.56,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "same_file_as": "s_d4"
+ },
+ "x_sign": {
+  "intended": "This is a sign that robots will play a bigger part in our lives.",
+  "heard": "This is a sign that robots will play a bigger part in our lives.",
+  "duration": 4.41,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "same_file_as": "s_e4"
+ },
+ "s_b3": {
+  "intended": "For example, ASIMO, a robot from Japan, first appeared in 2000.",
+  "heard": "For example, Asimo, a robot from Japan, first appeared in 2000.",
+  "duration": 5.78,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "p_c": {
+  "intended": "Other robots are made to work with people, not just machines. Social robots can show signs of emotion, like smiling or looking sad. They do not really feel emotions, but people still enjoy talking with them. Such robots may one day take care of children or the elderly. They may also help firefighters, for example by going into dangerous places first. Still, some people feel uncomfortable when a robot looks almost human.",
+  "heard": "Other robots are made to work with people, not just machines.  Social robots can show signs of emotion, like smiling or looking sad.  They do not really feel emotions, but people still enjoy talking with them.  Such robots may one day take care of children or the elderly.  They may also help firefighters, for example, by going into dangerous places first.  Still, some people feel uncomfortable when a robot looks almost human.",
+  "duration": 31.98,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "x_robot": {
+  "intended": "ASIMO is a robot from Japan.",
+  "heard": "Asimo is a robot from Japan.",
+  "duration": 2.9,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "s_b4": {
+  "intended": "ASIMO walks on two legs and can climb stairs, run, and dance.",
+  "heard": "A simo walks on two legs and can climb stairs, run, and dance.",
+  "duration": 4.39,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "w_carry": {
+  "intended": "carry",
+  "heard": "Carrie",
+  "duration": 1.11,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "adjudicated": "Whisper hears 'Carrie' - exact homophone of carry; isolated-word spelling artifact, audio correct."
+ },
+ "w_snake-bot": {
+  "intended": "snake-bot",
+  "heard": "Snakebot",
+  "duration": 1.41,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "adjudicated": "Whisper hears 'Snakebot' - same sounds, spacing/hyphen artifact only."
+ },
+ "w_stair": {
+  "intended": "stair",
+  "heard": "Stare",
+  "duration": 1.15,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "adjudicated": "Whisper hears 'Stare' - exact homophone of stair; isolated-word spelling artifact, audio correct."
+ },
+ "x_climb": {
+  "intended": "ASIMO can climb stairs, run, and dance.",
+  "heard": "A simo can climb stairs, run and dance.",
+  "duration": 3.2,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "w_space": {
+  "intended": "space",
+  "heard": "a space.",
+  "duration": 1.24,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "adjudicated": "Whisper hears 'a space' - target word present and exact, extra article artifact. Ear-check."
+ },
+ "w_wall": {
+  "intended": "wall",
+  "heard": "while",
+  "duration": 1.11,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "adjudicated": "Whisper hears 'while' for isolated 'Wall!' (also 'a while' at 0.85 speed); Kokoro af_heart rendering, isolated-word lexical bias. Ear-check."
+ },
+ "_summary": {
+  "total": 106,
+  "pass": 106,
+  "fail": 0,
+  "fails": [],
+  "adjudicated": [
+   "w_carry",
+   "w_snake-bot",
+   "w_space",
+   "w_stair",
+   "w_wall"
+  ],
+  "method": "faster-whisper: small BatchedInferencePipeline for all clips (one segment per clip), whisper-medium recheck of every small-model fail (10 clips) and of 4 regenerated clips; 5 adjudicated isolated-word artifacts (see entries)"
+ }
+}

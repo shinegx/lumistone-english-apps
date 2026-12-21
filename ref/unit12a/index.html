@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Reading Explorer Foundations · Unit 12A — The Robots are Coming!</title>
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:-apple-system,'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif;background:#fdf6ec;color:#33302b}
+header{background:linear-gradient(135deg,#f2c48d,#e8875a);color:#4a2c14;padding:18px 16px 12px;text-align:center;position:relative}
+header h1{margin:0;font-size:20px;padding:0 44px}header p{margin:4px 0 0;font-size:14px}
+.logo{position:absolute;top:10px;right:12px;width:46px;height:46px}
+.stars{font-size:15px;font-weight:700;margin-top:6px}
+nav{display:flex;flex-wrap:wrap;gap:6px;justify-content:center;padding:10px;background:#fff;position:sticky;top:0;z-index:5;box-shadow:0 1px 6px rgba(0,0,0,.08)}
+nav button{border:2px solid #c96f2e;background:#fdf0e2;border-radius:999px;padding:7px 12px;font-size:14px;cursor:pointer}
+nav button.on{background:#c96f2e;color:#fff;font-weight:700}
+main{max-width:760px;margin:0 auto;padding:14px}
+section.mode{display:none}section.mode.on{display:block}
+.card,.para{background:#fff;border-radius:16px;padding:16px;margin:12px 0;box-shadow:0 2px 10px rgba(0,0,0,.06)}
+.para-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:8px}
+.para-tag{background:#c96f2e;color:#fff;border-radius:8px;padding:3px 10px;font-weight:700;font-size:13px}
+.play-para,.speak,.act{background:#c96f2e;color:#fff;border:0;border-radius:999px;padding:8px 14px;font-size:14px;cursor:pointer}
+.speak{padding:6px 12px;font-size:13px;margin-top:6px}
+.ptext{font-size:18px;line-height:1.75}
+.sent{cursor:pointer;border-radius:6px;padding:1px 2px}.sent:hover{background:#fff3cd}.sent.playing{background:#d3f9d8}
+button.w{background:#ffe9a8;border:0;border-bottom:2px solid #ffb703;border-radius:4px;font:inherit;cursor:pointer;padding:0 3px;color:#7a4a00}
+.check{margin-top:12px;border-top:1px dashed #ddd;padding-top:10px}
+.q{font-weight:700;margin:14px 0 8px;font-size:16px}
+.opt{display:block;width:100%;text-align:left;background:#fdf6ec;border:2px solid #e8b06a;border-radius:12px;padding:11px 13px;margin:6px 0;font-size:16px;cursor:pointer}
+.opt.right{background:#d3f9d8;border-color:#2b8a3e}.opt.wrong{background:#ffe3e3;border-color:#e63946}
+.fb{font-weight:700;margin-top:6px;min-height:20px}
+.wordgrid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.wcard{background:#fff;border:2px solid #f0d3ae;border-radius:14px;padding:12px}
+.wcard b{font-size:18px}.gloss{font-size:14px;margin:4px 0}.fam{font-size:12px;color:#666}.ex{font-size:13px;color:#555;margin-top:4px}
+.chip{display:inline-block;background:#e7f5ff;border:2px solid #4dabf7;border-radius:999px;padding:8px 13px;margin:4px;font-size:15px;cursor:pointer}
+.chip.used{opacity:.35;pointer-events:none}.chip.sel{background:#4dabf7;color:#fff}
+.slot{min-height:44px;border:2px dashed #e8b06a;border-radius:12px;padding:8px;margin:8px 0;font-size:16px;background:#fffdf7}
+.tier{background:#fff;border-left:5px solid #e8875a;border-radius:10px;padding:10px 14px;margin:10px 0}
+.tier p{margin:4px 0;font-size:15px}
+.info{width:100%;height:auto;background:#fffdf7;border-radius:12px}
+#popup{position:fixed;left:50%;bottom:18px;transform:translateX(-50%);background:#fff;border:2px solid #e8875a;border-radius:16px;padding:14px 18px;box-shadow:0 8px 30px rgba(0,0,0,.2);display:none;z-index:50;max-width:92vw}
+#popup b{font-size:20px}#popup .close{float:right;border:0;background:none;font-size:18px;cursor:pointer}
+footer{text-align:center;padding:22px 10px 30px;color:#8a6d4b;font-size:14px}
+.timer{font-weight:800;color:#c0392b;font-size:18px}
+h2{font-size:20px}h3{font-size:17px;margin-top:22px}
+
+/* ===== Bright redesign (style only) ===== */
+body{ background:
+    radial-gradient(420px 300px at 110% -60px, rgba(255,201,60,.55), rgba(255,201,60,0) 70%),
+    radial-gradient(380px 280px at -80px 320px, rgba(78,168,255,.35), rgba(78,168,255,0) 70%),
+    radial-gradient(360px 260px at 115% 720px, rgba(255,107,107,.28), rgba(255,107,107,0) 70%),
+    linear-gradient(180deg,#FFF3D6 0%,#FFF9EE 45%,#FFF6E3 100%); color:#12315E; }
+header h1{color:#0B2A5B; font-weight:900;}
+nav{background:rgba(255,249,238,.96); box-shadow:0 4px 0 rgba(255,201,60,.45), 0 10px 22px rgba(18,49,94,.12);}
+nav button{border-color:#FFC93C; background:#FFFDF7; color:#12315E; font-weight:700;}
+nav button.on{background:linear-gradient(180deg,#FFC93C,#FFB703); color:#0B2A5B;}
+.card,.para,.food{border:3px solid #FFE1A8; box-shadow:0 6px 0 rgba(255,201,60,.45), 0 14px 28px rgba(18,49,94,.12);}
+.para:nth-of-type(even){border-color:#BDEBFF; box-shadow:0 6px 0 rgba(78,168,255,.4), 0 14px 28px rgba(18,49,94,.12);}
+.wcard{border:3px solid #FFD9E8; box-shadow:0 5px 0 rgba(255,107,107,.35);}
+.wcard .pos,.wcard .fam,.wcard .ex,.hint{color:#4A6390;}
+.opt{border-color:#FFC93C; background:#FFFDF7; color:#12315E;}
+.chip{background:#D6EBFF; border-color:#4EA8FF; color:#0B2A5B; font-weight:700;}
+.built{border-color:#FFC93C; background:#FFF9EE;}
+.speak,.play-para{box-shadow:0 4px 0 rgba(18,49,94,.35);}
+footer,.built-by,.final{color:#4A6390;}
+</style><noscript><style>#diag{display:none}section.mode{display:block}</style></noscript></head><body>
+<header><svg class="logo" viewBox="0 0 100 100" aria-label="小光石"><polygon points="50,6 88,38 50,94 12,38" fill="#f5a623"/><polygon points="50,6 88,38 50,38" fill="#ffd98a"/><polygon points="50,6 50,38 12,38" fill="#f7c65c"/><circle cx="41" cy="52" r="3.4" fill="#5b3a00"/><circle cx="59" cy="52" r="3.4" fill="#5b3a00"/><path d="M42 63 Q50 70 58 63" stroke="#5b3a00" stroke-width="3" fill="none" stroke-linecap="round"/><circle cx="34" cy="60" r="4" fill="#ffb3a0" opacity=".8"/><circle cx="66" cy="60" r="4" fill="#ffb3a0" opacity=".8"/></svg><h1>🤖 The Robots are Coming!</h1>
+<p>Reading Explorer Foundations · Unit 12A · Technology</p><p>LumiStone 光石语言学苑</p>
+<div class="stars">⭐ <span id="starCount">0</span> / 75</div>
+<button class="speak" data-audio="title">🔊 听标题</button></header>
+<div id="diag" style="background:#fff3cd;color:#7a4a00;text-align:center;padding:8px;font-size:14px">正在加载训练程序…如果长时间停在这里，请截图发给老师。</div>
+<nav id="nav">
+<button class="on" onclick="showMode('m-read',this)">课文精读</button>
+<button onclick="showMode('m-vocab',this)">词汇工坊</button>
+<button onclick="showMode('m-rebuild',this)">拆句训练</button>
+<button onclick="showMode('m-comp',this)">阅读理解</button>
+<button onclick="showMode('m-skill',this)">技能攻略</button>
+<button onclick="showMode('m-check',this)">分层自查</button>
+</nav>
+<main>
+<section class="mode on" id="m-read"><h2>课文精读</h2>
+<p>点句子听朗读，点黄色生词看意思，每段听完做一道主旨题。</p>
+<div class="card"><b>读前想一想</b><p>电影里的机器人能说话、能思考；真实世界的机器人呢？本课从工厂机器人讲到会爬楼梯的 ASIMO、社交机器人和模仿动物的机器人。</p><p class="fam">注：课文为多源重构版（按课本事实重写），非逐字原文；生词、句型与事实与课本一致。</p></div>
+<div class="para"><div class="para-head"><span class="para-tag">Paragraph A</span>
+<button class="play-para" data-audio="p_a">▶ 整段跟读</button></div>
+<p class="ptext"><span class="sent" data-audio="s_a1">In <button class="w" data-lemma="movie" data-gloss="n. 电影" data-fam="in movies 在电影里">movies</button> such as Star Wars and Transformers, <button class="w" data-lemma="robot" data-gloss="n. 机器人" data-fam="robots can talk 机器人能说话">robots</button> can talk, fight, and even think like <button class="w" data-lemma="human" data-gloss="n. 人类" data-fam="like humans 像人类一样">humans.</button></span> <span class="sent" data-audio="s_a2">Real <button class="w" data-lemma="robot" data-gloss="n. 机器人" data-fam="robots can talk 机器人能说话">robots</button> began in a much <button class="w" data-lemma="simple" data-gloss="adj. 简单的" data-fam="a much simpler way 简单得多的方式">simpler</button> way.</span> <span class="sent" data-audio="s_a3">The first <button class="w" data-lemma="robot" data-gloss="n. 机器人" data-fam="robots can talk 机器人能说话">robots</button> did <button class="w" data-lemma="simple" data-gloss="adj. 简单的" data-fam="simple jobs 简单的工作">simple</button> jobs in <button class="w" data-lemma="factory" data-gloss="n. 工厂" data-fam="in factories 在工厂里">factories.</button></span> <span class="sent" data-audio="s_a4">They could <button class="w" data-lemma="operate" data-gloss="v. 操作；操控" data-fam="operate machines 操作机器">operate</button> <button class="w" data-lemma="machine" data-gloss="n. 机器" data-fam="operate machines 操作机器">machines</button> and <button class="w" data-lemma="build" data-gloss="v. 建造；制造" data-fam="build cars 制造汽车">build</button> cars, working 24 hours a day, seven days a week.</span> <span class="sent" data-audio="s_a5">But they could not walk, talk, or <button class="w" data-lemma="act" data-gloss="v. 行动；表现" data-fam="act like people 像人一样行动">act</button> like people.</span></p><div class="check" data-check="A"></div></div><div class="para"><div class="para-head"><span class="para-tag">Paragraph B</span>
+<button class="play-para" data-audio="p_b">▶ 整段跟读</button></div>
+<p class="ptext"><span class="sent" data-audio="s_b1">New <button class="w" data-lemma="technology" data-gloss="n. 科技；技术" data-fam="new technology 新科技">technology</button> has changed what <button class="w" data-lemma="robot" data-gloss="n. 机器人" data-fam="robots can talk 机器人能说话">robots</button> can do.</span> <span class="sent" data-audio="s_b2">Today, some <button class="w" data-lemma="robot" data-gloss="n. 机器人" data-fam="robots can talk 机器人能说话">robots</button> can <button class="w" data-lemma="act" data-gloss="v. 行动；表现" data-fam="act like people 像人一样行动">act</button> more like <button class="w" data-lemma="human" data-gloss="n. 人类" data-fam="like humans 像人类一样">humans.</button></span> <span class="sent" data-audio="s_b3">For <button class="w" data-lemma="example" data-gloss="n. 例子" data-fam="for example 例如">example,</button> <button class="w" data-lemma="ASIMO" data-gloss="n. 阿西莫（日本本田机器人）" data-fam="a robot from Japan 来自日本的机器人">ASIMO,</button> a robot from <button class="w" data-lemma="Japan" data-gloss="n. 日本" data-fam="a robot from Japan 来自日本的机器人">Japan,</button> first <button class="w" data-lemma="appear" data-gloss="v. 出现" data-fam="first appeared in 2000 2000年首次出现">appeared</button> in 2000.</span> <span class="sent" data-audio="s_b4"><button class="w" data-lemma="ASIMO" data-gloss="n. 阿西莫（日本本田机器人）" data-fam="a robot from Japan 来自日本的机器人">ASIMO</button> walks on two <button class="w" data-lemma="leg" data-gloss="n. 腿" data-fam="walks on two legs 用两条腿走路">legs</button> and can <button class="w" data-lemma="climb" data-gloss="v. 爬；攀登" data-fam="climb stairs 爬楼梯">climb</button> <button class="w" data-lemma="stair" data-gloss="n. 楼梯" data-fam="climb stairs 爬楼梯">stairs,</button> run, and <button class="w" data-lemma="dance" data-gloss="v. 跳舞" data-fam="run, and dance 奔跑和跳舞">dance.</button></span> <span class="sent" data-audio="s_b5">It can also talk to people and answer <button class="w" data-lemma="simple" data-gloss="adj. 简单的" data-fam="simple jobs 简单的工作">simple</button> <button class="w" data-lemma="question" data-gloss="n. 问题" data-fam="answer simple questions 回答简单问题">questions.</button></span></p><div class="check" data-check="B"></div></div><div class="para"><div class="para-head"><span class="para-tag">Paragraph C</span>
+<button class="play-para" data-audio="p_c">▶ 整段跟读</button></div>
+<p class="ptext"><span class="sent" data-audio="s_c1">Other <button class="w" data-lemma="robot" data-gloss="n. 机器人" data-fam="robots can talk 机器人能说话">robots</button> are made to work with people, not just <button class="w" data-lemma="machine" data-gloss="n. 机器" data-fam="operate machines 操作机器">machines.</button></span> <span class="sent" data-audio="s_c2"><button class="w" data-lemma="social" data-gloss="adj. 社交的" data-fam="social robots 社交机器人">Social</button> <button class="w" data-lemma="robot" data-gloss="n. 机器人" data-fam="robots can talk 机器人能说话">robots</button> can show <button class="w" data-lemma="sign" data-gloss="n. 迹象；标志" data-fam="signs of emotion 情绪的迹象">signs</button> of <button class="w" data-lemma="emotion" data-gloss="n. 情绪；情感" data-fam="signs of emotion 情绪的迹象">emotion,</button> like <button class="w" data-lemma="smile" data-gloss="v. 微笑" data-fam="like smiling 比如微笑">smiling</button> or looking <button class="w" data-lemma="sad" data-gloss="adj. 难过的" data-fam="looking sad 看起来难过">sad.</button></span> <span class="sent" data-audio="s_c3">They do not really <button class="w" data-lemma="feel" data-gloss="v. 感觉；感受" data-fam="feel emotions 感受情绪；feel uncomfortable 感到不舒服">feel</button> <button class="w" data-lemma="emotion" data-gloss="n. 情绪；情感" data-fam="feel emotions 感受情绪">emotions,</button> but people still <button class="w" data-lemma="enjoy" data-gloss="v. 喜欢；享受" data-fam="enjoy talking with them 喜欢和它们聊天">enjoy</button> talking with them.</span> <span class="sent" data-audio="s_c4">Such <button class="w" data-lemma="robot" data-gloss="n. 机器人" data-fam="robots can talk 机器人能说话">robots</button> may one day take care of children or the <button class="w" data-lemma="elderly" data-gloss="adj./n. 老年的；老年人" data-fam="the elderly 老年人">elderly.</button></span> <span class="sent" data-audio="s_c5">They may also help <button class="w" data-lemma="firefighter" data-gloss="n. 消防员" data-fam="help firefighters 帮助消防员">firefighters,</button> for <button class="w" data-lemma="example" data-gloss="n. 例子" data-fam="for example 例如">example</button> by going into <button class="w" data-lemma="dangerous" data-gloss="adj. 危险的" data-fam="dangerous places 危险的地方">dangerous</button> places first.</span> <span class="sent" data-audio="s_c6">Still, some people <button class="w" data-lemma="feel" data-gloss="v. 感觉；感受" data-fam="feel emotions 感受情绪；feel uncomfortable 感到不舒服">feel</button> <button class="w" data-lemma="uncomfortable" data-gloss="adj. 不舒服的；不自在的" data-fam="feel uncomfortable 感到不自在">uncomfortable</button> when a robot looks almost human.</span></p><div class="check" data-check="C"></div></div><div class="para"><div class="para-head"><span class="para-tag">Paragraph D</span>
+<button class="play-para" data-audio="p_d">▶ 整段跟读</button></div>
+<p class="ptext"><span class="sent" data-audio="s_d1"><button class="w" data-lemma="engineer" data-gloss="n. 工程师" data-fam="engineers are copying animals 工程师在模仿动物">Engineers</button> are also <button class="w" data-lemma="copy" data-gloss="v. 模仿；复制" data-fam="copying animals 模仿动物">copying</button> <button class="w" data-lemma="animal" data-gloss="n. 动物" data-fam="copying animals 模仿动物">animals.</button></span> <span class="sent" data-audio="s_d2">A <button class="w" data-lemma="snake-bot" data-gloss="n. 蛇形机器人" data-fam="like a real snake 像真蛇一样">snake-bot</button> can move through small <button class="w" data-lemma="space" data-gloss="n. 空间；空隙" data-fam="small spaces 狭小的空间">spaces,</button> like a real snake.</span> <span class="sent" data-audio="s_d3">A <button class="w" data-lemma="frog-bot" data-gloss="n. 青蛙机器人" data-fam="jump over rocks 跳过岩石">frog-bot</button> can <button class="w" data-lemma="jump" data-gloss="v. 跳" data-fam="jump over rocks 跳过岩石">jump</button> over <button class="w" data-lemma="rock" data-gloss="n. 岩石；石头" data-fam="jump over rocks 跳过岩石">rocks</button> and other <button class="w" data-lemma="object" data-gloss="n. 物体；东西" data-fam="other objects 其他物体">objects</button> on <button class="w" data-lemma="rough" data-gloss="adj. 粗糙的；不平的" data-fam="rough ground 不平的地面">rough</button> <button class="w" data-lemma="ground" data-gloss="n. 地面" data-fam="on rough ground 在不平的地面上">ground.</button></span> <span class="sent" data-audio="s_d4">A <button class="w" data-lemma="sticky-bot" data-gloss="n. 黏性机器人（能爬墙）" data-fam="walk up walls 爬上墙">sticky-bot</button> can walk up <button class="w" data-lemma="wall" data-gloss="n. 墙" data-fam="walk up walls 爬上墙">walls.</button></span> <span class="sent" data-audio="s_d5"><button class="w" data-lemma="SpotMini" data-gloss="n. SpotMini 机器狗" data-fam="a robot dog with four legs 四条腿的机器狗">SpotMini,</button> a robot dog with four <button class="w" data-lemma="leg" data-gloss="n. 腿" data-fam="walks on two legs 用两条腿走路">legs,</button> can open <button class="w" data-lemma="door" data-gloss="n. 门" data-fam="open doors 开门">doors</button> and <button class="w" data-lemma="carry" data-gloss="v. 搬运；携带" data-fam="carry things 搬东西">carry</button> things.</span></p><div class="check" data-check="D"></div></div><div class="para"><div class="para-head"><span class="para-tag">Paragraph E</span>
+<button class="play-para" data-audio="p_e">▶ 整段跟读</button></div>
+<p class="ptext"><span class="sent" data-audio="s_e1"><button class="w" data-lemma="robot" data-gloss="n. 机器人" data-fam="robots can talk 机器人能说话">Robots</button> are no longer only in <button class="w" data-lemma="factory" data-gloss="n. 工厂" data-fam="in factories 在工厂里">factories</button> and <button class="w" data-lemma="movie" data-gloss="n. 电影" data-fam="in movies 在电影里">movies.</button></span> <span class="sent" data-audio="s_e2">They are becoming part of our <button class="w" data-lemma="daily" data-gloss="adj. 每日的；日常的" data-fam="daily lives 日常生活；daily work 日常工作">daily</button> <button class="w" data-lemma="life" data-gloss="n. 生活" data-fam="daily lives 日常生活（life 的复数 lives）">lives.</button></span> <span class="sent" data-audio="s_e3">In the <button class="w" data-lemma="future" data-gloss="n. 未来" data-fam="in the future 在未来">future,</button> <button class="w" data-lemma="robot" data-gloss="n. 机器人" data-fam="robots can talk 机器人能说话">robots</button> may help with <button class="w" data-lemma="daily" data-gloss="adj. 每日的；日常的" data-fam="daily lives 日常生活；daily work 日常工作">daily</button> work, <button class="w" data-lemma="daily" data-gloss="adj. 每日的；日常的" data-fam="daily lives 日常生活；daily work 日常工作">daily</button> <button class="w" data-lemma="exercise" data-gloss="n. 锻炼；运动" data-fam="daily exercise 每日锻炼">exercise,</button> and even <button class="w" data-lemma="daily" data-gloss="adj. 每日的；日常的" data-fam="daily lives 日常生活；daily work 日常工作">daily</button> <button class="w" data-lemma="event" data-gloss="n. 事件；活动" data-fam="daily events 日常活动">events</button> at home.</span> <span class="sent" data-audio="s_e4">This is a <button class="w" data-lemma="sign" data-gloss="n. 迹象；标志" data-fam="a sign that … ……的迹象">sign</button> that <button class="w" data-lemma="robot" data-gloss="n. 机器人" data-fam="robots can talk 机器人能说话">robots</button> will play a <button class="w" data-lemma="big" data-gloss="adj. 大的" data-fam="a bigger part 更重要的角色">bigger</button> part in our <button class="w" data-lemma="life" data-gloss="n. 生活" data-fam="daily lives 日常生活（life 的复数 lives）">lives.</button></span> <span class="sent" data-audio="s_e5">The <button class="w" data-lemma="robot" data-gloss="n. 机器人" data-fam="robots can talk 机器人能说话">robots</button> are coming, and they may soon be working <button class="w" data-lemma="beside" data-gloss="prep. 在……旁边" data-fam="working beside us 在我们身边工作">beside</button> us every day.</span></p><div class="check" data-check="E"></div></div></section>
+
+<section class="mode" id="m-vocab"><h2>词汇工坊</h2><h3>生词卡片</h3>
+<div class="wordgrid"><div class="wcard"><b>act</b><div class="gloss">v. 行动；表现</div><div class="fam">act like humans 像人类一样行动</div><div class="ex">Today, some robots can act more like humans.</div><button class="speak" data-audio="w_act">🔊 单词</button> <button class="speak" data-audio="x_act">🔊 例句</button></div><div class="wcard"><b>daily</b><div class="gloss">adj. 每日的；日常的</div><div class="fam">daily life / work / exercise / events</div><div class="ex">Robots are becoming part of our daily lives.</div><button class="speak" data-audio="w_daily">🔊 单词</button> <button class="speak" data-audio="x_daily">🔊 例句</button></div><div class="wcard"><b>factory</b><div class="gloss">n. 工厂</div><div class="fam">in factories 在工厂里</div><div class="ex">The first robots did simple jobs in factories.</div><button class="speak" data-audio="w_factory">🔊 单词</button> <button class="speak" data-audio="x_factory">🔊 例句</button></div><div class="wcard"><b>operate</b><div class="gloss">v. 操作；操控</div><div class="fam">operate machines 操作机器</div><div class="ex">They could operate machines and build cars.</div><button class="speak" data-audio="w_operate">🔊 单词</button> <button class="speak" data-audio="x_operate">🔊 例句</button></div><div class="wcard"><b>rough</b><div class="gloss">adj. 粗糙的；不平的</div><div class="fam">rough ground 不平的地面</div><div class="ex">A frog-bot can jump over rocks on rough ground.</div><button class="speak" data-audio="w_rough">🔊 单词</button> <button class="speak" data-audio="x_rough">🔊 例句</button></div><div class="wcard"><b>sign</b><div class="gloss">n. 迹象；标志</div><div class="fam">signs of emotion 情绪的迹象</div><div class="ex">This is a sign that robots will play a bigger part in our lives.</div><button class="speak" data-audio="w_sign">🔊 单词</button> <button class="speak" data-audio="x_sign">🔊 例句</button></div><div class="wcard"><b>simple</b><div class="gloss">adj. 简单的</div><div class="fam">simple jobs 简单的工作</div><div class="ex">The first robots did simple jobs in factories.</div><button class="speak" data-audio="w_simple">🔊 单词</button> <button class="speak" data-audio="x_simple">🔊 例句</button></div><div class="wcard"><b>uncomfortable</b><div class="gloss">adj. 不舒服的；不自在的</div><div class="fam">feel uncomfortable 感到不自在</div><div class="ex">Some people feel uncomfortable when a robot looks almost human.</div><button class="speak" data-audio="w_uncomfortable">🔊 单词</button> <button class="speak" data-audio="x_uncomfortable">🔊 例句</button></div><div class="wcard"><b>robot</b><div class="gloss">n. 机器人</div><div class="fam">a robot from Japan 来自日本的机器人</div><div class="ex">ASIMO is a robot from Japan.</div><button class="speak" data-audio="w_robot">🔊 单词</button> <button class="speak" data-audio="x_robot">🔊 例句</button></div><div class="wcard"><b>technology</b><div class="gloss">n. 科技；技术</div><div class="fam">new technology 新科技</div><div class="ex">New technology has changed what robots can do.</div><button class="speak" data-audio="w_technology">🔊 单词</button> <button class="speak" data-audio="x_technology">🔊 例句</button></div><div class="wcard"><b>emotion</b><div class="gloss">n. 情绪；情感</div><div class="fam">feel emotions 感受情绪</div><div class="ex">Social robots can show signs of emotion.</div><button class="speak" data-audio="w_emotion">🔊 单词</button> <button class="speak" data-audio="x_emotion">🔊 例句</button></div><div class="wcard"><b>elderly</b><div class="gloss">adj./n. 老年的；老年人</div><div class="fam">the elderly 老年人</div><div class="ex">Such robots may one day take care of the elderly.</div><button class="speak" data-audio="w_elderly">🔊 单词</button> <button class="speak" data-audio="x_elderly">🔊 例句</button></div><div class="wcard"><b>firefighter</b><div class="gloss">n. 消防员</div><div class="fam">help firefighters 帮助消防员</div><div class="ex">Robots may help firefighters in dangerous places.</div><button class="speak" data-audio="w_firefighter">🔊 单词</button> <button class="speak" data-audio="x_firefighter">🔊 例句</button></div><div class="wcard"><b>engineer</b><div class="gloss">n. 工程师</div><div class="fam">engineers are copying animals</div><div class="ex">Engineers are also copying animals.</div><button class="speak" data-audio="w_engineer">🔊 单词</button> <button class="speak" data-audio="x_engineer">🔊 例句</button></div><div class="wcard"><b>climb</b><div class="gloss">v. 爬；攀登</div><div class="fam">climb stairs 爬楼梯</div><div class="ex">ASIMO can climb stairs, run, and dance.</div><button class="speak" data-audio="w_climb">🔊 单词</button> <button class="speak" data-audio="x_climb">🔊 例句</button></div><div class="wcard"><b>jump</b><div class="gloss">v. 跳</div><div class="fam">jump over rocks 跳过岩石</div><div class="ex">A frog-bot can jump over rocks.</div><button class="speak" data-audio="w_jump">🔊 单词</button> <button class="speak" data-audio="x_jump">🔊 例句</button></div><div class="wcard"><b>wall</b><div class="gloss">n. 墙</div><div class="fam">walk up walls 爬上墙</div><div class="ex">A sticky-bot can walk up walls.</div><button class="speak" data-audio="w_wall">🔊 单词</button> <button class="speak" data-audio="x_wall">🔊 例句</button></div><div class="wcard"><b>future</b><div class="gloss">n. 未来</div><div class="fam">in the future 在未来</div><div class="ex">In the future, robots may help at home.</div><button class="speak" data-audio="w_future">🔊 单词</button> <button class="speak" data-audio="x_future">🔊 例句</button></div></div>
+<div class="card"><b>词汇策略：daily 的固定搭配（collocations with daily）</b><p>daily life 日常生活 · daily work 日常工作 · daily exercise 每日锻炼 · daily events 日常活动</p><p class="fam">daily 是形容词，后面常跟名词：daily + 名词 = 每日的……。记住整块搭配，比单记 daily 更管用。</p></div>
+<h3>练习 1：选词填空</h3><div id="vocab1"></div>
+<h3>练习 2：词库填空</h3><div id="vocab2"></div>
+<h3>练习 3：配对（词 ↔ 英文解释）</h3><p>先点左边的词，再点右边的解释。</p><div id="match"></div>
+</section>
+
+<section class="mode" id="m-rebuild"><h2>拆句训练</h2>
+<p>点语块，按正确顺序拼成课文原句。</p><div id="rebuild"></div></section>
+
+<section class="mode" id="m-comp"><h2>阅读理解</h2><div id="reading"></div>
+<h3>🎧 听力挑战：先听音频，再答题</h3><p>点播放听一句课文，音频播完选项才会解锁；答对后点「下一题」。</p><div id="listen"></div>
+<h3>🔢 数字侦探：课文里的数字</h3><div id="numbers"></div>
+<h3>⏳ 时间排序挑战</h3><p>按时间先后顺序，依次点击五件事。</p><div id="order"></div></section>
+
+<section class="mode" id="m-skill"><h2>技能攻略：Identifying Examples（识别例子）</h2>
+<div class="card"><p>作者讲一个大观点时，常常举<b>例子（examples）</b>让你一下子看懂。例子前面常有<b>信号词</b>：<b>such as</b>、<b>for example</b>、<b>like</b>。读的时候圈出信号词，再问自己：这个例子在说明哪个观点？</p></div>
+<div class="card"><svg viewBox="0 0 700 330" class="info" role="img" aria-label="Identifying examples signal words">
+<text x="4" y="22" font-size="17" font-weight="700" fill="#4a2c14">Identifying Examples — 举例信号词地图</text>
+<rect x="4" y="40" width="692" height="62" rx="12" fill="#1971c2" opacity="0.12"/>
+<text x="14" y="66" font-size="16" font-weight="700" fill="#1971c2">such as</text>
+<text x="14" y="90" font-size="15" fill="#333">movies such as Star Wars and Transformers</text>
+<rect x="4" y="112" width="692" height="62" rx="12" fill="#2b8a3e" opacity="0.12"/>
+<text x="14" y="138" font-size="16" font-weight="700" fill="#2b8a3e">for example</text>
+<text x="14" y="162" font-size="15" fill="#333">For example, ASIMO can climb stairs, run, and dance.</text>
+<rect x="4" y="184" width="692" height="62" rx="12" fill="#e8590c" opacity="0.12"/>
+<text x="14" y="210" font-size="16" font-weight="700" fill="#e8590c">like</text>
+<text x="14" y="234" font-size="15" fill="#333">signs of emotion, like smiling or looking sad</text>
+<rect x="4" y="256" width="692" height="62" rx="12" fill="#862e9c" opacity="0.12"/>
+<text x="14" y="282" font-size="16" font-weight="700" fill="#862e9c">such + noun</text>
+<text x="14" y="306" font-size="15" fill="#333">Such robots may take care of children or the elderly.</text></svg></div>
+<div class="card"><svg viewBox="0 0 700 320" class="info" role="img" aria-label="Robots at a glance chart">
+<text x="4" y="22" font-size="17" font-weight="700" fill="#4a2c14">Robots at a Glance — 谁能做什么？</text>
+<rect x="4" y="40" width="692" height="56" rx="12" fill="#1971c2" opacity="0.12"/>
+<text x="14" y="64" font-size="16" font-weight="700" fill="#1971c2">Factory robots</text>
+<text x="14" y="86" font-size="15" fill="#333">operate machines, build cars, work 24 hours a day</text>
+<rect x="4" y="106" width="692" height="56" rx="12" fill="#2b8a3e" opacity="0.12"/>
+<text x="14" y="130" font-size="16" font-weight="700" fill="#2b8a3e">ASIMO (Japan, 2000)</text>
+<text x="14" y="152" font-size="15" fill="#333">two legs: climb stairs, run, dance, talk</text>
+<rect x="4" y="172" width="692" height="56" rx="12" fill="#e8590c" opacity="0.12"/>
+<text x="14" y="196" font-size="16" font-weight="700" fill="#e8590c">Social robots</text>
+<text x="14" y="218" font-size="15" fill="#333">show signs of emotion; may care for children / elderly</text>
+<rect x="4" y="238" width="692" height="70" rx="12" fill="#862e9c" opacity="0.12"/>
+<text x="14" y="262" font-size="16" font-weight="700" fill="#862e9c">Animal robots</text>
+<text x="14" y="286" font-size="15" fill="#333">snake-bot: small spaces · frog-bot: jump · sticky-bot: walls</text>
+<text x="14" y="306" font-size="15" fill="#333">SpotMini: four legs, open doors, carry things</text></svg></div>
+<h3>例子侦探练习</h3><div id="skill"></div>
+<h3>⚡ 10 秒速读挑战</h3>
+<div class="card"><b>速读卡：Robot Facts</b><p>ASIMO: Japan, 2000, two legs · SpotMini: four legs · sticky-bot: walks up walls</p></div>
+<div id="speed"></div></section>
+
+<section class="mode" id="m-check"><h2>分层自查</h2><h3>知识点分层</h3><div class="tier"><b>必须掌握（目标词）</b><p>act · daily · factory · operate · rough · sign · simple · uncomfortable</p></div><div class="tier"><b>中考高频</b><p>technology · future · emotion · social · dangerous · engineer · climb · carry · beside · space</p></div><div class="tier"><b>先认识，不强求</b><p>ASIMO · SpotMini · snake-bot · frog-bot · sticky-bot · elderly · firefighter</p></div>
+<h3>句型宝库</h3><div class="tier"><b>such as Star Wars and Transformers</b><p>such as + 例子：例如……（举例信号词）</p></div><div class="tier"><b>For example, ASIMO …</b><p>for example：例如（举例信号词）</p></div><div class="tier"><b>like smiling or looking sad</b><p>like + 例子：比如……</p></div><div class="tier"><b>act like humans / act more like humans</b><p>act like：像……一样行动</p></div><div class="tier"><b>daily work / daily exercise / daily events / daily life</b><p>daily 的固定搭配：日常工作/锻炼/活动/生活</p></div><div class="tier"><b>take care of children or the elderly</b><p>take care of：照顾……；the elderly 老年人</p></div><div class="tier"><b>feel uncomfortable</b><p>feel + 形容词：感到……</p></div><div class="tier"><b>no longer only in factories</b><p>no longer：不再……</p></div><div class="tier"><b>play a bigger part in our lives</b><p>play a part in：在……中起作用</p></div><div class="tier"><b>may one day take care of …</b><p>may + 动词原形：将来可能……</p></div>
+<h3>终极自查（12 题）</h3><div id="final"></div></section>
+</main>
+<div id="popup"><button class="close" onclick="document.getElementById('popup').style.display='none'">✕</button>
+<b id="popWord"></b><div id="popGloss"></div><div id="popFam" class="fam"></div><div id="popEx" class="ex"></div>
+<button class="speak" id="popAudio">🔊 发音</button></div>
+<footer>LumiStone语言学苑出品<br>语言之中，遇见文化根脉 · Where Language Meets Heritage</footer>
+<script>
+const DATA={"mainIdea": [{"q": "Paragraph A is mainly about ___ .", "opts": [{"t": "the first real robots did simple factory jobs", "ok": 1}, {"t": "ASIMO can climb stairs and dance"}, {"t": "social robots can show emotion"}, {"t": "a sticky-bot can walk up walls"}], "note": ""}, {"q": "What does paragraph B mainly tell us?", "opts": [{"t": "New technology lets some robots act more like humans", "ok": 1}, {"t": "Robots work 24 hours a day in factories"}, {"t": "Engineers are copying animals"}, {"t": "Robots will help with daily exercise"}], "note": ""}, {"q": "Paragraph C is mainly about ___ .", "opts": [{"t": "social robots that work with people and show signs of emotion", "ok": 1}, {"t": "movie robots that can think like humans"}, {"t": "a robot dog with four legs"}, {"t": "robots building cars in factories"}], "note": ""}, {"q": "Paragraph D is mainly about ___ .", "opts": [{"t": "robots that copy animals, like snakes, frogs, and dogs", "ok": 1}, {"t": "robots that feel real emotions"}, {"t": "the first robots in factories"}, {"t": "robots in Star Wars and Transformers"}], "note": ""}, {"q": "Paragraph E is mainly about ___ .", "opts": [{"t": "robots are becoming part of our daily lives", "ok": 1}, {"t": "ASIMO first appeared in 2000"}, {"t": "some people feel uncomfortable with robots"}, {"t": "a snake-bot moves through small spaces"}], "note": ""}], "cards": [["act", "v. 行动；表现", "act like humans 像人类一样行动"], ["daily", "adj. 每日的；日常的", "daily life / work / exercise / events"], ["factory", "n. 工厂", "in factories 在工厂里"], ["operate", "v. 操作；操控", "operate machines 操作机器"], ["rough", "adj. 粗糙的；不平的", "rough ground 不平的地面"], ["sign", "n. 迹象；标志", "signs of emotion 情绪的迹象"], ["simple", "adj. 简单的", "simple jobs 简单的工作"], ["uncomfortable", "adj. 不舒服的；不自在的", "feel uncomfortable 感到不自在"], ["robot", "n. 机器人", "a robot from Japan 来自日本的机器人"], ["technology", "n. 科技；技术", "new technology 新科技"], ["emotion", "n. 情绪；情感", "feel emotions 感受情绪"], ["elderly", "adj./n. 老年的；老年人", "the elderly 老年人"], ["firefighter", "n. 消防员", "help firefighters 帮助消防员"], ["engineer", "n. 工程师", "engineers are copying animals"], ["climb", "v. 爬；攀登", "climb stairs 爬楼梯"], ["jump", "v. 跳", "jump over rocks 跳过岩石"], ["wall", "n. 墙", "walk up walls 爬上墙"], ["future", "n. 未来", "in the future 在未来"]], "vocab1": [{"q": "The first robots did ___ jobs in factories.", "opts": [{"t": "simple", "ok": 1}, {"t": "social"}, {"t": "rough"}, {"t": "daily"}], "note": ""}, {"q": "Factory robots could ___ machines and build cars.", "opts": [{"t": "operate", "ok": 1}, {"t": "climb"}, {"t": "copy"}, {"t": "carry"}], "note": ""}, {"q": "Today, some robots can ___ more like humans.", "opts": [{"t": "act", "ok": 1}, {"t": "feel"}, {"t": "sign"}, {"t": "wall"}], "note": ""}, {"q": "Robots are becoming part of our ___ lives.", "opts": [{"t": "daily", "ok": 1}, {"t": "rough"}, {"t": "simple"}, {"t": "dangerous"}], "note": ""}, {"q": "A frog-bot can jump over rocks on ___ ground.", "opts": [{"t": "rough", "ok": 1}, {"t": "simple"}, {"t": "social"}, {"t": "daily"}], "note": ""}, {"q": "Social robots can show ___ of emotion, like smiling.", "opts": [{"t": "signs", "ok": 1}, {"t": "stairs"}, {"t": "walls"}, {"t": "doors"}], "note": ""}, {"q": "Some people feel ___ when a robot looks almost human.", "opts": [{"t": "uncomfortable", "ok": 1}, {"t": "daily"}, {"t": "simple"}, {"t": "rough"}], "note": ""}, {"q": "Cars are built in a ___ by robots and workers.", "opts": [{"t": "factory", "ok": 1}, {"t": "wall"}, {"t": "stair"}, {"t": "event"}], "note": ""}], "vocab2": [{"q": "Robots may help with daily ___ at home and in the office. (daily + 搭配)", "opts": [{"t": "work", "ok": 1}, {"t": "walls"}, {"t": "stairs"}, {"t": "rocks"}], "note": ""}, {"q": "A robot coach could help you with daily ___ every morning. (daily + 搭配)", "opts": [{"t": "exercise", "ok": 1}, {"t": "emotion"}, {"t": "factory"}, {"t": "sign"}], "note": ""}, {"q": "Robots may even help with daily ___ , like parties and meetings. (daily + 搭配)", "opts": [{"t": "events", "ok": 1}, {"t": "legs"}, {"t": "doors"}, {"t": "machines"}], "note": ""}, {"q": "The ___ can move through small spaces, like a real snake.", "opts": [{"t": "snake-bot", "ok": 1}, {"t": "frog-bot"}, {"t": "sticky-bot"}, {"t": "SpotMini"}], "note": ""}, {"q": "The ___ can jump over rocks on rough ground.", "opts": [{"t": "frog-bot", "ok": 1}, {"t": "snake-bot"}, {"t": "sticky-bot"}, {"t": "ASIMO"}], "note": ""}, {"q": "The ___ can walk up walls.", "opts": [{"t": "sticky-bot", "ok": 1}, {"t": "snake-bot"}, {"t": "frog-bot"}, {"t": "SpotMini"}], "note": ""}], "match": [["act", "to do something; to behave in a certain way"], ["factory", "a building where things are made by machines"], ["operate", "to control or use a machine"], ["rough", "not smooth or flat"], ["sign", "something that shows what may happen"], ["uncomfortable", "not feeling relaxed or well"]], "rebuild": [[["The first robots", "did simple jobs", "in factories."], "did simple jobs：做简单的工作"], [["Today, some robots", "can act", "more like humans."], "act like：像……一样行动"], [["Social robots can show", "signs of emotion,", "like smiling or looking sad."], "signs of emotion：情绪的迹象；like 举例"], [["A frog-bot can jump", "over rocks and other objects", "on rough ground."], "jump over：跳过；rough ground 不平的地面"], [["They are becoming", "part of", "our daily lives."], "become part of：成为……的一部分"], [["The robots are coming,", "and they may soon be working", "beside us every day."], "may soon be working：不久可能就在……工作"]], "reading": [{"q": "In movies such as Star Wars, what can robots do?", "opts": [{"t": "Talk, fight, and even think like humans", "ok": 1}, {"t": "Only build cars"}, {"t": "Only climb stairs"}, {"t": "Show signs of emotion"}], "note": ""}, {"q": "What did the first real robots do?", "opts": [{"t": "Simple jobs in factories", "ok": 1}, {"t": "They danced and talked"}, {"t": "They took care of the elderly"}, {"t": "They walked up walls"}], "note": ""}, {"q": "What could factory robots do?", "opts": [{"t": "Operate machines and build cars", "ok": 1}, {"t": "Answer simple questions"}, {"t": "Feel emotions"}, {"t": "Jump over rocks"}], "note": ""}, {"q": "Where is ASIMO from?", "opts": [{"t": "Japan", "ok": 1}, {"t": "China"}, {"t": "America"}, {"t": "England"}], "note": ""}, {"q": "What can ASIMO do?", "opts": [{"t": "Climb stairs, run, and dance", "ok": 1}, {"t": "Walk up walls"}, {"t": "Move like a snake"}, {"t": "Open doors with four legs"}], "note": ""}, {"q": "Do social robots really feel emotions?", "opts": [{"t": "No, they only show signs of emotion", "ok": 1}, {"t": "Yes, they feel happy and sad"}, {"t": "Yes, but only when they smile"}, {"t": "The passage does not say"}], "note": ""}, {"q": "Who may social robots take care of one day?", "opts": [{"t": "Children or the elderly", "ok": 1}, {"t": "Firefighters only"}, {"t": "Engineers only"}, {"t": "Movie actors"}], "note": ""}, {"q": "How does a snake-bot move?", "opts": [{"t": "Through small spaces, like a real snake", "ok": 1}, {"t": "It jumps over rocks"}, {"t": "It walks up walls"}, {"t": "It walks on two legs"}], "note": ""}, {"q": "What can SpotMini do?", "opts": [{"t": "Open doors and carry things", "ok": 1}, {"t": "Answer simple questions"}, {"t": "Show signs of emotion"}, {"t": "Build cars in a factory"}], "note": ""}, {"q": "Why do some people feel uncomfortable?", "opts": [{"t": "A robot looks almost human", "ok": 1}, {"t": "Robots work at night"}, {"t": "Robots are too simple"}, {"t": "Robots live in factories"}], "note": ""}], "numbers": [{"q": "24 hours — What does this number tell us?", "opts": [{"t": "Factory robots could work all day", "ok": 1}, {"t": "ASIMO dances for a day"}, {"t": "Social robots smile all day"}, {"t": "SpotMini carries things all day"}], "note": ""}, {"q": "Seven days — What is true?", "opts": [{"t": "Factory robots could work every day of the week", "ok": 1}, {"t": "ASIMO appeared seven times"}, {"t": "Robots help with seven events"}, {"t": "A frog-bot jumps seven times"}], "note": ""}, {"q": "2000 — What happened in this year?", "opts": [{"t": "ASIMO first appeared", "ok": 1}, {"t": "The first factory robot was built"}, {"t": "SpotMini opened a door"}, {"t": "Robots became part of daily life"}], "note": ""}, {"q": "Two legs — Which robot walks this way?", "opts": [{"t": "ASIMO", "ok": 1}, {"t": "SpotMini"}, {"t": "A snake-bot"}, {"t": "A sticky-bot"}], "note": ""}, {"q": "Four legs — Which robot has this many legs?", "opts": [{"t": "SpotMini, the robot dog", "ok": 1}, {"t": "ASIMO"}, {"t": "A frog-bot"}, {"t": "A social robot"}], "note": ""}], "order": ["The first robots do simple jobs in factories", "ASIMO first appears (2000) and acts more like a human", "Social robots show signs of emotion and work with people", "Engineers copy animals: snake-bot, frog-bot, sticky-bot, SpotMini", "Robots become part of our daily lives"], "skill": [{"q": "Which words tell you an example is coming?", "opts": [{"t": "such as / for example / like", "ok": 1}, {"t": "but / still / only"}, {"t": "first / today / future"}, {"t": "can / may / will"}], "note": ""}, {"q": "“In movies such as Star Wars and Transformers…” — Star Wars is an example of ___ .", "opts": [{"t": "a movie with robots", "ok": 1}, {"t": "a factory"}, {"t": "a social robot"}, {"t": "new technology"}], "note": ""}, {"q": "“For example, ASIMO…” — ASIMO is an example of ___ .", "opts": [{"t": "a robot that acts more like a human", "ok": 1}, {"t": "a factory robot"}, {"t": "a robot that copies an animal"}, {"t": "a movie robot"}], "note": ""}, {"q": "“signs of emotion, like smiling or looking sad” — smiling is an example of ___ .", "opts": [{"t": "a sign of emotion", "ok": 1}, {"t": "a daily event"}, {"t": "a simple job"}, {"t": "rough ground"}], "note": ""}, {"q": "“move through small spaces, like a real snake” — the words “like a real snake” help you ___ .", "opts": [{"t": "picture how the snake-bot moves", "ok": 1}, {"t": "know when it was built"}, {"t": "know who made it"}, {"t": "count its legs"}], "note": ""}, {"q": "Why do writers give examples?", "opts": [{"t": "To make an idea clear and easy to picture", "ok": 1}, {"t": "To make the passage longer only"}, {"t": "To hide the main idea"}, {"t": "To replace all the facts"}], "note": ""}], "speed": [{"q": "ASIMO first appeared in ___ .", "opts": [{"t": "2000", "ok": 1}, {"t": "2020"}, {"t": "1990"}, {"t": "2045"}], "note": ""}, {"q": "SpotMini has ___ legs.", "opts": [{"t": "four", "ok": 1}, {"t": "two"}, {"t": "six"}, {"t": "no"}], "note": ""}, {"q": "A sticky-bot can ___ .", "opts": [{"t": "walk up walls", "ok": 1}, {"t": "jump over rocks"}, {"t": "answer questions"}, {"t": "build cars"}], "note": ""}], "final": [{"q": "The first robots did simple jobs in ___ .", "opts": [{"t": "factories", "ok": 1}, {"t": "movies"}, {"t": "walls"}, {"t": "events"}], "note": ""}, {"q": "They could ___ machines and build cars.", "opts": [{"t": "operate", "ok": 1}, {"t": "climb"}, {"t": "copy"}, {"t": "smile"}], "note": ""}, {"q": "Some robots can ___ more like humans.", "opts": [{"t": "act", "ok": 1}, {"t": "feel"}, {"t": "sign"}, {"t": "carry"}], "note": ""}, {"q": "ASIMO is a robot from ___ .", "opts": [{"t": "Japan", "ok": 1}, {"t": "China"}, {"t": "America"}, {"t": "England"}], "note": ""}, {"q": "Social robots can show signs of ___ .", "opts": [{"t": "emotion", "ok": 1}, {"t": "exercise"}, {"t": "technology"}, {"t": "ground"}], "note": ""}, {"q": "Such robots may take care of children or the ___ .", "opts": [{"t": "elderly", "ok": 1}, {"t": "engineers"}, {"t": "firefighters"}, {"t": "actors"}], "note": ""}, {"q": "Some people feel ___ when a robot looks almost human.", "opts": [{"t": "uncomfortable", "ok": 1}, {"t": "daily"}, {"t": "simple"}, {"t": "rough"}], "note": ""}, {"q": "A frog-bot can jump over rocks on ___ ground.", "opts": [{"t": "rough", "ok": 1}, {"t": "simple"}, {"t": "social"}, {"t": "daily"}], "note": ""}, {"q": "A sticky-bot can walk up ___ .", "opts": [{"t": "walls", "ok": 1}, {"t": "stairs"}, {"t": "doors"}, {"t": "rocks"}], "note": ""}, {"q": "Robots are becoming part of our ___ lives.", "opts": [{"t": "daily", "ok": 1}, {"t": "rough"}, {"t": "simple"}, {"t": "dangerous"}], "note": ""}, {"q": "“Such as” and “for example” tell you ___ .", "opts": [{"t": "an example is coming", "ok": 1}, {"t": "a time is coming"}, {"t": "a question is coming"}, {"t": "the passage is ending"}], "note": ""}, {"q": "This is a ___ that robots will play a bigger part in our lives.", "opts": [{"t": "sign", "ok": 1}, {"t": "wall"}, {"t": "leg"}, {"t": "factory"}], "note": ""}], "listen": [{"audio": "s_b4", "q": "What can this robot do?", "opts": [{"t": "Climb stairs, run, and dance.", "ok": 1}, {"t": "Walk up walls."}, {"t": "Jump over rocks."}, {"t": "Open doors and carry things."}]}, {"audio": "s_c2", "q": "What can these robots show?", "opts": [{"t": "Signs of emotion.", "ok": 1}, {"t": "Simple factory jobs."}, {"t": "Daily exercise."}, {"t": "Rough ground."}]}, {"audio": "s_d3", "q": "What can this robot jump over?", "opts": [{"t": "Rocks and other objects.", "ok": 1}, {"t": "Stairs and doors."}, {"t": "Walls and cars."}, {"t": "Children and the elderly."}]}, {"audio": "s_a4", "q": "How long could these robots work?", "opts": [{"t": "24 hours a day, seven days a week.", "ok": 1}, {"t": "Only in the morning."}, {"t": "Two hours a day."}, {"t": "Only on weekends."}]}, {"audio": "s_e3", "q": "What may robots help with in the future?", "opts": [{"t": "Daily work, exercise, and events.", "ok": 1}, {"t": "Movies and factories only."}, {"t": "Stairs and walls."}, {"t": "Signs and emotions."}]}], "examples": {"act": "Today, some robots can act more like humans.", "daily": "Robots are becoming part of our daily lives.", "factory": "The first robots did simple jobs in factories.", "operate": "They could operate machines and build cars.", "rough": "A frog-bot can jump over rocks on rough ground.", "sign": "This is a sign that robots will play a bigger part in our lives.", "simple": "The first robots did simple jobs in factories.", "uncomfortable": "Some people feel uncomfortable when a robot looks almost human.", "robot": "ASIMO is a robot from Japan.", "technology": "New technology has changed what robots can do.", "emotion": "Social robots can show signs of emotion.", "elderly": "Such robots may one day take care of the elderly.", "firefighter": "Robots may help firefighters in dangerous places.", "engineer": "Engineers are also copying animals.", "climb": "ASIMO can climb stairs, run, and dance.", "jump": "A frog-bot can jump over rocks.", "wall": "A sticky-bot can walk up walls.", "future": "In the future, robots may help at home."}};
+window.__posLog=[];  /* QC: correct-option position per render */
+function shuffle(a){a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]];}return a;}
+const KEY='ref12a_stars';
+let _saved=JSON.parse(localStorage.getItem(KEY)||'[]');
+let stars=new Set(Array.isArray(_saved)?_saved:(_saved.ids||[]));
+function award(id){if(!stars.has(id)){stars.add(id);localStorage.setItem(KEY,JSON.stringify({count:stars.size,ids:[...stars]}));document.getElementById('starCount').textContent=stars.size;}}
+document.getElementById('starCount').textContent=stars.size;
+let curAudio=null;
+function play(name){if(curAudio)curAudio.pause();curAudio=new Audio('assets/audio/'+name+'.mp3');curAudio.play().catch(()=>{});}
+document.addEventListener('click',e=>{
+  const s=e.target.closest('[data-audio]');
+  if(s&&!e.target.closest('button.w')){play(s.dataset.audio);
+    if(s.classList.contains('sent')){document.querySelectorAll('.sent.playing').forEach(x=>x.classList.remove('playing'));s.classList.add('playing');}}
+  const w=e.target.closest('button.w');
+  if(w){const p=document.getElementById('popup');p.style.display='block';
+    document.getElementById('popWord').textContent=w.dataset.lemma;
+    document.getElementById('popGloss').textContent=w.dataset.gloss;
+    document.getElementById('popFam').textContent=w.dataset.fam||'';
+    const ex=DATA.examples[w.dataset.lemma];
+    document.getElementById('popEx').textContent=ex||'';
+    document.getElementById('popAudio').onclick=()=>play('w_'+w.dataset.lemma.replace(/ /g,'_'));
+    play('w_'+w.dataset.lemma.replace(/ /g,'_'));}
+});
+window.showMode=function(id,btn){document.querySelectorAll('section.mode').forEach(s=>s.classList.remove('on'));
+  document.querySelectorAll('nav button').forEach(x=>x.classList.remove('on'));
+  document.getElementById(id).classList.add('on');if(btn)btn.classList.add('on');window.scrollTo(0,0);};
+window.addEventListener('error',function(e){var d=document.getElementById('diag');
+  if(d){d.style.display='block';d.style.background='#ffe3e3';d.textContent='程序出错：'+e.message+' 请截图发给老师。';}});
+/* ---- generic choice renderer: options shuffled EVERY render ---- */
+function renderChoice(box,q,starId,onDone){
+  const opts=shuffle(q.opts);
+  window.__posLog.push(opts.findIndex(o=>o.ok));
+  const wrap=document.createElement('div');
+  const qt=document.createElement('div');qt.className='q';qt.textContent=q.q;wrap.appendChild(qt);
+  const fb=document.createElement('div');fb.className='fb';
+  let done=false;
+  opts.forEach(o=>{const b=document.createElement('button');b.className='opt';b.textContent=o.t;
+    b.onclick=()=>{if(done)return;
+      if(o.ok){done=true;b.classList.add('right');fb.textContent='✅ 答对了！'+(q.note||'');play('fb_yes');award(starId);if(onDone)onDone(true);}
+      else{b.classList.add('wrong');fb.textContent='❌ 再想想';play('fb_try');}};
+    wrap.appendChild(b);});
+  wrap.appendChild(fb);box.appendChild(wrap);return wrap;
+}
+function renderQuiz(boxId,qs,prefix,shuffleQs=true){
+  const box=document.getElementById(boxId);
+  const order=shuffleQs?shuffle(qs.map((q,i)=>[q,i])):qs.map((q,i)=>[q,i]);
+  order.forEach(([q,i])=>renderChoice(box,q,prefix+i));
+}
+document.querySelectorAll('[data-check]').forEach((el,i)=>renderChoice(el,DATA.mainIdea[i],'mi'+i));
+renderQuiz('vocab1',DATA.vocab1,'v1_');
+renderQuiz('vocab2',DATA.vocab2,'v2_');
+renderQuiz('reading',DATA.reading,'r_');
+renderQuiz('numbers',DATA.numbers,'n_');
+renderQuiz('skill',DATA.skill,'sk_',false);
+renderQuiz('final',DATA.final,'f_');
+
+/* matching: definitions shuffled */
+(function(){
+  const box=document.getElementById('match');
+  const defs=shuffle(DATA.match.map((m,i)=>({d:m[1],i})));
+  window.__posLog.push(-1);
+  let sel=null;const solved=new Set();
+  const wrow=document.createElement('div'),drow=document.createElement('div');
+  DATA.match.forEach((m,i)=>{const c=document.createElement('button');c.className='chip';c.textContent=m[0];
+    c.onclick=()=>{if(solved.has(i))return;sel=i;wrow.querySelectorAll('.chip').forEach(x=>x.classList.remove('sel'));c.classList.add('sel');};
+    wrow.appendChild(c);});
+  defs.forEach(o=>{const b=document.createElement('button');b.className='opt';b.textContent=o.d;
+    b.onclick=()=>{if(sel===null||solved.has(o.i))return;
+      if(sel===o.i){solved.add(o.i);b.classList.add('right');award('m_'+o.i);play('fb_yes');
+        wrow.children[o.i].classList.add('used');sel=null;}
+      else{b.classList.add('wrong');play('fb_try');setTimeout(()=>b.classList.remove('wrong'),700);}};
+    drow.appendChild(b);});
+  box.appendChild(wrow);box.appendChild(drow);
+})();
+
+/* sentence rebuild: chips shuffled */
+(function(){
+  const box=document.getElementById('rebuild');
+  DATA.rebuild.forEach((item,idx)=>{
+    const [chunks,note]=item;
+    const wrap=document.createElement('div');wrap.className='card';
+    wrap.innerHTML='<div class="q">第 '+(idx+1)+' 句</div>';
+    const slot=document.createElement('div');slot.className='slot';
+    const pool=document.createElement('div');const fb=document.createElement('div');fb.className='fb';
+    let picked=[];
+    shuffle(chunks).forEach(c=>{const b=document.createElement('button');b.className='chip';b.textContent=c;
+      b.onclick=()=>{picked.push(c);b.classList.add('used');slot.textContent=picked.join(' ');
+        if(picked.length===chunks.length){
+          if(picked.join('|')===chunks.join('|')){fb.textContent='✅ 拼对了！'+note;play('fb_yes');award('rb'+idx);}
+          else{fb.textContent='❌ 顺序不对，已重置，再试一次';play('fb_try');
+            picked=[];slot.textContent='';pool.querySelectorAll('.chip').forEach(x=>x.classList.remove('used'));}}};
+      pool.appendChild(b);});
+    const reset=document.createElement('button');reset.className='act';reset.textContent='重来';
+    reset.onclick=()=>{picked=[];slot.textContent='';pool.querySelectorAll('.chip').forEach(x=>x.classList.remove('used'));};
+    wrap.appendChild(slot);wrap.appendChild(pool);wrap.appendChild(reset);wrap.appendChild(fb);
+    box.appendChild(wrap);
+  });
+})();
+
+/* ordering challenge: events shuffled */
+(function(){
+  const box=document.getElementById('order');
+  const fb=document.createElement('div');fb.className='fb';
+  let next=0;
+  shuffle(DATA.order.map((t,i)=>({t,i}))).forEach(o=>{
+    const b=document.createElement('button');b.className='opt';b.textContent=o.t;
+    b.onclick=()=>{if(o.i===next){b.classList.add('right');next++;
+        if(next===DATA.order.length){fb.textContent='✅ 顺序全对！';play('fb_done');
+          award('ord1');award('ord2');award('ord3');}}
+      else{b.classList.add('wrong');fb.textContent='❌ 顺序不对，从头再来';play('fb_try');
+        next=0;box.querySelectorAll('.opt').forEach(x=>x.classList.remove('right','wrong'));}};
+    box.appendChild(b);});
+  box.appendChild(fb);
+})();
+
+
+/* listening: options locked until audio ends; Next appears after correct */
+(function(){
+  const box=document.getElementById('listen');
+  let idx=0;
+  function render(){
+    box.innerHTML='';
+    if(idx>=DATA.listen.length){
+      box.innerHTML='<div class="fb">🎉 听力挑战完成！</div>';play('fb_done');return;}
+    const item=DATA.listen[idx];
+    const wrap=document.createElement('div');wrap.className='card';
+    const qt=document.createElement('div');qt.className='q';
+    qt.textContent='第 '+(idx+1)+' / '+DATA.listen.length+' 题：'+item.q;
+    const playBtn=document.createElement('button');playBtn.className='act';
+    playBtn.textContent='▶ 播放音频';
+    const fb=document.createElement('div');fb.className='fb';
+    const opts=shuffle(item.opts);
+    window.__posLog.push(opts.findIndex(o=>o.ok));
+    const btns=[];
+    let unlocked=false,done=false;
+    playBtn.onclick=()=>{
+      if(curAudio)curAudio.pause();
+      curAudio=new Audio('assets/audio/'+item.audio+'.mp3');
+      playBtn.textContent='🔊 播放中…';
+      curAudio.onended=()=>{unlocked=true;playBtn.textContent='▶ 再听一次';
+        btns.forEach(b=>b.disabled=false);};
+      curAudio.play().catch(()=>{unlocked=true;btns.forEach(b=>b.disabled=false);});
+    };
+    wrap.appendChild(qt);wrap.appendChild(playBtn);
+    opts.forEach(o=>{const b=document.createElement('button');b.className='opt';
+      b.textContent=o.t;b.disabled=true;
+      b.onclick=()=>{if(!unlocked||done)return;
+        if(o.ok){done=true;b.classList.add('right');fb.textContent='✅ 答对了！';
+          play('fb_yes');award('li'+idx);
+          const nx=document.createElement('button');nx.className='act';
+          nx.textContent=idx===DATA.listen.length-1?'完成':'下一题';
+          nx.onclick=()=>{idx++;render();};wrap.appendChild(nx);}
+        else{b.classList.add('wrong');fb.textContent='❌ 再听一次，想一想';play('fb_try');}};
+      btns.push(b);wrap.appendChild(b);});
+    wrap.appendChild(fb);box.appendChild(wrap);
+  }
+  render();
+})();
+
+/* speed challenge: 10s timer, options shuffled */
+(function(){
+  const box=document.getElementById('speed');
+  DATA.speed.forEach((q,i)=>{
+    const start=document.createElement('button');start.className='act';
+    start.textContent='开始第 '+(i+1)+' 题（10 秒）';
+    const holder=document.createElement('div');
+    start.onclick=()=>{start.remove();
+      const t=document.createElement('div');t.className='timer';let left=10;t.textContent='⏱ '+left;
+      holder.appendChild(t);
+      const iv=setInterval(()=>{left--;t.textContent='⏱ '+left;
+        if(left<=0){clearInterval(iv);t.textContent='⏱ 时间到！再点一次重来';
+          holder.querySelectorAll('.opt').forEach(b=>b.disabled=true);}},1000);
+      renderChoice(holder,q,'sp'+i,()=>clearInterval(iv));};
+    box.appendChild(start);box.appendChild(holder);
+  });
+})();
+var _d=document.getElementById('diag');if(_d)_d.style.display='none';
+</script><script src="../../shared/lumi-account.js"></script><script>if(window.LumiAccount)LumiAccount.watchUnit("ref-unit12a");</script></body></html>

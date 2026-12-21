@@ -1,0 +1,1248 @@
+{
+ "total": 248,
+ "pass": 248,
+ "fail": 0,
+ "fails": [],
+ "checks": [
+  {
+   "check": "vocab ids unique",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "core vocab = textbook 10 gadgets",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "icon exists gd_lift",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "icon exists gd_walkietalkie",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "icon exists gd_torch",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "icon exists gd_cdplayer",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "icon exists gd_mp3player",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "icon exists gd_mobilephone",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "icon exists gd_electricfan",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "icon exists gd_laptop",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "icon exists gd_electrictoothbrush",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "icon exists gd_gamesconsole",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "icon exists gr_bigger",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "icon exists gr_smaller",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "icon exists gr_cheaper",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "icon exists gr_moreexpensive",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "icon exists gr_thebiggest",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "icon exists gr_themostexpensive",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "icon exists gd_camera",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "icon exists gd_tablet",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "icon exists gd_headphones",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "icon exists gd_charger",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "icon exists gd_price",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "icon exists gd_size",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "icon exists ph_train",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "icon exists ph_rain",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "icon exists ph_tree",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "icon exists ph_bee",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "icon exists ph_boat",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "icon exists ph_coat",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "icon exists ph_moon",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "icon exists ph_zoo",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "scene icon scene_shop",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "scene icon scene_torch",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "scene icon scene_laptop",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "scene icon scene_fan",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "scene icon scene_console",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "scene icon scene_home",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "builder pic gd_laptop",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "builder pic gd_torch",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "builder pic gd_mobilephone",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "builder pic gd_gamesconsole",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "builder pic gd_electricfan",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "builder pic gd_cdplayer",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "builder pic gd_torch",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "builder pic gd_laptop",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "builder pic gd_electricfan",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "builder pic gd_mobilephone",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "builder pic gd_gamesconsole",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "quiz pic gd_gamesconsole",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "quiz[0] answer word in options once",
+   "pass": true,
+   "detail": "games console"
+  },
+  {
+   "check": "quiz[0] options unique",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "quiz[0] answer_word matches answer",
+   "pass": true,
+   "detail": "games console"
+  },
+  {
+   "check": "quiz[1] answer word in options once",
+   "pass": true,
+   "detail": "walkie-talkie"
+  },
+  {
+   "check": "quiz[1] options unique",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "quiz[1] answer_word matches answer",
+   "pass": true,
+   "detail": "walkie-talkie"
+  },
+  {
+   "check": "quiz[2] answer word in options once",
+   "pass": true,
+   "detail": "bigger"
+  },
+  {
+   "check": "quiz[2] options unique",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "quiz[2] answer_word matches answer",
+   "pass": true,
+   "detail": "bigger"
+  },
+  {
+   "check": "quiz[3] answer word in options once",
+   "pass": true,
+   "detail": "smaller"
+  },
+  {
+   "check": "quiz[3] options unique",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "quiz[3] answer_word matches answer",
+   "pass": true,
+   "detail": "smaller"
+  },
+  {
+   "check": "quiz[4] answer word in options once",
+   "pass": true,
+   "detail": "more expensive"
+  },
+  {
+   "check": "quiz[4] options unique",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "quiz[4] answer_word matches answer",
+   "pass": true,
+   "detail": "more expensive"
+  },
+  {
+   "check": "quiz[5] answer word in options once",
+   "pass": true,
+   "detail": "smallest"
+  },
+  {
+   "check": "quiz[5] options unique",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "quiz[5] answer_word matches answer",
+   "pass": true,
+   "detail": "smallest"
+  },
+  {
+   "check": "quiz[6] answer word in options once",
+   "pass": true,
+   "detail": "most expensive"
+  },
+  {
+   "check": "quiz[6] options unique",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "quiz[6] answer_word matches answer",
+   "pass": true,
+   "detail": "most expensive"
+  },
+  {
+   "check": "quiz[7] answer word in options once",
+   "pass": true,
+   "detail": "cheaper"
+  },
+  {
+   "check": "quiz[7] options unique",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "quiz[7] answer_word matches answer",
+   "pass": true,
+   "detail": "cheaper"
+  },
+  {
+   "check": "quiz[8] answer word in options once",
+   "pass": true,
+   "detail": "cheapest"
+  },
+  {
+   "check": "quiz[8] options unique",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "quiz[8] answer_word matches answer",
+   "pass": true,
+   "detail": "cheapest"
+  },
+  {
+   "check": "quiz[9] answer word in options once",
+   "pass": true,
+   "detail": "train"
+  },
+  {
+   "check": "quiz[9] options unique",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "quiz[9] answer_word matches answer",
+   "pass": true,
+   "detail": "train"
+  },
+  {
+   "check": "quiz[10] answer word in options once",
+   "pass": true,
+   "detail": "electric fan"
+  },
+  {
+   "check": "quiz[10] options unique",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "quiz[10] answer_word matches answer",
+   "pass": true,
+   "detail": "electric fan"
+  },
+  {
+   "check": "quiz[11] answer word in options once",
+   "pass": true,
+   "detail": "The torch."
+  },
+  {
+   "check": "quiz[11] options unique",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "quiz[11] answer_word matches answer",
+   "pass": true,
+   "detail": "torch"
+  },
+  {
+   "check": "story[0] answer in options once",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "story[0] options unique",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "story[0] answer_word locatable",
+   "pass": true,
+   "detail": "gadget shop"
+  },
+  {
+   "check": "story[1] answer in options once",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "story[1] options unique",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "story[1] answer_word locatable",
+   "pass": true,
+   "detail": "red torch"
+  },
+  {
+   "check": "story[2] answer in options once",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "story[2] options unique",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "story[2] answer_word locatable",
+   "pass": true,
+   "detail": "laptop"
+  },
+  {
+   "check": "story[3] answer in options once",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "story[3] options unique",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "story[3] answer_word locatable",
+   "pass": true,
+   "detail": "cooler"
+  },
+  {
+   "check": "story[4] answer in options once",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "story[4] options unique",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "story[4] answer_word locatable",
+   "pass": true,
+   "detail": "mp3 player"
+  },
+  {
+   "check": "story[5] answer in options once",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "story[5] options unique",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "story[5] answer_word locatable",
+   "pass": true,
+   "detail": "torch"
+  },
+  {
+   "check": "spelling[0] word in options once",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "spelling[0] options unique",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "spelling[1] word in options once",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "spelling[1] options unique",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "spelling[2] word in options once",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "spelling[2] options unique",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "spelling[3] word in options once",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "spelling[3] options unique",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "spelling[4] word in options once",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "spelling[4] options unique",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "spelling[5] word in options once",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "spelling[5] options unique",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "spelling[6] word in options once",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "spelling[6] options unique",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "spelling[7] word in options once",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "spelling[7] options unique",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "timeBuilder[0] tiles rebuild sentence",
+   "pass": true,
+   "detail": "The laptop is bigger than the mobile phone."
+  },
+  {
+   "check": "timeBuilder[0] distractor not a tile",
+   "pass": true,
+   "detail": "biggest"
+  },
+  {
+   "check": "timeBuilder[1] tiles rebuild sentence",
+   "pass": true,
+   "detail": "The torch is smaller than the electric fan."
+  },
+  {
+   "check": "timeBuilder[1] distractor not a tile",
+   "pass": true,
+   "detail": "smallest"
+  },
+  {
+   "check": "timeBuilder[2] tiles rebuild sentence",
+   "pass": true,
+   "detail": "This mobile phone is cheaper than that laptop."
+  },
+  {
+   "check": "timeBuilder[2] distractor not a tile",
+   "pass": true,
+   "detail": "cheapest"
+  },
+  {
+   "check": "timeBuilder[3] tiles rebuild sentence",
+   "pass": true,
+   "detail": "The games console is more expensive than the torch."
+  },
+  {
+   "check": "timeBuilder[3] distractor not a tile",
+   "pass": true,
+   "detail": "most"
+  },
+  {
+   "check": "timeBuilder[4] tiles rebuild sentence",
+   "pass": true,
+   "detail": "The electric fan is bigger than the electric toothbrush."
+  },
+  {
+   "check": "timeBuilder[4] distractor not a tile",
+   "pass": true,
+   "detail": "biggest"
+  },
+  {
+   "check": "timeBuilder[5] tiles rebuild sentence",
+   "pass": true,
+   "detail": "A laptop is more interesting than a CD player."
+  },
+  {
+   "check": "timeBuilder[5] distractor not a tile",
+   "pass": true,
+   "detail": "most"
+  },
+  {
+   "check": "adverbBuilder[0] tiles rebuild sentence",
+   "pass": true,
+   "detail": "This is the smallest torch in the shop."
+  },
+  {
+   "check": "adverbBuilder[0] distractor not a tile",
+   "pass": true,
+   "detail": "smaller"
+  },
+  {
+   "check": "adverbBuilder[1] tiles rebuild sentence",
+   "pass": true,
+   "detail": "The laptop is the most expensive gadget here."
+  },
+  {
+   "check": "adverbBuilder[1] distractor not a tile",
+   "pass": true,
+   "detail": "more"
+  },
+  {
+   "check": "adverbBuilder[2] tiles rebuild sentence",
+   "pass": true,
+   "detail": "This electric fan is the biggest fan in the room."
+  },
+  {
+   "check": "adverbBuilder[2] distractor not a tile",
+   "pass": true,
+   "detail": "bigger"
+  },
+  {
+   "check": "adverbBuilder[3] tiles rebuild sentence",
+   "pass": true,
+   "detail": "It is the cheapest mobile phone in the shop."
+  },
+  {
+   "check": "adverbBuilder[3] distractor not a tile",
+   "pass": true,
+   "detail": "cheaper"
+  },
+  {
+   "check": "adverbBuilder[4] tiles rebuild sentence",
+   "pass": true,
+   "detail": "The games console is the most interesting gadget of all."
+  },
+  {
+   "check": "adverbBuilder[4] distractor not a tile",
+   "pass": true,
+   "detail": "more"
+  },
+  {
+   "check": "vocabCheck[0] target in options once",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "vocabCheck[0] options unique",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "vocabCheck[0] option id laptop resolves",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "vocabCheck[0] option id tablet resolves",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "vocabCheck[0] option id mobilephone resolves",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "vocabCheck[0] option id gamesconsole resolves",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "vocabCheck[1] target in options once",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "vocabCheck[1] options unique",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "vocabCheck[1] option id torch resolves",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "vocabCheck[1] option id electricfan resolves",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "vocabCheck[1] option id lift resolves",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "vocabCheck[1] option id walkietalkie resolves",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "vocabCheck[2] target in options once",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "vocabCheck[2] options unique",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "vocabCheck[2] option id mobilephone resolves",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "vocabCheck[2] option id mp3player resolves",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "vocabCheck[2] option id camera resolves",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "vocabCheck[2] option id tablet resolves",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "vocabCheck[3] target in options once",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "vocabCheck[3] options unique",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "vocabCheck[3] option id electricfan resolves",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "vocabCheck[3] option id lift resolves",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "vocabCheck[3] option id torch resolves",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "vocabCheck[3] option id electrictoothbrush resolves",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "vocabCheck[4] target in options once",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "vocabCheck[4] options unique",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "vocabCheck[4] option id train resolves",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "vocabCheck[4] option id boat resolves",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "vocabCheck[4] option id tree resolves",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "vocabCheck[4] option id moon resolves",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "vocabCheck[5] target in options once",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "vocabCheck[5] options unique",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "vocabCheck[5] option id camera resolves",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "vocabCheck[5] option id headphones resolves",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "vocabCheck[5] option id charger resolves",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "vocabCheck[5] option id tablet resolves",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "listenGame[0] target in options once",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "listenGame[0] options unique",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "listenGame[0] option id walkietalkie resolves",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "listenGame[0] option id mobilephone resolves",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "listenGame[0] option id torch resolves",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "listenGame[0] option id lift resolves",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "listenGame[1] target in options once",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "listenGame[1] options unique",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "listenGame[1] option id gamesconsole resolves",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "listenGame[1] option id laptop resolves",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "listenGame[1] option id cdplayer resolves",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "listenGame[1] option id tablet resolves",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "listenGame[2] target in options once",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "listenGame[2] options unique",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "listenGame[2] option id cdplayer resolves",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "listenGame[2] option id mp3player resolves",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "listenGame[2] option id gamesconsole resolves",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "listenGame[2] option id headphones resolves",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "listenGame[3] target in options once",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "listenGame[3] options unique",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "listenGame[3] option id headphones resolves",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "listenGame[3] option id camera resolves",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "listenGame[3] option id charger resolves",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "listenGame[3] option id electrictoothbrush resolves",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "listenGame[4] target in options once",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "listenGame[4] options unique",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "listenGame[4] option id electrictoothbrush resolves",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "listenGame[4] option id torch resolves",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "listenGame[4] option id charger resolves",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "listenGame[4] option id walkietalkie resolves",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "listenGame[5] target in options once",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "listenGame[5] options unique",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "listenGame[5] option id mp3player resolves",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "listenGame[5] option id cdplayer resolves",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "listenGame[5] option id mobilephone resolves",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "listenGame[5] option id camera resolves",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "scramble torch resolves + spells",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "scramble laptop resolves + spells",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "scramble lift resolves + spells",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "scramble camera resolves + spells",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "scramble tablet resolves + spells",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "scramble price resolves + spells",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "memory lift resolves",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "memory torch resolves",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "memory laptop resolves",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "memory mobilephone resolves",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "memory electricfan resolves",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "memory gamesconsole resolves",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "audio w_laptop in clips",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "audio w_torch in clips",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "audio w_mobilephone in clips",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "audio w_electricfan in clips",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "audio w_train in clips",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "audio w_camera in clips",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "audio w_walkietalkie in clips",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "audio w_gamesconsole in clips",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "audio w_cdplayer in clips",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "audio w_headphones in clips",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "audio w_electrictoothbrush in clips",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "audio w_mp3player in clips",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "audio w_walkietalkie in clips",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "audio w_electricfan in clips",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "grammar coverage: bigger",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "grammar coverage: smaller",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "grammar coverage: cheaper",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "grammar coverage: more expensive",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "grammar coverage: the biggest",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "grammar coverage: the most expensive",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "grammar coverage: the smallest",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "grammar coverage: the cheapest",
+   "pass": true,
+   "detail": ""
+  }
+ ]
+}

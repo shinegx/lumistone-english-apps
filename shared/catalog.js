@@ -9,6 +9,7 @@
 // trial: true 的单元是免费试玩，可走独立直达链接；已购该书时账号页照常显示全部单元（含 trial）。
 window.LUMI_CATALOG = [
   { id: "sm2", name: "Super Minds 2 互动系列", tag: "SUPER MINDS 2", lines: ["cn-sm"], cover: "../shared/covers/sm2.jpg", stage: "小学 · 原版主线", units: [
+    { id: "sm2-unit2", name: "Unit 2 · The Zoo", path: "../sm2/unit2-the-zoo/" },
     { id: "sm2-unit3", name: "Unit 3 · Where We Live", path: "../sm2/unit3-where-we-live/" },
     { id: "sm2-unit4", name: "Unit 4 · The Market", path: "../sm2/unit4-the-market/" },
     { id: "sm2-unit5", name: "Unit 5 · Whose Is It?", path: "../sm2/unit5-whose-is-it/", trial: true },
@@ -22,7 +23,8 @@ window.LUMI_CATALOG = [
     { id: "sm3-unit2", name: "Unit 2 · The Picnic", path: "../sm3/unit2-the-picnic/" },
     { id: "sm3-unit3", name: "Unit 3 · Daily Tasks", path: "../sm3/unit3-daily-tasks/" },
     { id: "sm3-unit4", name: "Unit 4 · Around Town", path: "../sm3/unit4-around-town/" },
-    { id: "sm3-unit5", name: "Unit 5 · Under the Sea", path: "../sm3/unit5-under-the-sea/" }
+    { id: "sm3-unit5", name: "Unit 5 · Under the Sea", path: "../sm3/unit5-under-the-sea/" },
+    { id: "sm3-unit6", name: "Unit 6 · Gadgets", path: "../sm3/unit6-gadgets/" }
   ]},
   { id: "re2", name: "Reading Explorer 2 精读系列", tag: "READING EXPLORER 2", lines: ["cn-re", "ca-bridge"], cover: "../shared/covers/re2.jpg", stage: "初中精读 / 新移民桥", units: [
     { id: "re2-unit1a", name: "Unit 1A · Sweet Love", path: "../re2/unit1a/", trial: true },
@@ -39,7 +41,8 @@ window.LUMI_CATALOG = [
     { id: "ref-unit10a", name: "Unit 10A · Wild Weather", path: "../ref/unit10a/" },
     { id: "ref-unit10b", name: "Unit 10B · When Weird Weather Strikes", path: "../ref/unit10b/" },
     { id: "ref-unit11a", name: "Unit 11A · The Mammoth's Tale", path: "../ref/unit11a/" },
-    { id: "ref-unit11b", name: "Unit 11B · Monsters of the Deep", path: "../ref/unit11b/" }
+    { id: "ref-unit11b", name: "Unit 11B · Monsters of the Deep", path: "../ref/unit11b/" },
+    { id: "ref-unit12a", name: "Unit 12A · The Robots are Coming!", path: "../ref/unit12a/" }
   ]}
 ];
 
