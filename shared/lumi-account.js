@@ -69,38 +69,30 @@
     // 键名前缀：sm2-unit6→sm2u6_、re2-unit1a→re2u1a_、ref-unit9b→ref9b
     var m = /^(sm2|sm3|re2|ref)-unit(.+)$/.exec(unitId || "");
     var prefix = m ? (m[1] === "ref" ? "ref" + m[2] : m[1] + "u" + m[2] + "_") : null;
-    // 节流上报（省腾讯云资源点：数据库按5分钟窗口计费，空闲窗口免费）：
+    // 离开上报（省腾讯云资源点：数据库按5分钟窗口计费，空闲窗口免费）：
     // - 已上报值存本地，打开页面星数没变 = 零请求；
-    // - 变化先暂存，距上次上报满60秒才合并报最新值；
-    // - 页面隐藏/离开时立即用 keepalive 补报；失败退避重试。
+    // - 得星变化只本地暂存，玩的过程中不发任何上报请求；
+    // - 只在页面隐藏/离开时用 keepalive 上报一次最新值；
+    // - 上报失败不重试（已上报值不更新），下次打开单元页比对后自动补报。
     var SENT_KEY = "lumi_reported_" + unitId;
     var sent = -1;
     try { sent = parseInt(localStorage.getItem(SENT_KEY), 10); if (isNaN(sent)) sent = -1; } catch (e) {}
-    var pending = -1, lastSentAt = 0, timer = null, backoff = 60000, sending = false;
-    function flush(keepalive) {
+    var pending = -1, sending = false;
+    function flush() {
       if (pending <= 0 || pending === sent || sending) return;
-      var wait = Math.max(0, 60000 - (Date.now() - lastSentAt));
-      if (!keepalive && wait > 0) { schedule(wait); return; }
       var value = pending;
       sending = true;
-      window.LumiAccount.report(unitId, value, keepalive).then(function (j) {
+      window.LumiAccount.report(unitId, value, true).then(function (j) {
         sending = false;
         if (j) {
-          sent = value; lastSentAt = Date.now(); backoff = 60000;
+          sent = value;
           try { localStorage.setItem(SENT_KEY, String(value)); } catch (e) {}
           if (pending === value) pending = -1;
-          if (pending > 0 && pending !== sent) schedule(60000);
-        } else if (window.LumiAccount.isLoggedIn()) {
-          schedule(backoff);
-          backoff = Math.min(backoff * 2, 300000);
         }
+        // 失败：pending 保留、sent 不更新，下次打开页面自动补报，不在本页重试。
       });
     }
-    function schedule(ms) {
-      if (timer) return;
-      timer = setTimeout(function () { timer = null; flush(false); }, ms);
-    }
-    function scan() {
+    function scan(initial) {
       var total = 0;
       try {
         for (var i = 0; i < localStorage.length; i++) {
@@ -113,10 +105,11 @@
           total += sumStars(v);
         }
       } catch (e) {}
-      if (total > 0 && total !== sent) {
+      if (total > 0 && total > sent) {
         pending = total;
-        // 首次同步（本地无已上报记录）立即报；之后变化满60秒合并报。
-        if (sent < 0) flush(true); else flush(false);
+        // 打开页面时发现未上报的变化（上次离开上报失败/未报/首次同步）立即补报；
+        // 玩的过程中只暂存，等页面隐藏/离开时再报。
+        if (initial) flush();
       }
     }
     function sumStars(v) {
@@ -130,9 +123,9 @@
       }
       return 0;
     }
-    scan();
-    setInterval(scan, 15000); // 本地扫描不发请求；上报由 flush 节流
-    document.addEventListener("visibilitychange", function () { if (document.hidden) { scan(); flush(true); } });
-    window.addEventListener("pagehide", function () { scan(); flush(true); });
+    scan(true);
+    setInterval(function () { scan(false); }, 15000); // 本地扫描只暂存，不发请求
+    document.addEventListener("visibilitychange", function () { if (document.hidden) { scan(false); flush(); } });
+    window.addEventListener("pagehide", function () { scan(false); flush(); });
   };
 })();
