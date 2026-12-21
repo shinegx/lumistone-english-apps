@@ -508,7 +508,7 @@ document.addEventListener("click", e=>{
 });
 
 /* ================= STATE / STORAGE ================= */
-const LS_KEY="sm2u6_progress_v1";
+const LS_KEY="sm2u5_progress_v1";
 let progress={best:{detective:0,sort:0,builder:0,listen:0}};
 try{ const saved=JSON.parse(localStorage.getItem(LS_KEY)); if(saved&&saved.best) progress=saved; }catch(e){}
 function saveProgress(){ try{ localStorage.setItem(LS_KEY, JSON.stringify(progress)); }catch(e){} }
