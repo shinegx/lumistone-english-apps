@@ -794,12 +794,13 @@ function optGrid(body,opts,answer,fmt){
   });
   body.appendChild(grid);
 }
-function finishItem(correct,extra){
+function finishItem(correct,extra,noStar){
+  if(wordState.gAnswered) return;
   wordState.gAnswered=true;
-  if(correct){ wordState.gRight++; state.stars+=1; burst(); }
+  if(correct){ wordState.gRight++; if(!noStar){ state.stars+=1; burst(); } }
   beep(correct);
   document.getElementById("game-feedback").innerHTML =
-    (correct?"答对啦！⭐ +1 Correct!":"没关系，记住它哦 · Good try — remember it!")+(extra||"");
+    (correct?(noStar?"找到啦！Found it!":"答对啦！⭐ +1 Correct!"):"没关系，记住它哦 · Good try — remember it!")+(extra||"");
   var nb=document.getElementById("btn-game-next");
   nb.innerHTML=(wordState.gi<wordState.items.length-1)?'下一题<span class="en">Next ▶</span>':'看成绩<span class="en">See score ▶</span>';
   nb.style.display="inline-block";
@@ -837,7 +838,6 @@ function renderSpell(body,item){
       if(wordState.gAnswered||t.classList.contains("used")||picked.length>=item.w.length) return;
       t.classList.add("used"); picked.push({ch:ch,tile:t});
       slotEls[picked.length-1].textContent=ch; slotEls[picked.length-1].classList.add("fill");
-      beep(true);
       if(picked.length===item.w.length){
         var guess=picked.map(function(p){return p.ch;}).join("");
         finishItem(guess===item.w, guess===item.w?"":'<span class="en">Correct spelling: '+item.w+'</span>');
@@ -920,6 +920,7 @@ function renderTreasure(body,item){
   var sb=document.createElement("button"); sb.className="speakbtn"; sb.textContent="🔊 听一听 Listen";
   sb.onclick=function(){ speak(item.w); };
   body.appendChild(sb);
+  var missed=false;
   var box=document.createElement("div"); box.className="treasure";
   var tokens=item.passage.text.split(/(\s+)/);
   tokens.forEach(function(tok){
@@ -928,8 +929,8 @@ function renderTreasure(body,item){
     sp.onclick=function(){
       if(wordState.gAnswered) return;
       var clean=tok.replace(/[^A-Za-z']/g,"").toLowerCase();
-      if(clean===item.w){ sp.classList.add("found"); finishItem(true); }
-      else{ sp.classList.add("shake"); beep(false); setTimeout(function(){sp.classList.remove("shake");},400); }
+      if(clean===item.w){ sp.classList.add("found"); finishItem(true,"",missed); }
+      else{ missed=true; sp.classList.add("shake"); beep(false); setTimeout(function(){sp.classList.remove("shake");},400); }
     };
     box.appendChild(sp);
   });
@@ -950,7 +951,7 @@ function finishGame(){
     extra+
     '<p>⭐ 目前共 <b>'+state.stars+'</b> 星<span class="en"><b>'+state.stars+'</b> stars in total</span></p>';
   document.getElementById("btn-gd-report").style.display = state.results.length? "inline-block":"none";
-  burst(); beep(true);
+  if(wordState.gRight>0){ burst(); beep(true); }
   show("scr-gamedone");
 }
 document.getElementById("btn-game-next").onclick=function(){
