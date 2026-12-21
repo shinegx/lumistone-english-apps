@@ -73,13 +73,13 @@
       }
     }
     function sumStars(v) {
+      // 三种进度结构都要全算：SM {best:{},games:{}}、RE {题id:1}、REF [题id,...]
       if (typeof v === "number") return v;
-      if (Array.isArray(v)) return v.reduce(function (a, x) { return a + sumStars(x); }, 0);
+      if (Array.isArray(v)) {
+        return v.reduce(function (a, x) { return a + (typeof x === "number" ? x : 1); }, 0);
+      }
       if (v && typeof v === "object") {
-        if (v.best) return sumStars(v.best);
-        return Object.keys(v).reduce(function (a, k) {
-          return a + (typeof v[k] === "number" ? v[k] : 0);
-        }, 0);
+        return Object.keys(v).reduce(function (a, k) { return a + sumStars(v[k]); }, 0);
       }
       return 0;
     }

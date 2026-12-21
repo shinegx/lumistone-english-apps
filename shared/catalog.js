@@ -34,7 +34,8 @@ window.LUMI_CATALOG = [
     { id: "re2-unit3a", name: "Unit 3A · Was King Tut Murdered?", path: "../re2/unit3a/" },
     { id: "re2-unit3b", name: "Unit 3B · Who Killed the Iceman?", path: "../re2/unit3b/" },
     { id: "re2-unit4a", name: "Unit 4A · Living Treasures", path: "../re2/unit4a/" },
-    { id: "re2-unit4b", name: "Unit 4B · The Changing Face of Kung Fu", path: "../re2/unit4b/" }
+    { id: "re2-unit4b", name: "Unit 4B · The Changing Face of Kung Fu", path: "../re2/unit4b/" },
+    { id: "re2-unit5a", name: "Unit 5A · The Secrets in the Sand", path: "../re2/unit5a/" }
   ]},
   { id: "ref", name: "Reading Explorer Foundations 精读系列", tag: "READING EXPLORER FOUNDATIONS", lines: ["cn-re", "ca-bridge"], cover: "../shared/covers/ref.jpg", stage: "初中精读 / 新移民桥", units: [
     { id: "ref-unit9b", name: "Unit 9B · The Great Dome of Florence", path: "../ref/unit9b/", trial: true },
