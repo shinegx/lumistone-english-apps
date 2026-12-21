@@ -103,6 +103,39 @@ noscript .card{border:3px dashed var(--coral);}
 .card p .en,.teacher p .en,.rec p .en{margin-top:4px;}
 .result-band .desc .en{color:#DCE9F7;}
 .bar-row .bl .en{display:inline;font-size:.85em;}
+
+.modegrid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:14px 0;}
+.modecard{border:none;cursor:pointer;font-family:inherit;text-align:center;border-radius:20px;padding:18px 10px;background:#fff;box-shadow:var(--shadow);color:var(--ink);}
+.modecard .ic{font-size:40px;display:block;margin-bottom:6px;}
+.modecard b{font-size:18px;color:var(--navy);display:block;line-height:1.35;}
+.modecard .en{font-size:13px;}
+.modecard:active{transform:scale(.98);}
+.diffrow{display:flex;gap:10px;justify-content:center;margin:12px 0;}
+.diffbtn{border:3px solid #CFE2FF;background:#fff;border-radius:999px;padding:10px 22px;font-weight:900;font-size:17px;cursor:pointer;font-family:inherit;color:var(--ink);}
+.diffbtn.on{background:var(--yellow);border-color:var(--gold);}
+.bigprompt{font-size:64px;text-align:center;line-height:1.25;margin:10px 0;}
+.bigword{font-size:52px;font-weight:900;text-align:center;color:var(--navy);letter-spacing:2px;margin:14px 0;min-height:64px;}
+.speakbtn{display:block;margin:8px auto;border:none;cursor:pointer;font-family:inherit;font-weight:900;font-size:20px;color:#fff;background:var(--purple);border-radius:999px;padding:14px 34px;box-shadow:0 5px 0 rgba(0,0,0,.15);}
+.speakbtn:active{transform:translateY(3px);}
+.optgrid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:12px 0;}
+.optgrid .opt{margin:0;text-align:center;font-size:24px;padding:20px 8px;}
+.tiles{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin:14px 0;min-height:62px;}
+.tile{width:56px;height:62px;border:none;border-radius:14px;background:var(--yellow);font-family:inherit;font-size:30px;font-weight:900;color:var(--navy);cursor:pointer;box-shadow:0 4px 0 rgba(0,0,0,.15);}
+.tile.used{opacity:.25;pointer-events:none;}
+.slots{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin:12px 0;min-height:62px;}
+.slot{width:52px;height:62px;border:3px dashed #B9CBE8;border-radius:14px;display:flex;align-items:center;justify-content:center;font-size:30px;font-weight:900;color:var(--navy);background:#fff;}
+.slot.fill{border-style:solid;border-color:var(--teal);background:#E9F9F6;}
+.flashbar{height:12px;background:#e3ecfa;border-radius:999px;overflow:hidden;margin:8px 0;}
+.flashbar i{display:block;height:100%;background:var(--coral);width:100%;}
+.treasure{font-size:22px;line-height:2;font-weight:700;background:#FFFDF4;border:3px solid #FFE3A3;border-radius:18px;padding:16px;}
+.treasure .tw{cursor:pointer;border-radius:8px;padding:2px 3px;}
+.treasure .tw:active{background:#FFE3A3;}
+.treasure .tw.found{background:#C8F2D4;color:#1d6b38;}
+.treasure .tw.shake{animation:shake .35s;}
+@keyframes shake{0%,100%{transform:none}25%{transform:translateX(-4px)}75%{transform:translateX(4px)}}
+.burst{position:fixed;pointer-events:none;font-size:26px;animation:burstUp 1s ease-out forwards;z-index:50;}
+@keyframes burstUp{from{opacity:1;transform:translateY(0) scale(1)}to{opacity:0;transform:translateY(-120px) scale(1.5) rotate(40deg)}}
+.hubstars{text-align:center;}
 </style>
 </head>
 <body>
@@ -115,7 +148,7 @@ noscript .card{border:3px dashed var(--coral);}
       <div><b>LumiStone</b><span>LANGUAGE ACADEMY · 光石语言学苑</span></div>
     </div>
     <h1>蓝思阅读估测<br>Lexile Reading Check</h1>
-    <p class="sub">小朋友，来读一读！请大人陪你一起玩<br>约 10 分钟，看看你能自己读多难的英文<span class="en">Hi, reader! Ask a grown-up to play along<br>About 10 minutes to see what you can read all by yourself · Local Canadian Grades 1–3</span></p>
+    <p class="sub">小朋友，来读一读！请大人陪你一起玩<br>约 15 分钟，读文章 + 玩单词游戏，看看你能自己读多难的英文<span class="en">Hi, reader! Ask a grown-up to play along<br>About 15 minutes of reading + word games to see what you can read all by yourself · Local Canadian Grades 1–3</span></p>
 
     <div class="steps">
       <div class="step"><span class="n">1</span><br>读给大人听<br>小短文<span class="en">Read a short story<br>to a grown-up</span></div>
@@ -126,7 +159,7 @@ noscript .card{border:3px dashed var(--coral);}
 
     <div class="card">
       <h2>怎么玩 <span class="en">How to play</span></h2>
-      <p>共 5 篇原创短文，难度从约 50L 逐级升到约 550L。你大声读给大人听，大人帮忙数读错的词；读完你自己选一选，答 3 道题。认词准确率 ≥95% 且理解答对 2 题以上，就升一级；跟不上就停在这一级。<span class="en">Five original passages, rising from about 50L to 550L. Your child reads aloud while a grown-up taps the number of words read incorrectly, then answers 3 comprehension questions. With at least 95% word accuracy and 2 of 3 questions correct, they move up a level; if it gets too hard, we stop there.</span></p>
+      <p>共 5 篇原创短文，难度从约 50L 逐级升到约 550L。你大声读给大人听，大人帮忙数读错的词；读完你自己选一选，答 4 道题。认词准确率 ≥95% 且理解答对 3 题以上，就升一级；跟不上就停在这一级。<span class="en">Five original passages, rising from about 50L to 550L. Your child reads aloud while a grown-up taps the number of words read incorrectly, then answers 4 comprehension questions. With at least 95% word accuracy and 3 of 4 questions correct, they move up a level; if it gets too hard, we stop there.</span></p>
       <p>读错的词不用纠正、不用提示，数个数就好——我们测的是孩子真实的独立阅读水平。<span class="en">No correcting or prompting on missed words — we just count them. We are measuring your child's true independent reading level.</span></p>
     </div>
 
@@ -134,7 +167,11 @@ noscript .card{border:3px dashed var(--coral);}
 
     <noscript><div class="card"><h2>需要开启脚本 <span class="en">JavaScript required</span></h2><p>测评程序需要浏览器脚本才能运行。请开启 JavaScript 后刷新页面；测评共 5 篇分级短文（约 50L–550L），大人陪测记录认词错误，孩子答理解题，最后出蓝思区间估测与教材级别建议。<span class="en">This check needs JavaScript. Please enable it and refresh. There are 5 levelled passages (about 50L–550L); a grown-up records word errors, the child answers comprehension questions, and you get an estimated Lexile range with a recommended book level.</span></p></div></noscript>
 
-    <p class="center" style="margin-top:18px;"><button class="btn" id="btn-start">开始啦<span class="en">Let's start ▶</span></button></p>
+    <div class="modegrid">
+      <button class="modecard" id="btn-start"><span class="ic">📖</span><b>阅读估测</b><span class="en">Reading Check · 5 passages</span></button>
+      <button class="modecard" id="btn-words"><span class="ic">🎮</span><b>单词大冒险</b><span class="en">Word Games · 6 games</span></button>
+    </div>
+    <p class="sub">先玩哪个都可以，星星加在一起！<span class="en">Start with either one — stars add up together!</span></p>
     <div class="footer">LumiStone语言学苑出品 · Presented by LumiStone Language Academy</div>
   </section>
 
@@ -196,6 +233,50 @@ noscript .card{border:3px dashed var(--coral);}
     </p>
   </section>
 
+
+  <!-- ===== 单词游戏大厅 ===== -->
+  <section id="scr-hub" class="screen">
+    <div class="starsbar"><span class="bal">⭐ <span id="stars-hub">0</span></span></div>
+    <h1>🎮 单词大冒险<span class="en">Word Games</span></h1>
+    <p class="sub">选一个游戏玩一玩，每种 10 题！<span class="en">Pick a game — 10 questions each!</span></p>
+    <div class="diffrow">
+      <button class="diffbtn on" id="diff-starter">🌱 Starter 入门</button>
+      <button class="diffbtn" id="diff-basic">🚀 Basic 进阶</button>
+    </div>
+    <div class="modegrid" id="hub-grid"></div>
+    <div class="card"><h2>🏆 我的单词成绩 <span class="en">My word scores</span></h2><div id="hub-scores"></div></div>
+    <p class="center">
+      <button class="btn teal" id="btn-hub-reading">去读文章<span class="en">Go to Reading Check ▶</span></button><br>
+      <button class="btn ghost" id="btn-hub-home" style="margin-top:10px;">回首页<span class="en">Back home</span></button>
+    </p>
+    <div class="footer">LumiStone语言学苑出品 · Presented by LumiStone Language Academy</div>
+  </section>
+
+  <!-- ===== 单词游戏 ===== -->
+  <section id="scr-game" class="screen">
+    <div class="starsbar"><span class="bal">⭐ <span id="stars-game">0</span></span></div>
+    <div class="progress"><i id="prog-game"></i></div>
+    <p class="sub" id="game-hint"></p>
+    <div class="card">
+      <div id="game-body"></div>
+      <div class="feedback" id="game-feedback"></div>
+      <p class="center"><button class="btn" id="btn-game-next" style="display:none;">下一题<span class="en">Next ▶</span></button></p>
+    </div>
+    <p class="center"><button class="btn ghost" id="btn-game-quit">回游戏大厅<span class="en">Back to games</span></button></p>
+  </section>
+
+  <!-- ===== 游戏小结 ===== -->
+  <section id="scr-gamedone" class="screen">
+    <div class="bigstar">🎉</div>
+    <h1 id="gd-title">玩完啦！<span class="en">Game finished!</span></h1>
+    <div class="card" id="gd-stats"></div>
+    <p class="center">
+      <button class="btn teal" id="btn-gd-hub">再玩一个游戏<span class="en">Play another game ▶</span></button><br>
+      <button class="btn ghost" id="btn-gd-report" style="margin-top:10px;display:none;">看我的报告<span class="en">See my report</span></button>
+    </p>
+    <div class="footer">LumiStone语言学苑出品 · Presented by LumiStone Language Academy</div>
+  </section>
+
   <!-- ===== 结果报告 ===== -->
   <section id="scr-result" class="screen">
     <div class="brand">
@@ -214,6 +295,11 @@ noscript .card{border:3px dashed var(--coral);}
       <h2>📊 每篇表现 <span class="en">Passage by passage</span></h2>
       <div id="res-bars"></div>
       <p style="font-size:13px;color:#8a97b3;">认词准确率 ≥95% 为独立阅读区，90–95% 为教学区，低于 90% 说明文本太难、孩子在靠猜。<span class="en">Word accuracy of 95%+ is the independent zone, 90–95% is the teaching zone, and below 90% means the text is too hard and the child is guessing.</span></p>
+    </div>
+
+    <div class="card">
+      <h2>🎮 单词自测 <span class="en">Word games</span></h2>
+      <div id="res-words"></div>
     </div>
 
     <div class="card">
@@ -245,47 +331,52 @@ noscript .card{border:3px dashed var(--coral);}
 var PASSAGES = [
 {
   lexile:50, range:"BR–100L", title:"Sam and Tom",
-  text:"Sam has a cat. The cat is Tom. Tom is big and fat. Sam and Tom sit in the sun. Tom sees a bug. He runs and jumps. Sam laughs. \"Good cat!\" says Sam. Tom sits on Sam. They are pals.",
+  text:"Sam has a cat. The cat is Tom. Tom is big and fat. Sam and Tom sit in the sun. Tom sees a bug. He runs and jumps. Sam laughs. \"Good cat!\" says Sam. Tom sits on Sam. They are pals. Sam gets a red ball. He rolls it to Tom. Tom hits the ball. Sam runs to get it. Then Sam gives Tom milk. Tom laps it up. \"You are my best pal,\" says Sam.",
   qs:[
     {tag:"细节题 · Detail", q:"What does Tom see?", opts:["A bug","A dog","A fish"], a:"A bug"},
     {tag:"顺序题 · Sequence", q:"What happens first?", opts:["Sam and Tom sit in the sun","Tom jumps","Tom sits on Sam"], a:"Sam and Tom sit in the sun"},
-    {tag:"推断题 · Inference", q:"How does Sam feel about Tom?", opts:["He likes Tom","He is mad at Tom","He is scared of Tom"], a:"He likes Tom"}
+    {tag:"推断题 · Inference", q:"How does Sam feel about Tom?", opts:["He likes Tom","He is mad at Tom","He is scared of Tom"], a:"He likes Tom"},
+    {"tag": "词汇题 · Vocabulary", "q": "In the story, \"laps it up\" means Tom ___ the milk.", "opts": ["drinks it with his tongue", "spills it", "looks at it"], "a": "drinks it with his tongue"}
   ]
 },
 {
   lexile:150, range:"100–200L", title:"A Snowy Day",
-  text:"It snowed all night in Markham. In the morning, Mia put on her coat. She put on warm red boots. She ran outside. Her little brother ran with her. They made a big snowman by the door. Mia gave it a carrot nose. Then they went down the hill on a sled. They went again and again. At lunch, Mom made hot soup. Mia said, \"This is the best day!\"",
+  text:"It snowed all night in Markham. In the morning, Mia put on her coat. She put on warm red boots. She ran outside. Her little brother ran with her. They made a big snowman by the door. Mia gave it a carrot nose. Her brother gave it a blue scarf. Then they went down the hill on a sled. They went again and again. Snow got in their boots. Their toes felt cold. But they did not want to stop. At lunch, Mom made hot soup. She put warm bread on the table. Mia held her cup with two hands. \"This is the best day!\" she said.",
   qs:[
     {tag:"细节题 · Detail", q:"What did Mia put on the snowman?", opts:["A carrot nose","A red hat","A long scarf"], a:"A carrot nose"},
     {tag:"顺序题 · Sequence", q:"What did Mia do after making the snowman?", opts:["She went sledding","She ate soup","She put on her coat"], a:"She went sledding"},
-    {tag:"推断题 · Inference", q:"Why did Mom make hot soup?", opts:["The kids were cold from playing outside","Mia asked for soup","It was Mia's birthday"], a:"The kids were cold from playing outside"}
+    {tag:"推断题 · Inference", q:"Why did Mom make hot soup?", opts:["The kids were cold from playing outside","Mia asked for soup","It was Mia's birthday"], a:"The kids were cold from playing outside"},
+    {"tag": "词汇题 · Vocabulary", "q": "\"Again and again\" means they went down the hill ___.", "opts": ["many times", "one time", "very slowly"], "a": "many times"}
   ]
 },
 {
   lexile:250, range:"200–300L", title:"The Library Card",
-  text:"Leo loved stories. But he did not have a library card. On Saturday, Dad took him to the library. It was big and near their house. A kind lady helped Leo write his name on a card. Then Leo picked three books about sharks. He picked one book about space, too. He read the shark book in the car all the way home. That night, he told his sister everything he learned. \"Next week, I will get five books,\" he said with a smile.",
+  text:"Leo loved stories. But he did not have a library card. On Saturday, Dad took him to the library. It was big and near their house. A kind lady helped Leo write his name on a card. She showed him where the kids' books were. Leo looked at the tall shelves with wide eyes. There were more books than he could count. Then Leo picked three books about sharks. He picked one book about space, too. Dad picked a book about cooking. On the way home, Leo read the shark book in the car. He read about a shark with big white teeth. That night, he told his sister everything he learned. She asked him lots of questions. \"Next week, I will get five books,\" he said with a smile. \"And one of them will be for you.\"",
   qs:[
     {tag:"细节题 · Detail", q:"How many books did Leo pick?", opts:["Four","Three","Five"], a:"Four"},
     {tag:"顺序题 · Sequence", q:"What happened right after Leo got his card?", opts:["He picked books about sharks and space","He read in the car","He told his sister about sharks"], a:"He picked books about sharks and space"},
-    {tag:"推断题 · Inference", q:"Why does Leo want five books next week?", opts:["He loves reading and finished his books fast","The lady told him to","His sister took his books"], a:"He loves reading and finished his books fast"}
+    {tag:"推断题 · Inference", q:"Why does Leo want five books next week?", opts:["He loves reading and finished his books fast","The lady told him to","His sister took his books"], a:"He loves reading and finished his books fast"},
+    {"tag": "词汇题 · Vocabulary", "q": "\"Wide eyes\" shows Leo felt ___.", "opts": ["surprised and amazed", "sleepy", "angry"], "a": "surprised and amazed"}
   ]
 },
 {
   lexile:400, range:"350–450L", title:"The Lost Mitten",
-  text:"When Emma got home from school, she noticed that one blue mitten was missing. She looked in her backpack and under the bench. But she could not find it anywhere. Grandma had knitted those mittens for her, so Emma felt terrible. The next morning, she walked to school slowly. She checked the snow along the path as she went. Near the big maple tree, something blue was sticking out of the snow. Emma pulled it out and laughed with relief. From that day on, she always clipped her mittens to her coat.",
+  text:"When Emma got home from school, she noticed that one blue mitten was missing. She looked in her backpack and under the bench. She even checked her coat pockets twice. But she could not find it anywhere. Grandma had knitted those mittens for her last winter, so Emma felt terrible. She did not want Grandma to feel sad. The next morning, she walked to school slowly. She checked the snow along the path as she went. She looked by the bus stop and near the school gate. Then, near the big maple tree, something blue was sticking out of the snow. Emma pulled it out and laughed with relief. The mitten was cold and wet, but it was hers. From that day on, she always clipped her mittens to her coat. She also told Grandma the whole story at dinner. Grandma smiled and said the mitten had simply gone on a small adventure without her.",
   qs:[
     {tag:"细节题 · Detail", q:"Who made Emma's mittens?", opts:["Her grandma","Her mom","Her teacher"], a:"Her grandma"},
     {tag:"顺序题 · Sequence", q:"Where did Emma look first for the mitten?", opts:["In her backpack and under the bench","Near the maple tree","Along the path to school"], a:"In her backpack and under the bench"},
-    {tag:"推断题 · Inference", q:"Why did Emma feel terrible about losing the mitten?", opts:["It was a special gift from Grandma","It was very expensive","It was her only pair"], a:"It was a special gift from Grandma"}
+    {tag:"推断题 · Inference", q:"Why did Emma feel terrible about losing the mitten?", opts:["It was a special gift from Grandma","It was very expensive","It was her only pair"], a:"It was a special gift from Grandma"},
+    {"tag": "词汇题 · Vocabulary", "q": "\"With relief\" means Emma felt ___ when she found the mitten.", "opts": ["happy and no longer worried", "more worried", "very cold"], "a": "happy and no longer worried"}
   ]
 },
 {
   lexile:550, range:"500–600L", title:"Maple Syrup Season",
-  text:"Every spring, when the nights are still cold but the days turn warm, the maple trees in Ontario begin to wake up. Farmers drill small holes in the trunks. They hang buckets to collect the clear sap that drips out, drop by drop. It takes about forty buckets of sap to make just one bucket of sweet maple syrup. That is because most of the water must boil away. At the sugar shack, visitors can taste warm syrup poured over fresh snow. It quickly hardens into a chewy candy. For many families, this short season is a delicious sign that winter is finally ending.",
+  text:"Every spring, when the nights are still cold but the days turn warm, the maple trees in Ontario begin to wake up. Farmers drill small holes in the trunks. They hang buckets to collect the clear sap that drips out, drop by drop. Some farms use long tubes instead of buckets, so the sap flows straight to a big tank. It takes about forty buckets of sap to make just one bucket of sweet maple syrup. That is because most of the water must boil away. Inside the sugar shack, steam rises from the hot pans all day long. Visitors can watch the sap slowly turn golden and thick. Then they can taste warm syrup poured over fresh snow. It quickly hardens into a chewy candy. For many families, this short season is a delicious sign that winter is finally ending. Soon the buds will open, and the forest will turn green again. Until then, families pour the golden syrup on pancakes and remember the sweet taste of early spring in Canada.",
   qs:[
     {tag:"细节题 · Detail", q:"How much sap does it take to make one bucket of syrup?", opts:["About forty buckets","About four buckets","About fourteen buckets"], a:"About forty buckets"},
     {tag:"顺序题 · Sequence", q:"What do farmers do after drilling holes in the trees?", opts:["Hang buckets to collect the sap","Boil the syrup","Pour syrup on snow"], a:"Hang buckets to collect the sap"},
-    {tag:"推断题 · Inference", q:"Why does the sap need to boil for a long time?", opts:["Most of the water has to boil away","The sap is frozen solid","It makes the syrup darker"], a:"Most of the water has to boil away"}
+    {tag:"推断题 · Inference", q:"Why does the sap need to boil for a long time?", opts:["Most of the water has to boil away","The sap is frozen solid","It makes the syrup darker"], a:"Most of the water has to boil away"},
+    {"tag": "词汇题 · Vocabulary", "q": "In the text, \"sap\" is ___.", "opts": ["the clear liquid inside maple trees", "a kind of pancake", "sweet candy on snow"], "a": "the clear liquid inside maple trees"}
   ]
 }
 ];
@@ -332,7 +423,7 @@ function show(id){
   window.scrollTo(0,0);
 }
 function setStars(){
-  ["stars-read","stars-quiz","stars-result"].forEach(function(id){
+  ["stars-read","stars-quiz","stars-result","stars-hub","stars-game"].forEach(function(id){
     var el=document.getElementById(id); if(el) el.textContent = state.stars;
   });
 }
@@ -415,7 +506,7 @@ function answer(btn, opt, q){
 function finishPassage(){
   var p = PASSAGES[state.idx];
   var acc = accuracy();
-  var pass = acc >= 0.95 && state.qRight >= 2;
+  var pass = acc >= 0.95 && state.qRight >= 3;
   state.results.push({lexile:p.lexile, title:p.title, words:p.words,
     errors:state.errors, acc:acc, qRight:state.qRight, pass:pass});
   if(pass) state.stars += 2;
@@ -427,7 +518,7 @@ function finishPassage(){
       "<span class=\"en\">About " + p.lexile + "L is solid. The next passage is about " + PASSAGES[state.idx+1].lexile + "L — want to try it?</span>";
     document.getElementById("pass-stats").innerHTML =
       "<p>📖 认词准确率 <b>" + Math.round(acc*100) + "%</b>（" + p.words + " 词读错 " + state.errors + " 个）<span class=\"en\">Word accuracy <b>" + Math.round(acc*100) + "%</b> (" + state.errors + " errors in " + p.words + " words)</span></p>" +
-      "<p>🧠 理解题答对 <b>" + state.qRight + " / 3</b><span class=\"en\">Comprehension: <b>" + state.qRight + " of 3</b> correct</span></p>" +
+      "<p>🧠 理解题答对 <b>" + state.qRight + " / 4</b><span class=\"en\">Comprehension: <b>" + state.qRight + " of 4</b> correct</span></p>" +
       "<p>⭐ 过关奖励 +2 星，目前共 <b>" + state.stars + "</b> 星<span class=\"en\">Level bonus +2 stars — <b>" + state.stars + "</b> stars so far</span></p>";
     show("scr-pass");
   } else {
@@ -462,13 +553,19 @@ function showResult(){
     recs += '<div class="rec"><div class="ic">✍️</div><div><b>拼写同步跟上 · Keep spelling moving too</b><p>解码已基本打通，接下来把拼写听写和阅读量一起拉：每课听写本课生词，错词进错词本复现。<span class="en">Decoding is mostly in place. Now grow spelling dictation and reading volume together: dictate each lesson\u0027s new words and recycle missed words in a word book.</span></p></div></div>';
   }
   recs += '<div class="rec"><div class="ic">📅</div><div><b>复测节奏 · When to recheck</b><p>每 8–10 周复测一次，看区间有没有上移；区间上移一档，教材就进一册。<span class="en">Recheck every 8–10 weeks to see whether the range has moved up; each step up means moving to the next book.</span></p></div></div>';
+  var anyWord = GAMES.some(function(g){ return wordState.stats[g.id].played; });
+  document.getElementById("res-words").innerHTML = anyWord ? wordBarsHTML() :
+    '<p>还没玩单词游戏。玩完 6 种游戏，这里会显示认词、拼写、高频词三项表现。<span class="en">Word games not played yet. Finish the 6 games to see recognition, spelling and sight-word results here.</span></p><p class="center"><button class="btn teal" id="btn-res-words">去玩单词大冒险<span class="en">Play Word Games ▶</span></button></p>';
+  var rw=document.getElementById("btn-res-words");
+  if(rw) rw.onclick=function(){ renderHub(); show("scr-hub"); };
+  recs += wordRecHTML();
   document.getElementById("res-recs").innerHTML = recs;
   setStars();
   show("scr-result");
 }
 
 document.getElementById("btn-start").onclick = function(){
-  state = { idx:0, stars:0, results:[], errors:0, qIdx:0, qRight:0, answered:false };
+  state.idx=0; state.results=[]; state.errors=0; state.qIdx=0; state.qRight=0; state.answered=false;
   startPassage(0);
 };
 document.getElementById("err-minus").onclick = function(){
@@ -488,9 +585,390 @@ document.getElementById("btn-nextq").onclick = function(){
 document.getElementById("btn-nextpass").onclick = function(){ startPassage(state.idx+1); };
 document.getElementById("btn-finish-early").onclick = showResult;
 document.getElementById("btn-again").onclick = function(){
-  state = { idx:0, stars:0, results:[], errors:0, qIdx:0, qRight:0, answered:false };
+  state.idx=0; state.results=[]; state.errors=0; state.qIdx=0; state.qRight=0; state.answered=false;
   show("scr-home");
 };
+
+/* ===== 单词大冒险 Word Games ===== */
+var WORDS = {
+starter:[
+ {w:"cat",zh:"猫",e:"🐱",near:["hat","cap","bat"]},{w:"dog",zh:"狗",e:"🐶",near:["dig","dot","log"]},
+ {w:"fish",zh:"鱼",e:"🐟",near:["dish","wish","fist"]},{w:"bird",zh:"鸟",e:"🐦",near:["bed","big","dirt"]},
+ {w:"apple",zh:"苹果",e:"🍎",near:["apron","apply","angle"]},{w:"ball",zh:"球",e:"⚽",near:["bell","wall","call"]},
+ {w:"book",zh:"书",e:"📖",near:["look","boot","cook"]},{w:"cake",zh:"蛋糕",e:"🍰",near:["lake","cap","bake"]},
+ {w:"duck",zh:"鸭子",e:"🦆",near:["deck","luck","dust"]},{w:"egg",zh:"鸡蛋",e:"🥚",near:["leg","edge","peg"]},
+ {w:"frog",zh:"青蛙",e:"🐸",near:["fog","from","flag"]},{w:"hat",zh:"帽子",e:"🧢",near:["cat","hot","ham"]},
+ {w:"milk",zh:"牛奶",e:"🥛",near:["silk","mild","mile"]},{w:"nose",zh:"鼻子",e:"👃",near:["rose","note","noise"]},
+ {w:"pig",zh:"猪",e:"🐷",near:["big","pin","peg"]},{w:"rain",zh:"雨",e:"🌧️",near:["run","train","ring"]},
+ {w:"sun",zh:"太阳",e:"☀️",near:["run","fun","sand"]},{w:"tree",zh:"树",e:"🌳",near:["three","free","trip"]},
+ {w:"bus",zh:"公共汽车",e:"🚌",near:["bug","but","buns"]},{w:"cup",zh:"杯子",e:"🥤",near:["cap","cut","cub"]},
+ {w:"bed",zh:"床",e:"🛏️",near:["red","bad","bee"]},{w:"map",zh:"地图",e:"🗺️",near:["mop","man","mat"]},
+ {w:"key",zh:"钥匙",e:"🔑",near:["kite","keep","knee"]},{w:"star",zh:"星星",e:"⭐",near:["stay","stop","stair"]}
+],
+basic:[
+ {w:"school",zh:"学校",e:"🏫",near:["scool","shcool","stool"]},{w:"friend",zh:"朋友",e:"🧑‍🤝‍🧑",near:["freind","fried","front"]},
+ {w:"winter",zh:"冬天",e:"❄️",near:["winner","water","window"]},{w:"garden",zh:"花园",e:"🌻",near:["golden","garten","guard"]},
+ {w:"rabbit",zh:"兔子",e:"🐰",near:["rabit","robot","ribbon"]},{w:"yellow",zh:"黄色",e:"🟡",near:["yello","fellow","willow"]},
+ {w:"morning",zh:"早上",e:"🌅",near:["mooning","warning","moving"]},{w:"kitchen",zh:"厨房",e:"🍳",near:["chicken","kichen","kitten"]},
+ {w:"library",zh:"图书馆",e:"📚",near:["libary","liberty","librery"]},{w:"snowman",zh:"雪人",e:"⛄",near:["snowmen","showman","snowday"]},
+ {w:"pencil",zh:"铅笔",e:"✏️",near:["pensil","pencel","parcel"]},{w:"banana",zh:"香蕉",e:"🍌",near:["bananna","bandana","bananaa"]},
+ {w:"doctor",zh:"医生",e:"🩺",near:["docter","docker","dollar"]},{w:"flower",zh:"花",e:"🌸",near:["flour","follow","shower"]},
+ {w:"monkey",zh:"猴子",e:"🐵",near:["money","donkey","monkeyy"]},{w:"orange",zh:"橙子",e:"🍊",near:["orenge","arrange","oringe"]},
+ {w:"purple",zh:"紫色",e:"🟣",near:["purpel","people","puzzle"]},{w:"turtle",zh:"乌龟",e:"🐢",near:["turtel","turkey","turnip"]},
+ {w:"window",zh:"窗户",e:"🪟",near:["widow","winter","wondow"]},{w:"basket",zh:"篮子",e:"🧺",near:["baskit","blanket","biscuit"]},
+ {w:"castle",zh:"城堡",e:"🏰",near:["castel","cattle","candle"]},{w:"dragon",zh:"龙",e:"🐲",near:["dragan","wagon","dragen"]},
+ {w:"elephant",zh:"大象",e:"🐘",near:["elefant","elephent","elegant"]},{w:"penguin",zh:"企鹅",e:"🐧",near:["pengiun","pencil","pengwin"]}
+]};
+var BLENDS = {
+starter:[
+ {parts:["sh","ip"],w:"ship",zh:"船",e:"🚢"},{parts:["ch","ip"],w:"chip",zh:"薯片",e:"🍟"},
+ {parts:["th","in"],w:"thin",zh:"薄的",e:"📄"},{parts:["f","ish"],w:"fish",zh:"鱼",e:"🐟"},
+ {parts:["c","ake"],w:"cake",zh:"蛋糕",e:"🍰"},{parts:["b","all"],w:"ball",zh:"球",e:"⚽"},
+ {parts:["st","ar"],w:"star",zh:"星星",e:"⭐"},{parts:["tr","ee"],w:"tree",zh:"树",e:"🌳"},
+ {parts:["sn","ow"],w:"snow",zh:"雪",e:"❄️"},{parts:["fr","og"],w:"frog",zh:"青蛙",e:"🐸"},
+ {parts:["cl","ock"],w:"clock",zh:"时钟",e:"🕐"},{parts:["br","ead"],w:"bread",zh:"面包",e:"🍞"}
+],
+basic:[
+ {parts:["sch","ool"],w:"school",zh:"学校",e:"🏫"},{parts:["fr","iend"],w:"friend",zh:"朋友",e:"🧑‍🤝‍🧑"},
+ {parts:["win","ter"],w:"winter",zh:"冬天",e:"❄️"},{parts:["gar","den"],w:"garden",zh:"花园",e:"🌻"},
+ {parts:["rab","bit"],w:"rabbit",zh:"兔子",e:"🐰"},{parts:["yel","low"],w:"yellow",zh:"黄色",e:"🟡"},
+ {parts:["kit","chen"],w:"kitchen",zh:"厨房",e:"🍳"},{parts:["pen","cil"],w:"pencil",zh:"铅笔",e:"✏️"},
+ {parts:["mon","key"],w:"monkey",zh:"猴子",e:"🐵"},{parts:["tur","tle"],w:"turtle",zh:"乌龟",e:"🐢"},
+ {parts:["cas","tle"],w:"castle",zh:"城堡",e:"🏰"},{parts:["pen","guin"],w:"penguin",zh:"企鹅",e:"🐧"}
+]};
+var SIGHT = {
+starter:["the","and","is","you","my","we","go","see","like","look","come","here","play","run","big","little","can","said","have","with"],
+basic:["because","there","where","would","could","should","friend","school","people","little","again","every","about","before","after","under","never","always","together","through"]
+};
+var GAMES = [
+ {id:"listen",ic:"👂",zh:"听音选词",en:"Listen & Pick",cat:"recog"},
+ {id:"meaning",ic:"🖼️",zh:"看图选词",en:"Picture Words",cat:"recog"},
+ {id:"spell",ic:"🧩",zh:"拼写挑战",en:"Spelling Puzzle",cat:"spell"},
+ {id:"flash",ic:"⚡",zh:"闪卡认读",en:"Flash Words",cat:"sight"},
+ {id:"blend",ic:"🔤",zh:"拼读拼词",en:"Blend It",cat:"recog"},
+ {id:"treasure",ic:"🗺️",zh:"词海寻宝",en:"Word Treasure Hunt",cat:"recog"}
+];
+var wordState = {diff:"starter", stats:{}, game:null, items:[], gi:0, gRight:0, gAnswered:false, timer:null, tStart:0};
+GAMES.forEach(function(g){ wordState.stats[g.id]={right:0,total:0,played:false}; });
+
+function speak(text){
+  try{
+    var u=new SpeechSynthesisUtterance(text);
+    u.lang="en-US"; u.rate=0.85;
+    var vs=speechSynthesis.getVoices().filter(function(v){return v.lang && v.lang.indexOf("en")===0;});
+    var us=vs.filter(function(v){return v.lang==="en-US";})[0]||vs[0];
+    if(us) u.voice=us;
+    speechSynthesis.cancel(); speechSynthesis.speak(u);
+  }catch(e){}
+}
+var audioCtx=null;
+function beep(ok){
+  try{
+    audioCtx=audioCtx||new (window.AudioContext||window.webkitAudioContext)();
+    var notes=ok?[659,784,1047]:[330,262];
+    notes.forEach(function(f,i){
+      var o=audioCtx.createOscillator(),g=audioCtx.createGain();
+      o.type="sine"; o.frequency.value=f;
+      g.gain.setValueAtTime(0.18,audioCtx.currentTime+i*0.12);
+      g.gain.exponentialRampToValueAtTime(0.001,audioCtx.currentTime+i*0.12+0.25);
+      o.connect(g); g.connect(audioCtx.destination);
+      o.start(audioCtx.currentTime+i*0.12); o.stop(audioCtx.currentTime+i*0.12+0.3);
+    });
+  }catch(e){}
+}
+function burst(){
+  for(var i=0;i<10;i++){
+    var s=document.createElement("div"); s.className="burst"; s.textContent=["⭐","🎉","✨"][i%3];
+    s.style.left=(15+Math.random()*70)+"vw"; s.style.top=(55+Math.random()*20)+"vh";
+    document.body.appendChild(s);
+    (function(el){ setTimeout(function(){ el.remove(); },1050); })(s);
+  }
+}
+function sample(arr,n){ return shuffle(arr).slice(0,n); }
+
+function renderHub(){
+  var grid=document.getElementById("hub-grid"); grid.innerHTML="";
+  GAMES.forEach(function(g){
+    var st=wordState.stats[g.id];
+    var b=document.createElement("button"); b.className="modecard";
+    b.innerHTML='<span class="ic">'+g.ic+'</span><b>'+g.zh+'</b><span class="en">'+g.en+(st.played?' · '+st.right+'/'+st.total+' ✓':'')+'</span>';
+    b.onclick=function(){ startGame(g.id); };
+    grid.appendChild(b);
+  });
+  document.getElementById("diff-starter").classList.toggle("on",wordState.diff==="starter");
+  document.getElementById("diff-basic").classList.toggle("on",wordState.diff==="basic");
+  var any=GAMES.some(function(g){return wordState.stats[g.id].played;});
+  document.getElementById("hub-scores").innerHTML = any ? wordBarsHTML() :
+    '<p>还没玩过，选一个游戏开始吧！<span class="en">No games yet — pick one to start!</span></p>';
+  setStars();
+}
+function catStats(){
+  var cats={recog:{right:0,total:0},spell:{right:0,total:0},sight:{right:0,total:0}};
+  GAMES.forEach(function(g){
+    var st=wordState.stats[g.id];
+    cats[g.cat].right+=st.right; cats[g.cat].total+=st.total;
+  });
+  return cats;
+}
+function wordBarsHTML(){
+  var cats=catStats();
+  var rows=[["👀 认词 Recognition",cats.recog],["🧩 拼写 Spelling",cats.spell],["⚡ 高频词 Sight words",cats.sight]];
+  var h="";
+  rows.forEach(function(r){
+    var c=r[1];
+    if(!c.total){ h+='<div class="bar-row"><div class="bl"><span>'+r[0]+'</span><span>未测 not played</span></div><div class="bar"><i style="width:0%"></i></div></div>'; return; }
+    var pct=Math.round(c.right/c.total*100);
+    var cls=pct>=80?"":(pct>=50?"mid":"low");
+    h+='<div class="bar-row"><div class="bl"><span>'+r[0]+'</span><span>'+c.right+'/'+c.total+' · '+pct+'%</span></div><div class="bar"><i class="'+cls+'" style="width:'+pct+'%"></i></div></div>';
+  });
+  return h;
+}
+function wordRecHTML(){
+  var cats=catStats(), h="";
+  if(cats.spell.total && cats.spell.right/cats.spell.total<0.6){
+    h+='<div class="rec"><div class="ic">🧩</div><div><b>拼写要加强 · Spelling needs work</b><p>拼写正确率偏低，建议上系统拼读解码课，把听音-拼写一起练，错词进错词本复现。<span class="en">Spelling accuracy is low. Systematic phonics lessons that train listening-to-spelling together will help most.</span></p></div></div>';
+  }
+  if(cats.sight.total && cats.sight.right/cats.sight.total<0.6){
+    h+='<div class="rec"><div class="ic">⚡</div><div><b>高频词每天闪一闪 · Daily sight-word flashes</b><p>高频词认读还不自动，每天 5 分钟闪卡认读，见到就能读出来，阅读速度会明显上来。<span class="en">Sight words are not automatic yet. Five minutes of flash-card reading a day will lift reading speed noticeably.</span></p></div></div>';
+  }
+  if(cats.recog.total && cats.recog.right/cats.recog.total>=0.8){
+    h+='<div class="rec"><div class="ic">🌟</div><div><b>认词很棒 · Strong word recognition</b><p>认词表现优秀，可以把阅读材料难度往上提一档，多读整本书。<span class="en">Word recognition is strong — move reading material up a notch and read more whole books.</span></p></div></div>';
+  }
+  return h;
+}
+
+function startGame(id){
+  wordState.game=id; wordState.gi=0; wordState.gRight=0;
+  var diff=wordState.diff;
+  if(id==="blend") wordState.items=sample(BLENDS[diff],10);
+  else if(id==="flash") wordState.items=sample(SIGHT[diff],10).map(function(w){return {w:w};});
+  else if(id==="treasure"){
+    var p = diff==="starter" ? PASSAGES[1] : PASSAGES[3];
+    var pool = p.text.match(/[A-Za-z']+/g).map(function(w){return w.toLowerCase();})
+      .filter(function(w,i,a){return w.length>=3 && a.indexOf(w)===i;});
+    wordState.items=sample(pool,10).map(function(w){return {w:w,passage:p};});
+    wordState.tStart=Date.now();
+  }
+  else wordState.items=sample(WORDS[diff],10);
+  show("scr-game");
+  renderGameItem();
+}
+function gameMeta(){
+  return GAMES.filter(function(g){return g.id===wordState.game;})[0];
+}
+function renderGameItem(){
+  clearInterval(wordState.timer);
+  var g=gameMeta(), item=wordState.items[wordState.gi];
+  wordState.gAnswered=false;
+  document.getElementById("game-hint").innerHTML =
+    g.ic+" "+g.zh+" · 第 "+(wordState.gi+1)+" / "+wordState.items.length+" 题"+
+    '<span class="en">'+g.en+" — question "+(wordState.gi+1)+" of "+wordState.items.length+"</span>";
+  document.getElementById("prog-game").style.width=(wordState.gi/wordState.items.length*100)+"%";
+  document.getElementById("game-feedback").textContent="";
+  document.getElementById("btn-game-next").style.display="none";
+  var body=document.getElementById("game-body"); body.innerHTML="";
+  setStars();
+  if(wordState.game==="listen") renderListen(body,item);
+  else if(wordState.game==="meaning") renderMeaning(body,item);
+  else if(wordState.game==="spell") renderSpell(body,item);
+  else if(wordState.game==="flash") renderFlash(body,item);
+  else if(wordState.game==="blend") renderBlend(body,item);
+  else if(wordState.game==="treasure") renderTreasure(body,item);
+}
+function optGrid(body,opts,answer,fmt){
+  var grid=document.createElement("div"); grid.className="optgrid";
+  shuffle(opts).forEach(function(opt){
+    var b=document.createElement("button"); b.className="opt";
+    b.innerHTML=fmt?fmt(opt):opt;
+    b.onclick=function(){
+      if(wordState.gAnswered) return;
+      finishItem(opt===answer);
+      grid.querySelectorAll(".opt").forEach(function(x){
+        x.disabled=true;
+        if(x.dataset.val===answer) x.classList.add("right");
+        else if(x===b) x.classList.add("wrong");
+      });
+    };
+    b.dataset.val=opt;
+    grid.appendChild(b);
+  });
+  body.appendChild(grid);
+}
+function finishItem(correct,extra){
+  wordState.gAnswered=true;
+  if(correct){ wordState.gRight++; state.stars+=1; burst(); }
+  beep(correct);
+  document.getElementById("game-feedback").innerHTML =
+    (correct?"答对啦！⭐ +1 Correct!":"没关系，记住它哦 · Good try — remember it!")+(extra||"");
+  var nb=document.getElementById("btn-game-next");
+  nb.innerHTML=(wordState.gi<wordState.items.length-1)?'下一题<span class="en">Next ▶</span>':'看成绩<span class="en">See score ▶</span>';
+  nb.style.display="inline-block";
+  setStars();
+}
+function renderListen(body,item){
+  body.innerHTML='<p class="sub">听一听，选出你听到的词<span class="en">Listen and pick the word you hear</span></p>';
+  var sb=document.createElement("button"); sb.className="speakbtn"; sb.textContent="🔊 听一听 Listen";
+  sb.onclick=function(){ speak(item.w); };
+  body.appendChild(sb);
+  optGrid(body,[item.w].concat(item.near),item.w);
+  setTimeout(function(){ speak(item.w); },350);
+}
+function renderMeaning(body,item){
+  body.innerHTML='<div class="bigprompt">'+item.e+'</div><p class="sub" style="font-size:22px;">'+item.zh+'<span class="en">Which word is this?</span></p>';
+  var others=sample(WORDS[wordState.diff].filter(function(x){return x.w!==item.w;}),3).map(function(x){return x.w;});
+  optGrid(body,[item.w].concat(others),item.w);
+}
+function renderSpell(body,item){
+  body.innerHTML='<div class="bigprompt">'+item.e+'</div><p class="sub" style="font-size:20px;">'+item.zh+' — 点字母拼出来<span class="en">Tap the letters to spell it</span></p>';
+  var sb=document.createElement("button"); sb.className="speakbtn"; sb.textContent="🔊 听一听 Listen";
+  sb.onclick=function(){ speak(item.w); };
+  body.appendChild(sb);
+  var slots=document.createElement("div"); slots.className="slots";
+  var slotEls=[];
+  for(var i=0;i<item.w.length;i++){ var d=document.createElement("div"); d.className="slot"; slots.appendChild(d); slotEls.push(d); }
+  body.appendChild(slots);
+  var decoys=sample("abcdefghijklmnopqrstuvwxyz".split("").filter(function(c){return item.w.indexOf(c)<0;}), wordState.diff==="starter"?1:2);
+  var letters=shuffle(item.w.split("").concat(decoys));
+  var tiles=document.createElement("div"); tiles.className="tiles";
+  var picked=[];
+  letters.forEach(function(ch){
+    var t=document.createElement("button"); t.className="tile"; t.textContent=ch;
+    t.onclick=function(){
+      if(wordState.gAnswered||t.classList.contains("used")||picked.length>=item.w.length) return;
+      t.classList.add("used"); picked.push({ch:ch,tile:t});
+      slotEls[picked.length-1].textContent=ch; slotEls[picked.length-1].classList.add("fill");
+      beep(true);
+      if(picked.length===item.w.length){
+        var guess=picked.map(function(p){return p.ch;}).join("");
+        finishItem(guess===item.w, guess===item.w?"":'<span class="en">Correct spelling: '+item.w+'</span>');
+        if(guess!==item.w) speak(item.w);
+      }
+    };
+    tiles.appendChild(t);
+  });
+  body.appendChild(tiles);
+  var undo=document.createElement("button"); undo.className="btn ghost"; undo.innerHTML='↩️ 退一个<span class="en">Undo</span>';
+  undo.onclick=function(){
+    if(wordState.gAnswered||!picked.length) return;
+    var p=picked.pop(); p.tile.classList.remove("used");
+    slotEls[picked.length].textContent=""; slotEls[picked.length].classList.remove("fill");
+  };
+  var wrap=document.createElement("p"); wrap.className="center"; wrap.appendChild(undo); body.appendChild(wrap);
+  setTimeout(function(){ speak(item.w); },350);
+}
+function renderFlash(body,item){
+  body.innerHTML='<p class="sub">看一眼，大声读出来！<span class="en">Look and read it out loud!</span></p>'+
+    '<div class="flashbar"><i id="flash-fill"></i></div><div class="bigword" id="flash-word">准备好了吗？</div>';
+  var start=document.createElement("button"); start.className="speakbtn"; start.textContent="⚡ 开始闪现 Flash!";
+  body.appendChild(start);
+  var judge=document.createElement("div"); judge.className="optgrid"; judge.style.display="none";
+  var yes=document.createElement("button"); yes.className="opt"; yes.innerHTML="✅ 读对了<span class='en'>Read it right</span>";
+  var no=document.createElement("button"); no.className="opt"; no.innerHTML="❌ 还不会<span class='en'>Not yet</span>";
+  judge.appendChild(yes); judge.appendChild(no); body.appendChild(judge);
+  var note=document.createElement("p"); note.className="sub";
+  note.innerHTML='👩‍🏫 请大人帮忙点：孩子读对了吗？<span class="en">For grown-ups: did your child read it correctly?</span>';
+  note.style.display="none"; body.appendChild(note);
+  start.onclick=function(){
+    start.style.display="none";
+    var wEl=document.getElementById("flash-word"), fill=document.getElementById("flash-fill");
+    wEl.textContent=item.w;
+    var t0=Date.now();
+    clearInterval(wordState.timer);
+    wordState.timer=setInterval(function(){
+      var left=1-(Date.now()-t0)/2000;
+      fill.style.width=Math.max(0,left*100)+"%";
+      if(left<=0){
+        clearInterval(wordState.timer);
+        wEl.textContent="🙈 读出来了吗？";
+        judge.style.display="grid"; note.style.display="block";
+      }
+    },50);
+  };
+  yes.onclick=function(){ if(!wordState.gAnswered){ yes.classList.add("right"); finishItem(true); } };
+  no.onclick=function(){ if(!wordState.gAnswered){ no.classList.add("wrong"); finishItem(false,'<span class="en">The word was: '+item.w+'</span>'); speak(item.w); } };
+}
+function renderBlend(body,item){
+  body.innerHTML='<p class="sub">把两块拼起来读一读，是什么意思？<span class="en">Blend the two parts — what does it mean?</span></p>'+
+    '<div class="bigword">'+item.parts[0]+' + '+item.parts[1]+'</div>';
+  var sb=document.createElement("button"); sb.className="speakbtn"; sb.textContent="🔊 听一听 Listen";
+  sb.onclick=function(){ speak(item.w); };
+  body.appendChild(sb);
+  var others=sample(BLENDS[wordState.diff].filter(function(x){return x.w!==item.w;}),3);
+  var opts=[item].concat(others);
+  var grid=document.createElement("div"); grid.className="optgrid";
+  shuffle(opts).forEach(function(o){
+    var b=document.createElement("button"); b.className="opt";
+    b.innerHTML='<span style="font-size:36px;">'+o.e+'</span><br>'+o.zh;
+    b.dataset.val=o.w;
+    b.onclick=function(){
+      if(wordState.gAnswered) return;
+      finishItem(o.w===item.w,'<span class="en">'+item.parts.join(" + ")+" = "+item.w+'</span>');
+      grid.querySelectorAll(".opt").forEach(function(x){
+        x.disabled=true;
+        if(x.dataset.val===item.w) x.classList.add("right");
+        else if(x===b) x.classList.add("wrong");
+      });
+      speak(item.w);
+    };
+    grid.appendChild(b);
+  });
+  body.appendChild(grid);
+}
+function renderTreasure(body,item){
+  body.innerHTML='<p class="sub" style="font-size:21px;">🗺️ 在故事里找到这个词，点它！<span class="en">Find this word in the story and tap it!</span></p>'+
+    '<div class="bigword" style="font-size:40px;">'+item.w+'</div>';
+  var sb=document.createElement("button"); sb.className="speakbtn"; sb.textContent="🔊 听一听 Listen";
+  sb.onclick=function(){ speak(item.w); };
+  body.appendChild(sb);
+  var box=document.createElement("div"); box.className="treasure";
+  var tokens=item.passage.text.split(/(\s+)/);
+  tokens.forEach(function(tok){
+    if(!/[A-Za-z]/.test(tok)){ box.appendChild(document.createTextNode(tok)); return; }
+    var sp=document.createElement("span"); sp.className="tw"; sp.textContent=tok;
+    sp.onclick=function(){
+      if(wordState.gAnswered) return;
+      var clean=tok.replace(/[^A-Za-z']/g,"").toLowerCase();
+      if(clean===item.w){ sp.classList.add("found"); finishItem(true); }
+      else{ sp.classList.add("shake"); beep(false); setTimeout(function(){sp.classList.remove("shake");},400); }
+    };
+    box.appendChild(sp);
+  });
+  body.appendChild(box);
+}
+function finishGame(){
+  var st=wordState.stats[wordState.game];
+  st.right=wordState.gRight; st.total=wordState.items.length; st.played=true;
+  var g=gameMeta();
+  var extra="";
+  if(wordState.game==="treasure"){
+    var sec=Math.round((Date.now()-wordState.tStart)/1000);
+    extra='<p>⏱️ 用时 <b>'+sec+' 秒</b><span class="en">Time: <b>'+sec+' seconds</b></span></p>';
+  }
+  document.getElementById("gd-stats").innerHTML =
+    '<p style="font-size:20px;">'+g.ic+' '+g.zh+' '+g.en+'</p>'+
+    '<p>答对 <b>'+wordState.gRight+' / '+wordState.items.length+'</b> 题<span class="en"><b>'+wordState.gRight+' of '+wordState.items.length+'</b> correct</span></p>'+
+    extra+
+    '<p>⭐ 目前共 <b>'+state.stars+'</b> 星<span class="en"><b>'+state.stars+'</b> stars in total</span></p>';
+  document.getElementById("btn-gd-report").style.display = state.results.length? "inline-block":"none";
+  burst(); beep(true);
+  show("scr-gamedone");
+}
+document.getElementById("btn-game-next").onclick=function(){
+  if(wordState.gi<wordState.items.length-1){ wordState.gi++; renderGameItem(); }
+  else finishGame();
+};
+document.getElementById("btn-game-quit").onclick=function(){ clearInterval(wordState.timer); renderHub(); show("scr-hub"); };
+document.getElementById("btn-words").onclick=function(){ renderHub(); show("scr-hub"); };
+document.getElementById("btn-hub-home").onclick=function(){ show("scr-home"); };
+document.getElementById("btn-hub-reading").onclick=function(){
+  state.idx=0; state.results=[]; state.errors=0; state.qIdx=0; state.qRight=0;
+  startPassage(0);
+};
+document.getElementById("btn-gd-hub").onclick=function(){ renderHub(); show("scr-hub"); };
+document.getElementById("btn-gd-report").onclick=function(){ showResult(); };
+document.getElementById("diff-starter").onclick=function(){ wordState.diff="starter"; renderHub(); };
+document.getElementById("diff-basic").onclick=function(){ wordState.diff="basic"; renderHub(); };
+
 </script>
 </body>
 </html>
