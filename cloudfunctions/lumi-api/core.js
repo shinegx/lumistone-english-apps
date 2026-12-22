@@ -7,7 +7,8 @@ const BOOK_NAMES = {
   sm2: "Super Minds 2 互动系列",
   sm3: "Super Minds 3 互动系列",
   re2: "Reading Explorer 2 精读系列",
-  ref: "Reading Explorer Foundations 精读系列"
+  ref: "Reading Explorer Foundations 精读系列",
+  gwf: "Great Writing Foundations 互动系列"
 };
 const TOKEN_DAYS = 180;
 
@@ -83,7 +84,13 @@ function createApi(db, secret) {
 
         if (action === "me") {
           const user = await db.getUser(phone);
-          return { ok: true, phone, books: await ownedBooks(phone),
+          // 超级管理员：users 文档 admin:true（只能在 CloudBase 控制台手动置位，
+          // 无任何前端/接口提权入口）。返回全部书目 + admin 标记，账号页据此
+          // 显示整个课程目录，未来新册自动可见，无需再激活。
+          const isAdmin = !!(user && user.admin === true);
+          let books = await ownedBooks(phone);
+          if (isAdmin) books = Array.from(new Set(books.concat(Object.keys(BOOK_NAMES))));
+          return { ok: true, phone, books, admin: isAdmin,
             studentCn: (user && user.studentCn) || "", studentEn: (user && user.studentEn) || "",
             className: (user && user.className) || "" };
         }
@@ -92,6 +99,8 @@ function createApi(db, secret) {
           const rec = await db.getCode(code);
           if (!rec) return err("激活码不正确，请核对后重试");
           if (rec.usedBy && rec.usedBy !== phone) return err("该激活码已被使用");
+          const meUser = await db.getUser(phone);
+          if (meUser && meUser.admin === true) return err("管理员账号已开通全部课程，无需激活");
           const books = await ownedBooks(phone);
           if (books.indexOf(rec.book) >= 0) return err("你已开通这门课程，无需重复激活");
           await db.markCodeUsed(code, phone);

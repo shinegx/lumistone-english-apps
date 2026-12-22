@@ -304,7 +304,7 @@ input:focus{ border-color:#FFB703; box-shadow:0 0 0 3px rgba(255,201,60,.35); }
         if (me.className) whoParts.push(me.className);
         $("whoText").textContent = whoParts.length ? whoParts.join(" · ") : t("who") + me.phone;
         // me 已成功 = 登录没问题；渲染出错也绝不踢回登录页报过期
-        try { renderBooks(me.books || [], prog); }
+        try { renderBooks(me.books || [], prog, me.admin === true); }
         catch (err) { $("bookList").innerHTML = '<div class="card"><p class="empty">' + t("network") + '</p></div>'; }
         return true;
       })
@@ -334,11 +334,12 @@ input:focus{ border-color:#FFB703; box-shadow:0 0 0 3px rgba(255,201,60,.35); }
       });
   }
 
-  function renderBooks(ownedIds, prog) {
+  function renderBooks(ownedIds, prog, isAdmin) {
     var list = $("bookList");
     list.innerHTML = "";
-    // 只显示已购书目；未购书目不出现在课程页
-    var owned = (window.LUMI_CATALOG || []).filter(function (b) { return ownedIds.indexOf(b.id) >= 0; });
+    // 只显示已购书目；未购书目不出现在课程页。
+    // 超级管理员（后端 me 返回 admin:true）显示整个目录，含未来新册。
+    var owned = (window.LUMI_CATALOG || []).filter(function (b) { return isAdmin || ownedIds.indexOf(b.id) >= 0; });
     if (!owned.length) {
       list.innerHTML = '<div class="card"><p class="empty">' + t("empty") + '</p></div>';
       return;
