@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="zh-CN"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Great Writing Foundations · Unit 1 Sentences — LumiStone</title>
+<link rel="icon" href="assets/mascot.png"><title>Great Writing Foundations · Unit 1 Sentences — LumiStone</title>
 <style>
 *{box-sizing:border-box}body{margin:0;font-family:-apple-system,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;background:#f4f6f9;color:#1d2a3a;line-height:1.6}
 header{background:#12315E;color:#fff}
@@ -50,13 +50,13 @@ main{max-width:820px;margin:0 auto;padding:18px}
 .q{margin:16px 0}.q .stem{font-size:16px;font-weight:600;margin-bottom:8px}
 .opt{display:block;width:100%;text-align:left;background:#fff;border:1.5px solid #c9d6e6;border-radius:8px;padding:11px 13px;margin:7px 0;font-size:15px;cursor:pointer;font-family:inherit}
 .opt.right{background:#e6f4ea;border-color:#2f855a}.opt.wrong{background:#fdecec;border-color:#c53030}
-.opt:disabled{cursor:default;opacity:.75}
+.opt:disabled{cursor:default}
 .fb{font-size:14px;font-weight:600;min-height:20px;margin-top:6px}
 .fb.ok{color:#2f855a}.fb.no{color:#c53030}
 .built{min-height:46px;border:1.5px dashed #9db4cc;border-radius:8px;padding:9px 12px;font-size:16px;background:#fbfcfe;margin-bottom:10px}
 .pool{display:flex;flex-wrap:wrap;gap:8px}
 .pool button{border:1.5px solid #2b6cb0;background:#ebf4fc;border-radius:8px;padding:8px 11px;font-size:15px;cursor:pointer;font-family:inherit}
-.pool button:disabled{opacity:.35;cursor:default}
+.pool button:disabled{cursor:default;background:#eef2f7;border-color:#9db4cc;color:#44586e}
 .btn{background:#12315E;color:#fff;border:0;border-radius:8px;padding:10px 18px;font-size:15px;cursor:pointer;margin:10px 8px 4px 0;font-family:inherit}
 .btn.ghost{background:#fff;color:#12315E;border:1.5px solid #12315E}
 .btn:disabled{opacity:.45;cursor:default}
@@ -323,7 +323,7 @@ PATTERNS.forEach(function(p){
   p.examples.forEach(function(ex){h+='<div class="ex"><p>'+esc(ex.en)+'</p><p class="zh">'+esc(ex.zh)+'</p><button class="play" data-audio="'+ex.audio+'">▶ Listen<span class="zh-s">听例句</span></button></div>';});
   h+='</div>';
   h+='<div class="step"><h3><span class="n">3</span>Try the Pattern<span class="zh-s">举一反三</span></h3><p class="hint">First complete each half-sentence by choosing. Then the real test: a new scene, prompt words only — write the whole pattern sentence yourself. 3 of 4 choices right unlocks your own sentence; write it correctly to pass the checkpoint.<span class="zh-s">先选对补半句。然后是真本事：新场景只给提示词，整句自己写。选择对 3 题解锁自己写，写对才过检查点。</span></p><div id="'+p.id+'-quiz"></div><div class="lock" id="'+p.id+'-gate3"></div></div>';
-  h+='<div class="step"><h3><span class="n">4</span>Guided Sentence Building<span class="zh-s">引导拼句：点语块拼整句</span></h3><p class="hint">Tap the prompt chunks in order to build the whole sentence. The second one has no skeleton hint: the scaffold is fading. Build both to move up.<span class="zh-s">按顺序点提示语块，拼出整句。第二句没有骨架提示，脚手架在撤。两句都拼对，进下一阶。</span></p><div id="'+p.id+'-builds"></div><div class="lock" id="'+p.id+'-gate4"></div></div>';
+  h+='<div class="step"><h3><span class="n">4</span>Guided Sentence Building<span class="zh-s">引导拼句：点语块拼整句</span></h3><p class="hint">Tap the prompt chunks in order to build the whole sentence. The second one has no skeleton hint: the scaffold is fading. Build both to move up. Still locked? You can tap the chunks and draft-build now — checking unlocks after Step 3.<span class="zh-s">按顺序点提示语块，拼出整句。第二句没有骨架提示，脚手架在撤。两句都拼对，进下一阶。还没解锁也能点语块先拼草稿——过完第 3 步才检查给星。</span></p><div id="'+p.id+'-builds"></div><div class="lock" id="'+p.id+'-gate4"></div></div>';
   h+='<div class="step"><h3><span class="n">5</span>You Do — Write Your Own<span class="zh-s">你来写：独立写</span></h3><p class="hint">'+esc(p.write.topicEn)+'<span class="zh-s">'+esc(p.write.topic)+'</span>Sentence skeleton 句型骨架：<b>'+esc(p.write.frame)+'</b></p>'
     +'<textarea id="'+p.id+'-text" placeholder="Write your sentence here... 在这里写你的句子"></textarea><div class="lock" id="'+p.id+'-writelock"></div>'
     +'<ul class="checks" id="'+p.id+'-checks"></ul>'
@@ -331,6 +331,7 @@ PATTERNS.forEach(function(p){
   sec.innerHTML=h;app.appendChild(sec);
 
   var dprog={};try{dprog=JSON.parse(localStorage.getItem("gwfu1_dissect")||"{}");}catch(e){dprog={};}
+  var buildRechecks=[];
   function dsave(){try{localStorage.setItem("gwfu1_dissect",JSON.stringify(dprog));}catch(e){}}
   function quizCorrect(){var n=0;for(var i=0;i<4;i++)if(prog[p.id+"-q"+i])n++;return n;}
   function buildsDone(){return prog[p.id+"-b0"]&&prog[p.id+"-b1"];}
@@ -340,17 +341,21 @@ PATTERNS.forEach(function(p){
     g1.className=dissected?"pass":"lock";
     g1.innerHTML=dissected?bi("✓ Checkpoint: you wrote both blocks yourself — go to Step 3.","检查点：两块都是你自己写出来的，去第 3 步举一反三。"):bi("Checkpoint: write both blocks above to unlock Step 3.","检查点：把上面两块都写出来，第 3 步才会解锁。");
     sec.querySelectorAll("#"+p.id+"-quiz .opt").forEach(function(b){
-      b.disabled=!dissected||b.classList.contains("wrong")||b.classList.contains("right");});
+      b.disabled=false;b.setAttribute("data-locked",dissected?"0":"1");});
     sec.querySelectorAll("#"+p.id+"-quiz .qtext, #"+p.id+"-quiz .qcheck").forEach(function(el){
       el.disabled=false;el.setAttribute("data-locked",(!dissected||quizCorrect()<3)?"1":"0");});
     var g3=sec.querySelector("#"+p.id+"-gate3"),qc=quizCorrect();
     g3.className=(qc>=3&&prog[p.id+"-own"])?"pass":"lock";
     g3.innerHTML=(qc>=3&&prog[p.id+"-own"])?bi("✓ Checkpoint passed: choices "+qc+"/4 and your own sentence written — Step 4 is unlocked.","检查点通过：选择 "+qc+"/4，自己写的整句也对了——第 4 步已解锁。"):bi("Checkpoint: get 3 choices right, then write your own sentence below to unlock Step 4 (now "+qc+"/4).","检查点：选择对 3 题，再写出下面自己的一整句，解锁第 4 步（现在 "+qc+"/4）。");
+    var buildLocked=qc<3||!prog[p.id+"-own"];
     sec.querySelectorAll("#"+p.id+"-builds .pool button").forEach(function(b){
-      b.disabled=qc<3||!prog[p.id+"-own"]||b.classList.contains("used");});
+      b.disabled=b.classList.contains("used");b.setAttribute("data-locked",buildLocked?"1":"0");});
     var g4=sec.querySelector("#"+p.id+"-gate4"),bd=buildsDone()||prog[p.id+"-write"];
     g4.className=bd?"pass":"lock";
-    g4.innerHTML=bd?bi("✓ Checkpoint passed: Step 5 is unlocked — now write your own.","检查点通过：第 5 步独立写已解锁，现在轮到你自己写。"):bi("Checkpoint: build both sentences to unlock Step 5.","检查点：两句都拼对，解锁第 5 步独立写。");
+    g4.innerHTML=bd?bi("✓ Checkpoint passed: Step 5 is unlocked — now write your own.","检查点通过：第 5 步独立写已解锁，现在轮到你自己写。")
+      :buildLocked?bi("Checking locked: finish Step 3 first (3 choices right + your own sentence). The chunks below are tappable — draft-build now, and a correct draft earns its star once Step 3 is done.","检查已锁定：先过第 3 步（选择对 3 题＋自己写一整句）。下面的语块可以点、先拼草稿——拼对的草稿在第 3 步过关后自动给星。")
+      :bi("Checkpoint: build both sentences to unlock Step 5.","检查点：两句都拼对，解锁第 5 步独立写。");
+    if(!buildLocked)buildRechecks.forEach(function(f){f();});
     var wta=sec.querySelector("#"+p.id+"-text"),wbtn=sec.querySelector("#"+p.id+"-checkbtn");
     wta.disabled=false;wbtn.disabled=false;
     wta.setAttribute("data-locked",bd?"0":"1");wbtn.setAttribute("data-locked",bd?"0":"1");
@@ -373,11 +378,11 @@ PATTERNS.forEach(function(p){
     function lockState(){
       var prevOk=bi2===0||dprog[p.id+"-d0"];
       ta.disabled=false;chk.disabled=false;chk.setAttribute("data-locked",prevOk?"0":"1");
-      if(!prevOk){fb.className="lock";fb.innerHTML=bi("Write Block 1 first — then this block unlocks.","先写好第一块，这一块才会解锁。");}
+      if(!prevOk){fb.className="fb lock";fb.innerHTML=bi("Write Block 1 first — then this block unlocks.","先写好第一块，这一块才会解锁。");}
       else if(!dprog[did]&&fb.className==="lock"){fb.className="fb";fb.innerHTML="";}
     }
     chk.onclick=function(){
-      if(chk.getAttribute("data-locked")==="1"){fb.className="lock";
+      if(chk.getAttribute("data-locked")==="1"){fb.className="fb lock";
         fb.innerHTML=bi("Locked for checking: write Block 1 correctly first. You can draft here now.","检查已锁定：先把第一块写对。可以先在这里打草稿。");return;}
       var v=ta.value.trim(),words=v.toLowerCase().replace(/[^a-z\s']/g," ").split(/\s+/).filter(Boolean);
       var used=blk.keys.filter(function(k){return words.some(function(w){return w.indexOf(k)===0;});}).length;
@@ -416,6 +421,8 @@ PATTERNS.forEach(function(p){
         b.className="opt";b.innerHTML=esc(opt)+'<span class="zh-s">'+esc(pair.zh)+'</span>';b.setAttribute("data-qid",qid);
         /* 已完成也不预标正确答案，回来重练仍要自己判断。 */
         b.onclick=function(){
+          if(b.getAttribute("data-locked")==="1"){fb.className="fb lock";
+            fb.innerHTML=bi("Locked for checking: write both blocks in Step 1 first — then come back and choose. Nothing is marked yet.","检查已锁定：先把第 1 步两块都写出来，再回来选。现在点选不会判对错。");return;}
           if(opt===q.opts[0]){b.classList.add("right");var got=star(qid);
             fb.className="fb ok";fb.innerHTML=bi("✓ Correct"+(got?" — ★ +1":"")+". "+q.whyEn,"答对了"+(got?"，★ +1":"")+"。"+q.why);}
           else{b.classList.add("wrong");fb.className="fb no";
@@ -433,7 +440,7 @@ PATTERNS.forEach(function(p){
     ochk.innerHTML="Check my sentence"+'<span class="zh-s">检查我的句子</span>';
     var ofb=document.createElement("div");ofb.className="fb";
     ochk.onclick=function(){
-      if(ochk.getAttribute("data-locked")==="1"){ofb.className="lock";
+      if(ochk.getAttribute("data-locked")==="1"){ofb.className="fb lock";
         ofb.innerHTML=bi("Locked for checking: finish the choices above first (3 right). Your draft is saved in the box.","检查已锁定：先把上面的选择做对 3 题。草稿留在框里不会丢。");return;}
       var v=ota.value.trim(),words=v.toLowerCase().replace(/[^a-z\s']/g," ").split(/\s+/).filter(Boolean);
       var used=own.keys.filter(function(k){return words.some(function(w){return w.indexOf(k)===0;});}).length;
@@ -456,7 +463,7 @@ PATTERNS.forEach(function(p){
     var bid=p.id+"-b"+bidx,div=document.createElement("div");div.className="q";
     div.innerHTML='<div class="stem">Topic: '+esc(bd.topicEn)+'<span class="zh-s">话题：'+esc(bd.topic)+'</span>'+(bd.frame?'<span style="color:#44586e;font-size:14px;font-weight:600">Skeleton: '+esc(bd.frame)+'</span><span class="zh-s">骨架：'+esc(bd.frameZh)+'</span>':'')+'</div>'
       +'<div class="built"></div><div class="pool"></div><div class="fb"></div>';
-    var built=div.querySelector(".built"),pool=div.querySelector(".pool"),fb=div.querySelector(".fb"),picked=[];
+    var built=div.querySelector(".built"),pool=div.querySelector(".pool"),fb=div.querySelector(".fb"),picked=[],awarded=false;
     pool.setAttribute("data-bid",bid);
     function draw(){
       built.innerHTML=picked.length?esc(picked.join(" ")):"(Tap the prompt chunks below, in order)<span class=\"zh-s\">点下面的提示语块，按顺序拼句</span>";
@@ -470,10 +477,13 @@ PATTERNS.forEach(function(p){
     function check(){
       if(picked.length<bd.chunks.length)return;
       if(picked.join(" ")===bd.chunks.join(" ")){
-        var got=star(bid);fb.className="fb ok";
-        fb.innerHTML=bi("✓ Built it"+(got?" — ★ +1":"")+"! Read it aloud and feel the skeleton.","拼对了"+(got?"，★ +1":"")+"！读一遍，感受这个句型的骨架。");
+        if(quizCorrect()<3||!prog[p.id+"-own"]){fb.className="fb lock";
+          fb.innerHTML=bi("Draft built correctly! Checking is locked until Step 3 is done (3 choices right + your own sentence) — your draft stays, and the star is awarded automatically once Step 3 is finished.","草稿拼对了！检查要等第 3 步过关（选择对 3 题＋自己写一整句）才解锁——草稿留着，第 3 步一过关自动给星。");return;}
+        if(star(bid))awarded=true;fb.className="fb ok";
+        fb.innerHTML=bi("✓ Built it"+(awarded?" — ★ +1":"")+"! Read it aloud and feel the skeleton.","拼对了"+(awarded?"，★ +1":"")+"！读一遍，感受这个句型的骨架。");
       }else{fb.className="fb no";fb.innerHTML=bi("✗ Wrong order — tap Restart and think about which chunk comes first.","顺序还不对，点「重来」再想想哪块先说。");}
     }
+    buildRechecks.push(check);
     var reset=document.createElement("button");reset.className="btn ghost";reset.innerHTML="Restart<span class=\"zh-s\">重来</span>";
     reset.onclick=function(){picked=[];fb.textContent="";fb.className="fb";draw();refreshGates();};
     div.appendChild(reset);bwrap.appendChild(div);
@@ -483,7 +493,7 @@ PATTERNS.forEach(function(p){
 
   sec.querySelector("#"+p.id+"-checkbtn").onclick=function(){
     if(this.getAttribute("data-locked")==="1"){var lfb=sec.querySelector("#"+p.id+"-fb");
-      lfb.className="lock";lfb.innerHTML=bi("Locked for checking: finish Step 4 (both guided sentences) first — then come back and check this sentence. Your draft stays in the box.","检查已锁定：先完成第 4 步两句引导拼句，再回来检查这句。草稿留在框里不会丢。");return;}
+      lfb.className="fb lock";lfb.innerHTML=bi("Locked for checking: finish Step 4 (both guided sentences) first — then come back and check this sentence. Your draft stays in the box.","检查已锁定：先完成第 4 步两句引导拼句，再回来检查这句。草稿留在框里不会丢。");return;}
     var s=sec.querySelector("#"+p.id+"-text").value.trim();
     var list=sec.querySelector("#"+p.id+"-checks"),fb=sec.querySelector("#"+p.id+"-fb");
     var res=p.write.check(s),all=true;list.innerHTML="";
