@@ -379,7 +379,7 @@ PATTERNS.forEach(function(p){
       var prevOk=bi2===0||dprog[p.id+"-d0"];
       ta.disabled=false;chk.disabled=false;chk.setAttribute("data-locked",prevOk?"0":"1");
       if(!prevOk){fb.className="fb lock";fb.innerHTML=bi("Write Block 1 first — then this block unlocks.","先写好第一块，这一块才会解锁。");}
-      else if(!dprog[did]&&fb.className==="lock"){fb.className="fb";fb.innerHTML="";}
+      else if(!dprog[did]&&fb.className==="fb lock"){fb.className="fb";fb.innerHTML="";}
     }
     chk.onclick=function(){
       if(chk.getAttribute("data-locked")==="1"){fb.className="fb lock";
