@@ -1,0 +1,163 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="assets/mascot.png"><title>Lesson 1 · Bonjour ! — LumiStone</title><style>
+*{box-sizing:border-box}body{font-family:-apple-system,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;background:#f4f6f9;margin:0;color:#1d2a3a}
+header{background:#12315E;color:#fff;padding:20px 18px}.wrap{max-width:760px;margin:0 auto}
+.brand{display:flex;align-items:center;gap:10px;font-weight:700}.brand img{width:32px;height:32px;object-fit:contain}
+.kicker{color:#e8a33d;font-weight:700;letter-spacing:.16em;font-size:12px;margin:16px 0 4px}
+h1{margin:0;font-size:28px}.zh-s{display:block;font-size:13px;color:#7a8aa0;font-weight:400;margin-top:3px}
+header .zh-s{color:#c9d8ec;font-size:15px}.stars{font-size:18px;font-weight:800;color:#e8a33d;margin-top:10px}
+main{max-width:760px;margin:0 auto;padding:18px}
+section{background:#fff;border:1px solid #dde5ef;border-radius:14px;padding:18px;margin-bottom:16px}
+h2{margin:0 0 4px;font-size:21px;color:#12315E}.intro{color:#44586e;font-size:15px;line-height:1.6;margin:6px 0 12px}
+.phrases{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.phrase{border:1px solid #dde5ef;border-radius:10px;padding:12px;text-align:left;background:#fbfcfe;cursor:pointer;font:inherit}
+.phrase b{font-size:19px;color:#12315E}.phrase span{display:block;font-size:12.5px;color:#7a8aa0;margin-top:2px}
+.play{background:#12315E;color:#fff;border:0;border-radius:999px;padding:12px 22px;font-size:17px;font-weight:700;cursor:pointer}
+.opts{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:14px}
+.opt{border:2px solid #dde5ef;border-radius:12px;padding:18px 10px;background:#fff;cursor:pointer;font:inherit;font-size:20px;font-weight:700;color:#12315E}
+.opt.emoji{font-size:44px;padding:14px}
+.opt.right{border-color:#2e9e5b;background:#e9f7ee}.opt.wrong{border-color:#d9534f;background:#fdeeee}
+.lock{color:#b97a1e;font-size:13px;margin-top:8px;min-height:18px}
+.next{display:none;margin-top:14px;background:#e8a33d;color:#fff;border:0;border-radius:999px;padding:12px 24px;font-size:16px;font-weight:800;cursor:pointer}
+.fb{margin-top:10px;font-size:16px;font-weight:700;min-height:22px}
+.chunks{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.chunk{border:2px solid #12315E;color:#12315E;background:#fff;border-radius:999px;padding:10px 16px;font-size:18px;font-weight:700;cursor:pointer}
+.chunk.used{opacity:.35}
+.built{min-height:34px;font-size:22px;font-weight:800;color:#12315E;border-bottom:2px dashed #c9d8ec;padding:6px 2px}
+input{font-size:20px;padding:10px;border:2px solid #dde5ef;border-radius:10px;width:180px}
+.check{background:#12315E;color:#fff;border:0;border-radius:999px;padding:11px 22px;font-size:16px;font-weight:700;cursor:pointer;margin-left:8px}
+footer{text-align:center;color:#5a6d82;font-size:13px;padding:10px 16px 34px}
+@media(max-width:480px){.phrases{grid-template-columns:1fr}}
+</style></head><body>
+<header><div class="wrap">
+<div class="brand"><img src="assets/mascot.png" alt="LumiStone"><span>LumiStone 光石语言学苑</span></div>
+<div class="kicker">CORE FRENCH · LESSON 1</div>
+<h1>Bonjour !<span class="zh-s">打招呼与自我介绍 · 先听，再大声说</span></h1>
+<div class="stars">★ <span id="starN">0</span> / 14</div>
+</div></header>
+<main>
+<section><h2>1 · Écoute et répète<span class="zh-s">听一听，跟着大声读</span></h2>
+<p class="intro">Tap a card, listen, then say it out loud.<span class="zh-s">点卡片听发音，然后大声跟读。</span></p>
+<div class="phrases" id="phrases"></div></section>
+
+<section><h2>2 · Écoute et choisis<span class="zh-s">听音频，选对的图片</span></h2>
+<p class="intro">Listen first. The pictures unlock when the audio ends.<span class="zh-s">先听完，音频结束后图片才能选。</span></p>
+<button class="play" id="playA">▶ Écouter 听</button>
+<div class="lock" id="lockA"></div><div class="opts" id="optsA"></div>
+<div class="fb" id="fbA"></div><button class="next" id="nextA">Suivant 下一题 →</button></section>
+
+<section><h2>3 · Réponds<span class="zh-s">听问题，选对的回答</span></h2>
+<p class="intro">Listen to the question, then choose the best answer.<span class="zh-s">听问题，选最合适的回答。</span></p>
+<button class="play" id="playB">▶ Écouter 听</button>
+<div class="lock" id="lockB"></div><div class="opts" id="optsB"></div>
+<div class="fb" id="fbB"></div><button class="next" id="nextB">Suivant 下一题 →</button></section>
+
+<section><h2>4 · Construis la phrase<span class="zh-s">把词块排成句子</span></h2>
+<p class="intro">Tap the word chunks in order.<span class="zh-s">按顺序点词块，拼出句子。</span></p>
+<div class="built" id="built"></div><div class="chunks" id="chunks"></div>
+<div class="fb" id="fbC"></div>
+<button class="check" id="resetC">Recommencer 重来</button>
+<button class="next" id="nextC">Suivant 下一题 →</button></section>
+
+<section><h2>5 · Présente-toi<span class="zh-s">介绍你自己</span></h2>
+<p class="intro">Listen to the dialogue, then write your name and say the whole sentence out loud.<span class="zh-s">先听对话，再写下你的名字，大声说出整句。</span></p>
+<button class="play" id="playD">▶ Écouter le dialogue 听对话</button>
+<p style="font-size:22px;font-weight:800;color:#12315E">Je m'appelle <input id="myName" placeholder="ton prénom 你的名字" autocomplete="off"> .</p>
+<button class="check" id="checkD">Vérifier 检查</button>
+<div class="fb" id="fbD"></div></section>
+</main>
+<footer>LumiStone语言学苑出品 · 语言之中，遇见文化根脉</footer>
+<script src="../../shared/lumi-account.js"></script>
+<script>
+var TOTAL=14,PKEY="frenchl1_progress_v1",prog={};
+try{prog=JSON.parse(localStorage.getItem(PKEY)||"{}")}catch(e){}
+function stars(){var n=0;for(var k in prog)if(prog[k])n++;return Math.min(n,TOTAL)}
+function renderStars(){document.getElementById("starN").textContent=stars()}
+function earn(id){if(!prog[id]){prog[id]=1;try{localStorage.setItem(PKEY,JSON.stringify(prog))}catch(e){}}renderStars()}
+function shuffle(a){a=a.slice();for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1));var t=a[i];a[i]=a[j];a[j]=t}return a}
+var PHRASES=[["bonjour","Bonjour !","你好（白天）"],["salut","Salut !","嗨（朋友之间）"],["comment","Comment tu t'appelles ?","你叫什么名字？"],["jemappelle","Je m'appelle Léa.","我叫 Léa。"],["cava","Ça va ?","你好吗？"],["cavabien","Ça va bien, merci !","我很好，谢谢！"],["madame","Bonjour, Madame !","老师好（礼貌）"],["aurevoir","Au revoir !","再见！"]];
+var ph=document.getElementById("phrases");
+PHRASES.forEach(function(p){var b=document.createElement("button");b.className="phrase";b.innerHTML="<b>🔊 "+p[1]+"</b><span>"+p[2]+"</span>";b.onclick=function(){new Audio("assets/audio/"+p[0]+".mp3").play()};ph.appendChild(b)});
+
+function quiz(cfg){
+ var idx=0,locked=true,answered=false;
+ var play=document.getElementById(cfg.play),opts=document.getElementById(cfg.opts),fb=document.getElementById(cfg.fb),next=document.getElementById(cfg.next),lock=document.getElementById(cfg.lock);
+ function render(){
+  answered=false;locked=true;fb.textContent="";next.style.display="none";
+  lock.textContent="D'abord écoute. 先点播放听音频。";
+  opts.innerHTML="";
+  shuffle(cfg.qs[idx].opts).forEach(function(o){
+   var b=document.createElement("button");b.className="opt"+(cfg.emoji?" emoji":"");b.textContent=o.t;b.dataset.ok=o.ok?"1":"";
+   b.onclick=function(){
+    if(locked){lock.textContent="Écoute jusqu'à la fin d'abord. 先听完音频再选。";return}
+    if(answered)return;answered=true;
+    if(o.ok){b.classList.add("right");fb.textContent="Bravo ! 🎉";earn(cfg.id+idx)}
+    else{b.classList.add("wrong");fb.textContent="Essaie encore la prochaine fois. 下次再试。";
+     Array.prototype.forEach.call(opts.children,function(c){if(c.dataset.ok)c.classList.add("right")})}
+    next.style.display="inline-block";
+    next.textContent=idx<cfg.qs.length-1?"Suivant 下一题 →":"Terminé 完成 ✓";
+   };
+   opts.appendChild(b);
+  });
+ }
+ play.onclick=function(){
+  locked=true;lock.textContent="Écoute… 正在听，听完才能选。";
+  var a=new Audio("assets/audio/"+cfg.qs[idx].audio+".mp3");
+  a.onended=function(){locked=false;lock.textContent="À toi ! 现在可以选了。"};
+  a.onerror=function(){locked=false;lock.textContent=""};
+  a.play();
+ };
+ next.onclick=function(){if(idx<cfg.qs.length-1){idx++;render()}else{fb.textContent="Bravo, c'est fini ! 这一部分完成啦。";next.style.display="none"}};
+ render();
+}
+quiz({play:"playA",opts:"optsA",fb:"fbA",next:"nextA",lock:"lockA",id:"a",emoji:true,qs:[
+ {audio:"bonjour",opts:[{t:"👋",ok:1},{t:"🌙"},{t:"🎁"},{t:"🏃"}]},
+ {audio:"aurevoir",opts:[{t:"👋🚪",ok:1},{t:"🍎"},{t:"📚"},{t:"🎵"}]},
+ {audio:"merci",opts:[{t:"🙏",ok:1},{t:"😴"},{t:"🚗"},{t:"⚽"}]},
+ {audio:"madame",opts:[{t:"👩‍🏫",ok:1},{t:"👦"},{t:"🐶"},{t:"🍕"}]},
+ {audio:"bonne",opts:[{t:"☀️",ok:1},{t:"🌧️"},{t:"❄️"},{t:"🌙"}]},
+ {audio:"enchante",opts:[{t:"🤝",ok:1},{t:"🏊"},{t:"🎨"},{t:"🚲"}]}
+]});
+quiz({play:"playB",opts:"optsB",fb:"fbB",next:"nextB",lock:"lockB",id:"b",qs:[
+ {audio:"comment",opts:[{t:"Je m'appelle Léa.",ok:1},{t:"Ça va bien."},{t:"Au revoir !"},{t:"Merci !"}]},
+ {audio:"cava",opts:[{t:"Ça va bien, merci !",ok:1},{t:"Je m'appelle Léa."},{t:"Bonne journée !"},{t:"Salut !"}]},
+ {audio:"vous",opts:[{t:"Je m'appelle Léa.",ok:1},{t:"Et toi ?"},{t:"Ça va ?"},{t:"Au revoir !"}]},
+ {audio:"ettoi",opts:[{t:"Ça va bien, merci !",ok:1},{t:"Bonjour, Madame !"},{t:"Enchantée !"},{t:"Je m'appelle Léa."}]}
+]});
+
+var CS=[["Je","m'appelle","Léa","."],["Comment","tu","t'appelles","?"],["Ça","va","bien",",","merci","!"]];
+var ci=0,picked=[];
+function renderC(){
+ picked=[];document.getElementById("built").textContent="";document.getElementById("fbC").textContent="";
+ document.getElementById("nextC").style.display="none";
+ var box=document.getElementById("chunks");box.innerHTML="";
+ shuffle(CS[ci].map(function(w,i){return{w:w,i:i}})).forEach(function(c){
+  var b=document.createElement("button");b.className="chunk";b.textContent=c.w;
+  b.onclick=function(){
+   if(b.classList.contains("used"))return;
+   b.classList.add("used");picked.push(c);
+   document.getElementById("built").textContent=picked.map(function(p){return p.w}).join(" ");
+   if(picked.length===CS[ci].length){
+    var ok=picked.every(function(p,i){return p.i===i});
+    if(ok){document.getElementById("fbC").textContent="Bravo ! 🎉";earn("c"+ci)}
+    else document.getElementById("fbC").textContent="Pas encore. 点「重来」再排一次。";
+    var nx=document.getElementById("nextC");nx.style.display="inline-block";
+    nx.textContent=ci<CS.length-1?"Suivant 下一题 →":"Terminé 完成 ✓";
+   }
+  };
+  box.appendChild(b);
+ });
+}
+document.getElementById("resetC").onclick=renderC;
+document.getElementById("nextC").onclick=function(){if(ci<CS.length-1){ci++;renderC()}else{document.getElementById("fbC").textContent="Bravo, c'est fini ! 这一部分完成啦。";this.style.display="none"}};
+renderC();
+
+document.getElementById("playD").onclick=function(){new Audio("assets/audio/dialogue.mp3").play()};
+document.getElementById("checkD").onclick=function(){
+ var v=document.getElementById("myName").value.trim();
+ if(v.length>=1){document.getElementById("fbD").textContent="Bravo ! Dis-le à voix haute : Je m'appelle "+v+" ! 大声说出来。";earn("d0")}
+ else document.getElementById("fbD").textContent="Écris ton prénom d'abord. 先写下你的名字。";
+};
+renderStars();
+if(window.LumiAccount&&LumiAccount.watchUnit)LumiAccount.watchUnit("french-lesson1");
+</script></body></html>

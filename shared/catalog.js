@@ -49,6 +49,9 @@ window.LUMI_CATALOG = [
     { id: "gwf-unit1", name: "Unit 1 · Sentences", path: "../gwf/unit1-sentences/", trial: true },
     { id: "gwf-unit2", name: "Unit 2 · The Simple Present of Be", path: "../gwf/unit2-simple-present-of-be/" }
   ]},
+  { id: "french", name: "Core French 法语核心课", tag: "CORE FRENCH", lines: ["ca-fr"], cover: "../shared/covers/french.jpg", stage: "加拿大线 · 安省法语", units: [
+    { id: "french-lesson1", name: "Lesson 1 · Bonjour !", path: "../french/lesson1-bonjour/", trial: true }
+  ]},
 ];
 
 // 体系线定义（展示顺序即数组顺序）
@@ -57,7 +60,8 @@ window.LUMI_LINES = [
   { id: "cn-re",     zh: "中国线 · Reading Explorer 精读线",  en: "China · Reading Explorer" },
   { id: "ca-ela",    zh: "加拿大线 · ELA 读写拔高主线",       en: "Canada · ELA Reading & Writing" },
   { id: "ca-bridge", zh: "加拿大线 · 新移民 ESL 桥",          en: "Canada · Newcomer ESL Bridge" },
-  { id: "ca-zh",     zh: "加拿大线 · 中文读写",               en: "Canada · Chinese Reading & Writing" }
+  { id: "ca-zh",     zh: "加拿大线 · 中文读写",               en: "Canada · Chinese Reading & Writing" },
+  { id: "ca-fr",     zh: "加拿大线 · Core French 法语",       en: "Canada · Core French" }
 ];
 
 // 未上线课程：只展示体系位置，无入口、不进激活目录

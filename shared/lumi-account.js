@@ -105,8 +105,8 @@
     // 只算本单元的进度键：全站同源，localStorage 里有所有单元的进度，
     // 不过滤会把其他单元的星星也上报到本单元（星数超过满星）。
     // 键名前缀：sm2-unit6→sm2u6_、re2-unit1a→re2u1a_、ref-unit9b→ref9b
-    var m = /^(sm2|sm3|re2|ref|gwf)-unit(.+)$/.exec(unitId || "");
-    var prefix = m ? (m[1] === "ref" ? "ref" + m[2] : m[1] + "u" + m[2] + "_") : null;
+    var m = /^(sm2|sm3|re2|ref|gwf)-unit(.+)$/.exec(unitId || "") || /^(french)-lesson(.+)$/.exec(unitId || "");
+    var prefix = m ? (m[1] === "ref" ? "ref" + m[2] : m[1] === "french" ? "frenchl" + m[2] + "_" : m[1] + "u" + m[2] + "_") : null;
     // 离开上报（省腾讯云资源点：数据库按5分钟窗口计费，空闲窗口免费）：
     // - 已上报值存本地，打开页面星数没变 = 零请求；
     // - 得星变化只本地暂存，玩的过程中不发任何上报请求；
