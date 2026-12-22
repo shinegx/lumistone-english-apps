@@ -179,7 +179,11 @@ function play(src,btn){if(audio){audio.pause();}
 
 /* 起点句 */
 var startText=document.getElementById("startText");
-try{startText.value=localStorage.getItem("gwfu1_start_sentence")||"";}catch(e){}
+/* 输入框一律默认空白：已保存的起点句只留作课末对比，不回填进框里。 */
+try{if(localStorage.getItem("gwfu1_start_sentence")){
+  var sfb=document.getElementById("startFb");sfb.className="fb ok";
+  sfb.innerHTML=bi("✓ Your starting sentence is saved. The box stays blank — write a new one only if you want to change it.","起点句已记下。框里留空——想改才重新写一句保存。");
+}}catch(e){}
 var startSets=[["explor","climb","mountain"],["valley","beautif"],["like","animal"]];
 document.getElementById("startBtn").onclick=function(){
   var s=startText.value.trim(),fb=document.getElementById("startFb");
@@ -336,18 +340,14 @@ PATTERNS.forEach(function(p){
     g1.className=dissected?"pass":"lock";
     g1.innerHTML=dissected?bi("✓ Checkpoint: you wrote both blocks yourself — go to Step 3.","检查点：两块都是你自己写出来的，去第 3 步举一反三。"):bi("Checkpoint: write both blocks above to unlock Step 3.","检查点：把上面两块都写出来，第 3 步才会解锁。");
     sec.querySelectorAll("#"+p.id+"-quiz .opt").forEach(function(b){
-      var qid=b.getAttribute("data-qid");
-      b.disabled=!dissected||!!prog[qid]||b.classList.contains("wrong")||b.classList.contains("right");});
-    sec.querySelectorAll("#"+p.id+"-quiz .opt").forEach(function(b){
-      var qid=b.getAttribute("data-qid");
-      b.disabled=!dissected||!!prog[qid]||b.classList.contains("wrong")||b.classList.contains("right");});
+      b.disabled=!dissected||b.classList.contains("wrong")||b.classList.contains("right");});
     sec.querySelectorAll("#"+p.id+"-quiz .qtext, #"+p.id+"-quiz .qcheck").forEach(function(el){
       el.disabled=false;el.setAttribute("data-locked",(!dissected||quizCorrect()<3)?"1":"0");});
     var g3=sec.querySelector("#"+p.id+"-gate3"),qc=quizCorrect();
     g3.className=(qc>=3&&prog[p.id+"-own"])?"pass":"lock";
     g3.innerHTML=(qc>=3&&prog[p.id+"-own"])?bi("✓ Checkpoint passed: choices "+qc+"/4 and your own sentence written — Step 4 is unlocked.","检查点通过：选择 "+qc+"/4，自己写的整句也对了——第 4 步已解锁。"):bi("Checkpoint: get 3 choices right, then write your own sentence below to unlock Step 4 (now "+qc+"/4).","检查点：选择对 3 题，再写出下面自己的一整句，解锁第 4 步（现在 "+qc+"/4）。");
     sec.querySelectorAll("#"+p.id+"-builds .pool button").forEach(function(b){
-      b.disabled=qc<3||!prog[p.id+"-own"]||b.classList.contains("used")||!!prog[b.parentNode.getAttribute("data-bid")];});
+      b.disabled=qc<3||!prog[p.id+"-own"]||b.classList.contains("used");});
     var g4=sec.querySelector("#"+p.id+"-gate4"),bd=buildsDone()||prog[p.id+"-write"];
     g4.className=bd?"pass":"lock";
     g4.innerHTML=bd?bi("✓ Checkpoint passed: Step 5 is unlocked — now write your own.","检查点通过：第 5 步独立写已解锁，现在轮到你自己写。"):bi("Checkpoint: build both sentences to unlock Step 5.","检查点：两句都拼对，解锁第 5 步独立写。");
@@ -372,8 +372,9 @@ PATTERNS.forEach(function(p){
     var fb=document.createElement("div");fb.className="fb";
     function lockState(){
       var prevOk=bi2===0||dprog[p.id+"-d0"];
-      ta.disabled=false;chk.disabled=!!dprog[did];chk.setAttribute("data-locked",prevOk?"0":"1");
+      ta.disabled=false;chk.disabled=false;chk.setAttribute("data-locked",prevOk?"0":"1");
       if(!prevOk){fb.className="lock";fb.innerHTML=bi("Write Block 1 first — then this block unlocks.","先写好第一块，这一块才会解锁。");}
+      else if(!dprog[did]&&fb.className==="lock"){fb.className="fb";fb.innerHTML="";}
     }
     chk.onclick=function(){
       if(chk.getAttribute("data-locked")==="1"){fb.className="lock";
@@ -399,7 +400,7 @@ PATTERNS.forEach(function(p){
             +'<span class="zh-s">你自己写出的整句——大声读一遍，再听下面的朗读对一对。</span></div>';}
         dtexts.forEach(function(f){f();});}
       refreshGates();};
-    if(dprog[did]){ta.value=dprog[did];fb.className="fb ok";fb.innerHTML=bi("✓ Done — written by you.","已完成——你自己写的。");}
+    if(dprog[did]){fb.className="fb ok";fb.innerHTML=bi("✓ Done — written by you. The box stays blank; write it again any time for practice.","已完成——你自己写的。框里留空，想练就再写一遍。");}
     div.appendChild(ta);div.appendChild(chk);div.appendChild(fb);dwrap.appendChild(div);
     dtexts.push(lockState);lockState();
   });
@@ -413,7 +414,7 @@ PATTERNS.forEach(function(p){
       shuffle(q.opts.map(function(o,oi){return{o:o,zh:q.optsZh[oi]};})).forEach(function(pair){
         var opt=pair.o,b=document.createElement("button");
         b.className="opt";b.innerHTML=esc(opt)+'<span class="zh-s">'+esc(pair.zh)+'</span>';b.setAttribute("data-qid",qid);
-        if(prog[qid]&&opt===q.opts[0])b.classList.add("right");
+        /* 已完成也不预标正确答案，回来重练仍要自己判断。 */
         b.onclick=function(){
           if(opt===q.opts[0]){b.classList.add("right");var got=star(qid);
             fb.className="fb ok";fb.innerHTML=bi("✓ Correct"+(got?" — ★ +1":"")+". "+q.whyEn,"答对了"+(got?"，★ +1":"")+"。"+q.why);}
@@ -421,7 +422,7 @@ PATTERNS.forEach(function(p){
             fb.innerHTML=bi("✗ Not yet — think about the logic of this sentence.","还不对，再想想这一句的逻辑。");}
           refreshGates();};
         div.appendChild(b);});
-      if(prog[qid]){fb.className="fb ok";fb.innerHTML=bi("✓ Done. "+q.whyEn,"已完成。"+q.why);}
+      if(prog[qid]){fb.className="fb ok";fb.innerHTML=bi("✓ Done before — try it again to check you still know it.","之前做对过——再选一次，确认你还记得。");}
       div.appendChild(fb);wrap.appendChild(div);});
     var own=p.own,odiv=document.createElement("div");odiv.className="q";
     odiv.innerHTML='<div class="stem">Now write your own — a new scene, prompt words only.<span class="zh-s">现在自己写——新场景，只给提示词。</span></div>'
@@ -463,7 +464,6 @@ PATTERNS.forEach(function(p){
       shuffle(bd.chunks).forEach(function(c){
         var b=document.createElement("button");b.textContent=c;
         if(picked.indexOf(c)>-1){b.disabled=true;b.classList.add("used");}
-        if(prog[bid])b.disabled=true;
         b.onclick=function(){picked.push(c);draw();check();refreshGates();};
         pool.appendChild(b);});
     }
@@ -475,10 +475,10 @@ PATTERNS.forEach(function(p){
       }else{fb.className="fb no";fb.innerHTML=bi("✗ Wrong order — tap Restart and think about which chunk comes first.","顺序还不对，点「重来」再想想哪块先说。");}
     }
     var reset=document.createElement("button");reset.className="btn ghost";reset.innerHTML="Restart<span class=\"zh-s\">重来</span>";
-    reset.onclick=function(){if(prog[bid])return;picked=[];fb.textContent="";fb.className="fb";draw();refreshGates();};
+    reset.onclick=function(){picked=[];fb.textContent="";fb.className="fb";draw();refreshGates();};
     div.appendChild(reset);bwrap.appendChild(div);
-    if(prog[bid]){picked=bd.chunks.slice();draw();fb.className="fb ok";fb.innerHTML=bi("✓ Done.","已完成。");}
-    else draw();
+    draw();
+    if(prog[bid]){fb.className="fb ok";fb.innerHTML=bi("✓ Done before — the box stays blank; build it again for practice.","之前拼对过——框里留空，再拼一遍练手。");}
   });
 
   sec.querySelector("#"+p.id+"-checkbtn").onclick=function(){
