@@ -89,6 +89,7 @@ h1 .zh-s{font-size:15px;color:#c9d8ec;font-weight:600;margin-top:4px}
 .flow ol{font-size:15px;color:#2c405a}.flow ol .zh-s{font-size:12.5px}
 .pcard p{font-size:14.5px;color:#2c405a}.pcard p .zh-s{font-size:12.5px}
 .opt .zh-s{font-size:12.5px}
+.qtext{min-height:58px;margin-top:8px}
 .chunk .zh-s{font-size:12px}
 .q .stem .zh-s{font-size:12.5px;font-weight:400}
 .compare h4 .zh-s{display:inline;font-size:11.5px;margin-left:6px}
@@ -121,11 +122,11 @@ h1 .zh-s{font-size:15px;color:#c9d8ec;font-weight:600;margin-top:4px}
     <div class="tag">STARTING POINT</div>
     <h2>Your Starting Sentence<span class="zh-s">起点句：先写一句你已经会的</span></h2>
     <p class="goal">Look at the picture above and write the simplest English sentence you can — who, and what they do. It does not need to be good. It is your starting point, and we will come back to compare it at the end.<span class="zh-s">看上面的图，写一句最简单的英文——谁、做什么，就够了。这句不用写得好，它是你爬坡的起点。课结束时我们会回来和它对比。</span></p>
-    <div>
-      <button class="topic start-chip">The explorer climbed the mountain.</button>
-      <button class="topic start-chip">The valley was beautiful.</button>
-      <button class="topic start-chip">I like animals.</button>
-    </div>
+    <div class="before"><b>Prompt words</b> — use the words from any one line:<span class="zh-s">提示词——用任意一行的词写</span>
+    explorer · climb · mountain <span class="zh-s">探险者 · 爬 · 山</span>
+    valley · beautiful <span class="zh-s">山谷 · 美丽</span>
+    I · like · animals <span class="zh-s">我 · 喜欢 · 动物</span></div>
+    <p class="hint">These are prompt words, not sentences. Organise your own sentence with them.<span class="zh-s">这些是提示词，不是现成句子。用它们自己组织一句话。</span></p>
     <textarea id="startText" placeholder="Write your simple sentence here... 在这里写你的简单句"></textarea>
     <button class="btn" id="startBtn">Save my starting sentence<span class="zh-s">记下我的起点句</span></button>
     <div class="fb" id="startFb"></div>
@@ -142,8 +143,8 @@ h1 .zh-s{font-size:15px;color:#c9d8ec;font-weight:600;margin-top:4px}
   <section class="sec" id="p-final">
     <div class="tag">FINAL CHALLENGE</div>
     <h2>Final Paragraph: Use All Three Patterns<span class="zh-s">合写一段：三个句型一起用</span></h2>
-    <p class="goal">Choose a topic and write 3–5 sentences. Use Although, because, and Not only… but also… once each — this is the first step from simple sentences to a strong paragraph.<span class="zh-s">选一个话题，写 3–5 句。段落里要用到 Although、because 和 Not only… but also… 各一次——这就是把简单句连成好段落的第一步。</span></p>
-    <div id="topics"></div>
+    <p class="goal">Pick any topic below in your head and write 3–5 sentences. Use Although, because, and Not only… but also… once each — this is the first step from simple sentences to a strong paragraph.<span class="zh-s">心里选一个下面的话题，写 3–5 句。段落里要用到 Although、because 和 Not only… but also… 各一次——这就是把简单句连成好段落的第一步。</span></p>
+    <div class="before"><b>Topics</b> — write about any one:<span class="zh-s">话题——任选一个写（不用点选）</span>An unforgettable adventure 一次难忘的探险 · An animal that amazes me 让我惊叹的动物 · A place I love 我喜欢的地方 · My school life 我的校园生活</div>
     <textarea id="finalText" placeholder="Write your paragraph here. Remember: Although... / ...because... / Not only... but also..."></textarea>
     <ul class="checks" id="finalChecks"></ul>
     <button class="btn" id="finalBtn">Check my paragraph<span class="zh-s">检查我的段落</span></button>
@@ -179,11 +180,13 @@ function play(src,btn){if(audio){audio.pause();}
 /* 起点句 */
 var startText=document.getElementById("startText");
 try{startText.value=localStorage.getItem("gwfu1_start_sentence")||"";}catch(e){}
-document.querySelectorAll(".start-chip").forEach(function(b){
-  b.onclick=function(){startText.value=b.textContent;};});
+var startSets=[["explor","climb","mountain"],["valley","beautif"],["like","animal"]];
 document.getElementById("startBtn").onclick=function(){
   var s=startText.value.trim(),fb=document.getElementById("startFb");
-  if(s.split(/\s+/).filter(Boolean).length<3){fb.className="fb no";fb.innerHTML=bi("Write one complete simple sentence first (at least 3 words).","先写一句完整的简单句（至少 3 个词）。");return;}
+  var words=s.toLowerCase().replace(/[^a-z\s]/g," ").split(/\s+/).filter(Boolean);
+  if(words.length<4||!/^[A-Z]/.test(s)||!/[.!?]$/.test(s)){fb.className="fb no";fb.innerHTML=bi("Write one complete simple sentence: capital letter, at least 4 words, punctuation at the end.","写一句完整的简单句：句首大写、至少 4 个词、句末有标点。");return;}
+  var best=Math.max.apply(null,startSets.map(function(set){return set.filter(function(k){return words.some(function(w){return w.indexOf(k)===0;});}).length;}));
+  if(best<2){fb.className="fb no";fb.innerHTML=bi("Use at least two prompt words from one line in your sentence.","你的句子里至少要用上同一行的两个提示词。");return;}
   try{localStorage.setItem("gwfu1_start_sentence",s);}catch(e){}
   fb.className="fb ok";fb.innerHTML=bi("✓ Saved. Remember this sentence — come back in an hour and see how much better you can write it.","记下了。记住这句——一小时后回来，看你能把它写得多好。");
 };
@@ -193,24 +196,49 @@ var PATTERNS=[
  goalEn:"This step adds just one new word: Although. Admit a difficulty first, then give a surprising result. Remember: after Although, do not use but.",
  goal:"这一阶只加一个新词：Although。先承认一个困难，后半句却给出出乎意料的结果。注意：Although 开头，后面不用 but。",
  simple:"The trail was steep and slippery. The young explorer kept climbing toward the summit.",
- simpleNoteEn:"You can already write both simple sentences. Add just one word, Although, and change the full stop to a comma — now it is one sentence with a turn. Tap the chunks below to see what each part does.",
- simpleNote:"两个简单句你都会写。只加 Although 一个词、把句号换成逗号，就变成一句有转折的好句——点下面的语块，看每块起什么作用。",
+ simpleNoteEn:"You can already write both simple sentences. Add just one word, Although, and change the full stop to a comma — now it is one sentence with a turn. Now write it yourself, one block at a time — I will guide you.",
+ simpleNote:"两个简单句你都会写。只加 Although 一个词、把句号换成逗号，就变成一句有转折的好句——现在你自己一块一块写出来，我带着你写。",
  dissect:{chunks:[
    {t:"Although the trail was steep and slippery,",roleEn:"The concession: put the difficulty first — the trail was steep and slippery. Although is followed by a complete mini-sentence, ending with a comma.",zh:"虽然山路又陡又滑，",role:"让步部分：先把困难说在前面——山路又陡又滑。Although 后面跟一个完整的小句子，末尾用逗号。"},
    {t:"the young explorer kept climbing toward the summit.",roleEn:"The main clause: the surprising result — he kept climbing anyway. This is the heart of the sentence, and never add but here.",zh:"年轻的探险者还是继续向山顶爬。",role:"主句：结果出乎意料——他还是继续往山顶爬。这半句才是整句的重点，千万不要再加 but。"}],
-  audio:"assets/audio/dis_although.mp3"},
+  writeBlocks:[
+   {labelEn:"Block 1 — the difficulty",label:"第一块——先写困难",zh:"虽然山路又陡又滑，",prompt:"Although · trail · steep · slippery",keys:["trail","steep","slippery"],minKeys:2,must:"^although\\b",mustLabel:"Start with Although|用 Although 开头",endComma:1,minWords:5,
+    hintEn:"Although + who/what + was + difficulty words, ending with a comma.",hint:"Although + 谁/什么 + was + 困难的词，最后加逗号。"},
+   {labelEn:"Block 2 — the surprising result",label:"第二块——再写出乎意料的结果",zh:"年轻的探险者还是继续向山顶爬。",prompt:"explorer · keep climbing · summit",keys:["explor","climb","summit"],minKeys:2,bad:"^but\\b",endPeriod:1,minWords:5,
+    hintEn:"Who + kept + doing what + where. Never start this block with but.",hint:"谁 + kept + 做什么 + 去哪里。这一块千万不要用 but 开头。"}],
+    audio:"assets/audio/dis_although.mp3"},
  examples:[
   {en:"Although the octopus has no bones, it can squeeze through a hole the size of a coin.",zh:"章鱼没有骨头，却能钻过硬币大小的洞。",audio:"assets/audio/ex_although1.mp3"},
   {en:"Although our school team lost the first game, we came back and won the championship.",zh:"校队输了第一场，却逆转拿下了冠军。",audio:"assets/audio/ex_although2.mp3"},
   {en:"Although the robot could not see, it found its way through the maze using sound.",zh:"机器人看不见，却靠声音走出了迷宫。",audio:"assets/audio/ex_although3.mp3"}],
  quiz:[
-  {stem:"Although the lake was frozen solid, ______",opts:["the geese still landed on the ice to rest.","because the water was far too cold.","so the fish swam away quickly."],whyEn:"After a concession, give a surprising result — never start it with because or so.",optsZh:["鹅群还是落在冰面上休息。","因为水实在太冷了。","所以鱼很快游走了。"],why:"让步之后要接出乎意料的结果，不能再用 because 或 so 开头。"},
-  {stem:"______, the scientist kept watching the volcano.",opts:["Although ash was falling from the sky","Because ash was falling from the sky","The ash was falling from the sky"],whyEn:"Ash was falling, yet the scientist kept watching — that is a concession. Because would reverse the logic.",optsZh:["虽然火山灰正从天上落下","因为火山灰正从天上落下","火山灰正从天上落下"],why:"火山灰在落、科学家却坚持观察，是让步关系；Because 是因果，逻辑反了。"},
-  {stem:"Although Maya had never flown a drone before, ______",opts:["she landed it safely on the roof.","the drone was brand new and expensive.","because she practised every single day."],whyEn:"Never flown one before, yet she landed it safely — that is the surprising result.",optsZh:["她把无人机稳稳降落在屋顶上。","这架无人机是全新的，很贵。","因为她每天都练习。"],why:"没飞过却稳稳降落，才是出乎意料的结果。"},
-  {stem:"Although the library was about to close, ______",opts:["Leo stayed to finish the last chapter.","he had already finished his book.","so he went home right away."],whyEn:"About to close, yet he stayed to finish the chapter — the concession works.",optsZh:["Leo 留下来读完了最后一章。","他已经读完了他的书。","所以他马上回家了。"],why:"快关门了还留下来读完最后一章，让步关系成立。"}],
+  {stem:"Although the lake was frozen solid, ______",sets:[
+    {t:"water · too cold",zh:"水 · 太冷",ok:0},
+    {t:"geese · land · ice · rest",zh:"鹅 · 落下 · 冰面 · 休息",ok:1},
+    {t:"fish · swim away · quickly",zh:"鱼 · 游走 · 很快",ok:0}],
+   keys:["geese","land","ice","rest"],minKeys:3,bad:"^(because|so)\\b",
+   whyEn:"After a concession, give a surprising result — never start it with because or so.",why:"让步之后要接出乎意料的结果，不能再用 because 或 so 开头。"},
+  {stem:"______, the scientist kept watching the volcano.",sets:[
+    {t:"because · ash · fall · sky",zh:"因为 · 火山灰 · 落下 · 天空",ok:0},
+    {t:"ash · fall · sky",zh:"火山灰 · 落下 · 天空",ok:0},
+    {t:"although · ash · fall · sky",zh:"虽然 · 火山灰 · 落下 · 天空",ok:1}],
+   keys:["ash","fall","sky"],minKeys:2,must:"^although\\b",mustLabel:"Start with Although|用 Although 开头",
+   whyEn:"Ash was falling, yet the scientist kept watching — that is a concession. Because would reverse the logic.",why:"火山灰在落、科学家却坚持观察，是让步关系；Because 是因果，逻辑反了。"},
+  {stem:"Although Maya had never flown a drone before, ______",sets:[
+    {t:"land · safely · roof",zh:"降落 · 稳稳地 · 屋顶",ok:1},
+    {t:"drone · brand new · expensive",zh:"无人机 · 全新的 · 贵",ok:0},
+    {t:"because · practise · every day",zh:"因为 · 练习 · 每天",ok:0}],
+   keys:["land","safe","roof"],minKeys:2,bad:"^because\\b",
+   whyEn:"Never flown one before, yet she landed it safely — that is the surprising result.",why:"没飞过却稳稳降落，才是出乎意料的结果。"},
+  {stem:"Although the library was about to close, ______",sets:[
+    {t:"already finish · book",zh:"已经读完 · 书",ok:0},
+    {t:"so · go home · right away",zh:"所以 · 回家 · 马上",ok:0},
+    {t:"stay · finish · last chapter",zh:"留下来 · 读完 · 最后一章",ok:1}],
+   keys:["stay","finish","chapter"],minKeys:2,bad:"^so\\b",
+   whyEn:"About to close, yet he stayed to finish the chapter — the concession works.",why:"快关门了还留下来读完最后一章，让步关系成立。"}],
  builds:[
-  {topic:"暴风雨停电的夜晚",topicEn:"A stormy night with no power",frame:"Although + difficulty, + surprising result",frameZh:"Although + 困难, + 出乎意料的结果",chunks:["Although the storm knocked out the power,","our family","played board games","by candlelight."]},
-  {topic:"一只小狗学游泳",topicEn:"A puppy learns to swim",frame:"",frameZh:"",chunks:["Although the puppy was only eight weeks old,","it","learned to swim","in one afternoon."]}],
+  {topic:"暴风雨停电的夜晚",topicEn:"A stormy night with no power",frame:"Although + difficulty, + surprising result",frameZh:"Although + 困难, + 出乎意料的结果",chunks:["Although","the storm","knocked out","the power,","our family","played","board games","by candlelight."]},
+  {topic:"一只小狗学游泳",topicEn:"A puppy learns to swim",frame:"",frameZh:"",chunks:["Although","the puppy","was only","eight weeks old,","it","learned","to swim","in one afternoon."]}],
  write:{topicEn:"Write about a time you overcame a difficulty, or something that was hard but turned out well. Start with Although.",topic:"写一次你克服困难的经历，或一件「本来很难、结果却很好」的事。用 Although 开头。",
   frame:"Although ______, I ______.",
   check:function(s){return[
@@ -224,24 +252,49 @@ var PATTERNS=[
  goalEn:"This step adds just one new structure: because, for cause and effect. Put Because first and you need a comma; put it later and you do not. Switch between the two and your writing stays fresh.",
  goal:"这一阶只加一个新结构：because 因果。Because 放前面要加逗号，放后面不用逗号。两种写法轮换用，文章就不单调。",
  simple:"The river flooded the road. The rescue team reached the village by boat.",
- simpleNoteEn:"Two simple sentences again. Add Because to join the reason and the result, and the reader instantly understands why they needed a boat. Tap the chunks to see what each part does.",
- simpleNote:"还是两个简单句。加上 Because 把原因和结果连起来，读者立刻明白为什么要坐船——点语块看每块的作用。",
+ simpleNoteEn:"Two simple sentences again. Add Because to join the reason and the result, and the reader instantly understands why they needed a boat. Now write it yourself, one block at a time — I will guide you.",
+ simpleNote:"还是两个简单句。加上 Because 把原因和结果连起来，读者立刻明白为什么要坐船——现在你自己一块一块写出来，我带着你写。",
  dissect:{chunks:[
    {t:"Because the river had flooded the road,",roleEn:"The reason: the river had flooded the road. When Because comes first, this half must end with a comma.",zh:"因为河水淹了路，",role:"原因部分：河水淹了路。Because 开头时，这半句末尾必须加逗号。"},
    {t:"the rescue team had to reach the village by boat.",roleEn:"The result: the rescue team could only reach the village by boat. Reason first, result second — easy to follow.",zh:"救援队只能坐船进村。",role:"结果部分：救援队只能坐船进村。原因在前、结果在后，读者一读就懂。"}],
-  audio:"assets/audio/dis_because.mp3"},
+  writeBlocks:[
+   {labelEn:"Block 1 — the reason",label:"第一块——先写原因",zh:"因为河水淹了路，",prompt:"Because · river · flood · road",keys:["river","flood","road"],minKeys:2,must:"^because\\b",mustLabel:"Start with Because|用 Because 开头",endComma:1,minWords:5,
+    hintEn:"Because + who/what + did what, ending with a comma.",hint:"Because + 谁/什么 + 做了什么，最后加逗号。"},
+   {labelEn:"Block 2 — the result",label:"第二块——再写结果",zh:"救援队只能坐船进村。",prompt:"rescue team · reach · village · boat",keys:["rescue","reach","village","boat"],minKeys:3,endPeriod:1,minWords:5,
+    hintEn:"Who + had to + do what + how.",hint:"谁 + had to + 做什么 + 怎么去。"}],
+    audio:"assets/audio/dis_because.mp3"},
  examples:[
   {en:"Because polar bears have thick fur and black skin, they can survive in the Arctic winter.",zh:"北极熊有厚毛和黑皮肤，所以能在北极的冬天活下来。",audio:"assets/audio/ex_because1.mp3"},
   {en:"The bridge was closed because engineers found a crack in one of its cables.",zh:"大桥封闭了，因为工程师发现一根缆索有裂缝。（because 在后面，不用逗号）",audio:"assets/audio/ex_because2.mp3"},
   {en:"Because she practised the piano every morning, Emma was ready for the concert.",zh:"因为每天早晨练琴，Emma 为音乐会做好了准备。",audio:"assets/audio/ex_because3.mp3"}],
  quiz:[
-  {stem:"Because the bees could not find flowers in winter, ______",opts:["the beekeeper fed them sugar water.","they made more honey than ever before.","the flowers bloomed earlier than usual."],whyEn:"No flowers, so the beekeeper fed them sugar water — reason and result match.",optsZh:["养蜂人喂它们喝糖水。","它们酿的蜜比以往任何时候都多。","花比平时开得更早。"],why:"找不到花，养蜂人喂糖水——原因和结果对得上。"},
-  {stem:"The soccer game was cancelled ______",opts:["because lightning was flashing over the field.","although lightning was flashing over the field.","but lightning was flashing over the field."],whyEn:"The cancellation is the result and the lightning is the reason, so join them with because.",optsZh:["因为球场上空电闪雷鸣。","虽然球场上空电闪雷鸣。","但球场上空电闪雷鸣。"],why:"比赛取消是结果，闪电是原因，用 because 连接。"},
-  {stem:"Because the astronaut's suit had a tiny leak, ______",opts:["the spacewalk ended earlier than planned.","she stayed outside much longer.","the stars looked especially beautiful."],whyEn:"A leak in the suit can only mean the spacewalk ended early.",optsZh:["太空行走比计划提前结束了。","她在外面待了更久。","星星看起来格外美丽。"],why:"宇航服漏气，结果只能是提前结束太空行走。"},
-  {stem:"______ because the ice was too thin to hold their weight.",opts:["The skaters stayed off the lake","Although the skaters stayed off the lake","Because the skaters stayed off the lake"],whyEn:"When because comes later, state the result first — do not add Although or Because again.",optsZh:["滑冰的人没有上湖面","虽然滑冰的人没有上湖面","因为滑冰的人没有上湖面"],why:"because 在后面时，前面直接写结果，不再加 Although 或 Because。"}],
+  {stem:"Because the bees could not find flowers in winter, ______",sets:[
+    {t:"make · more honey · than ever",zh:"酿 · 更多蜜 · 比以往",ok:0},
+    {t:"beekeeper · feed · sugar water",zh:"养蜂人 · 喂 · 糖水",ok:1},
+    {t:"flowers · bloom · earlier",zh:"花 · 开 · 更早",ok:0}],
+   keys:["beekeeper","feed","sugar"],minKeys:2,
+   whyEn:"No flowers, so the beekeeper fed them sugar water — reason and result match.",why:"找不到花，养蜂人喂糖水——原因和结果对得上。"},
+  {stem:"The soccer game was cancelled ______",sets:[
+    {t:"although · lightning · flash · field",zh:"虽然 · 闪电 · 闪 · 球场",ok:0},
+    {t:"but · lightning · flash · field",zh:"但 · 闪电 · 闪 · 球场",ok:0},
+    {t:"because · lightning · flash · field",zh:"因为 · 闪电 · 闪 · 球场",ok:1}],
+   keys:["lightning","flash","field"],minKeys:2,must:"^because\\b",mustLabel:"Start with because|用 because 开头",
+   whyEn:"The cancellation is the result and the lightning is the reason, so join them with because.",why:"比赛取消是结果，闪电是原因，用 because 连接。"},
+  {stem:"Because the astronaut's suit had a tiny leak, ______",sets:[
+    {t:"stay outside · longer",zh:"待在外面 · 更久",ok:0},
+    {t:"spacewalk · end · earlier · planned",zh:"太空行走 · 结束 · 提前 · 计划",ok:1},
+    {t:"stars · look · beautiful",zh:"星星 · 看起来 · 美丽",ok:0}],
+   keys:["spacewalk","end","earl"],minKeys:2,
+   whyEn:"A leak in the suit can only mean the spacewalk ended early.",why:"宇航服漏气，结果只能是提前结束太空行走。"},
+  {stem:"______ because the ice was too thin to hold their weight.",sets:[
+    {t:"although · skaters · stay off · lake",zh:"虽然 · 滑冰的人 · 不上 · 湖面",ok:0},
+    {t:"skaters · stay off · lake",zh:"滑冰的人 · 不上 · 湖面",ok:1},
+    {t:"because · skaters · stay off · lake",zh:"因为 · 滑冰的人 · 不上 · 湖面",ok:0}],
+   keys:["skater","stay","lake"],minKeys:2,bad:"^(although|because)\\b",
+   whyEn:"When because comes later, state the result first — do not add Although or Because again.",why:"because 在后面时，前面直接写结果，不再加 Although 或 Because。"}],
  builds:[
-  {topic:"博物馆免费开放日",topicEn:"Free day at the museum",frame:"Because + reason, + result",frameZh:"Because + 原因, + 结果",chunks:["Because the museum was free on Sundays,","hundreds of families","lined up","to see the dinosaur exhibit."]},
-  {topic:"小小发明家获奖",topicEn:"A young inventor wins a prize",frame:"",frameZh:"",chunks:["The young inventor won first prize","because her robot","could sort recycling","faster than any person."]}],
+  {topic:"博物馆免费开放日",topicEn:"Free day at the museum",frame:"Because + reason, + result",frameZh:"Because + 原因, + 结果",chunks:["Because","the museum","was free","on Sundays,","hundreds of families","lined up","to see","the dinosaur exhibit."]},
+  {topic:"小小发明家获奖",topicEn:"A young inventor wins a prize",frame:"",frameZh:"",chunks:["The young inventor","won","first prize","because","her robot","could sort","recycling","faster than","any person."]}],
  write:{topicEn:"Explain why something in nature or at school happens. Join the reason and the result with because (first or later — both work).",topic:"解释一件自然或校园里发生的事为什么会发生。用 because 把原因和结果连成一句（放前面或后面都可以）。",
   frame:"Because ______, ______ .  或  ______ because ______.",
   check:function(s){var m=/\bbecause\b/i;var parts=s.split(m);
@@ -256,24 +309,49 @@ var PATTERNS=[
  goalEn:"This step adds just one new structure: Not only… but also…, which builds up. Say one amazing thing, then an even more amazing one. Not only at the start needs inversion: Not only can / did / does…",
  goal:"这一阶只加一个新结构：Not only… but also… 递进。先说一件惊人的事，再说一件更惊人的。Not only 放句首要倒装：Not only can / did / does…",
  simple:"The axolotl can regrow its legs. It can also repair parts of its heart and brain.",
- simpleNoteEn:"Two amazing things — simple sentences can say them. Join them with Not only… but also… and the second one feels even more amazing. Tap the chunks to see where the inversion happens.",
- simpleNote:"两件惊人的事，简单句也能说。用 Not only… but also… 连起来，第二件就显得更惊人——点语块看倒装发生在哪里。",
+ simpleNoteEn:"Two amazing things — simple sentences can say them. Join them with Not only… but also… and the second one feels even more amazing. Now write it yourself, one block at a time — watch where the inversion happens.",
+ simpleNote:"两件惊人的事，简单句也能说。用 Not only… but also… 连起来，第二件就显得更惊人——现在你自己一块一块写出来，注意倒装发生在哪里。",
  dissect:{chunks:[
    {t:"Not only can the axolotl regrow its legs,",roleEn:"The first amazing thing: the axolotl can regrow its legs. Notice the inversion — can moves before the subject: Not only can the axolotl…",zh:"美西螈不但能再生四肢，",role:"第一件事：美西螈能再生四肢。注意倒装——can 提前到主语前面：Not only can the axolotl…"},
    {t:"but it can also repair parts of its heart and brain.",roleEn:"The second thing is even more amazing: it can repair its heart and brain. but … also is a fixed pair, and also goes before the verb.",zh:"还能修复心脏和大脑的一部分。",role:"第二件事更惊人：还能修复心脏和大脑。but … also 是固定搭档，also 放在动词前面。"}],
-  audio:"assets/audio/dis_notonly.mp3"},
+  writeBlocks:[
+   {labelEn:"Block 1 — the first amazing thing",label:"第一块——先写第一件惊人的事",zh:"美西螈不但能再生四肢，",prompt:"Not only · can · axolotl · regrow · legs",keys:["axolotl","regrow","leg"],minKeys:2,must:"^not only (can|did|does|is|was|has|do)\\b",mustLabel:"Not only + inversion (can/did/does…)|Not only + 倒装（can/did/does…）",endComma:1,minWords:6,
+    hintEn:"Not only can + who/what + do what, ending with a comma. can comes before the subject.",hint:"Not only can + 谁/什么 + 做什么，最后加逗号。can 放在主语前面。"},
+   {labelEn:"Block 2 — the even more amazing thing",label:"第二块——再写更惊人的那件",zh:"还能修复心脏和大脑的一部分。",prompt:"but · also · repair · heart · brain",keys:["repair","heart","brain"],minKeys:2,must:"^but\\s+\\w+\\s+also\\b",mustLabel:"but + subject + also, in that order|but + 主语 + also，顺序不能错",endPeriod:1,minWords:6,
+    hintEn:"but + it + can also + do what. also goes before the verb.",hint:"but + it + can also + 做什么。also 放在动词前面。"}],
+    audio:"assets/audio/dis_notonly.mp3"},
  examples:[
   {en:"Not only does our school have a robotics club, but it also has a team that builds race cars.",zh:"我们学校不但有机器人社团，还有一支造赛车的队伍。",audio:"assets/audio/ex_notonly1.mp3"},
   {en:"Not only did the marathon runner finish the race, but she also raised money for the children's hospital.",zh:"这位马拉松选手不但跑完了全程，还为儿童医院筹了款。",audio:"assets/audio/ex_notonly2.mp3"},
   {en:"Not only can penguins swim fast, but they can also leap out of the water like dolphins.",zh:"企鹅不但游得快，还能像海豚一样跃出水面。",audio:"assets/audio/ex_notonly3.mp3"}],
  quiz:[
-  {stem:"Not only did the chef cook dinner for 200 people, ______",opts:["but she also baked a cake taller than a child.","but also she baked a cake taller than a child.","and she also baked a cake taller than a child."],whyEn:"The fixed pair is but + subject + also. also never comes right after but.",optsZh:["她还烤了一个比孩子还高的蛋糕。","（also 位置错误）她烤了一个比孩子还高的蛋糕。","她还烤了一个比孩子还高的蛋糕。（and 不对）"],why:"固定搭档是 but + 主语 + also，also 不能紧跟 but。"},
-  {stem:"Not only can the chameleon change colour, ______",opts:["but it can also move its eyes in two directions at once.","but also it can move its eyes in two directions at once.","so it can also move its eyes in two directions at once."],whyEn:"but it can also… is the correct word order.",optsZh:["它还能同时朝两个方向转动眼睛。","（also 位置错误）它能同时朝两个方向转动眼睛。","所以它还能同时朝两个方向转动眼睛。"],why:"but it can also… 语序才对。"},
-  {stem:"______, but the library also lends telescopes and board games.",opts:["Not only does the library lend books","Not only the library lends books","The library not only lends books"],whyEn:"Not only at the start needs inversion: Not only does the library…",optsZh:["图书馆不但借书","（没有倒装）图书馆不但借书","图书馆不但借书（句式不完整）"],why:"Not only 放句首要倒装：Not only does the library…"},
-  {stem:"Not only was the cave dark and silent, ______",opts:["but it also hid a river no one had ever seen.","but also it hid a river no one had ever seen.","because it also hid a river no one had ever seen."],whyEn:"Building up uses but … also, with also before the verb.",optsZh:["它还藏着一条从未有人见过的河。","（also 位置错误）它藏着一条从未有人见过的河。","因为它还藏着一条从未有人见过的河。"],why:"递进用 but … also，also 放在动词前面。"}],
+  {stem:"Not only did the chef cook dinner for 200 people, ______",sets:[
+    {t:"but · also · she · bake · cake · taller · child",zh:"but · also · 她 · 烤 · 蛋糕 · 更高 · 孩子",ok:0},
+    {t:"and · she · also · bake · cake · taller · child",zh:"and · 她 · also · 烤 · 蛋糕 · 更高 · 孩子",ok:0},
+    {t:"but · she · also · bake · cake · taller · child",zh:"but · 她 · also · 烤 · 蛋糕 · 更高 · 孩子",ok:1}],
+   keys:["bake","cake","taller"],minKeys:2,must:"^but\\s+\\w+\\s+also\\b",mustLabel:"but + subject + also, in that order|but + 主语 + also，顺序不能错",
+   whyEn:"The fixed pair is but + subject + also. also never comes right after but.",why:"固定搭档是 but + 主语 + also，also 不能紧跟 but。"},
+  {stem:"Not only can the chameleon change colour, ______",sets:[
+    {t:"but · it · also · move · eyes · two directions",zh:"but · 它 · also · 转动 · 眼睛 · 两个方向",ok:1},
+    {t:"so · it · also · move · eyes · two directions",zh:"so · 它 · also · 转动 · 眼睛 · 两个方向",ok:0},
+    {t:"but · also · it · move · eyes · two directions",zh:"but · also · 它 · 转动 · 眼睛 · 两个方向",ok:0}],
+   keys:["move","eye","direction"],minKeys:2,must:"^but\\s+\\w+\\s+also\\b",mustLabel:"but + subject + also, in that order|but + 主语 + also，顺序不能错",
+   whyEn:"but it can also… is the correct word order.",why:"but it can also… 语序才对。"},
+  {stem:"______, but the library also lends telescopes and board games.",sets:[
+    {t:"library · not only · lend · books",zh:"图书馆 · not only · 借 · 书",ok:0},
+    {t:"not only · library · lend · books",zh:"not only · 图书馆 · 借 · 书",ok:0},
+    {t:"not only · does · library · lend · books",zh:"not only · does · 图书馆 · 借 · 书",ok:1}],
+   keys:["library","lend","book"],minKeys:2,must:"^not only (can|did|does|is|was|has|do)\\b",mustLabel:"Not only + inversion (does/did/can…)|Not only + 倒装（does/did/can…）",
+   whyEn:"Not only at the start needs inversion: Not only does the library…",why:"Not only 放句首要倒装：Not only does the library…"},
+  {stem:"Not only was the cave dark and silent, ______",sets:[
+    {t:"because · it · also · hide · river · never seen",zh:"because · 它 · also · 藏 · 河 · 从未见过",ok:0},
+    {t:"but · it · also · hide · river · never seen",zh:"but · 它 · also · 藏 · 河 · 从未见过",ok:1},
+    {t:"but · also · it · hide · river · never seen",zh:"but · also · 它 · 藏 · 河 · 从未见过",ok:0}],
+   keys:["hide","river","seen"],minKeys:2,must:"^but\\s+\\w+\\s+also\\b",mustLabel:"but + subject + also, in that order|but + 主语 + also，顺序不能错",
+   whyEn:"Building up uses but … also, with also before the verb.",why:"递进用 but … also，also 放在动词前面。"}],
  builds:[
-  {topic:"一位年轻飞行员",topicEn:"A young pilot",frame:"Not only did + subject…, but … also…",frameZh:"Not only did + 主语…, but … also…",chunks:["Not only did the young pilot","fly across the lake,","but she also","landed safely in the fog."]},
-  {topic:"学校花园",topicEn:"The school garden",frame:"",frameZh:"",chunks:["Not only does the school garden","grow vegetables,","but it also","gives students a place to study bees."]}],
+  {topic:"一位年轻飞行员",topicEn:"A young pilot",frame:"Not only did + subject…, but … also…",frameZh:"Not only did + 主语…, but … also…",chunks:["Not only did","the young pilot","fly","across the lake,","but she","also","landed safely","in the fog."]},
+  {topic:"学校花园",topicEn:"The school garden",frame:"",frameZh:"",chunks:["Not only does","the school garden","grow","vegetables,","but it","also","gives students","a place","to study bees."]}],
  write:{topicEn:"Write two amazing things about a person, an animal, or a place. Start with Not only (remember the inversion) and join the second with but also.",topic:"写一个人物、动物或地方的两件惊人的事。用 Not only 开头（记得倒装），but also 接第二件。",
   frame:"Not only can / did / does ______, but ______ also ______.",
   check:function(s){return[
@@ -289,108 +367,152 @@ var app=document.getElementById("app");
 PATTERNS.forEach(function(p){
   var sec=document.createElement("section");sec.className="sec";sec.id=p.anchor;
   var h='<div class="tag">'+p.tag+'</div><h2>'+esc(p.title)+'</h2><p class="goal">'+esc(p.goalEn)+'<span class="zh-s">'+esc(p.goal)+'</span></p>';
-  h+='<div class="step"><h3><span class="n">1</span>Break the Sentence Down<span class="zh-s">拆解句子</span></h3>'
+  h+='<div class="step"><h3><span class="n">1</span>Break It Down — Write It Block by Block<span class="zh-s">拆解带着写：一块一块写出来</span></h3>'
     +'<div class="before"><b>The simple sentences you already know:</b> '+esc(p.simple)+'<span class="zh-s">你已经会的简单句</span>'+esc(p.simpleNoteEn)+'<span class="zh-s">'+esc(p.simpleNote)+'</span></div>'
-    +'<div class="chunks" id="'+p.id+'-chunks"></div><div class="role" id="'+p.id+'-role"></div>'
+    +'<div id="'+p.id+'-dwrite"></div><div class="role" id="'+p.id+'-role"></div>'
     +'<button class="play" data-audio="'+p.dissect.audio+'">▶ Listen<span class="zh-s">听例句</span></button>'
     +'<div class="lock" id="'+p.id+'-gate1"></div></div>';
-  h+='<div class="step"><h3><span class="n">2</span>Examples<span class="zh-s">例句</span></h3><p class="hint">Same skeleton, completely new scenes. Listen, and find the skeleton in each sentence.<span class="zh-s">骨架不变，场景全换。听一听，找一找每句的骨架在哪里。</span></p>';
+  h+='<div class="step"><h3><span class="n">2</span>Examples<span class="zh-s">例句</span></h3><p class="hint">Same skeleton, completely new scenes. Listen, repeat aloud after each sentence, and find the skeleton.<span class="zh-s">骨架不变，场景全换。听一句、跟读一句，找一找每句的骨架在哪里。</span></p>';
   p.examples.forEach(function(ex){h+='<div class="ex"><p>'+esc(ex.en)+'</p><p class="zh">'+esc(ex.zh)+'</p><button class="play" data-audio="'+ex.audio+'">▶ Listen<span class="zh-s">听例句</span></button></div>';});
   h+='</div>';
-  h+='<div class="step"><h3><span class="n">3</span>Try the Pattern<span class="zh-s">举一反三</span></h3><p class="hint">You get half a sentence — complete it correctly. Right answers earn stars; get 3 of 4 to pass the checkpoint.<span class="zh-s">给半句，补上正确的半句。答对得星；4 题对 3 题，过检查点进下一阶。</span></p><div id="'+p.id+'-quiz"></div><button class="btn ghost" id="'+p.id+'-reshuffle">Shuffle and retry<span class="zh-s">换个顺序重做</span></button><div class="lock" id="'+p.id+'-gate3"></div></div>';
-  h+='<div class="step"><h3><span class="n">4</span>Guided Sentence Building<span class="zh-s">引导拼句</span></h3><p class="hint">Tap the chunks in order to build the whole sentence. The second one has no skeleton hint — that one is on you. Build both to move up.<span class="zh-s">按顺序点语块，拼出整句。第二句没有骨架提示，靠你自己。两句都拼对，进下一阶。</span></p><div id="'+p.id+'-builds"></div><div class="lock" id="'+p.id+'-gate4"></div></div>';
+  h+='<div class="step"><h3><span class="n">3</span>Try the Pattern<span class="zh-s">举一反三</span></h3><p class="hint">You get half a sentence and prompt words — no ready-made answers and nothing to choose. Write the missing half yourself. 3 of 4 written correctly passes the checkpoint.<span class="zh-s">给半句和提示词，没有现成答案，也不用选。自己写出缺的那半句。4 题写对 3 题，过检查点。</span></p><div id="'+p.id+'-quiz"></div><div class="lock" id="'+p.id+'-gate3"></div></div>';
+  h+='<div class="step"><h3><span class="n">4</span>Guided Writing<span class="zh-s">引导写整句</span></h3><p class="hint">Prompt words are given in order — write the whole sentence yourself. The second one has no skeleton hint: the scaffold is fading. Write both to move up.<span class="zh-s">提示词按顺序给出——整句自己写。第二句没有骨架提示，脚手架在撤。两句都写对，进下一阶。</span></p><div id="'+p.id+'-builds"></div><div class="lock" id="'+p.id+'-gate4"></div></div>';
   h+='<div class="step"><h3><span class="n">5</span>Write Your Own<span class="zh-s">独立写</span></h3><p class="hint">'+esc(p.write.topicEn)+'<span class="zh-s">'+esc(p.write.topic)+'</span>Sentence skeleton 句型骨架：<b>'+esc(p.write.frame)+'</b></p>'
     +'<textarea id="'+p.id+'-text" placeholder="Write your sentence here... 在这里写你的句子"></textarea>'
     +'<ul class="checks" id="'+p.id+'-checks"></ul>'
     +'<button class="btn" id="'+p.id+'-checkbtn">Check my sentence<span class="zh-s">检查我的句子</span></button><div class="fb" id="'+p.id+'-fb"></div></div>';
   sec.innerHTML=h;app.appendChild(sec);
 
-  var clicked={},quizDone=false;
+  var dprog={};try{dprog=JSON.parse(localStorage.getItem("gwfu1_dissect")||"{}");}catch(e){dprog={};}
+  function dsave(){try{localStorage.setItem("gwfu1_dissect",JSON.stringify(dprog));}catch(e){}}
   function quizCorrect(){var n=0;for(var i=0;i<4;i++)if(prog[p.id+"-q"+i])n++;return n;}
   function buildsDone(){return prog[p.id+"-b0"]&&prog[p.id+"-b1"];}
   function refreshGates(){
-    var dissected=Object.keys(clicked).length>=p.dissect.chunks.length||quizCorrect()>0;
+    var dissected=(dprog[p.id+"-d0"]&&dprog[p.id+"-d1"])||quizCorrect()>0;
     var g1=sec.querySelector("#"+p.id+"-gate1");
     g1.className=dissected?"pass":"lock";
-    g1.innerHTML=dissected?bi("✓ Checkpoint: you can see the skeleton now — go to Step 3.","检查点：你已经看清这个句型的骨架了，去第 3 步举一反三。"):bi("Checkpoint: tap every chunk above and understand the skeleton to unlock Step 3.","检查点：点完上面每一块语块，看懂骨架后，第 3 步才会解锁。");
+    g1.innerHTML=dissected?bi("✓ Checkpoint: you wrote both blocks yourself — go to Step 3.","检查点：两块都是你自己写出来的，去第 3 步举一反三。"):bi("Checkpoint: write both blocks above to unlock Step 3.","检查点：把上面两块都写出来，第 3 步才会解锁。");
     sec.querySelectorAll("#"+p.id+"-quiz .opt").forEach(function(b){
       var qid=b.getAttribute("data-qid");
       b.disabled=!dissected||!!prog[qid]||b.classList.contains("wrong")||b.classList.contains("right");});
+    sec.querySelectorAll("#"+p.id+"-quiz .qtext, #"+p.id+"-quiz .qcheck").forEach(function(el){
+      var qid=el.getAttribute("data-qid");
+      el.disabled=!dissected||!!prog[qid];});
     var g3=sec.querySelector("#"+p.id+"-gate3"),qc=quizCorrect();
     g3.className=qc>=3?"pass":"lock";
-    g3.innerHTML=qc>=3?bi("✓ Checkpoint passed ("+qc+"/4): Step 4 is unlocked.","检查点通过（"+qc+"/4）：第 4 步引导拼句已解锁。"):bi("Checkpoint: get 3 right to unlock Step 4 (now "+qc+"/4).","检查点：举一反三对 3 题解锁第 4 步（现在 "+qc+"/4）。");
-    sec.querySelectorAll("#"+p.id+"-builds .pool button").forEach(function(b){
-      b.disabled=qc<3||b.classList.contains("used")||!!prog[b.parentNode.getAttribute("data-bid")];});
+    g3.innerHTML=qc>=3?bi("✓ Checkpoint passed ("+qc+"/4): Step 4 is unlocked.","检查点通过（"+qc+"/4）：第 4 步引导写整句已解锁。"):bi("Checkpoint: get 3 right to unlock Step 4 (now "+qc+"/4).","检查点：举一反三对 3 题解锁第 4 步（现在 "+qc+"/4）。");
+    sec.querySelectorAll("#"+p.id+"-builds .btext, #"+p.id+"-builds .bcheck").forEach(function(el){
+      el.disabled=qc<3||!!prog[el.getAttribute("data-bid")];});
     var g4=sec.querySelector("#"+p.id+"-gate4"),bd=buildsDone()||prog[p.id+"-write"];
     g4.className=bd?"pass":"lock";
-    g4.innerHTML=bd?bi("✓ Checkpoint passed: Step 5 is unlocked — now write your own.","检查点通过：第 5 步独立写已解锁，现在轮到你自己写。"):bi("Checkpoint: build both sentences to unlock Step 5.","检查点：两句都拼对，解锁第 5 步独立写。");
+    g4.innerHTML=bd?bi("✓ Checkpoint passed: Step 5 is unlocked — now write your own.","检查点通过：第 5 步独立写已解锁，现在轮到你自己写。"):bi("Checkpoint: write both sentences to unlock Step 5.","检查点：两句都写对，解锁第 5 步独立写。");
     sec.querySelector("#"+p.id+"-text").disabled=!bd;
     sec.querySelector("#"+p.id+"-checkbtn").disabled=!bd;
   }
 
-  var cwrap=sec.querySelector("#"+p.id+"-chunks"),role=sec.querySelector("#"+p.id+"-role");
-  p.dissect.chunks.forEach(function(c,ci){
-    var b=document.createElement("button");b.className="chunk c"+ci;b.innerHTML=esc(c.t)+'<span class="zh-s">'+esc(c.zh)+'</span>';
-    b.onclick=function(){clicked[ci]=1;
-      cwrap.querySelectorAll(".chunk").forEach(function(x){x.classList.remove("sel");});
-      b.classList.add("sel");role.innerHTML=bi(c.roleEn,c.role);role.classList.add("on");refreshGates();};
-    cwrap.appendChild(b);});
+  var dwrap=sec.querySelector("#"+p.id+"-dwrite"),role=sec.querySelector("#"+p.id+"-role");
+  var dtexts=[];
+  p.dissect.writeBlocks.forEach(function(blk,bi2){
+    var did=p.id+"-d"+bi2,div=document.createElement("div");div.className="q";
+    div.innerHTML='<div class="stem">'+esc(blk.labelEn)+'<span class="zh-s">'+esc(blk.label)+'：'+esc(blk.zh)+'</span></div>'
+      +'<p class="hint">Prompt words: <b>'+esc(blk.prompt)+'</b><span class="zh-s">提示词如上。用它们自己组织这一块，不要等现成句子。</span></p>';
+    var ta=document.createElement("textarea");ta.className="qtext";ta.setAttribute("data-did",did);
+    ta.placeholder="Write this block here... 在这里写这一块";
+    var chk=document.createElement("button");chk.className="btn";chk.innerHTML="Check this block"+'<span class="zh-s">检查这一块</span>';
+    var fb=document.createElement("div");fb.className="fb";
+    function lockState(){
+      var prevOk=bi2===0||dprog[p.id+"-d0"];
+      ta.disabled=!prevOk||!!dprog[did];chk.disabled=!prevOk||!!dprog[did];
+      if(!prevOk){fb.className="lock";fb.innerHTML=bi("Write Block 1 first — then this block unlocks.","先写好第一块，这一块才会解锁。");}
+    }
+    chk.onclick=function(){
+      var v=ta.value.trim(),words=v.toLowerCase().replace(/[^a-z\s']/g," ").split(/\s+/).filter(Boolean);
+      var used=blk.keys.filter(function(k){return words.some(function(w){return w.indexOf(k)===0;});}).length;
+      var problems=[];
+      if(words.length<blk.minWords)problems.push(["Write a complete block (at least "+blk.minWords+" words)","写完整的一块（至少 "+blk.minWords+" 个词）"]);
+      if(used<blk.minKeys)problems.push(["Use the prompt words: "+blk.prompt,"用上提示词："+blk.prompt]);
+      if(blk.must&&!(new RegExp(blk.must,"i")).test(v)){var mp=blk.mustLabel.split("|");problems.push([mp[0],mp[1]||""]);}
+      if(blk.bad&&(new RegExp(blk.bad,"i")).test(v))problems.push(["That opening word breaks the logic of this pattern","这个开头词把句型逻辑弄反了"]);
+      if(blk.endComma&&!/,\s*$/.test(v))problems.push(["End this block with a comma","这一块最后加逗号"]);
+      if(blk.endPeriod&&!/[.!?]$/.test(v))problems.push(["End with a full stop","最后加句号"]);
+      if(problems.length){fb.className="fb no";
+        fb.innerHTML=problems.map(function(pr){return bi("○ "+pr[0],pr[1]);}).join("")
+          +bi("Hint: "+blk.hintEn,"提示："+blk.hint);}
+      else{dprog[did]=v;dsave();fb.className="fb ok";
+        fb.innerHTML=bi("✓ This block is yours — you wrote it.","这一块是你自己写出来的。");
+        var c=p.dissect.chunks[bi2];
+        role.innerHTML=bi(c.roleEn,c.role);role.classList.add("on");
+        if(dprog[p.id+"-d0"]&&dprog[p.id+"-d1"]){
+          role.innerHTML+='<div class="before"><b>Your sentence, written by you:</b> '+esc(dprog[p.id+"-d0"]+" "+dprog[p.id+"-d1"])
+            +'<span class="zh-s">你自己写出的整句——大声读一遍，再听下面的朗读对一对。</span></div>';}
+        dtexts.forEach(function(f){f();});}
+      refreshGates();};
+    if(dprog[did]){ta.value=dprog[did];fb.className="fb ok";fb.innerHTML=bi("✓ Done — written by you.","已完成——你自己写的。");}
+    div.appendChild(ta);div.appendChild(chk);div.appendChild(fb);dwrap.appendChild(div);
+    dtexts.push(lockState);lockState();
+  });
 
   function renderQuiz(){
     var wrap=sec.querySelector("#"+p.id+"-quiz");wrap.innerHTML="";
     p.quiz.forEach(function(q,qi){
       var qid=p.id+"-q"+qi,div=document.createElement("div");div.className="q";
-      div.innerHTML='<div class="stem">'+(qi+1)+'. '+esc(q.stem)+'</div>';
+      var prompt=q.sets.filter(function(x){return x.ok;})[0];
+      div.innerHTML='<div class="stem">'+(qi+1)+'. '+esc(q.stem)+'</div>'
+        +'<p class="hint">Prompt words: <b>'+esc(prompt.t)+'</b><span class="zh-s">提示词：'+esc(prompt.zh)+'。用它们自己写出缺的那半句。</span></p>';
       var fb=document.createElement("div");fb.className="fb";
-      shuffle(q.opts.map(function(o,oi){return{o:o,zh:q.optsZh[oi]};})).forEach(function(pair){
-        var opt=pair.o;
-        var b=document.createElement("button");b.className="opt";b.innerHTML=esc(opt)+'<span class="zh-s">'+esc(pair.zh)+'</span>';b.setAttribute("data-qid",qid);
-        if(prog[qid]&&opt===q.opts[0])b.classList.add("right");
-        b.onclick=function(){
-          if(opt===q.opts[0]){b.classList.add("right");
-            var got=star(qid);
-            fb.className="fb ok";fb.innerHTML=bi("✓ Correct"+(got?" — ★ +1":"")+". "+q.whyEn,"答对了"+(got?"，★ +1":"")+"。"+q.why);
-          }else{b.classList.add("wrong");
-            fb.className="fb no";fb.innerHTML=bi("✗ Not yet — think about the logic of this sentence.","还不对，再想想这一句的逻辑。");}
-          refreshGates();};
-        div.appendChild(b);});
+      var ta=document.createElement("textarea");ta.className="qtext";ta.setAttribute("data-qid",qid);
+      ta.placeholder="Write the missing half here, using the prompt words... 用提示词在这里写缺的那半句";
+      var chk=document.createElement("button");chk.className="btn qcheck";chk.setAttribute("data-qid",qid);
+      chk.innerHTML="Check my half-sentence"+'<span class="zh-s">检查我写的半句</span>';
+      div.appendChild(ta);div.appendChild(chk);
+      chk.onclick=function(){
+        var v=ta.value.trim(),words=v.toLowerCase().replace(/[^a-z\s']/g," ").split(/\s+/).filter(Boolean);
+        var used=q.keys.filter(function(k){return words.some(function(w){return w.indexOf(k)===0;});}).length;
+        var problems=[];
+        if(words.length<4)problems.push(["Write at least 4 words","至少写 4 个词"]);
+        if(used<q.minKeys)problems.push(["Use at least "+q.minKeys+" of the prompt words","至少用上 "+q.minKeys+" 个提示词"]);
+        if(q.must&&!(new RegExp(q.must,"i")).test(v)){var mp=q.mustLabel.split("|");problems.push([mp[0],mp[1]||""]);}
+        if(q.bad&&(new RegExp(q.bad,"i")).test(v))problems.push(["That opening word breaks the logic of this pattern","这个开头词把句型逻辑弄反了"]);
+        if(problems.length){fb.className="fb no";
+          fb.innerHTML=problems.map(function(pr){return bi("○ "+pr[0],pr[1]);}).join("");}
+        else{var got=star(qid);fb.className="fb ok";
+          fb.innerHTML=bi("✓ You wrote it yourself"+(got?" — ★ +1":"")+". "+q.whyEn,"你自己写出来了"+(got?"，★ +1":"")+"。"+q.why);}
+        refreshGates();};
       if(prog[qid]){fb.className="fb ok";fb.innerHTML=bi("✓ Done. "+q.whyEn,"已完成。"+q.why);}
       div.appendChild(fb);wrap.appendChild(div);});
     refreshGates();
   }
   renderQuiz();
-  sec.querySelector("#"+p.id+"-reshuffle").onclick=renderQuiz;
 
   var bwrap=sec.querySelector("#"+p.id+"-builds");
+  var STOP={the:1,a:1,an:1,was:1,only:1,to:1,it:1,her:1,she:1};
   p.builds.forEach(function(bd,bidx){
     var bid=p.id+"-b"+bidx,div=document.createElement("div");div.className="q";
-    div.innerHTML='<div class="stem">Topic: '+esc(bd.topicEn)+'<span class="zh-s">话题：'+esc(bd.topic)+'</span>'+(bd.frame?'<span style="color:#44586e;font-size:14px;font-weight:600">Skeleton: '+esc(bd.frame)+'</span><span class="zh-s">骨架：'+esc(bd.frameZh)+'</span>':'')+'</div>'
-      +'<div class="built"></div><div class="pool"></div><div class="fb"></div>';
-    var built=div.querySelector(".built"),pool=div.querySelector(".pool"),fb=div.querySelector(".fb"),picked=[];
-    pool.setAttribute("data-bid",bid);
-    function draw(){
-      built.innerHTML=picked.length?esc(picked.join(" ")):"(Tap the chunks below, in order)<span class=\"zh-s\">点下面的语块，按顺序拼句</span>";
-      pool.innerHTML="";
-      shuffle(bd.chunks).forEach(function(c){
-        var b=document.createElement("button");b.textContent=c;
-        if(picked.indexOf(c)>-1){b.disabled=true;b.classList.add("used");}
-        if(prog[bid])b.disabled=true;
-        b.onclick=function(){picked.push(c);draw();check();refreshGates();};
-        pool.appendChild(b);});
-    }
-    function check(){
-      if(picked.length<bd.chunks.length)return;
-      if(picked.join(" ")===bd.chunks.join(" ")){
-        var got=star(bid);fb.className="fb ok";
-        fb.innerHTML=bi("✓ Built it"+(got?" — ★ +1":"")+"! Read it aloud and feel the skeleton.","拼对了"+(got?"，★ +1":"")+"！读一遍，感受这个句型的骨架。");
-      }else{fb.className="fb no";fb.innerHTML=bi("✗ Wrong order — tap Restart and think about which chunk comes first.","顺序还不对，点「重来」再想想哪块先说。");}
-    }
-    var reset=document.createElement("button");reset.className="btn ghost";reset.innerHTML="Restart<span class=\"zh-s\">重来</span>";
-    reset.onclick=function(){if(prog[bid])return;picked=[];fb.textContent="";fb.className="fb";draw();refreshGates();};
-    div.appendChild(reset);bwrap.appendChild(div);
-    if(prog[bid]){picked=bd.chunks.slice();draw();
-      fb.className="fb ok";fb.innerHTML=bi("✓ Done.","已完成。");}
-    else draw();
+    var promptWords=bd.chunks.join(" · ").replace(/,/g,"");
+    div.innerHTML='<div class="stem">Topic: '+esc(bd.topicEn)+'<span class="zh-s">话题：'+esc(bd.topic)+'</span>'
+      +(bd.frame?'<span style="color:#44586e;font-size:14px;font-weight:600">Skeleton: '+esc(bd.frame)+'</span><span class="zh-s">骨架：'+esc(bd.frameZh)+'</span>':'')
+      +'<p class="hint">Prompt words, in order: <b>'+esc(promptWords)+'</b><span class="zh-s">提示词按顺序给出。用它们自己写出整句。</span></p></div>';
+    var ta=document.createElement("textarea");ta.className="qtext btext";ta.setAttribute("data-bid",bid);
+    ta.placeholder="Write the whole sentence here... 在这里写整句";
+    var chk=document.createElement("button");chk.className="btn bcheck";chk.setAttribute("data-bid",bid);
+    chk.innerHTML="Check my sentence"+'<span class="zh-s">检查我的句子</span>';
+    var fb=document.createElement("div");fb.className="fb";
+    var content=bd.chunks.join(" ").toLowerCase().replace(/[^a-z\s]/g," ").split(/\s+/)
+      .filter(function(w){return w.length>2&&!STOP[w];});
+    chk.onclick=function(){
+      var v=ta.value.trim(),words=v.toLowerCase().replace(/[^a-z\s']/g," ").split(/\s+/).filter(Boolean);
+      var used=content.filter(function(k){return words.some(function(w){return w.indexOf(k.slice(0,Math.max(4,k.length-2)))===0;});}).length;
+      var problems=[];
+      if(words.length<8)problems.push(["Write a complete sentence (at least 8 words)","写完整的一句（至少 8 个词）"]);
+      if(used<Math.ceil(content.length*0.6))problems.push(["Use the prompt words, in order: "+promptWords,"按顺序用上提示词："+promptWords]);
+      if(!/^[A-Z]/.test(v)||!/[.!?]$/.test(v))problems.push(["Capital letter at the start, full stop at the end","句首大写、句末句号"]);
+      if(problems.length){fb.className="fb no";
+        fb.innerHTML=problems.map(function(pr){return bi("○ "+pr[0],pr[1]);}).join("");}
+      else{var got=star(bid);fb.className="fb ok";
+        fb.innerHTML=bi("✓ You wrote the whole sentence yourself"+(got?" — ★ +1":"")+"! Read it aloud and feel the skeleton.","整句是你自己写出来的"+(got?"，★ +1":"")+"！读一遍，感受这个句型的骨架。");}
+      refreshGates();};
+    if(prog[bid]){fb.className="fb ok";fb.innerHTML=bi("✓ Done.","已完成。");}
+    div.appendChild(ta);div.appendChild(chk);div.appendChild(fb);bwrap.appendChild(div);
   });
 
   sec.querySelector("#"+p.id+"-checkbtn").onclick=function(){
@@ -410,11 +532,6 @@ PATTERNS.forEach(function(p){
 document.querySelectorAll(".play").forEach(function(b){
   b.onclick=function(){play(b.getAttribute("data-audio"),b);};});
 
-var TOPICS=["An unforgettable adventure 一次难忘的探险","An animal that amazes me 让我惊叹的动物","A place I love 我喜欢的地方","My school life 我的校园生活"];
-var twrap=document.getElementById("topics");
-TOPICS.forEach(function(t,i){var b=document.createElement("button");b.className="topic"+(i===0?" on":"");b.textContent=t;
-  b.onclick=function(){twrap.querySelectorAll(".topic").forEach(function(x){x.classList.remove("on");});b.classList.add("on");};
-  twrap.appendChild(b);});
 document.getElementById("finalBtn").onclick=function(){
   var s=document.getElementById("finalText").value.trim();
   var sents=s.split(/[.!?]+/).map(function(x){return x.trim();}).filter(Boolean);
