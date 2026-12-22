@@ -154,7 +154,7 @@ input:focus{ border-color:#FFB703; box-shadow:0 0 0 3px rgba(255,201,60,.35); }
       logout:"退出登录", redeemTitle:"激活新课程", redeemDesc:"购买后老师会发激活码，输入后课程会出现在这里。",
       code:"激活码", codePh:"例如 LUMI-XXXX-XXXX", redeemBtn:"激活", footer:"LumiStone语言学苑出品 · 加拿大多伦多<br>© 2026 LumiStone Language Academy. All rights reserved.<br><span style='color:#1a73e8;font-weight:700;'>lumistone.ca</span>",
       wait:"请稍候…", badPhone:"请输入正确的手机号", badPw:"密码至少 6 位", needCode:"请输入激活码",
-      expired:"登录已过期，请重新登录", who:"家长账号 ", go:"进入 →",
+      expired:"登录状态已失效，重新登录一下就好", network:"网络不稳定，请检查网络后重试", who:"家长账号 ", go:"进入 →",
       empty:"你的课程还没有开通。购买后输入老师发的激活码，课程就会出现在这里。",
       redeemOk:function(n){return "激活成功：" + n + " 已加入你的课程";}, docTitle:"我的课程 · LumiStone" },
     en: { title:"My Courses", sub:"LumiStone Language Academy · Toronto, Canada", slogan:"Where Language Meets Heritage", login:"Sign In", registerTab:"Create Account", register:"Register & Sign In",
@@ -163,7 +163,7 @@ input:focus{ border-color:#FFB703; box-shadow:0 0 0 3px rgba(255,201,60,.35); }
       logout:"Sign Out", redeemTitle:"Activate a New Course", redeemDesc:"After purchase, your teacher will send an activation code. Enter it here and the course will appear above.",
       code:"Activation Code", codePh:"e.g. LUMI-XXXX-XXXX", redeemBtn:"Activate", footer:"By LumiStone Language Academy · Toronto, Canada<br>© 2026 LumiStone Language Academy. All rights reserved.<br><span style='color:#1a73e8;font-weight:700;'>lumistone.ca</span>",
       wait:"Please wait…", badPhone:"Please enter a valid mobile number", badPw:"Password must be at least 6 characters", needCode:"Please enter the activation code",
-      expired:"Your session has expired. Please sign in again.", who:"Parent account ", go:"Open →",
+      expired:"Your sign-in has expired. Please sign in again.", network:"Network is unstable. Please check your connection and try again.", who:"Parent account ", go:"Open →",
       empty:"No courses are active yet. Enter the activation code from your teacher and your course will appear here.",
       redeemOk:function(n){return "Activated: " + n + " has been added to your courses";}, docTitle:"My Courses · LumiStone" }
   };
@@ -187,17 +187,20 @@ input:focus{ border-color:#FFB703; box-shadow:0 0 0 3px rgba(255,201,60,.35); }
   }
 
   function errMsg(e){
+    if (e && e.kind === "network") return t("network");
+    if (e && e.kind === "auth") return t("expired");
     if (lang !== "en") return e.message;
     var map = {"密码不正确":"Incorrect password","该手机号已注册，请直接登录":"This number is already registered. Please sign in.",
       "激活码不正确，请核对后重试":"Invalid activation code. Please check and try again.",
       "该激活码已被使用":"This activation code has already been used.",
       "你已开通这门课程，无需重复激活":"This course is already active on your account.",
-      "登录已过期，请重新登录":"Your session has expired. Please sign in again.",
+      "登录已过期，请重新登录":"Your sign-in has expired. Please sign in again.",
+      "该手机号尚未注册，请先注册":"This number is not registered yet. Please create an account first.",
       "服务器出错，请稍后再试":"Server error. Please try again later.",
       "请填写学生中文姓名":"Please enter the student Chinese name","请填写学生英文姓名":"Please enter the student English name","请填写班级 / 课程":"Please enter the class / course"};
     return map[e.message] || e.message;
   }
-  $("langBtn").onclick = function(){ lang = lang === "en" ? "zh" : "en"; applyLang(); if (!$("courseArea").classList.contains("hidden")) enterCourses(true); };
+  $("langBtn").onclick = function(){ lang = lang === "en" ? "zh" : "en"; applyLang(); if (!$("courseArea").classList.contains("hidden")) enterCourses("refresh"); };
 
 
   function setMode(m) {
@@ -218,7 +221,9 @@ input:focus{ border-color:#FFB703; box-shadow:0 0 0 3px rgba(255,201,60,.35); }
   $("tabLogin").onclick = function () { setMode("login"); };
   $("tabRegister").onclick = function () { setMode("register"); };
 
+  var submitting = false;
   $("submitBtn").onclick = function () {
+    if (submitting) return;
     var cc = $("countryCode").value;
     var digits = $("phone").value.replace(/[\s\-()]/g, "");
     if (digits.indexOf("+" + cc) === 0) digits = digits.slice(cc.length + 1);
@@ -234,20 +239,21 @@ input:focus{ border-color:#FFB703; box-shadow:0 0 0 3px rgba(255,201,60,.35); }
       extra = { studentCn: $("studentCn").value.trim(), studentEn: $("studentEn").value.trim(), className: $("className").value.trim() };
       if (!extra.studentCn || !extra.studentEn || !extra.className) return showMsg("authMsg", t("needStudent"), "err");
     }
+    submitting = true;
     var btn = $("submitBtn");
     btn.disabled = true;
     btn.textContent = t("wait");
     var regCode = mode === "register" ? $("regCode").value.trim().toUpperCase() : "";
     var fn = mode === "login" ? LumiAccount.login : LumiAccount.register;
     fn(phone, pw, extra).then(function () {
-      if (!regCode) return enterCourses();
+      if (!regCode) return enterCourses("login");
       return LumiAccount.redeem(regCode).then(function (j) {
-        return enterCourses().then(function () {
+        return enterCourses("login").then(function () {
           showMsg("redeemMsg", t("redeemOk")(bookName(j.bookName)), "ok");
         });
       }).catch(function (e) {
         // 激活码兑换失败不阻断登录：进课程页提示，可在下方重试
-        return enterCourses().then(function () {
+        return enterCourses("login").then(function () {
           $("code").value = regCode;
           showMsg("redeemMsg", errMsg(e), "err");
         });
@@ -255,6 +261,7 @@ input:focus{ border-color:#FFB703; box-shadow:0 0 0 3px rgba(255,201,60,.35); }
     }).catch(function (e) {
       showMsg("authMsg", errMsg(e), "err");
     }).then(function () {
+      submitting = false;
       btn.disabled = false;
       btn.textContent = mode === "login" ? t("login") : t("register");
     });
@@ -270,17 +277,23 @@ input:focus{ border-color:#FFB703; box-shadow:0 0 0 3px rgba(255,201,60,.35); }
     var code = $("code").value.trim().toUpperCase();
     if (!code) return showMsg("redeemMsg", t("needCode"), "err");
     var btn = $("redeemBtn");
+    if (btn.disabled) return;
     btn.disabled = true;
+    btn.textContent = t("wait");
     LumiAccount.redeem(code).then(function (j) {
       showMsg("redeemMsg", t("redeemOk")(bookName(j.bookName)), "ok");
       $("code").value = "";
-      enterCourses(true);
+      enterCourses("refresh");
     }).catch(function (e) {
-      showMsg("redeemMsg", errMsg(e), "err");
-    }).then(function () { btn.disabled = false; });
+      if (e && e.kind === "auth") { LumiAccount.clearToken(); $("courseArea").classList.add("hidden"); $("authCard").classList.remove("hidden"); showMsg("authMsg", t("expired"), "err"); }
+      else showMsg("redeemMsg", errMsg(e), "err");
+    }).then(function () { btn.disabled = false; btn.textContent = t("redeemBtn"); });
   };
 
-  function enterCourses(keepMsg) {
+  // mode: "auto" 打开页面自动登录（失败静默，绝不弹红字吓家长）
+  //       "login" 家长刚点完登录/注册（失败按真实原因提示）
+  //       "refresh" 已在课程页内刷新（网络错不踢人、不清登录态）
+  function enterCourses(mode) {
     return Promise.all([LumiAccount.me(), LumiAccount.progress().catch(function () { return { progress: {} }; })])
       .then(function (res) {
         var me = res[0], prog = res[1].progress || {};
@@ -290,14 +303,34 @@ input:focus{ border-color:#FFB703; box-shadow:0 0 0 3px rgba(255,201,60,.35); }
         if (me.studentCn || me.studentEn) whoParts.push([me.studentCn, me.studentEn].filter(Boolean).join(" / "));
         if (me.className) whoParts.push(me.className);
         $("whoText").textContent = whoParts.length ? whoParts.join(" · ") : t("who") + me.phone;
-        renderBooks(me.books || [], prog);
+        // me 已成功 = 登录没问题；渲染出错也绝不踢回登录页报过期
+        try { renderBooks(me.books || [], prog); }
+        catch (err) { $("bookList").innerHTML = '<div class="card"><p class="empty">' + t("network") + '</p></div>'; }
+        return true;
       })
-      .catch(function () {
-        // 登录过期：回到登录页
-        LumiAccount.logout();
-        $("courseArea").classList.add("hidden");
-        $("authCard").classList.remove("hidden");
-        showMsg("authMsg", t("expired"), "err");
+      .catch(function (e) {
+        var kind = e && e.kind;
+        if (mode === "auto") {
+          // 自动登录失败：静默停在登录页。token 真失效就清掉；
+          // 网络问题保留 token，下次打开还能自动进。
+          if (kind === "auth") LumiAccount.clearToken();
+          return false;
+        }
+        if (kind === "auth") {
+          // 服务端明确说登录失效，且是家长主动操作后：温和提示重新登录
+          LumiAccount.clearToken();
+          $("courseArea").classList.add("hidden");
+          $("authCard").classList.remove("hidden");
+          showMsg("authMsg", t("expired"), "err");
+          return false;
+        }
+        // 网络/服务器问题：绝不说登录过期，不清登录态
+        if (mode === "refresh") {
+          showMsg("redeemMsg", t("network"), "err");
+        } else {
+          showMsg("authMsg", t("network"), "err");
+        }
+        return false;
       });
   }
 
@@ -305,7 +338,7 @@ input:focus{ border-color:#FFB703; box-shadow:0 0 0 3px rgba(255,201,60,.35); }
     var list = $("bookList");
     list.innerHTML = "";
     // 只显示已购书目；未购书目不出现在课程页
-    var owned = window.LUMI_CATALOG.filter(function (b) { return ownedIds.indexOf(b.id) >= 0; });
+    var owned = (window.LUMI_CATALOG || []).filter(function (b) { return ownedIds.indexOf(b.id) >= 0; });
     if (!owned.length) {
       list.innerHTML = '<div class="card"><p class="empty">' + t("empty") + '</p></div>';
       return;
@@ -349,8 +382,14 @@ input:focus{ border-color:#FFB703; box-shadow:0 0 0 3px rgba(255,201,60,.35); }
     $("phone").placeholder = t("phonePh" + $("countryCode").value);
     showMsg("authMsg", "", "");
   };
+  // 预填上次手机号（token 失效时家长只需输密码）
+  (function () {
+    var saved = LumiAccount.phone();
+    var m = /^\+(86|1|60|65)(\d+)$/.exec(saved || "");
+    if (m) { $("countryCode").value = m[1]; $("phone").value = m[2]; }
+  })();
   applyLang();
-  if (LumiAccount.isLoggedIn()) enterCourses();
+  if (LumiAccount.isLoggedIn()) enterCourses("auto");
 })();
 </script>
 </body>

@@ -12,7 +12,17 @@
   function save(t, p) { try { localStorage.setItem(TOKEN_KEY, t); localStorage.setItem(PHONE_KEY, p); } catch (e) {} }
   function clear() { try { localStorage.removeItem(TOKEN_KEY); localStorage.removeItem(PHONE_KEY); } catch (e) {} }
 
-  function call(action, data, keepalive) {
+  // 错误分类（2026-12-22 修误报）：家长看到什么取决于 kind，不许混报。
+  // kind=auth    服务端明确说登录失效（token 无效/真过期）
+  // kind=network 断网/超时/网关或服务器 5xx/响应不是 JSON —— 绝不能说成登录过期
+  // kind=business 密码错、未注册、激活码错等业务错误，message 是服务端原话
+  function makeErr(kind, message) {
+    var e = new Error(message);
+    e.kind = kind;
+    return e;
+  }
+  var TIMEOUT_MS = 15000;
+  function callOnce(action, data, keepalive) {
     var body = Object.assign({ action: action }, data || {});
     var headers = { "Content-Type": "application/json" };
     // 腾讯云 HTTP 网关会改写/吞掉 Authorization 头，token 必须同时放 body。
@@ -21,12 +31,38 @@
       body.token = token();
       headers["Authorization"] = "Bearer " + token();
     }
-    return fetch(API, { method: "POST", headers: headers, body: JSON.stringify(body), keepalive: !!keepalive })
-      .then(function (r) { return r.json().catch(function () { return { ok: false, error: "服务器无响应" }; }); })
-      .then(function (j) {
-        if (!j.ok) throw new Error(j.error || "操作失败，请稍后再试");
-        return j;
-      });
+    var ctrl = (typeof AbortController !== "undefined" && !keepalive) ? new AbortController() : null;
+    var timer = ctrl ? setTimeout(function () { ctrl.abort(); }, TIMEOUT_MS) : null;
+    var opts = { method: "POST", headers: headers, body: JSON.stringify(body), keepalive: !!keepalive };
+    if (ctrl) opts.signal = ctrl.signal;
+    return fetch(API, opts)
+      .then(function (r) {
+        return r.json().catch(function () { return null; }).then(function (j) {
+          if (!j || typeof j.ok === "undefined") throw makeErr("network", "网络不稳定，请检查网络后重试");
+          if (!j.ok) {
+            if (r.status >= 500) throw makeErr("network", "网络不稳定，请检查网络后重试");
+            if (j.error === "登录已过期，请重新登录") throw makeErr("auth", j.error);
+            throw makeErr("business", j.error || "操作失败，请稍后再试");
+          }
+          return j;
+        });
+      })
+      .catch(function (e) {
+        if (e && e.kind) throw e;
+        // fetch 本身 reject：断网、DNS、超时 abort、CORS —— 都是网络类
+        throw makeErr("network", "网络不稳定，请检查网络后重试");
+      })
+      .then(function (j) { if (timer) clearTimeout(timer); return j; },
+            function (e) { if (timer) clearTimeout(timer); throw e; });
+  }
+  function call(action, data, keepalive) {
+    // 登录/注册遇网络错误自动重试一次（省点：只重试一次，业务错误不重试）。
+    var retryable = (action === "login" || action === "register");
+    return callOnce(action, data, keepalive).catch(function (e) {
+      if (!retryable || !e || e.kind !== "network") throw e;
+      return new Promise(function (res) { setTimeout(res, 800); })
+        .then(function () { return callOnce(action, data, keepalive); });
+    });
   }
 
   var cache = {};
@@ -46,14 +82,16 @@
     register: function (p, pw, extra) {
       var data = { phone: p, password: pw };
       if (extra) { data.studentCn = extra.studentCn || ""; data.studentEn = extra.studentEn || ""; data.className = extra.className || ""; }
-      return call("register", data).then(function (j) { save(j.token, p); return j; });
+      return call("register", data).then(function (j) { cache = {}; save(j.token, p); return j; });
     },
     login: function (p, pw) {
-      return call("login", { phone: p, password: pw }).then(function (j) { save(j.token, p); return j; });
+      return call("login", { phone: p, password: pw }).then(function (j) { cache = {}; save(j.token, p); return j; });
     },
-    logout: function () { clear(); },
+    logout: function () { cache = {}; clear(); },
+    // 只清失效 token、保留手机号方便预填（自动登录失败时用，不弹任何提示）
+    clearToken: function () { cache = {}; try { localStorage.removeItem(TOKEN_KEY); } catch (e) {} },
     me: function () { return cached("me"); },
-    redeem: function (code) { return call("redeem", { code: code }); },
+    redeem: function (code) { return call("redeem", { code: code }).then(function (j) { cache = {}; return j; }); },
     progress: function () { return cached("progress"); },
     report: function (unitId, stars, keepalive) {
       if (!token()) return Promise.resolve(null); // 未登录玩试玩不报错
