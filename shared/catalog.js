@@ -45,6 +45,9 @@ window.LUMI_CATALOG = [
     { id: "ref-unit11b", name: "Unit 11B · Monsters of the Deep", path: "../ref/unit11b/" },
     { id: "ref-unit12a", name: "Unit 12A · The Robots are Coming!", path: "../ref/unit12a/" }
   ]}
+  { id: "gwf", name: "Great Writing Foundations 互动系列", tag: "GREAT WRITING FOUNDATIONS", lines: ["ca-ela"], cover: "../shared/covers/wonders.jpg", stage: "加拿大线 · 写作基础", units: [
+    { id: "gwf-unit1", name: "Unit 1 · Sentences", path: "../gwf/unit1-sentences/", trial: true }
+  ]},
 ];
 
 // 体系线定义（展示顺序即数组顺序）

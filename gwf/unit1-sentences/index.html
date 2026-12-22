@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<title>Great Writing Foundations · Unit 1 Sentences</title>
+<style>
+:root{--ink:#12315E;--coral:#FF6B6B;--teal:#2EC4B6;--yellow:#FFC93C;--purple:#7B61C9;--blue:#4EA8FF;--green:#5BCB77;--shadow:0 6px 0 rgba(18,49,94,.10),0 14px 28px rgba(18,49,94,.12)}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}body{margin:0;font-family:"Baloo 2","Comic Sans MS","Chalkboard SE",system-ui,-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;color:var(--ink);background:radial-gradient(420px 300px at 110% -60px,rgba(255,201,60,.55),transparent 70%),radial-gradient(380px 280px at -80px 320px,rgba(78,168,255,.35),transparent 70%),linear-gradient(180deg,#FFF3D6,#FFF9EE 45%,#FFF6E3);min-height:100vh}
+#app{max-width:480px;margin:0 auto;padding:14px 14px 34px}.screen{display:none}.screen.active{display:block;animation:fade .3s}@keyframes fade{from{opacity:0;transform:translateY(8px)}to{opacity:1}}
+.brand{display:flex;align-items:center;gap:8px;font-weight:900}.brand img{width:44px;height:44px;border-radius:50%;object-fit:cover}
+.hero{text-align:center}.mascot{width:150px;height:150px;margin:4px auto}.mascot img{width:100%;height:100%;border-radius:50%;object-fit:cover;box-shadow:var(--shadow)}
+.tag{display:inline-block;background:var(--yellow);padding:3px 12px;border-radius:999px;font-size:12px;font-weight:900;letter-spacing:1px}
+h1{font-size:34px;margin:6px 0 2px;line-height:1.1}h1 .hl{color:var(--coral)}.cn{color:#4A6390;font-weight:700}
+.stars{display:inline-flex;gap:6px;background:#fff;border-radius:999px;padding:7px 16px;font-weight:900;box-shadow:var(--shadow);margin:12px 0}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}.card{background:#fff;border:3px solid var(--yellow);border-radius:22px;box-shadow:var(--shadow);padding:16px 10px;text-align:center;cursor:pointer}
+.card:nth-child(2){border-color:var(--teal)}.card:nth-child(3){border-color:var(--purple)}.card:nth-child(4){border-color:var(--coral)}.card:nth-child(5){border-color:var(--blue)}.card:nth-child(6){border-color:var(--green)}.card.wide{grid-column:1/-1}
+.card .ic{font-size:38px}.card h3{margin:4px 0 2px;font-size:18px}.card p{margin:0;color:#7A88A6;font-size:13px;font-weight:700}.card .ms{margin-top:6px;color:#B07D10;font-weight:900;font-size:14px}
+.foot{text-align:center;color:#93A3C0;font-size:13px;font-weight:700;margin-top:22px;line-height:1.7}.foot img{width:40px;height:40px;border-radius:50%;object-fit:cover;vertical-align:middle}
+.head{display:flex;align-items:center;gap:10px}.back{border:none;background:#fff;border-radius:999px;padding:9px 16px;font-weight:900;box-shadow:var(--shadow);cursor:pointer;font-family:inherit}
+.htitle{flex:1;text-align:center;font-size:20px;font-weight:900}.bar{height:14px;background:#fff;border-radius:999px;overflow:hidden;box-shadow:inset 0 2px 5px rgba(0,0,0,.12);margin:12px 0 4px}.fill{height:100%;width:0;background:linear-gradient(90deg,var(--teal),var(--green));transition:width .4s}
+.meta{display:flex;justify-content:space-between;font-size:13px;font-weight:800;color:#6B7A99}
+.panel{background:#fff;border-radius:22px;box-shadow:var(--shadow);padding:18px;margin-top:12px}
+.q{font-size:22px;font-weight:900;line-height:1.35}.hint{color:#6B7A99;font-weight:700;margin-top:6px}
+.btn{border:none;cursor:pointer;font-family:inherit;font-weight:900;color:#fff;background:var(--coral);border-radius:999px;padding:13px 26px;font-size:18px;box-shadow:0 5px 0 rgba(0,0,0,.15)}
+.btn.teal{background:var(--teal)}.btn:disabled{opacity:.45}.row{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:14px}
+.spk{width:52px;height:52px;border-radius:50%;border:none;background:var(--yellow);font-size:24px;cursor:pointer;box-shadow:0 4px 0 rgba(0,0,0,.15)}
+.opt{display:block;width:100%;text-align:left;background:#F2F7FF;border:3px solid transparent;border-radius:16px;padding:13px 16px;font-size:18px;font-weight:800;margin-top:10px;cursor:pointer;font-family:inherit;color:var(--ink)}
+.opt.right{border-color:var(--green);background:#E9F9EE}.opt.wrong{border-color:var(--coral);background:#FFF0F0}.opt:disabled{opacity:.75}
+.chunks{display:flex;flex-wrap:wrap;gap:9px;margin-top:14px}.chunk{background:#FFF3D6;border:2px solid var(--yellow);border-radius:999px;padding:9px 15px;font-size:18px;font-weight:900;cursor:pointer;font-family:inherit}
+.chunk.used{opacity:.3}.built{min-height:52px;background:#F2F7FF;border-radius:16px;padding:12px;font-size:20px;font-weight:900;margin-top:12px}
+.tok{background:#F2F7FF;border:2px solid transparent;border-radius:12px;padding:8px 12px;font-size:20px;font-weight:900;cursor:pointer;font-family:inherit;margin:3px}
+.tok.sel{border-color:var(--coral);background:#FFF0F0}
+.fb{min-height:34px;text-align:center;font-size:18px;font-weight:900;margin-top:12px}.fb.good{color:#2E9E4F}.fb.bad{color:var(--coral)}
+table{width:100%;border-collapse:collapse;font-size:15px}td,th{padding:9px 6px;border-bottom:1px solid #EEF2F8;text-align:left}th{color:#4A6390}
+textarea{width:100%;min-height:84px;border:3px solid #E3ECFA;border-radius:16px;padding:12px;font-size:18px;font-family:inherit}
+.aiout{background:#F2F7FF;border-radius:16px;padding:14px;margin-top:12px;line-height:1.65;font-size:16px;display:none}
+.learn{margin-top:12px}.learn .panel{margin-top:12px}.ex{font-size:20px;font-weight:900;background:#FFF9EE;border-radius:14px;padding:12px;margin-top:8px}
+.subj{color:var(--blue);text-decoration:underline}.verb{color:var(--coral);text-decoration:underline}
+.finish{text-align:center}.finish img{width:120px;height:120px;border-radius:50%;object-fit:cover}
+.flow{display:flex;gap:4px;margin:14px 0}.flow div{flex:1;text-align:center;font-size:11px;font-weight:900;color:#fff;border-radius:10px;padding:7px 2px}
+</style></head><body><div id="app">
+<section class="screen active" id="home">
+<div class="brand"><img src="assets/mascot.png" alt="小光石"><span>LumiStone 光石语言学苑</span></div>
+<div class="hero"><div class="mascot"><img src="assets/mascot.png" alt="小光石博士帽"></div>
+<span class="tag">GREAT WRITING FOUNDATIONS · 第5版</span>
+<h1>Unit 1 <span class="hl">Sentences</span></h1>
+<div class="cn">第一课：什么是句子？主语 + 动词，写出完整好句<br>60 分钟一节课 · 导入5 + 讲解15 + 练习25 + AI陪练10 + 总结5</div>
+<div><span class="stars">⭐ <span id="totalStars">0</span> / 30</span></div></div>
+<div class="flow"><div style="background:#FFB703;flex:5">导入 5′</div><div style="background:#4EA8FF;flex:15">讲解 15′</div><div style="background:#2EC4B6;flex:25">练习 25′</div><div style="background:#7B61C9;flex:10">AI陪练 10′</div><div style="background:#FF6B6B;flex:5">总结 5′</div></div>
+<div class="grid">
+<div class="card wide" data-go="teacher"><div class="ic">🗓️</div><h3>教师流程 · 60分钟</h3><p>Teacher Plan · 每环节分钟与目标</p></div>
+<div class="card" data-go="learn"><div class="ic">📖</div><h3>讲解 Learn</h3><p>15分钟 · 主语/动词/大小写/标点</p></div>
+<div class="card" data-mode="build"><div class="ic">🧩</div><h3>拼句 Build</h3><p>语块拼完整句</p><div class="ms" data-ms="build"></div></div>
+<div class="card" data-mode="fix"><div class="ic">🔍</div><h3>改错 Fix It</h3><p>找出并改正错误</p><div class="ms" data-ms="fix"></div></div>
+<div class="card" data-mode="expand"><div class="ic">🌱</div><h3>扩句 Grow</h3><p>听句子，选变长的好句</p><div class="ms" data-ms="expand"></div></div>
+<div class="card" data-mode="connector"><div class="ic">🔗</div><h3>连接词 Link</h3><p>听句子，选 and/but/because</p><div class="ms" data-ms="connector"></div></div>
+<div class="card" data-mode="scaffold"><div class="ic">✏️</div><h3>仿写 Write</h3><p>脚手架写自己的句子</p><div class="ms" data-ms="scaffold"></div></div>
+<div class="card wide" data-go="ai"><div class="ic">🤖</div><h3>AI 写作陪练 · 10分钟</h3><p>写一句，AI 批改 + 三档升级好句</p></div>
+</div>
+<div class="foot"><img src="assets/mascot.png" alt="小光石"> LumiStone语言学苑出品<br>语言之中，遇见文化根脉</div>
+</section>
+
+<section class="screen" id="teacher"><div class="head"><button class="back" data-home>← 返回</button><div class="htitle">教师流程 · 60分钟</div></div>
+<div class="panel"><table>
+<tr><th>时间</th><th>环节</th><th>做什么</th></tr>
+<tr><td>0–5′</td><td>导入 Warm-up</td><td>看图说一句：谁？做什么？引出“完整句”</td></tr>
+<tr><td>5–20′</td><td>讲解 Learn（15′）</td><td>主语/动词、句首大写、句号与问号、a in cat 拼读词</td></tr>
+<tr><td>20–45′</td><td>练习 Practice（25′）</td><td>拼句5′ 改错5′ 扩句5′ 连接词5′ 仿写5′</td></tr>
+<tr><td>45–55′</td><td>AI陪练（10′）</td><td>每人写1–2句，AI批改+三档升级，挑一句仿写</td></tr>
+<tr><td>55–60′</td><td>总结 Wrap-up（5′）</td><td>复述口诀：主语+动词，大写开头，标点结尾；布置仿写3句</td></tr>
+</table><p class="hint">教学目标：能判断完整句、找出主语和动词、用大写与句号/问号写完整句，并用 and/but/because 把句子变长。</p></div>
+<div class="foot">LumiStone语言学苑出品</div></section>
+
+<section class="screen" id="learn"><div class="head"><button class="back" data-home>← 返回</button><div class="htitle">讲解 Learn · 15分钟</div></div>
+<div class="learn">
+<div class="panel"><div class="q">1. What is a sentence? 什么是句子？</div><p class="hint">完整句 = 主语（谁/什么）+ 动词（做什么），意思完整。</p>
+<div class="ex"><span class="subj">The cat</span> <span class="verb">sleeps</span>. <button class="spk" data-audio="learn1">🔊</button></div>
+<div class="ex"><span class="subj">My sister</span> <span class="verb">reads</span> a book. <button class="spk" data-audio="learn2">🔊</button></div>
+<p class="hint">❌ The cat.（只有主语） ❌ Sleeps.（只有动词）→ 不是完整句。</p></div>
+<div class="panel"><div class="q">2. Capital letters &amp; punctuation 大写与标点</div><p class="hint">句首第一个字母大写；陈述句用句号 .，问句用问号 ?；人名、地名、I 要大写。</p>
+<div class="ex">I live in Toronto. <button class="spk" data-audio="learn3">🔊</button></div>
+<div class="ex">Do you like cats? <button class="spk" data-audio="learn4">🔊</button></div></div>
+<div class="panel"><div class="q">3. Words with a in cat</div><p class="hint">短 a 音 /æ/：cat, bag, map, apple, family, happy。点喇叭跟读。</p>
+<div class="ex">cat · bag · map · apple <button class="spk" data-audio="learn5">🔊</button></div></div>
+<div class="panel"><div class="q">4. Make it longer 把句子变长</div><p class="hint">加形容词、地点、时间，或用 and / but / because 连接。</p>
+<div class="ex">The small cat sleeps on my bed because it is tired. <button class="spk" data-audio="learn6">🔊</button></div></div>
+</div><div class="row"><button class="btn teal" data-home>开始练习 →</button></div>
+<div class="foot">LumiStone语言学苑出品</div></section>
+
+<section class="screen" id="game"><div class="head"><button class="back" data-home>← 返回</button><div class="htitle" id="gTitle"></div></div>
+<div class="bar"><div class="fill" id="gFill"></div></div><div class="meta"><span id="gProg"></span><span id="gStars"></span></div>
+<div class="panel" id="gPanel"></div><div class="fb" id="gFb"></div>
+<div class="row"><button class="btn" id="gNext" style="display:none">下一题 Next →</button></div>
+<div class="foot">LumiStone语言学苑出品</div></section>
+
+<section class="screen" id="ai"><div class="head"><button class="back" data-home>← 返回</button><div class="htitle">AI 写作陪练 · 10分钟</div></div>
+<div class="panel"><div class="q">Write one sentence about you or your family.</div>
+<p class="hint">写一句关于你或家人的话。AI 会批改，并给出三档升级好句。只在点提交时调用一次。</p>
+<textarea id="aiText" maxlength="200" placeholder="Example: My mom cooks rice."></textarea>
+<div class="row"><button class="btn" id="aiBtn">提交给 AI 批改</button></div>
+<div class="aiout" id="aiOut"></div></div>
+<div class="foot">LumiStone语言学苑出品</div></section>
+
+<section class="screen" id="finish"><div class="finish"><img src="assets/mascot.png" alt="小光石">
+<h1>Great job! 🎉</h1><p class="cn" id="finText"></p>
+<p class="cn">口诀：主语 + 动词，大写开头，标点结尾。</p>
+<div class="row"><button class="btn teal" data-home>回到首页</button></div></div>
+<div class="foot">LumiStone语言学苑出品<br>语言之中，遇见文化根脉</div></section>
+</div>
+<script>
+var $=function(s){return document.querySelector(s)},$$=function(s){return Array.prototype.slice.call(document.querySelectorAll(s))};
+function shuffle(a){a=a.slice();for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1));var t=a[i];a[i]=a[j];a[j]=t}return a}
+var PKEY="gwfu1_progress_v1";
+function loadP(){try{return JSON.parse(localStorage.getItem(PKEY))||{best:{}}}catch(e){return{best:{}}}}
+function saveP(p){try{localStorage.setItem(PKEY,JSON.stringify(p))}catch(e){}}
+function totalStars(){var b=loadP().best,s=0;for(var k in b)s+=b[k];return s}
+function refreshHome(){$("#totalStars").textContent=totalStars();$$("[data-ms]").forEach(function(el){var m=el.getAttribute("data-ms");el.textContent="⭐ "+(loadP().best[m]||0)+" / 6"})}
+function show(id){$$(".screen").forEach(function(s){s.classList.toggle("active",s.id===id)});window.scrollTo(0,0);if(id==="home")refreshHome()}
+var curAudio=null,playing=false;
+function play(id,cb){if(curAudio){curAudio.pause()}playing=true;curAudio=new Audio("assets/audio/"+id+".mp3");
+curAudio.onended=function(){playing=false;if(cb)cb()};curAudio.onerror=function(){playing=false;if(cb)cb()};
+var p=curAudio.play();if(p&&p.catch)p.catch(function(){playing=false;if(cb)cb()})}
+$$("[data-audio]").forEach(function(b){b.addEventListener("click",function(){play(b.getAttribute("data-audio"))})});
+$$("[data-home]").forEach(function(b){b.addEventListener("click",function(){show("home")})});
+$$("[data-go]").forEach(function(c){c.addEventListener("click",function(){show(c.getAttribute("data-go"))})});
+
+var DATA={
+build:{title:"拼句 Build · 5分钟",items:[
+{chunks:["The cat","sleeps","on the bed","."]},
+{chunks:["My sister","reads","a book","."]},
+{chunks:["We","play","soccer","after school","."]},
+{chunks:["Do you","like","apples","?"]},
+{chunks:["My dad","cooks","rice","and eggs","."]},
+{chunks:["The happy dog","runs","in the park","."]}]},
+fix:{title:"改错 Fix It · 5分钟",items:[
+{tokens:["my","mom","cooks","rice","."],bad:0,opts:["My","myy","Me"],why:"句首要大写：My"},
+{tokens:["The","dog","run","fast","."],bad:2,opts:["runs","running","runed"],why:"主语 The dog 是单数，动词用 runs"},
+{tokens:["I","live","in","toronto","."],bad:3,opts:["Toronto","Torontos","torontos"],why:"地名要大写：Toronto"},
+{tokens:["Do","you","like","cats","."],bad:4,opts:["?","!",","],why:"问句用问号 ?"},
+{tokens:["She","have","a","cat","."],bad:1,opts:["has","haves","having"],why:"She 后面用 has"},
+{tokens:["We","plays","in","the","park","."],bad:1,opts:["play","playing","playes"],why:"We 后面用 play"}]},
+expand:{title:"扩句 Grow · 5分钟",items:[
+{audio:"exp1",base:"The cat sleeps.",opts:["The small cat sleeps on my warm bed.","The cat sleep on bed.","Sleeps on my warm bed."]},
+{audio:"exp2",base:"My brother runs.",opts:["My tall brother runs fast in the park.","My brother run fast park.","Runs fast in the park."]},
+{audio:"exp3",base:"I read a book.",opts:["I read an interesting book every night.","I reads a book night.","Read an interesting book."]},
+{audio:"exp4",base:"The dog plays.",opts:["The happy dog plays with a red ball.","The dog play ball red.","Plays with a red ball."]},
+{audio:"exp5",base:"Mom cooks rice.",opts:["Mom cooks hot rice and eggs for dinner.","Mom cook rice dinner.","Cooks hot rice for dinner."]},
+{audio:"exp6",base:"We sing songs.",opts:["We sing happy songs together at school.","We sings songs school.","Sing happy songs together."]}]},
+connector:{title:"连接词 Link · 5分钟",items:[
+{audio:"con1",stem:"I like apples ___ bananas.",answer:"and"},
+{audio:"con2",stem:"I like cats, ___ my sister likes dogs.",answer:"but"},
+{audio:"con3",stem:"I am happy ___ I play with my friends.",answer:"because"},
+{audio:"con4",stem:"It is raining, ___ we stay at home.",answer:"so"},
+{audio:"con5",stem:"She reads ___ writes every day.",answer:"and"},
+{audio:"con6",stem:"He is tired ___ he runs every morning.",answer:"because"}]},
+scaffold:{title:"仿写 Write · 5分钟",items:[
+{frame:"My name is ___ .",opts:["Emma","emma","EMMA"],why:"人名首字母大写"},
+{frame:"I live in ___ .",opts:["Toronto","toronto","TORONTO"],why:"地名首字母大写"},
+{frame:"My ___ cooks rice.",opts:["mom","run","happy"],why:"主语要用名词 mom"},
+{frame:"The cat ___ on the bed.",opts:["sleeps","sleep","sleeping"],why:"单数主语动词加 s"},
+{frame:"I like cats ___ dogs.",opts:["and","butt","becaus"],why:"连接两个喜欢的东西用 and"},
+{frame:"Do you like ___ ?",opts:["apples","applees","appless"],why:"like 后面用复数 apples"}]}
+};
+var mode=null,idx=0,score=0,answered=false;
+$$("[data-mode]").forEach(function(c){c.addEventListener("click",function(){startMode(c.getAttribute("data-mode"))})});
+function startMode(m){mode=m;idx=0;score=0;$("#gTitle").textContent=DATA[m].title;show("game");renderQ()}
+function fb(ok,msg){var f=$("#gFb");f.className="fb "+(ok?"good":"bad");f.textContent=msg}
+function done(ok,msg){if(answered)return;answered=true;if(ok){score++;fb(true,"⭐ "+msg)}else{fb(false,msg)}
+$("#gStars").textContent="⭐ "+score;$("#gNext").style.display="inline-block";
+$("#gNext").textContent=idx>=5?"完成 Finish ✓":"下一题 Next →"}
+$("#gNext").addEventListener("click",function(){if(playing)return;idx++;
+if(idx>=6){var p=loadP();if(score>(p.best[mode]||0)){p.best[mode]=score;saveP(p)}
+$("#finText").textContent=DATA[mode].title+" 得星 "+score+" / 6 · 总星星 "+totalStars()+" / 30";show("finish");return}
+renderQ()});
+function renderQ(){answered=false;$("#gFb").textContent="";$("#gNext").style.display="none";
+$("#gProg").textContent="第 "+(idx+1)+" / 6 题";$("#gStars").textContent="⭐ "+score;
+$("#gFill").style.width=(idx/6*100)+"%";var it=DATA[mode].items[idx],panel=$("#gPanel");
+if(mode==="build"){var picked=[];
+panel.innerHTML='<div class="q">Tap the chunks in order. 点语块拼完整句。</div><div class="built" id="built"></div><div class="chunks" id="chunks"></div><div class="row"><button class="btn teal" id="chk">检查 Check</button><button class="btn" id="clr">重来</button></div>';
+var box=$("#chunks");shuffle(it.chunks).forEach(function(c){var b=document.createElement("button");b.className="chunk";b.textContent=c;
+b.onclick=function(){if(b.classList.contains("used")||answered)return;b.classList.add("used");picked.push(c);$("#built").textContent=picked.join(" ").replace(/ ([.?])/g,"$1")};box.appendChild(b)});
+$("#clr").onclick=function(){if(!answered)renderQ()};
+$("#chk").onclick=function(){var ok=picked.join("|")===it.chunks.join("|");
+done(ok,ok?"拼对了！完整句有主语和动词。":"不对。正确顺序："+it.chunks.join(" ").replace(/ ([.?])/g,"$1"))};}
+else if(mode==="fix"){var sel=-1;
+panel.innerHTML='<div class="q">Tap the wrong word, then choose the fix.<br>点出错误，再选改正。</div><div id="toks" style="margin-top:12px"></div><div id="opts"></div>';
+var tb=$("#toks");it.tokens.forEach(function(t,i){var b=document.createElement("button");b.className="tok";b.textContent=t;
+b.onclick=function(){if(answered)return;sel=i;$$("#toks .tok").forEach(function(x){x.classList.remove("sel")});b.classList.add("sel")};tb.appendChild(b)});
+shuffle(it.opts).forEach(function(o){var b=document.createElement("button");b.className="opt";b.textContent=o;
+b.onclick=function(){if(answered)return;if(sel<0){fb(false,"先点出错误的地方");return}
+var ok=(sel===it.bad&&o===it.opts[0]);b.classList.add(ok?"right":"wrong");
+done(ok,(ok?"改对了！":"不对。")+it.why)};$("#opts").appendChild(b)});}
+else if(mode==="expand"||mode==="connector"){var isExp=mode==="expand";
+panel.innerHTML='<div class="q">'+(isExp?"Listen, then choose the longer good sentence.<br>听一听，选变长的好句。":"Listen, then choose the linking word you hear.<br>听一听，选你听到的连接词。")+'</div><div class="row"><button class="spk" id="playBtn">🔊</button></div>'+(isExp?"":'<div class="q" style="text-align:center;margin-top:10px">'+it.stem+'</div>')+'<div id="opts"></div>';
+var opts=isExp?it.opts:["and","but","because","so"],correct=isExp?it.opts[0]:it.answer,btns=[];
+shuffle(opts).forEach(function(o){var b=document.createElement("button");b.className="opt";b.textContent=o;b.disabled=true;
+b.onclick=function(){if(answered||playing)return;var ok=o===correct;b.classList.add(ok?"right":"wrong");
+done(ok,ok?"答对了！":"不对，正确答案："+correct)};$("#opts").appendChild(b);btns.push(b)});
+$("#playBtn").onclick=function(){btns.forEach(function(b){b.disabled=true});
+play(it.audio,function(){btns.forEach(function(b){b.disabled=false})})};}
+else{panel.innerHTML='<div class="q">Complete the sentence. 仿写补全句子。</div><div class="ex" style="font-size:22px;font-weight:900;margin-top:12px">'+it.frame+'</div><div id="opts"></div>';
+shuffle(it.opts).forEach(function(o){var b=document.createElement("button");b.className="opt";b.textContent=o;
+b.onclick=function(){if(answered)return;var ok=o===it.opts[0];b.classList.add(ok?"right":"wrong");
+done(ok,(ok?"写对了！":"不对。")+it.why)};$("#opts").appendChild(b)});}}
+/* AI陪练：只在提交时调用一次云函数，结果按句子缓存本地；接口不可用时本地模拟，标注模拟 */
+var AI_URL="https://lumistone-d9gz80tdj8935b3a5-1557146750.ap-shanghai.app.tcloudbase.com/gwf-ai";
+function mockAI(s){var t=s.trim();var fixed=t.charAt(0).toUpperCase()+t.slice(1);if(!/[.?!]$/.test(fixed))fixed+=".";
+return{source:"模拟（AI接口未开通时本地批改）",fixed:fixed,
+levels:[fixed,fixed.replace(/\.$/,"")+" every day.",fixed.replace(/\.$/,"")+" every day because it makes me happy."],
+tip:"好句 = 主语 + 动词，大写开头，标点结尾；加时间或 because 就更长更好。"}}
+$("#aiBtn").addEventListener("click",function(){var s=$("#aiText").value.trim();var out=$("#aiOut");
+if(s.length<3){out.style.display="block";out.textContent="先写一句英文再提交。";return}
+var cacheKey="gwfu1_ai_"+s;var cached=null;try{cached=JSON.parse(localStorage.getItem(cacheKey))}catch(e){}
+function render(r){out.style.display="block";
+out.innerHTML="<b>批改：</b>"+r.fixed+"<br><b>升级1：</b>"+r.levels[0]+"<br><b>升级2：</b>"+r.levels[1]+"<br><b>升级3：</b>"+r.levels[2]+"<br><b>讲解：</b>"+r.tip+"<br><span style='color:#93A3C0'>来源："+r.source+"</span>"}
+if(cached){render(cached);return}
+$("#aiBtn").disabled=true;out.style.display="block";out.textContent="AI 正在批改…";
+fetch(AI_URL,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({sentence:s})})
+.then(function(r){return r.json()}).then(function(j){if(!j.ok)throw new Error("ai");
+var r={source:"腾讯云混元 AI",fixed:j.fixed,levels:j.levels,tip:j.tip};
+try{localStorage.setItem(cacheKey,JSON.stringify(r))}catch(e){}render(r)})
+.catch(function(){render(mockAI(s))}).then(function(){$("#aiBtn").disabled=false})});
+refreshHome();
+</script>
+<script src="../../shared/lumi-account.js"></script><script>if(window.LumiAccount)LumiAccount.watchUnit("gwf-unit1");</script>
+</body></html>
