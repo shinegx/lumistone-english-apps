@@ -8,7 +8,7 @@ const BOOK_NAMES = {
   sm3: "Super Minds 3 互动系列",
   re2: "Reading Explorer 2 精读系列",
   ref: "Reading Explorer Foundations 精读系列",
-  gwf: "Great Writing Foundations 互动系列"
+  gwf: "Great Writing Foundations 大写作"
 };
 const TOKEN_DAYS = 180;
 

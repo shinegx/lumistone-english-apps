@@ -169,7 +169,7 @@ input:focus{ border-color:#FFB703; box-shadow:0 0 0 3px rgba(255,201,60,.35); }
   };
   var lang = localStorage.getItem("lumi-lang") === "en" ? "en" : "zh";
   function t(k){ return I18N[lang][k]; }
-  function bookName(n){ return lang === "en" ? n.replace("互动系列","Interactive Series").replace("精读系列","Close Reading Series") : n; }
+  function bookName(n){ return lang === "en" ? n.replace(" 大写作","").replace("互动系列","Interactive Series").replace("精读系列","Close Reading Series") : n; }
   function applyLang(){
     document.documentElement.lang = lang === "en" ? "en" : "zh-CN";
     document.title = t("docTitle");
