@@ -25,19 +25,29 @@ h2{margin:0 0 4px;font-size:21px;color:#12315E}.intro{color:#44586e;font-size:15
 .chunk.used{opacity:.35}
 .built{min-height:34px;font-size:22px;font-weight:800;color:#12315E;border-bottom:2px dashed #c9d8ec;padding:6px 2px}
 input{font-size:20px;padding:10px;border:2px solid #dde5ef;border-radius:10px;width:180px}
-.check{background:#12315E;color:#fff;border:0;border-radius:999px;padding:11px 22px;font-size:16px;font-weight:700;cursor:pointer;margin-left:8px}
+input.letter{width:56px;text-align:center;text-transform:lowercase}
+.check{background:#12315E;color:#fff;border:0;border-radius:999px;padding:11px 22px;font-size:16px;font-weight:700;cursor:pointer;margin:8px 8px 0 0}
+.spell{font-size:34px;font-weight:800;letter-spacing:.14em;color:#12315E;margin:14px 0 4px}
+.lines{display:flex;flex-direction:column;gap:8px;margin-top:12px}
+.line{border:2px solid #dde5ef;border-radius:12px;padding:14px;background:#fff;cursor:pointer;font:inherit;font-size:19px;font-weight:700;color:#12315E;text-align:left}
+.line.used{opacity:.35}.line.right{border-color:#2e9e5b;background:#e9f7ee}.line.wrong{border-color:#d9534f;background:#fdeeee}
+.match{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:12px}
+.mcol{display:flex;flex-direction:column;gap:8px}
+.mitem{border:2px solid #dde5ef;border-radius:12px;padding:14px 10px;background:#fff;cursor:pointer;font:inherit;font-size:19px;font-weight:700;color:#12315E}
+.mitem.sel{border-color:#e8a33d;background:#fdf3e2}.mitem.done{border-color:#2e9e5b;background:#e9f7ee;opacity:.75}
+.scene{font-size:52px;text-align:center;padding:8px 0 0}
 footer{text-align:center;color:#5a6d82;font-size:13px;padding:10px 16px 34px}
 @media(max-width:480px){.phrases{grid-template-columns:1fr}}
 </style></head><body>
 <header><div class="wrap">
 <div class="brand"><img src="assets/mascot.png" alt="LumiStone"><span>LumiStone 光石语言学苑</span></div>
 <div class="kicker">CORE FRENCH · LESSON 1</div>
-<h1>Bonjour !<span class="en-s">Say hello and introduce yourself · Listen first, then say it out loud</span></h1>
-<div class="stars">★ <span id="starN">0</span> / 14</div>
+<h1>Bonjour !<span class="en-s">Say hello, introduce yourself, say your age · Listen first, then speak</span></h1>
+<div class="stars">★ <span id="starN">0</span> / 34</div>
 </div></header>
 <main>
 <section><h2>1 · Écoute et répète<span class="en-s">Listen and repeat out loud</span></h2>
-<p class="intro">Tap a card, listen, then say it out loud.</p>
+<p class="intro">Tap a card, listen, then say it out loud. Twelve phrases for meeting people.</p>
 <div class="phrases" id="phrases"></div></section>
 
 <section><h2>2 · Écoute et choisis<span class="en-s">Listen and choose the right picture</span></h2>
@@ -52,30 +62,63 @@ footer{text-align:center;color:#5a6d82;font-size:13px;padding:10px 16px 34px}
 <div class="lock" id="lockB"></div><div class="opts" id="optsB"></div>
 <div class="fb" id="fbB"></div><button class="next" id="nextB">Suivant · Next →</button></section>
 
-<section><h2>4 · Construis la phrase<span class="en-s">Put the word chunks in order</span></h2>
-<p class="intro">Tap the word chunks in order.</p>
+<section><h2>4 · Écoute et écris<span class="en-s">Listen and spell: fill the missing letter</span></h2>
+<p class="intro">Listen to the word. Which letter is missing? Type it, then check.</p>
+<button class="play" id="playS">▶ Écouter · Listen</button>
+<div class="lock" id="lockS"></div>
+<div class="spell" id="spellWord"></div>
+<input class="letter" id="spellIn" maxlength="2" autocomplete="off" placeholder="?">
+<button class="check" id="checkS">Vérifier · Check</button>
+<div class="fb" id="fbS"></div><button class="next" id="nextS">Suivant · Next →</button></section>
+
+<section><h2>5 · Écoute bien<span class="en-s">Listen carefully: which word did you hear?</span></h2>
+<p class="intro">Two words sound almost the same. Listen, then tap the one you heard.</p>
+<button class="play" id="playE">▶ Écouter · Listen</button>
+<div class="lock" id="lockE"></div><div class="opts" id="optsE"></div>
+<div class="fb" id="fbE"></div><button class="next" id="nextE">Suivant · Next →</button></section>
+
+<section><h2>6 · Remets le dialogue en ordre<span class="en-s">Put the dialogue in order</span></h2>
+<p class="intro">Tap the lines in the right order, first line first.</p>
+<div class="built" id="builtO"></div><div class="lines" id="linesO"></div>
+<div class="fb" id="fbO"></div>
+<button class="check" id="resetO">Recommencer · Try again</button>
+<button class="next" id="nextO">Suivant · Next →</button></section>
+
+<section><h2>7 · Construis la phrase<span class="en-s">Put the word chunks in order</span></h2>
+<p class="intro" id="introC">Tap the word chunks in order.</p>
 <div class="built" id="built"></div><div class="chunks" id="chunks"></div>
 <div class="fb" id="fbC"></div>
 <button class="check" id="resetC">Recommencer · Try again</button>
 <button class="next" id="nextC">Suivant · Next →</button></section>
 
-<section><h2>5 · Présente-toi<span class="en-s">Introduce yourself</span></h2>
-<p class="intro">Listen to the dialogue, then write your name and say the whole sentence out loud.</p>
+<section><h2>8 · Associe<span class="en-s">Match each French phrase with its meaning</span></h2>
+<p class="intro">Tap a French phrase, then tap its English meaning.</p>
+<div class="match"><div class="mcol" id="matchL"></div><div class="mcol" id="matchR"></div></div>
+<div class="fb" id="fbM"></div></section>
+
+<section><h2>9 · Que dis-tu ?<span class="en-s">What do you say? Choose for each scene</span></h2>
+<p class="intro" id="sceneTxt"></p><div class="scene" id="sceneEmoji"></div>
+<div class="opts" id="optsQ"></div>
+<div class="fb" id="fbQ"></div><button class="next" id="nextQ">Suivant · Next →</button></section>
+
+<section><h2>10 · Présente-toi<span class="en-s">Introduce yourself: name and age</span></h2>
+<p class="intro">Listen to the dialogue, then write your name and age, and say both sentences out loud.</p>
 <button class="play" id="playD">▶ Écouter le dialogue · Listen</button>
 <p style="font-size:22px;font-weight:800;color:#12315E">Je m'appelle <input id="myName" placeholder="ton prénom · your first name" autocomplete="off"> .</p>
+<p style="font-size:22px;font-weight:800;color:#12315E">J'ai <input class="letter" id="myAge" maxlength="2" inputmode="numeric" placeholder="10" autocomplete="off"> ans.</p>
 <button class="check" id="checkD">Vérifier · Check</button>
 <div class="fb" id="fbD"></div></section>
 </main>
 <footer>LumiStone语言学苑出品 · 语言之中，遇见文化根脉</footer>
 <script src="../../shared/lumi-account.js"></script>
 <script>
-var TOTAL=14,PKEY="frenchl1_progress_v1",prog={};
-try{prog=JSON.parse(localStorage.getItem(PKEY)||"{}")}catch(e){}
+var TOTAL=34,PKEY="frenchl1_progress_v2",prog={};
+try{localStorage.removeItem("frenchl1_progress_v1");prog=JSON.parse(localStorage.getItem(PKEY)||"{}")}catch(e){}
 function stars(){var n=0;for(var k in prog)if(prog[k])n++;return Math.min(n,TOTAL)}
 function renderStars(){document.getElementById("starN").textContent=stars()}
 function earn(id){if(!prog[id]){prog[id]=1;try{localStorage.setItem(PKEY,JSON.stringify(prog))}catch(e){}}renderStars()}
 function shuffle(a){a=a.slice();for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1));var t=a[i];a[i]=a[j];a[j]=t}return a}
-var PHRASES=[["bonjour","Bonjour !","Hello! (daytime)"],["salut","Salut !","Hi! (with friends)"],["comment","Comment tu t'appelles ?","What is your name?"],["jemappelle","Je m'appelle Léa.","My name is Léa."],["cava","Ça va ?","How are you?"],["cavabien","Ça va bien, merci !","I am fine, thank you!"],["madame","Bonjour, Madame !","Hello, Madame! (polite)"],["aurevoir","Au revoir !","Goodbye!"]];
+var PHRASES=[["bonjour","Bonjour !","Hello! (daytime)"],["salut","Salut !","Hi! (with friends)"],["comment","Comment tu t'appelles ?","What is your name?"],["jemappelle","Je m'appelle Léa.","My name is Léa."],["quelage","Quel âge as-tu ?","How old are you?"],["jaidix","J'ai dix ans.","I am ten years old."],["cava","Ça va ?","How are you?"],["cavabien","Ça va bien, merci !","I am fine, thank you!"],["madame","Bonjour, Madame !","Hello, Madame! (polite)"],["merci","Merci !","Thank you!"],["enchante","Enchantée !","Nice to meet you!"],["aurevoir","Au revoir !","Goodbye!"]];
 var ph=document.getElementById("phrases");
 PHRASES.forEach(function(p){var b=document.createElement("button");b.className="phrase";b.innerHTML="<b>🔊 "+p[1]+"</b><span>"+p[2]+"</span>";b.onclick=function(){new Audio("assets/audio/"+p[0]+".mp3").play()};ph.appendChild(b)});
 
@@ -92,7 +135,7 @@ function quiz(cfg){
     if(locked){lock.textContent="Écoute jusqu'à la fin. Listen to the end before you choose.";return}
     if(answered)return;answered=true;
     if(o.ok){b.classList.add("right");fb.textContent="Bravo ! 🎉";earn(cfg.id+idx)}
-    else{b.classList.add("wrong");fb.textContent="Essaie encore. Try again next time.";
+    else{b.classList.add("wrong");fb.textContent="Essaie encore. Listen again next time.";
      Array.prototype.forEach.call(opts.children,function(c){if(c.dataset.ok)c.classList.add("right")})}
     next.style.display="inline-block";
     next.textContent=idx<cfg.qs.length-1?"Suivant · Next →":"Terminé · Done ✓";
@@ -122,14 +165,69 @@ quiz({play:"playB",opts:"optsB",fb:"fbB",next:"nextB",lock:"lockB",id:"b",qs:[
  {audio:"comment",opts:[{t:"Je m'appelle Léa.",ok:1},{t:"Ça va bien."},{t:"Au revoir !"},{t:"Merci !"}]},
  {audio:"cava",opts:[{t:"Ça va bien, merci !",ok:1},{t:"Je m'appelle Léa."},{t:"Bonne journée !"},{t:"Salut !"}]},
  {audio:"vous",opts:[{t:"Je m'appelle Léa.",ok:1},{t:"Et toi ?"},{t:"Ça va ?"},{t:"Au revoir !"}]},
- {audio:"ettoi",opts:[{t:"Ça va bien, merci !",ok:1},{t:"Bonjour, Madame !"},{t:"Enchantée !"},{t:"Je m'appelle Léa."}]}
+ {audio:"quelage",opts:[{t:"J'ai dix ans.",ok:1},{t:"Je m'appelle Léa."},{t:"Ça va bien."},{t:"Enchantée !"}]}
+]});
+quiz({play:"playE",opts:"optsE",fb:"fbE",next:"nextE",lock:"lockE",id:"e",qs:[
+ {audio:"tu",opts:[{t:"tu",ok:1},{t:"tous"}]},
+ {audio:"jeu",opts:[{t:"je"},{t:"jeu",ok:1}]},
+ {audio:"oui",opts:[{t:"oui",ok:1},{t:"ou"}]},
+ {audio:"bonsoir",opts:[{t:"bonjour"},{t:"bonsoir",ok:1}]}
 ]});
 
-var CS=[["Je","m'appelle","Léa","."],["Comment","tu","t'appelles","?"],["Ça","va","bien",",","merci","!"]];
+/* 4 spelling */
+var SPELL=[{audio:"bonjour",show:"b _ n j o u r",ans:"o"},{audio:"merci",show:"m _ r c i",ans:"e"},{audio:"salut",show:"s _ l u t",ans:"a"},{audio:"madame",show:"m _ d a m e",ans:"a"}];
+var si=0,sLocked=true,sDone=false;
+function renderS(){sDone=false;sLocked=true;document.getElementById("spellWord").textContent=SPELL[si].show;
+ document.getElementById("spellIn").value="";document.getElementById("fbS").textContent="";
+ document.getElementById("nextS").style.display="none";
+ document.getElementById("lockS").textContent="D'abord écoute. Tap play and listen first."}
+document.getElementById("playS").onclick=function(){sLocked=true;
+ document.getElementById("lockS").textContent="Écoute… Listen to the end, then type.";
+ var a=new Audio("assets/audio/"+SPELL[si].audio+".mp3");
+ a.onended=function(){sLocked=false;document.getElementById("lockS").textContent="À toi ! Now type the missing letter."};
+ a.onerror=function(){sLocked=false};a.play()};
+document.getElementById("checkS").onclick=function(){
+ if(sLocked){document.getElementById("lockS").textContent="Écoute jusqu'à la fin. Listen to the end before you type.";return}
+ if(sDone)return;
+ var v=document.getElementById("spellIn").value.trim().toLowerCase();
+ if(v===SPELL[si].ans){sDone=true;document.getElementById("fbS").textContent="Bravo ! 🎉";earn("s"+si);
+  var nx=document.getElementById("nextS");nx.style.display="inline-block";
+  nx.textContent=si<SPELL.length-1?"Suivant · Next →":"Terminé · Done ✓"}
+ else document.getElementById("fbS").textContent="Pas encore. Listen again and try another letter."};
+document.getElementById("nextS").onclick=function(){if(si<SPELL.length-1){si++;renderS()}else{document.getElementById("fbS").textContent="Bravo, c'est fini ! This part is done.";this.style.display="none"}};
+renderS();
+
+/* 6 dialogue order */
+var DIALOGUES=[
+ ["Bonjour ! Comment tu t'appelles ?","Je m'appelle Léa. Et toi ?","Je m'appelle Noah. Ça va ?","Ça va bien, merci !"],
+ ["Bonjour, Madame !","Bonjour ! Quel âge as-tu ?","J'ai dix ans.","Très bien. Bonne journée !"]];
+var oi=0,oPicked=[];
+function renderO(){oPicked=[];document.getElementById("builtO").textContent="";
+ document.getElementById("fbO").textContent="";document.getElementById("nextO").style.display="none";
+ var box=document.getElementById("linesO");box.innerHTML="";
+ shuffle(DIALOGUES[oi].map(function(w,i){return{w:w,i:i}})).forEach(function(c){
+  var b=document.createElement("button");b.className="line";b.textContent=c.w;
+  b.onclick=function(){if(b.classList.contains("used"))return;
+   b.classList.add("used");oPicked.push(c);
+   document.getElementById("builtO").innerHTML=oPicked.map(function(p){return p.w}).join("<br>");
+   if(oPicked.length===DIALOGUES[oi].length){
+    var ok=oPicked.every(function(p,i){return p.i===i});
+    if(ok){document.getElementById("fbO").textContent="Bravo ! 🎉";earn("o"+oi)}
+    else document.getElementById("fbO").textContent="Pas encore. Tap Try again — who speaks first?";
+    var nx=document.getElementById("nextO");nx.style.display="inline-block";
+    nx.textContent=oi<DIALOGUES.length-1?"Suivant · Next →":"Terminé · Done ✓"}};
+  box.appendChild(b)})}
+document.getElementById("resetO").onclick=renderO;
+document.getElementById("nextO").onclick=function(){if(oi<DIALOGUES.length-1){oi++;renderO()}else{document.getElementById("fbO").textContent="Bravo, c'est fini ! This part is done.";this.style.display="none"}};
+renderO();
+
+/* 7 chunks */
+var CS=[["Je","m'appelle","Léa","."],["Comment","tu","t'appelles","?"],["Quel","âge","as-tu","?"]];
 var ci=0,picked=[];
 function renderC(){
  picked=[];document.getElementById("built").textContent="";document.getElementById("fbC").textContent="";
  document.getElementById("nextC").style.display="none";
+ document.getElementById("introC").textContent=ci===0?"Tap the word chunks in order. Hint: it starts with Je.":"Tap the word chunks in order. No hint this time!";
  var box=document.getElementById("chunks");box.innerHTML="";
  shuffle(CS[ci].map(function(w,i){return{w:w,i:i}})).forEach(function(c){
   var b=document.createElement("button");b.className="chunk";b.textContent=c.w;
@@ -152,11 +250,61 @@ document.getElementById("resetC").onclick=renderC;
 document.getElementById("nextC").onclick=function(){if(ci<CS.length-1){ci++;renderC()}else{document.getElementById("fbC").textContent="Bravo, c'est fini ! This part is done.";this.style.display="none"}};
 renderC();
 
+/* 8 matching */
+var PAIRS=[["Bonjour !","Hello!"],["Merci !","Thank you!"],["Au revoir !","Goodbye!"],["Ça va ?","How are you?"],["Enchantée !","Nice to meet you!"],["Quel âge as-tu ?","How old are you?"]];
+var mSel=null,mDone=0;
+(function(){
+ var L=document.getElementById("matchL"),R=document.getElementById("matchR");
+ shuffle(PAIRS.map(function(p,i){return{t:p[0],i:i}})).forEach(function(c){
+  var b=document.createElement("button");b.className="mitem";b.textContent=c.t;
+  b.onclick=function(){if(b.classList.contains("done"))return;
+   Array.prototype.forEach.call(L.children,function(x){x.classList.remove("sel")});
+   b.classList.add("sel");mSel={i:c.i,btn:b}};
+  L.appendChild(b)});
+ shuffle(PAIRS.map(function(p,i){return{t:p[1],i:i}})).forEach(function(c){
+  var b=document.createElement("button");b.className="mitem";b.textContent=c.t;
+  b.onclick=function(){if(b.classList.contains("done"))return;
+   if(!mSel){document.getElementById("fbM").textContent="D'abord le français. Tap a French phrase first.";return}
+   if(mSel.i===c.i){b.classList.add("done");mSel.btn.classList.add("done");mSel.btn.classList.remove("sel");
+    earn("m"+c.i);mDone++;mSel=null;
+    document.getElementById("fbM").textContent=mDone===PAIRS.length?"Bravo, tout est associé ! All matched! 🎉":"Oui ! Keep going."}
+   else document.getElementById("fbM").textContent="Pas encore. Try another meaning."};
+  R.appendChild(b)});
+})();
+
+/* 9 scenes */
+var SCENES=[
+ {e:"👩‍🏫☀️",t:"Morning at school. You meet your teacher. What do you say?",
+  opts:[{t:"Bonjour, Madame !",ok:1},{t:"Salut !"},{t:"Au revoir !"},{t:"Merci !"}]},
+ {e:"🧒⚽",t:"Recess! You see your best friend. What do you say?",
+  opts:[{t:"Salut !",ok:1},{t:"Bonjour, Madame !"},{t:"Enchantée !"},{t:"Bonne journée !"}]},
+ {e:"🎁🙏",t:"A classmate gives you a pencil. What do you say?",
+  opts:[{t:"Merci !",ok:1},{t:"Ça va ?"},{t:"Je m'appelle Léa."},{t:"Salut !"}]},
+ {e:"🏠👋",t:"School is over. You leave and wave to your teacher. What do you say?",
+  opts:[{t:"Au revoir, Madame !",ok:1},{t:"Salut !"},{t:"Comment tu t'appelles ?"},{t:"Ça va bien !"}]}];
+var qi=0,qDone=false;
+function renderQ(){qDone=false;document.getElementById("sceneTxt").textContent=SCENES[qi].t;
+ document.getElementById("sceneEmoji").textContent=SCENES[qi].e;
+ document.getElementById("fbQ").textContent="";document.getElementById("nextQ").style.display="none";
+ var box=document.getElementById("optsQ");box.innerHTML="";
+ shuffle(SCENES[qi].opts).forEach(function(o){
+  var b=document.createElement("button");b.className="opt";b.textContent=o.t;b.dataset.ok=o.ok?"1":"";
+  b.onclick=function(){if(qDone)return;qDone=true;
+   if(o.ok){b.classList.add("right");document.getElementById("fbQ").textContent="Bravo ! 🎉";earn("q"+qi)}
+   else{b.classList.add("wrong");document.getElementById("fbQ").textContent="Think: friend or teacher? Polite or casual?";
+    Array.prototype.forEach.call(box.children,function(c){if(c.dataset.ok)c.classList.add("right")})}
+   var nx=document.getElementById("nextQ");nx.style.display="inline-block";
+   nx.textContent=qi<SCENES.length-1?"Suivant · Next →":"Terminé · Done ✓"};
+  box.appendChild(b)})}
+document.getElementById("nextQ").onclick=function(){if(qi<SCENES.length-1){qi++;renderQ()}else{document.getElementById("fbQ").textContent="Bravo, c'est fini ! This part is done.";this.style.display="none"}};
+renderQ();
+
+/* 10 introduce */
 document.getElementById("playD").onclick=function(){new Audio("assets/audio/dialogue.mp3").play()};
 document.getElementById("checkD").onclick=function(){
- var v=document.getElementById("myName").value.trim();
- if(v.length>=1){document.getElementById("fbD").textContent="Bravo ! Dis-le à voix haute : Je m'appelle "+v+" ! Say it out loud.";earn("d0")}
- else document.getElementById("fbD").textContent="Écris ton prénom d'abord. Write your first name first.";
+ var v=document.getElementById("myName").value.trim(),age=document.getElementById("myAge").value.trim();
+ if(v.length>=1&&/^\d{1,2}$/.test(age)){document.getElementById("fbD").textContent="Bravo ! Dis-le à voix haute : Je m'appelle "+v+". J'ai "+age+" ans ! Say it out loud.";earn("d0")}
+ else document.getElementById("fbD").textContent="Écris ton prénom et ton âge. Write your first name and your age (a number).";
 };
 renderStars();
 if(window.LumiAccount&&LumiAccount.watchUnit)LumiAccount.watchUnit("french-lesson1");
