@@ -46,7 +46,8 @@ window.LUMI_CATALOG = [
     { id: "ref-unit12a", name: "Unit 12A · The Robots are Coming!", path: "../ref/unit12a/" }
   ]},
   { id: "gwf", name: "Great Writing Foundations 互动系列", tag: "GREAT WRITING FOUNDATIONS", lines: ["ca-ela"], cover: "../shared/covers/gwf.jpg", stage: "加拿大线 · 句型写作", units: [
-    { id: "gwf-unit1", name: "Unit 1 · Sentences", path: "../gwf/unit1-sentences/", trial: true }
+    { id: "gwf-unit1", name: "Unit 1 · Sentences", path: "../gwf/unit1-sentences/", trial: true },
+    { id: "gwf-unit2", name: "Unit 2 · The Simple Present of Be", path: "../gwf/unit2-simple-present-of-be/" }
   ]},
 ];
 
