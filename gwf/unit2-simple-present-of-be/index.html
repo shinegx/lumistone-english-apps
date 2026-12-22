@@ -123,9 +123,9 @@ h1 .zh-s{font-size:15px;color:#c9d8ec;font-weight:600;margin-top:4px}
     <h2>Your Starting Sentence<span class="zh-s">起点句：先写一句你已经会的</span></h2>
     <p class="goal">Look at the picture above and write the simplest be sentence you can — who or what, plus am / is / are, plus one word. It does not need to be good. It is your starting point, and we will come back to compare it at the end.<span class="zh-s">看上面的图，写一句最简单的 be 句——谁或什么，加 am / is / are，再加一个词。这句不用写得好，它是你爬坡的起点。课结束时我们会回来和它对比。</span></p>
     <div class="before"><b>Prompt words</b> — use the words from any one line:<span class="zh-s">提示词——用任意一行的词写</span>
-    library · quiet <span class="zh-s">图书馆 · 安静</span>
-    teacher · kind <span class="zh-s">老师 · 和善</span>
-    park · big <span class="zh-s">公园 · 大</span></div>
+    quiet · library <span class="zh-s">安静 · 图书馆</span>
+    kind · teacher <span class="zh-s">和善 · 老师</span>
+    big · park <span class="zh-s">大 · 公园</span></div>
     <p class="hint">These are prompt words, not sentences. Organise your own sentence with them.<span class="zh-s">这些是提示词，不是现成句子。用它们自己组织一句话。</span></p>
     <textarea id="startText" placeholder="Write your simple sentence here... 在这里写你的简单句"></textarea>
     <button class="btn" id="startBtn">Save my starting sentence<span class="zh-s">记下我的起点句</span></button>
@@ -169,6 +169,7 @@ function save(){try{localStorage.setItem(PKEY,JSON.stringify(prog));}catch(e){}r
 function star(id){if(!prog[id]){prog[id]=1;save();return true;}return false;}
 function renderStars(){var n=Object.keys(prog).length;document.getElementById("stars").textContent="★ "+n+" / "+TOTAL+(n>=TOTAL?" · All done — beautifully written! 全部完成，写得漂亮！":"");}
 function shuffle(a){a=a.slice();for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1));var t=a[i];a[i]=a[j];a[j]=t;}return a;}
+function shuffledPrompt(s){return shuffle(s.split(" \u00b7 ")).join(" \u00b7 ");}
 function esc(s){return s.replace(/&/g,"&amp;").replace(/</g,"&lt;");}
 function bi(en,zh){return esc(en)+'<span class="zh-s">'+esc(zh)+'</span>';}
 var audio=null;
@@ -216,11 +217,11 @@ var PATTERNS=[
   {en:"Maya is good at solving puzzles, especially ones with maps and secret codes.",zh:"Maya 很擅长解谜，尤其是带地图和密码的那种。",audio:"assets/audio/ex_bedetail2.mp3"},
   {en:"The morning market is full of fresh bread, bright fruit, and friendly sellers.",zh:"清晨的市场到处是新鲜面包、鲜亮的水果和友善的摊主。",audio:"assets/audio/ex_bedetail3.mp3"}],
  quiz:[
-  {stem:"The new bridge is famous ______ its tall red towers.",opts:["for","from","at"],whyEn:"famous for is a fixed phrase: famous for + the reason it is famous.",why:"famous for 是固定短语：famous for + 闻名的原因。"},
-  {stem:"Our classroom is ______ of colourful artwork from every student.",opts:["full","famous","good"],whyEn:"full of means filled with. famous of and good of do not exist.",why:"full of 表示到处是、装满了。famous of、good of 都不存在。"},
-  {stem:"Leo is good ______ remembering the names of every dinosaur.",opts:["at","in","on"],whyEn:"good at + doing something is the fixed phrase for a skill.",why:"表示擅长用固定短语 good at + 做某事。"},
-  {stem:"A penguin is different ______ other birds because it cannot fly.",opts:["from","than","to"],whyEn:"different from is the standard fixed phrase in careful writing.",why:"规范写作里用固定短语 different from。"}],
- own:{sceneEn:"The science room is full of interesting models for experiments.",sceneZh:"科学教室里到处是做实验用的有趣模型。",prompt:"science room · full of · models · experiments",keys:["science","full","model","experiment"],minKeys:3},
+  {stem:"The new bridge is famous ______ its tall red towers.",write:{prompt:"bridge \u00b7 famous for \u00b7 tall \u00b7 red \u00b7 towers",keys:["bridge", "tower"],minKeys:2,minWords:7,must:"\\bfamous for\\b",mustLabel:"Use famous for|\u7528\u4e0a famous for"},whyEn:"famous for is a fixed phrase: famous for + the reason it is famous.",why:"famous for 是固定短语：famous for + 闻名的原因。"},
+  {stem:"Our classroom is ______ of colourful artwork from every student.",write:{prompt:"classroom \u00b7 full of \u00b7 colourful \u00b7 artwork",keys:["classroom", "artwork"],minKeys:2,minWords:7,must:"\\bfull of\\b",mustLabel:"Use full of|\u7528\u4e0a full of"},whyEn:"full of means filled with. famous of and good of do not exist.",why:"full of 表示到处是、装满了。famous of、good of 都不存在。"},
+  {stem:"Leo is good ______ remembering the names of every dinosaur.",write:{prompt:"Leo \u00b7 good at \u00b7 remember \u00b7 names \u00b7 dinosaurs",keys:["leo", "remember", "name", "dinosaur"],minKeys:2,minWords:7,must:"\\bgood at\\b",mustLabel:"Use good at|\u7528\u4e0a good at"},whyEn:"good at + doing something is the fixed phrase for a skill.",why:"表示擅长用固定短语 good at + 做某事。"},
+  {stem:"A penguin is different ______ other birds because it cannot fly.",write:{prompt:"penguin \u00b7 different from \u00b7 other \u00b7 birds \u00b7 fly",keys:["penguin", "bird", "fly"],minKeys:2,minWords:8,must:"\\bdifferent from\\b",mustLabel:"Use different from|\u7528\u4e0a different from"},whyEn:"different from is the standard fixed phrase in careful writing.",why:"规范写作里用固定短语 different from。"}],
+ own:{sceneZh:"场景：科学教室，实验模型摆得到处都是。",prompt:"science room · full of · models · experiments",keys:["science","full","model","experiment"],minKeys:3},
  builds:[
   {topic:"学校花园",topicEn:"The school garden",frame:"Subject + is full of / is famous for + detail",frameZh:"主语 + is full of / is famous for + 细节",chunks:["The school garden","is full of","tomato plants","and","is famous for","its giant sunflowers."]},
   {topic:"喜欢旧地图的女孩",topicEn:"A girl who loves old maps",frame:"",frameZh:"",chunks:["Maya","is interested in","old maps","and","is good at","reading them."]}],
@@ -253,11 +254,11 @@ var PATTERNS=[
   {en:"Our new teacher is not strict, but she is careful about every small detail.",zh:"我们的新老师并不严厉，但她对每个小细节都很认真。",audio:"assets/audio/ex_notbut2.mp3"},
   {en:"Penguins are not fast on land, but they are much faster in the water.",zh:"企鹅在陆地上不快，但在水里快得多。（复数主语用 are not）",audio:"assets/audio/ex_notbut3.mp3"}],
  quiz:[
-  {stem:"In science, a tomato is not a vegetable, ______ a fruit.",opts:["but","because","so"],whyEn:"Correcting a wrong idea uses but: not a vegetable, but a fruit.",why:"纠正错误印象用 but：不是蔬菜，而是水果。"},
-  {stem:"The twins ______ not late today; they are early for once.",opts:["are","is","be"],whyEn:"The twins is plural, so the negative is are not.",why:"twins 是复数，否定式用 are not。"},
-  {stem:"The museum is not open on Mondays, ______",opts:["but it is open every other day.","but it are open every other day.","but open it is every other day."],whyEn:"it is singular, so it is open — and the word order stays subject + be + adjective.",why:"it 是单数，用 it is open；语序是主语 + be + 形容词。"},
-  {stem:"______ not afraid of the dark, but he is afraid of thunder.",opts:["Leo is","Leo are","Leo be"],whyEn:"Leo is one person, so the negative is is not.",why:"Leo 是一个人的名字，否定式用 is not。"}],
- own:{sceneEn:"This river is not deep, but it is very wide and fast.",sceneZh:"这条河不深，但又宽又急。",prompt:"river · not deep · wide · fast",keys:["river","deep","wide","fast"],minKeys:3},
+  {stem:"In science, a tomato is not a vegetable, ______ a fruit.",write:{prompt:"tomato \u00b7 is not \u00b7 vegetable \u00b7 but \u00b7 fruit",keys:["tomato", "fruit"],minKeys:2,minWords:8,must:"\\bis not\\b[^.]*,\\s*but\\b",mustLabel:"is not\u2026, but\u2026 with a comma|is not\u2026, but\u2026\uff0cbut \u524d\u6709\u9017\u53f7"},whyEn:"Correcting a wrong idea uses but: not a vegetable, but a fruit.",why:"纠正错误印象用 but：不是蔬菜，而是水果。"},
+  {stem:"The twins ______ not late today; they are early for once.",write:{prompt:"twins \u00b7 are not \u00b7 late \u00b7 early",keys:["twin", "late", "early"],minKeys:2,minWords:7,must:"\\bare not\\b",mustLabel:"Use are not (plural)|\u7528 are not\uff08\u590d\u6570\uff09"},whyEn:"The twins is plural, so the negative is are not.",why:"twins 是复数，否定式用 are not。"},
+  {stem:"The museum is not open on Mondays, ______",write:{prompt:"but \u00b7 open \u00b7 every other day",keys:["open", "day"],minKeys:2,minWords:5,must:"^but\\b",mustLabel:"Start with but|\u7528 but \u5f00\u5934"},whyEn:"it is singular, so it is open — and the word order stays subject + be + adjective.",why:"it 是单数，用 it is open；语序是主语 + be + 形容词。"},
+  {stem:"______ not afraid of the dark, but he is afraid of thunder.",write:{prompt:"Leo \u00b7 is not \u00b7 afraid \u00b7 dark",keys:["leo", "afraid", "dark"],minKeys:2,minWords:6,must:"^leo is not\\b",mustLabel:"Leo is not\u2026|Leo is not\u2026 \u5f00\u5934"},whyEn:"Leo is one person, so the negative is is not.",why:"Leo 是一个人的名字，否定式用 is not。"}],
+ own:{sceneZh:"场景：一条河，水浅，河面宽，水流急。",prompt:"river · not deep · wide · fast",keys:["river","deep","wide","fast"],minKeys:3},
  builds:[
   {topic:"古老的城堡",topicEn:"The old castle",frame:"Subject + is not + wrong idea, but + truth",frameZh:"主语 + is not + 错误印象, but + 真相",chunks:["The old castle","is not","a hotel,","but a museum","full of","ancient maps."]},
   {topic:"两姐妹",topicEn:"Two sisters",frame:"",frameZh:"",chunks:["The two sisters","are not","twins,","but they","are in","the same class."]}],
@@ -290,11 +291,11 @@ var PATTERNS=[
   {en:"There are hundreds of stars above the desert camp on a clear night.",zh:"晴朗的夜里，沙漠营地上空有数百颗星星。",audio:"assets/audio/ex_therebe2.mp3"},
   {en:"There is a secret door behind the bookshelf in the old house.",zh:"老房子里，书架后面有一扇秘密的门。",audio:"assets/audio/ex_therebe3.mp3"}],
  quiz:[
-  {stem:"There ______ a wooden bridge over the river near our village.",opts:["is","are","be"],whyEn:"One bridge, so There is. are is for many things.",why:"一座桥，用 There is。are 是给多个东西的。"},
-  {stem:"There are ______ in the old wooden box.",opts:["three old maps","a old map","one old maps"],whyEn:"There are needs a plural noun: three old maps.",why:"There are 后面要跟复数名词：three old maps。"},
-  {stem:"There is a market near our school, ______",opts:["and there are food stalls on every corner.","and there is food stalls on every corner.","and are there food stalls on every corner."],whyEn:"food stalls is plural, so there are — and it is a statement, not a question.",why:"food stalls 是复数，用 there are；这是陈述句，不是问句。"},
-  {stem:"______ a quiet park behind the library, with benches under the trees.",opts:["There is","There are","It are"],whyEn:"One park, so There is a quiet park.",why:"一个公园，用 There is a quiet park。"}],
- own:{sceneEn:"There is a tall tower near the river, and there are many windows at the top.",sceneZh:"河边有一座高塔，塔顶有很多窗户。",prompt:"tower · river · windows · top",keys:["tower","river","window","top"],minKeys:3},
+  {stem:"There ______ a wooden bridge over the river near our village.",write:{prompt:"There is \u00b7 wooden bridge \u00b7 river \u00b7 village",keys:["bridge", "river"],minKeys:2,minWords:7,must:"^there is\\b",mustLabel:"Start with There is|\u7528 There is \u5f00\u5934",ban:"\\bthere are\\b"},whyEn:"One bridge, so There is. are is for many things.",why:"一座桥，用 There is。are 是给多个东西的。"},
+  {stem:"There are ______ in the old wooden box.",write:{prompt:"three \u00b7 old maps \u00b7 wooden box",keys:["map", "box"],minKeys:2,minWords:7,must:"^there are\\b",mustLabel:"Start with There are|\u7528 There are \u5f00\u5934",ban:"\\bthere are (a|an|one)\\b"},whyEn:"There are needs a plural noun: three old maps.",why:"There are 后面要跟复数名词：three old maps。"},
+  {stem:"There is a market near our school, ______",write:{prompt:"and \u00b7 there are \u00b7 food stalls \u00b7 corner",keys:["stall", "corner"],minKeys:2,minWords:6,must:"\\bthere are\\b",mustLabel:"Use there are (plural)|\u7528 there are\uff08\u590d\u6570\uff09",ban:"\\bthere is\\b"},whyEn:"food stalls is plural, so there are — and it is a statement, not a question.",why:"food stalls 是复数，用 there are；这是陈述句，不是问句。"},
+  {stem:"______ a quiet park behind the library, with benches under the trees.",write:{prompt:"There is \u00b7 quiet park \u00b7 behind \u00b7 library",keys:["park", "library"],minKeys:2,minWords:7,must:"^there is\\b",mustLabel:"Start with There is|\u7528 There is \u5f00\u5934",ban:"\\bthere are\\b"},whyEn:"One park, so There is a quiet park.",why:"一个公园，用 There is a quiet park。"}],
+ own:{sceneZh:"场景：河边一座高塔，塔顶窗户很多。",prompt:"tower · river · windows · top",keys:["tower","river","window","top"],minKeys:3},
  builds:[
   {topic:"山村",topicEn:"A mountain village",frame:"There is + one thing…, and there are + many things…",frameZh:"There is + 一个东西…, and there are + 多个东西…",chunks:["There is","a small school","beside the river,","and there are","goats","on the hill."]},
   {topic:"运河小镇",topicEn:"A canal town",frame:"",frameZh:"",chunks:["There are","two bridges","over the canal,","and there is","a market","between them."]}],
@@ -321,7 +322,7 @@ PATTERNS.forEach(function(p){
   h+='<div class="step"><h3><span class="n">2</span>I Do — Listen to the Examples<span class="zh-s">我先示范：听例句、跟读</span></h3><p class="hint">Same skeleton, completely new scenes. Listen, repeat aloud after each sentence, and find the skeleton.<span class="zh-s">骨架不变，场景全换。听一句、跟读一句，找一找每句的骨架在哪里。</span></p>';
   p.examples.forEach(function(ex){h+='<div class="ex"><p>'+esc(ex.en)+'</p><p class="zh">'+esc(ex.zh)+'</p><button class="play" data-audio="'+ex.audio+'">▶ Listen<span class="zh-s">听例句</span></button></div>';});
   h+='</div>';
-  h+='<div class="step"><h3><span class="n">3</span>Try the Pattern<span class="zh-s">举一反三</span></h3><p class="hint">First complete each half-sentence by choosing. Then the real test: a new scene, prompt words only — write the whole pattern sentence yourself. 3 of 4 choices right unlocks your own sentence; write it correctly to pass the checkpoint.<span class="zh-s">先选对补半句。然后是真本事：新场景只给提示词，整句自己写。选择对 3 题解锁自己写，写对才过检查点。</span></p><div id="'+p.id+'-quiz"></div><div class="lock" id="'+p.id+'-gate3"></div></div>';
+  h+='<div class="step"><h3><span class="n">3</span>Try the Pattern<span class="zh-s">举一反三</span></h3><p class="hint">No choosing here — every question is writing. Complete each sentence in your own words from the prompt words, then the real test: a new scene, prompt words only, whole pattern sentence yourself. 3 of 4 written correctly unlocks your own sentence.<span class="zh-s">这里没有选择题——每题都要写。用提示词自己组织语言补全句子，然后是真本事：新场景只给提示词，整句自己写。写对 3 题解锁自己写。</span></p><div id="'+p.id+'-quiz"></div><div class="lock" id="'+p.id+'-gate3"></div></div>';
   h+='<div class="step"><h3><span class="n">4</span>Guided Sentence Building<span class="zh-s">引导拼句：点语块拼整句</span></h3><p class="hint">Tap the prompt chunks in order to build the whole sentence. The second one has no skeleton hint: the scaffold is fading. Build both to move up. Still locked? You can tap the chunks and draft-build now — checking unlocks after Step 3.<span class="zh-s">按顺序点提示语块，拼出整句。第二句没有骨架提示，脚手架在撤。两句都拼对，进下一阶。还没解锁也能点语块先拼草稿——过完第 3 步才检查给星。</span></p><div id="'+p.id+'-builds"></div><div class="lock" id="'+p.id+'-gate4"></div></div>';
   h+='<div class="step"><h3><span class="n">5</span>You Do — Write Your Own<span class="zh-s">你来写：独立写</span></h3><p class="hint">'+esc(p.write.topicEn)+'<span class="zh-s">'+esc(p.write.topic)+'</span>Sentence skeleton 句型骨架：<b>'+esc(p.write.frame)+'</b></p>'
     +'<textarea id="'+p.id+'-text" placeholder="Write your sentence here... 在这里写你的句子"></textarea><div class="lock" id="'+p.id+'-writelock"></div>'
@@ -342,17 +343,18 @@ PATTERNS.forEach(function(p){
     sec.querySelectorAll("#"+p.id+"-quiz .opt").forEach(function(b){
       b.disabled=false;b.setAttribute("data-locked",dissected?"0":"1");});
     sec.querySelectorAll("#"+p.id+"-quiz .qtext, #"+p.id+"-quiz .qcheck").forEach(function(el){
-      el.disabled=false;el.setAttribute("data-locked",(!dissected||quizCorrect()<3)?"1":"0");});
+      el.disabled=false;el.setAttribute("data-locked",dissected?"0":"1");});
+    sec.querySelectorAll("#"+p.id+"-quiz .owntext, #"+p.id+"-quiz .owncheck").forEach(function(el){el.setAttribute("data-locked",(!dissected||quizCorrect()<3)?"1":"0");});
     var g3=sec.querySelector("#"+p.id+"-gate3"),qc=quizCorrect();
     g3.className=(qc>=3&&prog[p.id+"-own"])?"pass":"lock";
-    g3.innerHTML=(qc>=3&&prog[p.id+"-own"])?bi("✓ Checkpoint passed: choices "+qc+"/4 and your own sentence written — Step 4 is unlocked.","检查点通过：选择 "+qc+"/4，自己写的整句也对了——第 4 步已解锁。"):bi("Checkpoint: get 3 choices right, then write your own sentence below to unlock Step 4 (now "+qc+"/4).","检查点：选择对 3 题，再写出下面自己的一整句，解锁第 4 步（现在 "+qc+"/4）。");
+    g3.innerHTML=(qc>=3&&prog[p.id+"-own"])?bi("✓ Checkpoint passed: written "+qc+"/4 and your own sentence written — Step 4 is unlocked.","检查点通过：写对 "+qc+"/4，自己写的整句也对了——第 4 步已解锁。"):bi("Checkpoint: write 3 sentences correctly, then write your own sentence below to unlock Step 4 (now "+qc+"/4).","检查点：写对 3 题，再写出下面自己的一整句，解锁第 4 步（现在 "+qc+"/4）。");
     var buildLocked=qc<3||!prog[p.id+"-own"];
     sec.querySelectorAll("#"+p.id+"-builds .pool button").forEach(function(b){
       b.disabled=b.classList.contains("used");b.setAttribute("data-locked",buildLocked?"1":"0");});
     var g4=sec.querySelector("#"+p.id+"-gate4"),bd=buildsDone()||prog[p.id+"-write"];
     g4.className=bd?"pass":"lock";
     g4.innerHTML=bd?bi("✓ Checkpoint passed: Step 5 is unlocked — now write your own.","检查点通过：第 5 步独立写已解锁，现在轮到你自己写。")
-      :buildLocked?bi("Checking locked: finish Step 3 first (3 choices right + your own sentence). The chunks below are tappable — draft-build now, and a correct draft earns its star once Step 3 is done.","检查已锁定：先过第 3 步（选择对 3 题＋自己写一整句）。下面的语块可以点、先拼草稿——拼对的草稿在第 3 步过关后自动给星。")
+      :buildLocked?bi("Checking locked: finish Step 3 first (3 written correctly + your own sentence). The chunks below are tappable — draft-build now, and a correct draft earns its star once Step 3 is done.","检查已锁定：先过第 3 步（写对 3 题＋自己写一整句）。下面的语块可以点、先拼草稿——拼对的草稿在第 3 步过关后自动给星。")
       :bi("Checkpoint: build both sentences to unlock Step 5.","检查点：两句都拼对，解锁第 5 步独立写。");
     if(!buildLocked)buildRechecks.forEach(function(f){f();});
     var wta=sec.querySelector("#"+p.id+"-text"),wbtn=sec.querySelector("#"+p.id+"-checkbtn");
@@ -369,7 +371,7 @@ PATTERNS.forEach(function(p){
   p.dissect.writeBlocks.forEach(function(blk,bi2){
     var did=p.id+"-d"+bi2,div=document.createElement("div");div.className="q";
     div.innerHTML='<div class="stem">'+esc(blk.labelEn)+'<span class="zh-s">'+esc(blk.label)+'：'+esc(blk.zh)+'</span></div>'
-      +'<p class="hint">Prompt words: <b>'+esc(blk.prompt)+'</b><span class="zh-s">提示词如上。用它们自己组织这一块，不要等现成句子。</span></p>';
+      +'<p class="hint">Prompt words (in no particular order): <b>'+esc(shuffledPrompt(blk.prompt))+'</b><span class="zh-s">提示词顺序已打乱。用它们自己组织这一块，不要等现成句子。</span></p>';
     var ta=document.createElement("textarea");ta.className="qtext";ta.setAttribute("data-did",did);
     ta.placeholder="Write this block here... 在这里写这一块";
     var chk=document.createElement("button");chk.className="btn";chk.innerHTML="Check this block"+'<span class="zh-s">检查这一块</span>';
@@ -413,34 +415,43 @@ PATTERNS.forEach(function(p){
     var wrap=sec.querySelector("#"+p.id+"-quiz");wrap.innerHTML="";
     p.quiz.forEach(function(q,qi){
       var qid=p.id+"-q"+qi,div=document.createElement("div");div.className="q";
-      div.innerHTML='<div class="stem">'+(qi+1)+'. '+esc(q.stem)+'</div>';
+      var whole=!/^______/.test(q.stem)&&!/______$/.test(q.stem.trim());
+      div.innerHTML='<div class="stem">'+(qi+1)+'. '+esc(q.stem)+'<span class="zh-s">'+(whole?"把整句自己写出来，不要只填一个词。":"把缺的那部分自己写出来。")+'</span></div>'
+        +'<p class="hint">Prompt words (in no particular order): <b>'+esc(shuffledPrompt(q.write.prompt))+'</b><span class="zh-s">提示词顺序已打乱——想好内容，自己组织语言写。</span></p>';
       var fb=document.createElement("div");fb.className="fb";
-      shuffle(q.opts.slice()).forEach(function(opt){
-        var b=document.createElement("button");
-        b.className="opt";b.innerHTML=esc(opt);b.setAttribute("data-qid",qid);
-        /* 已完成也不预标正确答案，回来重练仍要自己判断。 */
-        b.onclick=function(){
-          if(b.getAttribute("data-locked")==="1"){fb.className="fb lock";
-            fb.innerHTML=bi("Locked for checking: write both blocks in Step 1 first — then come back and choose. Nothing is marked yet.","检查已锁定：先把第 1 步两块都写出来，再回来选。现在点选不会判对错。");return;}
-          if(opt===q.opts[0]){b.classList.add("right");var got=star(qid);
-            fb.className="fb ok";fb.innerHTML=bi("✓ Correct"+(got?" — ★ +1":"")+". "+q.whyEn,"答对了"+(got?"，★ +1":"")+"。"+q.why);}
-          else{b.classList.add("wrong");fb.className="fb no";
-            fb.innerHTML=bi("✗ Not yet — think about the logic of this sentence.","还不对，再想想这一句的逻辑。");}
-          refreshGates();};
-        div.appendChild(b);});
-      if(prog[qid]){fb.className="fb ok";fb.innerHTML=bi("✓ Done before — try it again to check you still know it.","之前做对过——再选一次，确认你还记得。");}
+      var qta=document.createElement("textarea");qta.className="qtext";qta.setAttribute("data-qid",qid);
+      qta.placeholder=whole?"Write the whole sentence yourself... 整句自己写":"Write the missing part yourself... 缺的部分自己写";
+      var qchk=document.createElement("button");qchk.className="btn qcheck";
+      qchk.innerHTML="Check my writing"+'<span class="zh-s">检查我写的</span>';
+      qchk.onclick=function(){
+        if(qchk.getAttribute("data-locked")==="1"){fb.className="fb lock";
+          fb.innerHTML=bi("Locked for checking: write both blocks in Step 1 first — then come back and write. Your draft stays in the box.","检查已锁定：先把第 1 步两块都写出来，再回来写。草稿留在框里不会丢。");return;}
+        var v=qta.value.trim(),words=v.toLowerCase().replace(/[^a-z\s']/g," ").split(/\s+/).filter(Boolean);
+        var used=q.write.keys.filter(function(k){return words.some(function(w){return w.indexOf(k)===0;});}).length;
+        var problems=[];
+        if(words.length<q.write.minWords)problems.push(["Write a complete part (at least "+q.write.minWords+" words) — think of real content","写完整（至少 "+q.write.minWords+" 个词）——想真实内容，不要凑词"]);
+        if(used<q.write.minKeys)problems.push(["Use the prompt words to build your content","用提示词把内容写出来"]);
+        if(q.write.must&&!(new RegExp(q.write.must,"i")).test(v)){var mp=q.write.mustLabel.split("|");problems.push([mp[0],mp[1]||""]);}
+        if(q.write.ban&&(new RegExp(q.write.ban,"i")).test(v))problems.push(["That word breaks the logic of this pattern — think again","这个词把句型逻辑弄反了，再想想"]);
+        if(problems.length){fb.className="fb no";
+          fb.innerHTML=problems.map(function(pr){return bi("○ "+pr[0],pr[1]);}).join("");}
+        else{var got=star(qid);fb.className="fb ok";
+          fb.innerHTML=bi("✓ Written by you"+(got?" — ★ +1":"")+". "+q.whyEn,"你自己写出来的"+(got?"，★ +1":"")+"。"+q.why);}
+        refreshGates();};
+      div.appendChild(qta);div.appendChild(qchk);
+      if(prog[qid]){fb.className="fb ok";fb.innerHTML=bi("✓ Done before — write it again to check you still can.","之前写对过——再写一遍，确认你还会。");}
       div.appendChild(fb);wrap.appendChild(div);});
     var own=p.own,odiv=document.createElement("div");odiv.className="q";
     odiv.innerHTML='<div class="stem">Now write your own — a new scene, prompt words only.<span class="zh-s">现在自己写——新场景，只给提示词。</span></div>'
-      +'<p class="hint">'+esc(own.sceneEn)+'<span class="zh-s">'+esc(own.sceneZh)+'</span>Prompt words: <b>'+esc(own.prompt)+'</b><span class="zh-s">提示词如上。用这个句型自己写一整句。</span></p>';
-    var ota=document.createElement("textarea");ota.className="qtext";
+      +'<p class="hint"><span class="zh-s">'+esc(own.sceneZh)+'</span>Prompt words (in no particular order): <b>'+esc(shuffledPrompt(own.prompt))+'</b><span class="zh-s">提示词顺序已打乱。用这个句型自己组织一整句，不要照抄顺序。</span></p>';
+    var ota=document.createElement("textarea");ota.className="qtext owntext";
     ota.placeholder="Write the whole sentence yourself... 整句自己写";
-    var ochk=document.createElement("button");ochk.className="btn qcheck";
+    var ochk=document.createElement("button");ochk.className="btn qcheck owncheck";
     ochk.innerHTML="Check my sentence"+'<span class="zh-s">检查我的句子</span>';
     var ofb=document.createElement("div");ofb.className="fb";
     ochk.onclick=function(){
       if(ochk.getAttribute("data-locked")==="1"){ofb.className="fb lock";
-        ofb.innerHTML=bi("Locked for checking: finish the choices above first (3 right). Your draft is saved in the box.","检查已锁定：先把上面的选择做对 3 题。草稿留在框里不会丢。");return;}
+        ofb.innerHTML=bi("Locked for checking: write 3 sentences above correctly first. Your draft is saved in the box.","检查已锁定：先把上面写对 3 题。草稿留在框里不会丢。");return;}
       var v=ota.value.trim(),words=v.toLowerCase().replace(/[^a-z\s']/g," ").split(/\s+/).filter(Boolean);
       var used=own.keys.filter(function(k){return words.some(function(w){return w.indexOf(k)===0;});}).length;
       var res=p.write.check(v),problems=[];
@@ -477,7 +488,7 @@ PATTERNS.forEach(function(p){
       if(picked.length<bd.chunks.length)return;
       if(picked.join(" ")===bd.chunks.join(" ")){
         if(quizCorrect()<3||!prog[p.id+"-own"]){fb.className="fb lock";
-          fb.innerHTML=bi("Draft built correctly! Checking is locked until Step 3 is done (3 choices right + your own sentence) — your draft stays, and the star is awarded automatically once Step 3 is finished.","草稿拼对了！检查要等第 3 步过关（选择对 3 题＋自己写一整句）才解锁——草稿留着，第 3 步一过关自动给星。");return;}
+          fb.innerHTML=bi("Draft built correctly! Checking is locked until Step 3 is done (3 written correctly + your own sentence) — your draft stays, and the star is awarded automatically once Step 3 is finished.","草稿拼对了！检查要等第 3 步过关（写对 3 题＋自己写一整句）才解锁——草稿留着，第 3 步一过关自动给星。");return;}
         if(star(bid))awarded=true;fb.className="fb ok";
         fb.innerHTML=bi("✓ Built it"+(awarded?" — ★ +1":"")+"! Read it aloud and feel the skeleton.","拼对了"+(awarded?"，★ +1":"")+"！读一遍，感受这个句型的骨架。");
       }else{fb.className="fb no";fb.innerHTML=bi("✗ Wrong order — tap Restart and think about which chunk comes first.","顺序还不对，点「重来」再想想哪块先说。");}
