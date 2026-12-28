@@ -30,6 +30,9 @@
   .tag { display: inline-block; background: #FFB703; color: #5a3d00; font-size: 12px; font-weight: 700; padding: 3px 10px; border-radius: 999px; margin-bottom: 8px; }
   .card h2 { font-size: 21px; margin-bottom: 6px; color: #0B2A5B; }
   .card p { color: #4A6390; font-size: 14px; line-height: 1.5; }
+  .card.locked { opacity: .75; }
+  .card.locked .go { color: #8a6d1a; }
+  .toast { display:none; max-width:480px; margin:0 auto 16px; background:#FFF3D6; border:2px solid #FFC93C; color:#7a5b12; font-weight:800; text-align:center; border-radius:16px; padding:14px; }
   .go { color: #0B6FE0; font-weight: 700; margin-top: 10px; font-size: 15px; }
   footer { text-align: center; color: #4A6390; font-size: 13px; margin-top: 28px; line-height: 1.8; }
   footer img { width: 64px; height: 64px; object-fit: contain; }
@@ -43,42 +46,71 @@
     入学测试按 LumiStone 国内课程体系编排，<b>听力、拼读/词汇语法、阅读、组句/写作、口语</b>五部分连贯完成，中途不出报告，全部做完后生成<b>综合成绩报告</b>：先夸赞孩子的亮点，再指出不足之处，最后给出适合的教材建议，用 LumiStone 教学训练体系夯实基本功。<br>
     ⏱ 一至三年级 <b>30 分钟</b>，四至六年级 <b>45 分钟</b>，请家长陪同完成；🎤 口语录音提交后由老师亲自听、亲自点评。慢慢做，不着急，你可以的！
   </div>
-  <a class="card" href="grade1/">
+  <a class="card locked" data-href="grade1/">
     <span class="tag">一年级 · 30 分钟</span>
     <h2>一年级入学测试</h2>
     <p>对应体系：拼读 + Super Minds 1。听力、拼读、阅读、组句、口语五部分。</p>
-    <div class="go">进入测试 →</div>
+    <div class="go">🔒 敬请期待 · 联系老师开通</div>
   </a>
-  <a class="card" href="grade2/">
+  <a class="card locked" data-href="grade2/">
     <span class="tag">二年级 · 30 分钟</span>
     <h2>二年级入学测试</h2>
     <p>对应体系：Super Minds 2 前 6 单元。听力、拼读、阅读、组句、口语五部分。</p>
-    <div class="go">进入测试 →</div>
+    <div class="go">🔒 敬请期待 · 联系老师开通</div>
   </a>
-  <a class="card" href="grade3/">
+  <a class="card locked" data-href="grade3/">
     <span class="tag">三年级 · 30 分钟</span>
     <h2>三年级入学测试</h2>
     <p>对应体系：Super Minds 2 收尾进 Super Minds 3。听力、拼读、阅读、组句、口语五部分。</p>
-    <div class="go">进入测试 →</div>
+    <div class="go">🔒 敬请期待 · 联系老师开通</div>
   </a>
-  <a class="card" href="grade4/">
+  <a class="card locked" data-href="grade4/">
     <span class="tag">四年级 · 45 分钟</span>
     <h2>四年级入学测试</h2>
     <p>对应体系：Super Minds 2–3 过渡。听力、词汇语法、阅读、写作、口语五部分。</p>
-    <div class="go">进入测试 →</div>
+    <div class="go">🔒 敬请期待 · 联系老师开通</div>
   </a>
-  <a class="card" href="grade5/">
+  <a class="card locked" data-href="grade5/">
     <span class="tag">五年级 · 45 分钟</span>
     <h2>五年级入学测试</h2>
     <p>对应体系：Super Minds 3–4 过渡。听力、词汇语法、阅读、写作、口语五部分。</p>
-    <div class="go">进入测试 →</div>
+    <div class="go">🔒 敬请期待 · 联系老师开通</div>
   </a>
-  <a class="card" href="grade6/">
+  <a class="card locked" data-href="grade6/">
     <span class="tag">六年级 · 45 分钟</span>
     <h2>六年级入学测试</h2>
     <p>对应体系：Super Minds 4–5 过渡。听力、词汇语法、阅读、写作、口语五部分。</p>
-    <div class="go">进入测试 →</div>
+    <div class="go">🔒 敬请期待 · 联系老师开通</div>
   </a>
+  <div class="toast" id="lockToast">入学测试敬请期待，请联系老师开通后再测。</div>
   <footer><img src="assets/mascot.png" alt=""><br>LumiStone语言学苑出品 · 语言之中，遇见文化根脉</footer>
+<script src="../shared/lumi-account.js"></script>
+<script>
+(function () {
+  var cards = document.querySelectorAll(".card.locked");
+  function toast() {
+    var t = document.getElementById("lockToast");
+    t.style.display = "block";
+    t.scrollIntoView({ behavior: "smooth", block: "center" });
+  }
+  cards.forEach(function (c) {
+    c.addEventListener("click", function (e) {
+      if (c.classList.contains("locked")) { e.preventDefault(); toast(); }
+    });
+  });
+  if (new URLSearchParams(location.search).get("locked")) toast();
+  if (window.LumiAccount && LumiAccount.isLoggedIn()) {
+    LumiAccount.me().then(function (me) {
+      if (me && me.admin === true) {
+        cards.forEach(function (c) {
+          c.classList.remove("locked");
+          c.href = c.getAttribute("data-href");
+          c.querySelector(".go").textContent = "进入测试 \u2192";
+        });
+      }
+    }).catch(function () {});
+  }
+})();
+</script>
 </body>
 </html>
