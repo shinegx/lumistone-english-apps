@@ -90,8 +90,30 @@
     logout: function () { cache = {}; clear(); },
     // 只清失效 token、保留手机号方便预填（自动登录失败时用，不弹任何提示）
     clearToken: function () { cache = {}; try { localStorage.removeItem(TOKEN_KEY); } catch (e) {} },
-    me: function () { return cached("me"); },
+    me: function () {
+      var self = this;
+      return cached("me").then(function (j) {
+        if (j && j.placementGrades) self.cachePlacementGrades(j.placementGrades);
+        return j;
+      });
+    },
     redeem: function (code) { return call("redeem", { code: code }).then(function (j) { cache = {}; return j; }); },
+    // 入学测试激活码：解锁年级本地缓存（省点，年级页守卫先查缓存零请求）
+    placementGradesCached: function () {
+      try { return JSON.parse(localStorage.getItem("lumi_placement_grades_" + phone()) || "[]"); } catch (e) { return []; }
+    },
+    cachePlacementGrades: function (grades) {
+      try { localStorage.setItem("lumi_placement_grades_" + phone(), JSON.stringify(grades || [])); } catch (e) {}
+    },
+    redeemPlacementCode: function (code) {
+      var self = this;
+      return call("redeemPlacementCode", { code: code }).then(function (j) {
+        cache = {}; self.cachePlacementGrades(j.placementGrades || [j.grade]); return j;
+      });
+    },
+    adminGenPlacementCode: function (grade) { return call("adminGenPlacementCode", { grade: grade }); },
+    adminListPlacementCodes: function () { return call("adminListPlacementCodes", {}); },
+    adminVoidPlacementCode: function (code) { return call("adminVoidPlacementCode", { code: code }); },
     progress: function () { return cached("progress"); },
     submitRecording: function (data) { return callOnce("submitRecording", data, false, 60000); },
     listRecordings: function () { return call("listRecordings", {}); },

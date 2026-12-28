@@ -85,6 +85,7 @@ function createApi(db, secret) {
         if (!phone) return err("登录已过期，请重新登录");
 
         if (action === "me") {
+          const placementGrades = db.getPlacementGrades ? await db.getPlacementGrades(phone) : [];
           const user = await db.getUser(phone);
           // 超级管理员：users 文档 admin:true（只能在 CloudBase 控制台手动置位，
           // 无任何前端/接口提权入口）。返回全部书目 + admin 标记，账号页据此
@@ -92,7 +93,7 @@ function createApi(db, secret) {
           const isAdmin = !!(user && user.admin === true);
           let books = await ownedBooks(phone);
           if (isAdmin) books = Array.from(new Set(books.concat(Object.keys(BOOK_NAMES))));
-          return { ok: true, phone, books, admin: isAdmin,
+          return { ok: true, phone, books, admin: isAdmin, placementGrades: isAdmin ? [1,2,3,4,5,6] : placementGrades,
             studentCn: (user && user.studentCn) || "", studentEn: (user && user.studentEn) || "",
             className: (user && user.className) || "" };
         }
@@ -129,6 +130,11 @@ function createApi(db, secret) {
           const buf = Buffer.from(b64, "base64");
           if (!buf.length || buf.length > 2700000) return err("录音太长，请控制在90秒内重录");
           const user = await db.getUser(phone);
+          const isAdm = !!(user && user.admin === true);
+          if (!isAdm && db.getPlacementGrades) {
+            const pg = await db.getPlacementGrades(phone);
+            if (pg.indexOf(grade) < 0) return err("该年级入学测试未开通，请联系老师获取激活码");
+          }
           const cloudPath = "recordings/" + phone.replace(/[^0-9]/g, "") + "/" + Date.now() + "-" +
             crypto.randomBytes(4).toString("hex") + "-grade" + grade + "." + exts[mime];
           const fileID = await db.uploadAudio(cloudPath, buf);
@@ -159,6 +165,65 @@ function createApi(db, secret) {
           const url = await db.getAudioUrl(rec.fileID);
           if (!url) return err("录音暂时无法播放，请稍后再试");
           return { ok: true, url, mime: rec.mime };
+        }
+
+        // ---- 入学测试激活码：一次性、绑账号、只解锁对应年级 ----
+        if (action === "redeemPlacementCode") {
+          const code = String(req.code || "").trim().toUpperCase();
+          if (!code) return err("请输入激活码");
+          const rec = await db.getPlacementCode(code);
+          if (!rec) return err("激活码不正确，请核对后重试");
+          if (rec.voided) return err("该激活码已作废，请联系老师");
+          if (rec.usedBy) return err("该激活码已被使用");
+          const grades = await db.getPlacementGrades(phone);
+          if (grades.indexOf(rec.grade) >= 0) return err("你已开通" + rec.grade + "年级入学测试，无需重复激活");
+          const claimed = await db.claimPlacementCode(code, phone);
+          if (!claimed) return err("该激活码已被使用");
+          await db.addPlacementUnlock(phone, rec.grade, code);
+          return { ok: true, grade: rec.grade, placementGrades: grades.concat([rec.grade]) };
+        }
+        if (action === "adminGenPlacementCode" || action === "adminListPlacementCodes" ||
+            action === "adminVoidPlacementCode" || action === "adminSeedPlacementCodes") {
+          const user = await db.getUser(phone);
+          if (!user || user.admin !== true) return err("无权操作");
+          if (action === "adminListPlacementCodes") {
+            const rows = await db.listPlacementCodes();
+            return { ok: true, codes: rows.map((r) => ({ code: r.code, grade: r.grade,
+              usedBy: r.usedBy || "", usedAt: r.usedAt || 0, voided: !!r.voided, createdAt: r.createdAt || 0 })) };
+          }
+          if (action === "adminVoidPlacementCode") {
+            const code = String(req.code || "").trim().toUpperCase();
+            const rec = await db.getPlacementCode(code);
+            if (!rec) return err("激活码不存在");
+            if (rec.usedBy) return err("已使用的激活码不能作废");
+            await db.voidPlacementCode(code);
+            return { ok: true };
+          }
+          const alphabet = "ABCDEFGHJKMNPQRSTUVWXYZ23456789";
+          const genCode = (grade) => {
+            const part = () => Array.from(crypto.randomBytes(4)).map((b) => alphabet[b % alphabet.length]).join("");
+            return "TEST-G" + grade + "-" + part() + "-" + part();
+          };
+          if (action === "adminGenPlacementCode") {
+            const grade = Math.floor(Number(req.grade) || 0);
+            if (grade < 1 || grade > 6) return err("年级不正确");
+            let code = genCode(grade);
+            while (await db.getPlacementCode(code)) code = genCode(grade);
+            await db.addPlacementCode({ code, grade, usedBy: "", usedAt: 0, voided: false, createdAt: Date.now() });
+            return { ok: true, code, grade };
+          }
+          // adminSeedPlacementCodes：预生成码批量入库（幂等，已存在跳过）
+          const list = Array.isArray(req.codes) ? req.codes.slice(0, 60) : [];
+          let added = 0;
+          for (const item of list) {
+            const grade = Math.floor(Number(item && item.grade) || 0);
+            const code = String((item && item.code) || "").trim().toUpperCase();
+            if (grade < 1 || grade > 6 || !/^TEST-G[1-6]-[A-Z0-9]{4}-[A-Z0-9]{4}$/.test(code)) continue;
+            if (await db.getPlacementCode(code)) continue;
+            await db.addPlacementCode({ code, grade, usedBy: "", usedAt: 0, voided: false, createdAt: Date.now() });
+            added++;
+          }
+          return { ok: true, added };
         }
         return err("未知操作");
       } catch (e) {

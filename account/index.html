@@ -125,6 +125,17 @@ input:focus{ border-color:#FFB703; box-shadow:0 0 0 3px rgba(255,201,60,.35); }
     </div>
     <div id="bookList"></div>
     <div class="card hidden" id="recCard"><h2 style="font-size:18px;margin-bottom:6px;" id="recTitle">口语录音</h2><p style="color:#5a6b80;font-size:14px;line-height:1.6;" id="recDesc"></p><div id="recList"></div></div>
+    <div class="card hidden" id="codeCard"><h2 style="font-size:18px;margin-bottom:6px;">老师后台 · 入学测试激活码</h2>
+      <p style="color:#5a6b80;font-size:14px;line-height:1.6;">选年级生成一次性激活码，发给家长在入学测试主页输入，只开通对应年级。</p>
+      <label for="genGrade">年级</label>
+      <select id="genGrade" style="width:100%;padding:12px;border:2px solid #dbe6f5;border-radius:12px;font-size:16px;margin:6px 0;">
+        <option value="1">一年级</option><option value="2">二年级</option><option value="3">三年级</option>
+        <option value="4" selected>四年级</option><option value="5">五年级</option><option value="6">六年级</option>
+      </select>
+      <button class="btn" id="genCodeBtn" type="button">生成激活码</button>
+      <div class="msg" id="genCodeMsg"></div>
+      <div id="codeList" style="margin-top:10px;"></div>
+    </div>
     <div class="card redeem">
       <h2 style="font-size:18px;margin-bottom:6px;" data-i18n="redeemTitle">激活新课程</h2>
       <p style="color:#5a6b80;font-size:14px;line-height:1.6;" data-i18n="redeemDesc">购买后老师会发激活码，输入后课程会出现在这里。</p>
@@ -305,7 +316,7 @@ input:focus{ border-color:#FFB703; box-shadow:0 0 0 3px rgba(255,201,60,.35); }
         if (me.className) whoParts.push(me.className);
         $("whoText").textContent = whoParts.length ? whoParts.join(" · ") : t("who") + me.phone;
         // me 已成功 = 登录没问题；渲染出错也绝不踢回登录页报过期
-        try { renderBooks(me.books || [], prog, me.admin === true); loadRecordings(me.admin === true); }
+        try { renderBooks(me.books || [], prog, me.admin === true); loadRecordings(me.admin === true); if (me.admin === true) loadPlacementCodes(); }
         catch (err) { $("bookList").innerHTML = '<div class="card"><p class="empty">' + t("network") + '</p></div>'; }
         return true;
       })
@@ -369,6 +380,45 @@ input:focus{ border-color:#FFB703; box-shadow:0 0 0 3px rgba(255,201,60,.35); }
     }).catch(function () { card.classList.add("hidden"); });
   }
 
+
+  function loadPlacementCodes() {
+    var card = $("codeCard"), list = $("codeList");
+    card.classList.remove("hidden");
+    LumiAccount.adminListPlacementCodes().then(function (j) {
+      var rows = (j.codes || []).slice().sort(function (a, b) { return a.grade - b.grade || b.createdAt - a.createdAt; });
+      if (!rows.length) { list.innerHTML = '<p class="empty">还没有激活码，选年级生成。</p>'; return; }
+      list.innerHTML = "";
+      rows.forEach(function (r) {
+        var state = r.voided ? "已作废" : (r.usedBy ? "已用 · " + r.usedBy : "未用");
+        var div = document.createElement("div");
+        div.style.cssText = "border-top:1px solid #FFF0D2;padding:10px 2px;display:flex;gap:8px;align-items:center;flex-wrap:wrap;";
+        div.innerHTML = '<b style="color:#0B2A5B;">' + r.grade + '年级</b><code style="font-size:15px;font-weight:800;">' + r.code + '</code>' +
+          '<span style="color:#5a6b80;font-size:13px;">' + state + '</span>' +
+          '<button type="button" class="copyBtn" style="padding:6px 14px;border-radius:999px;border:2px solid #dbe6f5;background:#fff;font-weight:800;cursor:pointer;">复制</button>' +
+          (!r.usedBy && !r.voided ? '<button type="button" class="voidBtn" style="padding:6px 14px;border-radius:999px;border:2px solid #ffd2d2;background:#fff;color:#d63031;font-weight:800;cursor:pointer;">作废</button>' : '');
+        div.querySelector(".copyBtn").onclick = function () {
+          var b = this;
+          function done() { b.textContent = "已复制"; setTimeout(function () { b.textContent = "复制"; }, 1500); }
+          if (navigator.clipboard) navigator.clipboard.writeText(r.code).then(done).catch(done); else done();
+        };
+        var vb = div.querySelector(".voidBtn");
+        if (vb) vb.onclick = function () {
+          vb.disabled = true;
+          LumiAccount.adminVoidPlacementCode(r.code).then(loadPlacementCodes)
+            .catch(function (e) { showMsg("genCodeMsg", errMsg(e), "err"); vb.disabled = false; });
+        };
+        list.appendChild(div);
+      });
+    }).catch(function () { card.classList.add("hidden"); });
+  }
+  $("genCodeBtn").onclick = function () {
+    var btn = this; btn.disabled = true; btn.textContent = "生成中…";
+    LumiAccount.adminGenPlacementCode(Number($("genGrade").value)).then(function (j) {
+      showMsg("genCodeMsg", "已生成" + j.grade + "年级激活码：" + j.code, "ok");
+      loadPlacementCodes();
+    }).catch(function (e) { showMsg("genCodeMsg", errMsg(e), "err"); })
+    .then(function () { btn.disabled = false; btn.textContent = "生成激活码"; });
+  };
   function renderBooks(ownedIds, prog, isAdmin) {
     var list = $("bookList");
     list.innerHTML = "";

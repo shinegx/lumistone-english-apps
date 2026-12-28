@@ -50,64 +50,114 @@
     <span class="tag">一年级 · 30 分钟</span>
     <h2>一年级入学测试</h2>
     <p>对应体系：拼读 + Super Minds 1。听力、拼读、阅读、组句、口语五部分。</p>
-    <div class="go">🔒 敬请期待 · 联系老师开通</div>
+    <div class="go">🔒 输入激活码开通</div>
   </a>
   <a class="card locked" data-href="grade2/">
     <span class="tag">二年级 · 30 分钟</span>
     <h2>二年级入学测试</h2>
     <p>对应体系：Super Minds 2 前 6 单元。听力、拼读、阅读、组句、口语五部分。</p>
-    <div class="go">🔒 敬请期待 · 联系老师开通</div>
+    <div class="go">🔒 输入激活码开通</div>
   </a>
   <a class="card locked" data-href="grade3/">
     <span class="tag">三年级 · 30 分钟</span>
     <h2>三年级入学测试</h2>
     <p>对应体系：Super Minds 2 收尾进 Super Minds 3。听力、拼读、阅读、组句、口语五部分。</p>
-    <div class="go">🔒 敬请期待 · 联系老师开通</div>
+    <div class="go">🔒 输入激活码开通</div>
   </a>
   <a class="card locked" data-href="grade4/">
     <span class="tag">四年级 · 45 分钟</span>
     <h2>四年级入学测试</h2>
     <p>对应体系：Super Minds 2–3 过渡。听力、词汇语法、阅读、写作、口语五部分。</p>
-    <div class="go">🔒 敬请期待 · 联系老师开通</div>
+    <div class="go">🔒 输入激活码开通</div>
   </a>
   <a class="card locked" data-href="grade5/">
     <span class="tag">五年级 · 45 分钟</span>
     <h2>五年级入学测试</h2>
     <p>对应体系：Super Minds 3–4 过渡。听力、词汇语法、阅读、写作、口语五部分。</p>
-    <div class="go">🔒 敬请期待 · 联系老师开通</div>
+    <div class="go">🔒 输入激活码开通</div>
   </a>
   <a class="card locked" data-href="grade6/">
     <span class="tag">六年级 · 45 分钟</span>
     <h2>六年级入学测试</h2>
     <p>对应体系：Super Minds 4–5 过渡。听力、词汇语法、阅读、写作、口语五部分。</p>
-    <div class="go">🔒 敬请期待 · 联系老师开通</div>
+    <div class="go">🔒 输入激活码开通</div>
   </a>
-  <div class="toast" id="lockToast">入学测试敬请期待，请联系老师开通后再测。</div>
+  <div class="intro" id="codePanel" style="display:none">
+    <b id="codeTitle">输入激活码</b>
+    <p style="margin:8px 0">老师发的激活码只能开通对应年级，一次性使用。</p>
+    <input id="codeInput" type="text" placeholder="例如 TEST-G4-XXXX-XXXX" autocomplete="off"
+      style="width:100%;padding:13px;border:3px solid #bcd6f5;border-radius:14px;font-size:17px;font-weight:800;text-transform:uppercase;text-align:center;letter-spacing:1px">
+    <button id="codeBtn" type="button" style="width:100%;margin-top:12px;padding:14px;border:none;border-radius:999px;background:#FF6B6B;color:#fff;font-weight:900;font-size:17px;cursor:pointer">开通这个年级</button>
+    <div id="codeMsg" style="margin-top:10px;font-weight:800;text-align:center"></div>
+  </div>
+  <div class="toast" id="lockToast">该年级未开通：点年级卡输入老师发的激活码，或联系老师开通。</div>
   <footer><img src="assets/mascot.png" alt=""><br>LumiStone语言学苑出品 · 语言之中，遇见文化根脉</footer>
 <script src="../shared/lumi-account.js"></script>
 <script>
 (function () {
   var cards = document.querySelectorAll(".card.locked");
+  var panel = document.getElementById("codePanel");
+  var pendingGrade = 0;
   function toast() {
     var t = document.getElementById("lockToast");
     t.style.display = "block";
     t.scrollIntoView({ behavior: "smooth", block: "center" });
   }
-  cards.forEach(function (c) {
+  function unlockCard(c) {
+    c.classList.remove("locked");
+    c.href = c.getAttribute("data-href");
+    c.querySelector(".go").textContent = "进入测试 \u2192";
+  }
+  function applyGrades(grades) {
+    cards.forEach(function (c, i) { if ((grades || []).indexOf(i + 1) >= 0) unlockCard(c); });
+  }
+  cards.forEach(function (c, i) {
     c.addEventListener("click", function (e) {
-      if (c.classList.contains("locked")) { e.preventDefault(); toast(); }
+      if (!c.classList.contains("locked")) return;
+      e.preventDefault();
+      if (!window.LumiAccount || !LumiAccount.isLoggedIn()) {
+        document.getElementById("codeMsg").textContent = "";
+        panel.style.display = "block";
+        document.getElementById("codeTitle").textContent = "请先登录家长账号";
+        document.getElementById("codeMsg").innerHTML = '<a href="../account/" style="color:#0B6FE0">点这里登录 / 注册</a>，登录后再输激活码。';
+        panel.scrollIntoView({ behavior: "smooth", block: "center" });
+        return;
+      }
+      pendingGrade = i + 1;
+      panel.style.display = "block";
+      document.getElementById("codeTitle").textContent = "输入" + pendingGrade + "年级入学测试激活码";
+      document.getElementById("codeMsg").textContent = "";
+      panel.scrollIntoView({ behavior: "smooth", block: "center" });
+      document.getElementById("codeInput").focus();
     });
   });
+  document.getElementById("codeBtn").addEventListener("click", function () {
+    var code = document.getElementById("codeInput").value.trim().toUpperCase();
+    var msg = document.getElementById("codeMsg");
+    if (!code) { msg.style.color = "#d63031"; msg.textContent = "请输入激活码"; return; }
+    var btn = this; btn.disabled = true; btn.textContent = "开通中…";
+    LumiAccount.redeemPlacementCode(code).then(function (j) {
+      applyGrades(j.placementGrades || [j.grade]);
+      msg.style.color = "#1a8a4a";
+      msg.textContent = "开通成功：" + j.grade + "年级入学测试已解锁，点卡片进入。";
+      panel.style.display = "none";
+      toast2(j.grade);
+    }).catch(function (e) {
+      msg.style.color = "#d63031";
+      msg.textContent = (e && e.message) || "开通失败，请重试";
+    }).then(function () { btn.disabled = false; btn.textContent = "开通这个年级"; });
+  });
+  function toast2(grade) {
+    var t = document.getElementById("lockToast");
+    t.textContent = grade + "年级入学测试已开通，点对应年级卡进入测试。";
+    t.style.display = "block";
+  }
   if (new URLSearchParams(location.search).get("locked")) toast();
   if (window.LumiAccount && LumiAccount.isLoggedIn()) {
+    applyGrades(LumiAccount.placementGradesCached());
     LumiAccount.me().then(function (me) {
-      if (me && me.admin === true) {
-        cards.forEach(function (c) {
-          c.classList.remove("locked");
-          c.href = c.getAttribute("data-href");
-          c.querySelector(".go").textContent = "进入测试 \u2192";
-        });
-      }
+      if (me && me.admin === true) cards.forEach(unlockCard);
+      else if (me) applyGrades(me.placementGrades || []);
     }).catch(function () {});
   }
 })();

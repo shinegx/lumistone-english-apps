@@ -1,5 +1,5 @@
 // 腾讯云 CloudBase 云函数 lumi-api（HTTP 访问服务触发）
-// 部署前在控制台：建集合 users/entitlements/activation_codes/progress/recordings；
+// 部署前在控制台：建集合 users/entitlements/activation_codes/progress/recordings/placement_codes/placement_unlocks；
 // 云函数环境变量设置 LUMI_SECRET 为随机长字符串；开通 HTTP 访问服务路径 /lumi-api。
 const cloudbase = require("@cloudbase/node-sdk");
 const { createApi } = require("./core");
@@ -64,6 +64,44 @@ const adapter = {
     const r = await app.getTempFileURL({ fileList: [{ fileID, maxAge: 3600 }] });
     const f = r.fileList && r.fileList[0];
     return (f && (f.tempFileURL || f.download_url)) || "";
+  },
+
+  async addPlacementCode(doc) {
+    try { await db.createCollection("placement_codes"); } catch (e) {}
+    await db.collection("placement_codes").add(doc);
+  },
+  async getPlacementCode(code) {
+    try {
+      const r = await db.collection("placement_codes").where({ code }).limit(1).get();
+      return r.data[0] || null;
+    } catch (e) { return null; }
+  },
+  async listPlacementCodes() {
+    try {
+      const r = await db.collection("placement_codes").orderBy("createdAt", "desc").limit(200).get();
+      return r.data;
+    } catch (e) { return []; }
+  },
+  async claimPlacementCode(code, phone) {
+    // 原子抢占：仅当未使用且未作废时更新成功，防重复兑换
+    const _ = db.command;
+    const r = await db.collection("placement_codes")
+      .where({ code, usedBy: _.eq(""), voided: _.neq(true) })
+      .update({ usedBy: phone, usedAt: Date.now() });
+    return !!(r && r.stats && r.stats.updated > 0);
+  },
+  async voidPlacementCode(code) {
+    await db.collection("placement_codes").where({ code }).update({ voided: true });
+  },
+  async addPlacementUnlock(phone, grade, code) {
+    try { await db.createCollection("placement_unlocks"); } catch (e) {}
+    await db.collection("placement_unlocks").add({ phone, grade, code, createdAt: Date.now() });
+  },
+  async getPlacementGrades(phone) {
+    try {
+      const r = await db.collection("placement_unlocks").where({ phone }).get();
+      return Array.from(new Set(r.data.map((d) => d.grade)));
+    } catch (e) { return []; }
   },
   async getProgress(phone) {
     const r = await col_get(phone);
