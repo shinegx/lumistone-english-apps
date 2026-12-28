@@ -9,7 +9,8 @@ const BOOK_NAMES = {
   re2: "Reading Explorer 2 精读系列",
   ref: "Reading Explorer Foundations 精读系列",
   gwf: "Great Writing Foundations 大写作",
-  french: "Core French 法语核心课"
+  french: "Core French 法语核心课",
+  placement: "LumiStone 入学测试"
 };
 const TOKEN_DAYS = 180;
 
@@ -116,6 +117,48 @@ function createApi(db, secret) {
         }
         if (action === "progress") {
           return { ok: true, progress: await db.getProgress(phone) };
+        }
+        if (action === "submitRecording") {
+          const grade = Math.floor(Number(req.grade) || 0);
+          if (grade < 1 || grade > 6) return err("年级不正确");
+          const mime = String(req.mime || "audio/webm").split(";")[0].trim().toLowerCase();
+          const exts = { "audio/webm": "webm", "audio/mp4": "m4a", "audio/ogg": "ogg", "audio/mpeg": "mp3", "audio/wav": "wav", "audio/x-m4a": "m4a" };
+          if (!exts[mime]) return err("录音格式不支持，请换浏览器重试");
+          const b64 = String(req.audioBase64 || "");
+          if (!b64 || b64.length > 3600000) return err("录音太长，请控制在90秒内重录");
+          const buf = Buffer.from(b64, "base64");
+          if (!buf.length || buf.length > 2700000) return err("录音太长，请控制在90秒内重录");
+          const user = await db.getUser(phone);
+          const cloudPath = "recordings/" + phone.replace(/[^0-9]/g, "") + "/" + Date.now() + "-" +
+            crypto.randomBytes(4).toString("hex") + "-grade" + grade + "." + exts[mime];
+          const fileID = await db.uploadAudio(cloudPath, buf);
+          const id = await db.addRecording({
+            phone, grade, question: String(req.question || "").slice(0, 300),
+            mime, size: buf.length, fileID, cloudPath,
+            studentCn: (user && user.studentCn) || "", studentEn: (user && user.studentEn) || "",
+            className: (user && user.className) || "", createdAt: Date.now()
+          });
+          return { ok: true, id };
+        }
+        if (action === "listRecordings") {
+          const user = await db.getUser(phone);
+          const isAdmin = !!(user && user.admin === true);
+          const rows = await db.listRecordings(isAdmin ? null : phone);
+          return { ok: true, admin: isAdmin, recordings: rows.map((r) => ({
+            id: r._id, grade: r.grade, question: r.question, createdAt: r.createdAt,
+            studentCn: r.studentCn || "", studentEn: r.studentEn || "",
+            className: r.className || "", phone: isAdmin ? r.phone : undefined
+          })) };
+        }
+        if (action === "getRecording") {
+          const rec = await db.getRecording(String(req.id || ""));
+          if (!rec) return err("录音不存在");
+          const user = await db.getUser(phone);
+          const isAdmin = !!(user && user.admin === true);
+          if (!isAdmin && rec.phone !== phone) return err("无权查看这条录音");
+          const url = await db.getAudioUrl(rec.fileID);
+          if (!url) return err("录音暂时无法播放，请稍后再试");
+          return { ok: true, url, mime: rec.mime };
         }
         return err("未知操作");
       } catch (e) {

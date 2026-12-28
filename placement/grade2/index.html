@@ -91,6 +91,7 @@ td,th{padding:9px 6px;border-bottom:2px solid #eef3fb;text-align:left}
 <div class="footer"><img src="assets/mascot.png" alt=""><div>LumiStone语言学苑出品 · 语言之中，遇见文化根脉</div></div>
 </div>
 
+<script src="../../shared/lumi-account.js"></script>
 <script>
 "use strict";
 function shuffle(a){a=a.slice();for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1));var t=a[i];a[i]=a[j];a[j]=t;}return a;}
@@ -663,17 +664,39 @@ function setupRec(q){
       hint.textContent="这个浏览器不支持录音，请换Chrome或Safari再试。";return;
     }
     navigator.mediaDevices.getUserMedia({audio:true}).then(function(stream){
-      chunks=[];mr=new MediaRecorder(stream);
+      chunks=[];try{mr=new MediaRecorder(stream,{audioBitsPerSecond:32000});}catch(e){mr=new MediaRecorder(stream);}
+      var recTimer=setTimeout(function(){if(mr&&mr.state==="recording")mr.stop();},90000);
       mr.ondataavailable=function(e){chunks.push(e.data);};
       mr.onstop=function(){
+        clearTimeout(recTimer);
         stream.getTracks().forEach(function(t){t.stop();});
         btn.classList.remove("on");btn.textContent="🎤";
-        var url=URL.createObjectURL(new Blob(chunks,{type:mr.mimeType||"audio/webm"}));
+        var recBlob=new Blob(chunks,{type:mr.mimeType||"audio/webm"});var url=URL.createObjectURL(recBlob);
         recState[q.audio]=url;
-        out.innerHTML='<p class="qcn">录好啦，听听自己说的：</p><audio controls src="'+url+'" style="width:100%"></audio><div class="note">正式版点「提交给老师」后，录音会发到老师后台，老师亲自听、亲自点评。样品版先在本机回放。</div><button class="btn purple" id="submitRec">提交给老师</button>';
+        out.innerHTML='<p class="qcn">录好啦，听听自己说的：</p><audio controls src="'+url+'" style="width:100%"></audio><div class="note">点「提交给老师」后，录音会发到老师后台，老师亲自听、亲自点评。</div><p class="qcn" id="recMsg"></p><button class="btn purple" id="submitRec">提交给老师</button>';
         hint.textContent="可以重录，再点一次红色按钮即可";
-        document.getElementById("submitRec").onclick=function(){
-          this.disabled=true;this.textContent="已记录 ✓（样品版未真提交）";
+        var submitBtn=document.getElementById("submitRec");
+        submitBtn.onclick=function(){
+          var msg=document.getElementById("recMsg");
+          if(!window.LumiAccount||!LumiAccount.isLoggedIn()){
+            msg.innerHTML='提交前请先登录家长账号：<a href="../../account/" target="_blank">点这里登录</a>，登录后回来再点提交，录音不会丢。';
+            return;
+          }
+          submitBtn.disabled=true;submitBtn.textContent="正在提交…";msg.textContent="";
+          var reader=new FileReader();
+          reader.onload=function(){
+            var b64=String(reader.result).split(",")[1]||"";
+            var gm=/grade(\d)/.exec(location.pathname);
+            LumiAccount.submitRecording({grade:gm?Number(gm[1]):0,question:q.word||"",mime:recBlob.type||"audio/webm",audioBase64:b64}).then(function(){
+              submitBtn.textContent="已提交给老师 ✓";
+              msg.textContent="提交成功，老师会亲自听、亲自点评。";
+            }).catch(function(e){
+              submitBtn.disabled=false;submitBtn.textContent="提交失败，点这里重试";
+              msg.textContent=(e&&e.kind==="auth")?"登录已过期，请重新登录家长账号后再提交，录音还在。":"网络不稳定，录音还在，检查网络后点重试。";
+            });
+          };
+          reader.onerror=function(){submitBtn.disabled=false;submitBtn.textContent="提交失败，点这里重试";};
+          reader.readAsDataURL(recBlob);
         };
       };
       mr.start();btn.classList.add("on");btn.textContent="⏹";

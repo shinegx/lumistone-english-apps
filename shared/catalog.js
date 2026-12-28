@@ -8,6 +8,14 @@
 // 只列已上线单元；在建单元上线后往对应书目 units 里加一行即可。
 // trial: true 的单元是免费试玩，可走独立直达链接；已购该书时账号页照常显示全部单元（含 trial）。
 window.LUMI_CATALOG = [
+  { id: "placement", name: "LumiStone 入学测试", tag: "PLACEMENT TEST", lines: ["cn-placement"], cover: "../placement/assets/mascot.png", stage: "免费 · 家长登录即可测", free: true, units: [
+    { id: "placement-grade1", name: "一年级入学测试", path: "../placement/grade1/" },
+    { id: "placement-grade2", name: "二年级入学测试", path: "../placement/grade2/" },
+    { id: "placement-grade3", name: "三年级入学测试", path: "../placement/grade3/" },
+    { id: "placement-grade4", name: "四年级入学测试", path: "../placement/grade4/" },
+    { id: "placement-grade5", name: "五年级入学测试", path: "../placement/grade5/" },
+    { id: "placement-grade6", name: "六年级入学测试", path: "../placement/grade6/" }
+  ]},
   { id: "sm2", name: "Super Minds 2 互动系列", tag: "SUPER MINDS 2", lines: ["cn-sm"], cover: "../shared/covers/sm2.jpg", stage: "小学 · 原版主线", units: [
     { id: "sm2-unit2", name: "Unit 2 · The Zoo", path: "../sm2/unit2-the-zoo/" },
     { id: "sm2-unit3", name: "Unit 3 · Where We Live", path: "../sm2/unit3-where-we-live/" },
@@ -56,6 +64,7 @@ window.LUMI_CATALOG = [
 
 // 体系线定义（展示顺序即数组顺序）
 window.LUMI_LINES = [
+  { id: "cn-placement", zh: "入学测试 · 免费测评", en: "Placement Test · Free" },
   { id: "cn-sm",     zh: "中国线 · Super Minds 主线",        en: "China · Super Minds Main Line" },
   { id: "cn-re",     zh: "中国线 · Reading Explorer 精读线",  en: "China · Reading Explorer" },
   { id: "ca-ela",    zh: "加拿大线 · ELA 读写拔高主线",       en: "Canada · ELA Reading & Writing" },

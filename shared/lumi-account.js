@@ -22,7 +22,7 @@
     return e;
   }
   var TIMEOUT_MS = 15000;
-  function callOnce(action, data, keepalive) {
+  function callOnce(action, data, keepalive, timeoutMs) {
     var body = Object.assign({ action: action }, data || {});
     var headers = { "Content-Type": "application/json" };
     // 腾讯云 HTTP 网关会改写/吞掉 Authorization 头，token 必须同时放 body。
@@ -32,7 +32,7 @@
       headers["Authorization"] = "Bearer " + token();
     }
     var ctrl = (typeof AbortController !== "undefined" && !keepalive) ? new AbortController() : null;
-    var timer = ctrl ? setTimeout(function () { ctrl.abort(); }, TIMEOUT_MS) : null;
+    var timer = ctrl ? setTimeout(function () { ctrl.abort(); }, timeoutMs || TIMEOUT_MS) : null;
     var opts = { method: "POST", headers: headers, body: JSON.stringify(body), keepalive: !!keepalive };
     if (ctrl) opts.signal = ctrl.signal;
     return fetch(API, opts)
@@ -93,6 +93,9 @@
     me: function () { return cached("me"); },
     redeem: function (code) { return call("redeem", { code: code }).then(function (j) { cache = {}; return j; }); },
     progress: function () { return cached("progress"); },
+    submitRecording: function (data) { return callOnce("submitRecording", data, false, 60000); },
+    listRecordings: function () { return call("listRecordings", {}); },
+    getRecording: function (id) { return call("getRecording", { id: id }); },
     report: function (unitId, stars, keepalive) {
       if (!token()) return Promise.resolve(null); // 未登录玩试玩不报错
       return call("report", { unitId: unitId, stars: stars }, keepalive).catch(function () { return null; });

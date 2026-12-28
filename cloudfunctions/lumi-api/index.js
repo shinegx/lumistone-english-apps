@@ -1,5 +1,5 @@
 // 腾讯云 CloudBase 云函数 lumi-api（HTTP 访问服务触发）
-// 部署前在控制台：建集合 users/entitlements/activation_codes/progress；
+// 部署前在控制台：建集合 users/entitlements/activation_codes/progress/recordings；
 // 云函数环境变量设置 LUMI_SECRET 为随机长字符串；开通 HTTP 访问服务路径 /lumi-api。
 const cloudbase = require("@cloudbase/node-sdk");
 const { createApi } = require("./core");
@@ -39,6 +39,31 @@ const adapter = {
     } else {
       await col.add({ phone, unitId, stars, updatedAt: Date.now() });
     }
+  },
+  async uploadAudio(cloudPath, buf) {
+    const r = await app.uploadFile({ cloudPath, fileContent: buf });
+    return r.fileID;
+  },
+  async addRecording(doc) {
+    try { await db.createCollection("recordings"); } catch (e) {}
+    const r = await db.collection("recordings").add(doc);
+    return r.id || r._id || "";
+  },
+  async listRecordings(phone) {
+    const col = db.collection("recordings");
+    const q = phone ? col.where({ phone }) : col;
+    const r = await q.orderBy("createdAt", "desc").limit(100).get();
+    return r.data;
+  },
+  async getRecording(id) {
+    if (!id) return null;
+    const r = await db.collection("recordings").doc(id).get();
+    return (r.data && r.data[0]) || null;
+  },
+  async getAudioUrl(fileID) {
+    const r = await app.getTempFileURL({ fileList: [{ fileID, maxAge: 3600 }] });
+    const f = r.fileList && r.fileList[0];
+    return (f && (f.tempFileURL || f.download_url)) || "";
   },
   async getProgress(phone) {
     const r = await col_get(phone);

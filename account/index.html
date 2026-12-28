@@ -124,6 +124,7 @@ input:focus{ border-color:#FFB703; box-shadow:0 0 0 3px rgba(255,201,60,.35); }
       <button class="logout" id="logoutBtn" type="button" data-i18n="logout">退出登录</button>
     </div>
     <div id="bookList"></div>
+    <div class="card hidden" id="recCard"><h2 style="font-size:18px;margin-bottom:6px;" id="recTitle">口语录音</h2><p style="color:#5a6b80;font-size:14px;line-height:1.6;" id="recDesc"></p><div id="recList"></div></div>
     <div class="card redeem">
       <h2 style="font-size:18px;margin-bottom:6px;" data-i18n="redeemTitle">激活新课程</h2>
       <p style="color:#5a6b80;font-size:14px;line-height:1.6;" data-i18n="redeemDesc">购买后老师会发激活码，输入后课程会出现在这里。</p>
@@ -304,7 +305,7 @@ input:focus{ border-color:#FFB703; box-shadow:0 0 0 3px rgba(255,201,60,.35); }
         if (me.className) whoParts.push(me.className);
         $("whoText").textContent = whoParts.length ? whoParts.join(" · ") : t("who") + me.phone;
         // me 已成功 = 登录没问题；渲染出错也绝不踢回登录页报过期
-        try { renderBooks(me.books || [], prog, me.admin === true); }
+        try { renderBooks(me.books || [], prog, me.admin === true); loadRecordings(me.admin === true); }
         catch (err) { $("bookList").innerHTML = '<div class="card"><p class="empty">' + t("network") + '</p></div>'; }
         return true;
       })
@@ -334,12 +335,46 @@ input:focus{ border-color:#FFB703; box-shadow:0 0 0 3px rgba(255,201,60,.35); }
       });
   }
 
+  function loadRecordings(isAdmin) {
+    var card = $("recCard"), list = $("recList");
+    $("recTitle").textContent = isAdmin ? "老师后台 · 学生口语录音" : "我提交的口语录音";
+    $("recDesc").textContent = isAdmin ? "全部学生入学测试口语录音，点播放即可听，老师亲自点评。" : "入学测试提交的口语录音，老师会亲自听、亲自点评。";
+    LumiAccount.listRecordings().then(function (j) {
+      var rows = j.recordings || [];
+      if (!rows.length && !isAdmin) { card.classList.add("hidden"); return; }
+      card.classList.remove("hidden");
+      if (!rows.length) { list.innerHTML = '<p class="empty">还没有学生提交录音。</p>'; return; }
+      list.innerHTML = "";
+      rows.forEach(function (r) {
+        var d = new Date(r.createdAt);
+        var when = d.getFullYear() + "-" + String(d.getMonth()+1).padStart(2,"0") + "-" + String(d.getDate()).padStart(2,"0") + " " + String(d.getHours()).padStart(2,"0") + ":" + String(d.getMinutes()).padStart(2,"0");
+        var who = [r.studentCn, r.studentEn].filter(Boolean).join(" / ") || r.phone || "";
+        var div = document.createElement("div");
+        div.style.cssText = "border-top:1px solid #FFF0D2;padding:12px 2px;";
+        div.innerHTML = '<div style="font-weight:800;color:#0B2A5B;">' + r.grade + '年级口语' + (who ? " · " + who.replace(/</g,"&lt;") : "") + '</div>' +
+          '<div style="color:#5a6b80;font-size:14px;margin:4px 0;">' + String(r.question||"").replace(/</g,"&lt;") + '</div>' +
+          '<div style="color:#8a99ad;font-size:13px;margin-bottom:8px;">' + when + (isAdmin && r.phone ? " · " + r.phone : "") + '</div>' +
+          '<button class="btn" type="button" style="margin-top:0;">▶ 播放录音</button><div class="recAudio"></div>';
+        var btn = div.querySelector("button"), box = div.querySelector(".recAudio");
+        btn.onclick = function () {
+          btn.disabled = true; btn.textContent = "加载中…";
+          LumiAccount.getRecording(r.id).then(function (g) {
+            box.innerHTML = '<audio controls autoplay style="width:100%;margin-top:10px;" src="' + g.url + '"></audio>';
+            btn.textContent = "▶ 重新播放";
+          }).catch(function () { btn.textContent = "播放失败，点这里重试"; })
+          .then(function () { btn.disabled = false; });
+        };
+        list.appendChild(div);
+      });
+    }).catch(function () { card.classList.add("hidden"); });
+  }
+
   function renderBooks(ownedIds, prog, isAdmin) {
     var list = $("bookList");
     list.innerHTML = "";
     // 只显示已购书目；未购书目不出现在课程页。
     // 超级管理员（后端 me 返回 admin:true）显示整个目录，含未来新册。
-    var owned = (window.LUMI_CATALOG || []).filter(function (b) { return isAdmin || ownedIds.indexOf(b.id) >= 0; });
+    var owned = (window.LUMI_CATALOG || []).filter(function (b) { return isAdmin || b.free === true || ownedIds.indexOf(b.id) >= 0; });
     if (!owned.length) {
       list.innerHTML = '<div class="card"><p class="empty">' + t("empty") + '</p></div>';
       return;
