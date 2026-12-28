@@ -1,0 +1,16 @@
+{
+ "l_reading": "Q1听力",
+ "l_bike": "Q2听力",
+ "l_three": "Q3听力",
+ "l_rain": "Q4听力",
+ "l_banana": "Q5听力",
+ "l_dogrun": "Q6听力",
+ "w_ship": "Q7拼读",
+ "w_frog": "Q8拼读",
+ "w_tree": "Q9拼读",
+ "w_swim": "Q10拼读",
+ "w_clap": "Q11拼读",
+ "s_bike": "Q23口语跟读",
+ "s_friend": "Q24口语跟读",
+ "s_park": "Q25口语跟读"
+}

@@ -1,0 +1,879 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>LumiStone 入学测试 · 一年级</title>
+<style>
+:root{--ink:#26324D;--coral:#FF6B6B;--teal:#2EC4B6;--yellow:#FFC93C;--purple:#7B61C9;--blue:#4EA8FF;--green:#5BCB77;--radius:22px;--shadow:0 6px 0 rgba(38,50,77,.10),0 14px 28px rgba(38,50,77,.12)}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+body{margin:0;font-family:"Baloo 2","Comic Sans MS","Chalkboard SE",system-ui,-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;color:var(--ink);background:linear-gradient(180deg,#DFF3FF,#EAF7FF 40%,#FFF6E3);min-height:100vh}
+#app{max-width:480px;margin:0 auto;padding:14px 14px 34px}
+.brand{display:flex;align-items:center;gap:10px;justify-content:center;margin:6px 0 4px}
+.brand img{width:54px;height:54px;object-fit:contain}
+.brand b{font-size:19px}.brand span{display:block;font-size:12px;color:#5a6a8a;font-weight:600}
+h1{font-size:26px;text-align:center;margin:8px 0 2px;line-height:1.25}
+.sub{text-align:center;color:#5a6a8a;font-weight:700;margin:0 0 10px}
+.card{background:#fff;border-radius:var(--radius);box-shadow:var(--shadow);padding:18px;margin:12px 0}
+.mode{display:block;width:100%;text-align:left;border:none;cursor:pointer;font-family:inherit;background:#fff;border-radius:var(--radius);box-shadow:var(--shadow);padding:18px;margin:12px 0;color:var(--ink)}
+.mode h2{margin:0 0 4px;font-size:22px}.mode p{margin:0;color:#5a6a8a;font-weight:600}
+.mode .tag{display:inline-block;background:var(--yellow);border-radius:999px;padding:2px 12px;font-weight:800;font-size:13px;margin-bottom:8px}
+.btn{border:none;cursor:pointer;font-family:inherit;font-weight:800;color:#fff;background:var(--coral);border-radius:999px;padding:14px 24px;font-size:18px;box-shadow:0 5px 0 rgba(0,0,0,.15);margin:4px}
+.btn.teal{background:var(--teal)}.btn.purple{background:var(--purple)}.btn.ghost{background:#fff;color:var(--ink);border:3px solid #e3ecfa}
+.btn:active{transform:translateY(3px);box-shadow:0 2px 0 rgba(0,0,0,.15)}
+.btn:disabled{opacity:.45}
+.spk{width:64px;height:64px;border-radius:50%;border:none;cursor:pointer;background:var(--yellow);font-size:30px;box-shadow:0 4px 0 rgba(0,0,0,.15)}
+.screen{display:none}.screen.active{display:block}
+.progress{height:14px;background:#e3ecfa;border-radius:999px;overflow:hidden;margin:10px 0}
+.progress i{display:block;height:100%;background:var(--teal);width:0;transition:width .3s}
+.sec{font-weight:800;color:var(--purple);font-size:14px;letter-spacing:.4px}
+.qen{font-size:22px;font-weight:800;margin:6px 0 2px;line-height:1.3;text-align:center}
+.qcn{color:#5a6a8a;font-weight:700;margin:0 0 10px;text-align:center}
+.display{font-size:44px;font-weight:900;text-align:center;padding:12px 6px;line-height:1.3}
+.opts{display:grid;grid-template-columns:1fr 1fr 1fr;gap:10px;margin-top:12px}
+.opt{border:3px solid #e3ecfa;background:#F7FBFF;border-radius:18px;padding:14px 4px;cursor:pointer;font-family:inherit;color:var(--ink);font-weight:800;font-size:20px;min-height:96px}
+.opt .pic{font-size:48px;display:block;line-height:1.15}
+.opt.right{border-color:var(--green);background:#E9FBEF}
+.opt.wrong{border-color:var(--coral);background:#FFF0F0;opacity:.55}
+.opt:disabled{cursor:default}
+.feedback{text-align:center;font-size:20px;font-weight:900;min-height:30px;margin:12px 0}
+.center{text-align:center}
+.chips{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin:14px 0}
+.chip{border:none;cursor:pointer;font-family:inherit;font-weight:900;font-size:24px;background:#fff;border:3px solid var(--blue);color:var(--ink);border-radius:16px;width:58px;height:58px}
+.chip:disabled{opacity:.35}
+.chip.word{width:auto;padding:0 18px;font-size:22px}
+.opts.wide{grid-template-columns:1fr}
+.opts.wide .opt{min-height:64px;font-size:22px}
+.built.words{font-size:24px;letter-spacing:0;flex-wrap:wrap}
+.built{min-height:64px;border:3px dashed #bcd6f5;border-radius:16px;display:flex;gap:8px;align-items:center;justify-content:center;padding:8px;font-size:34px;font-weight:900;letter-spacing:6px}
+.footer{text-align:center;color:#5a6a8a;font-weight:700;margin-top:22px}
+.footer img{width:64px;height:64px;object-fit:contain}
+table{width:100%;border-collapse:collapse;font-weight:700}
+td,th{padding:9px 6px;border-bottom:2px solid #eef3fb;text-align:left}
+.rec{width:84px;height:84px;border-radius:50%;border:none;cursor:pointer;background:var(--coral);color:#fff;font-size:34px;box-shadow:0 5px 0 rgba(0,0,0,.15)}
+.rec.on{background:#d63031;}
+@keyframes pulse{50%{transform:scale(1.08)}}
+.timerbar{display:flex;justify-content:space-between;align-items:center;font-weight:900;font-size:17px;background:#fff;border-radius:999px;box-shadow:var(--shadow);padding:8px 18px;margin:8px 0}
+.timerbar .t{font-variant-numeric:tabular-nums;color:var(--purple)}
+.timerbar.warn .t{color:#d63031}
+.toast{display:none;text-align:center;font-weight:900;color:#d63031;background:#FFF0F0;border:2px solid var(--coral);border-radius:14px;padding:10px;margin:8px 0}
+.note{background:#FFF6E3;border-radius:14px;padding:12px 14px;font-weight:700;color:#7a5b12;margin:10px 0}
+
+.passage{font-size:19px;line-height:1.55;font-weight:600;background:#F7FBFF;border:3px solid #e3ecfa;border-radius:16px;padding:14px;text-align:left;margin:8px 0}
+textarea.winput,input.winput{width:100%;font-family:inherit;font-size:18px;font-weight:600;color:var(--ink);border:3px solid #bcd6f5;border-radius:14px;padding:12px;margin:6px 0;resize:vertical}
+textarea.winput{min-height:64px}
+.wlabel{font-weight:900;color:var(--purple);margin:10px 0 2px}
+.keywords{background:#FFF6E3;border-radius:14px;padding:10px 14px;font-weight:800;text-align:center;margin:8px 0}
+</style></head><body>
+<div id="app">
+<div class="brand"><img src="assets/mascot.png" alt="LumiStone"><div><b>LumiStone 光石语言学苑</b><span>语言之中，遇见文化根脉</span></div></div>
+
+<!-- 首页：入口卡硬编码，脚本关闭也能看到 -->
+<section id="home" class="screen active">
+<h1>四年级入学测试</h1>
+<p class="sub">听力 · 词汇语法 · 阅读 · 写作 · 口语测评 · 共45分钟 · 五部分连贯完成 · 家长陪同完成<br>按 Super Minds 2-3 之间、偏 Super Minds 2 的过渡水平测评 · 慢慢做，不着急，你可以的</p>
+<div class="card center"><button class="btn" id="startTop" style="font-size:22px;padding:16px 34px">▶ 开始测试（45分钟）</button><p class="sub" style="margin:6px 0 0">点按钮或任意卡片，从头连贯完成五部分</p></div>
+<button class="mode" data-startall="1"><span class="tag">第一部分</span><h2>👂 听力 Listening</h2><p>听短句，回答问题（7题）</p><p style="margin-top:6px;color:#FF6B6B;font-size:13px">▶ 点任意卡片开始</p></button>
+<button class="mode" data-startall="1"><span class="tag">第二部分</span><h2>📚 词汇语法 Vocabulary & Grammar</h2><p>课文里的词和句型（7题）</p><p style="margin-top:6px;color:#FF6B6B;font-size:13px">▶ 点任意卡片开始</p></button>
+<button class="mode" data-startall="1"><span class="tag">第三部分</span><h2>📖 阅读 Reading</h2><p>读两篇小短文（7题）</p><p style="margin-top:6px;color:#FF6B6B;font-size:13px">▶ 点任意卡片开始</p></button>
+<button class="mode" data-startall="1"><span class="tag">第四部分</span><h2>✏️ 写作 Writing</h2><p>重点词连句子，再写三明治小短文（5题）</p><p style="margin-top:6px;color:#FF6B6B;font-size:13px">▶ 点任意卡片开始</p></button>
+<button class="mode" data-startall="1"><span class="tag">第五部分</span><h2>🎤 口语 Speaking</h2><p>跟读两句，再聊一个小话题（3题）</p><p style="margin-top:6px;color:#FF6B6B;font-size:13px">▶ 点任意卡片开始</p></button>
+<div class="card center"><button class="btn" id="startAll">▶ 开始测试（45分钟）</button>
+<p class="sub">五部分连贯完成，中途不出报告；全部做完后生成综合报告：亮点、不足和适合的教材建议</p></div>
+</section>
+
+<section id="quiz" class="screen">
+<div class="timerbar" id="timerBar"><span>⏱ 剩余时间</span><span class="t" id="timer">45:00</span></div>
+<div class="toast" id="timeToast"></div>
+<div class="sec" id="secName"></div>
+<div class="progress"><i id="bar"></i></div>
+<div class="card" id="qcard"></div>
+<div class="feedback" id="fb"></div>
+<div class="center"><button class="btn teal" id="nextBtn" style="display:none">下一题 ▶</button></div>
+</section>
+
+<section id="report" class="screen">
+<h1>🎉 综合成绩报告</h1>
+<div class="card" id="reportBody"></div>
+<div class="center"><button class="btn ghost" id="againBtn">↺ 重新测试</button></div>
+</section>
+
+<div class="footer"><img src="assets/mascot.png" alt=""><div>LumiStone语言学苑出品 · 语言之中，遇见文化根脉</div></div>
+</div>
+
+<script>
+"use strict";
+function shuffle(a){a=a.slice();for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1));var t=a[i];a[i]=a[j];a[j]=t;}return a;}
+/* 题库：answer为答案词本身，判分按选项值，不按位置 */
+var Q=[
+ {
+  "sec": "listen",
+  "type": "hear-qa",
+  "audio": "l_picnic",
+  "en": "What do they need for the picnic?",
+  "cn": "慢慢听，选出正确答案。听不清可以再点一次喇叭",
+  "answer": "some juice",
+  "opts": [
+   [
+    "some cheese"
+   ],
+   [
+    "some juice"
+   ],
+   [
+    "some bread"
+   ]
+  ]
+ },
+ {
+  "sec": "listen",
+  "type": "hear-qa",
+  "audio": "l_can",
+  "en": "What can the boy do?",
+  "cn": "慢慢听，选出正确答案。听不清可以再点一次喇叭",
+  "answer": "ride a bike",
+  "opts": [
+   [
+    "swim"
+   ],
+   [
+    "ride a bike"
+   ],
+   [
+    "sing"
+   ]
+  ]
+ },
+ {
+  "sec": "listen",
+  "type": "hear-qa",
+  "audio": "l_park",
+  "en": "When do they go to the park?",
+  "cn": "慢慢听，选出正确答案。听不清可以再点一次喇叭",
+  "answer": "on Saturday",
+  "opts": [
+   [
+    "on Friday"
+   ],
+   [
+    "on Sunday"
+   ],
+   [
+    "on Saturday"
+   ]
+  ]
+ },
+ {
+  "sec": "listen",
+  "type": "hear-qa",
+  "audio": "l_rain",
+  "en": "Why does the girl take an umbrella?",
+  "cn": "慢慢听，选出正确答案。听不清可以再点一次喇叭",
+  "answer": "It is raining.",
+  "opts": [
+   [
+    "It is sunny."
+   ],
+   [
+    "It is raining."
+   ],
+   [
+    "It is snowing."
+   ]
+  ]
+ },
+ {
+  "sec": "listen",
+  "type": "hear-qa",
+  "audio": "l_bus",
+  "en": "How does Anna go to school today?",
+  "cn": "慢慢听，选出正确答案。听不清可以再点一次喇叭",
+  "answer": "by bus",
+  "opts": [
+   [
+    "on foot"
+   ],
+   [
+    "by bike"
+   ],
+   [
+    "by bus"
+   ]
+  ]
+ },
+ {
+  "sec": "listen",
+  "type": "hear-qa",
+  "audio": "l_cat",
+  "en": "Where is the cat?",
+  "cn": "慢慢听，选出正确答案。听不清可以再点一次喇叭",
+  "answer": "under the chair",
+  "opts": [
+   [
+    "on the table"
+   ],
+   [
+    "under the chair"
+   ],
+   [
+    "in the box"
+   ]
+  ]
+ },
+ {
+  "sec": "listen",
+  "type": "hear-qa",
+  "audio": "l_tall",
+  "en": "Who is the tallest boy?",
+  "cn": "慢慢听，选出正确答案。听不清可以再点一次喇叭",
+  "answer": "Jack",
+  "opts": [
+   [
+    "Sam"
+   ],
+   [
+    "Tom"
+   ],
+   [
+    "Jack"
+   ]
+  ]
+ },
+ {
+  "sec": "vocab",
+  "type": "vocab",
+  "word": "We have ___ bread and cheese for the picnic.",
+  "en": "Choose the best word.",
+  "cn": "慢慢想，选出最合适的词",
+  "answer": "some",
+  "opts": [
+   [
+    "some"
+   ],
+   [
+    "any"
+   ],
+   [
+    "a"
+   ]
+  ]
+ },
+ {
+  "sec": "vocab",
+  "type": "vocab",
+  "word": "There isn't ___ milk in the fridge.",
+  "en": "Choose the best word.",
+  "cn": "慢慢想，选出最合适的词",
+  "answer": "any",
+  "opts": [
+   [
+    "some"
+   ],
+   [
+    "any"
+   ],
+   [
+    "many"
+   ]
+  ]
+ },
+ {
+  "sec": "vocab",
+  "type": "vocab",
+  "word": "I ___ ride a bike, but I can't swim.",
+  "en": "Choose the best word.",
+  "cn": "慢慢想，选出最合适的词",
+  "answer": "can",
+  "opts": [
+   [
+    "can"
+   ],
+   [
+    "am"
+   ],
+   [
+    "have"
+   ]
+  ]
+ },
+ {
+  "sec": "vocab",
+  "type": "vocab",
+  "word": "Look! The birds ___ in the tree.",
+  "en": "Choose the best word.",
+  "cn": "慢慢想，选出最合适的词",
+  "answer": "are singing",
+  "opts": [
+   [
+    "is singing"
+   ],
+   [
+    "sings"
+   ],
+   [
+    "are singing"
+   ]
+  ]
+ },
+ {
+  "sec": "vocab",
+  "type": "vocab",
+  "word": "Yesterday we ___ to the park.",
+  "en": "Choose the best word.",
+  "cn": "慢慢想，选出最合适的词",
+  "answer": "went",
+  "opts": [
+   [
+    "go"
+   ],
+   [
+    "went"
+   ],
+   [
+    "goes"
+   ]
+  ]
+ },
+ {
+  "sec": "vocab",
+  "type": "vocab",
+  "word": "Shall we ___ a picnic this Saturday?",
+  "en": "Choose the best word.",
+  "cn": "慢慢想，选出最合适的词",
+  "answer": "have",
+  "opts": [
+   [
+    "have"
+   ],
+   [
+    "has"
+   ],
+   [
+    "having"
+   ]
+  ]
+ },
+ {
+  "sec": "vocab",
+  "type": "vocab",
+  "word": "Lily is ___ than her brother.",
+  "en": "Choose the best word.",
+  "cn": "慢慢想，选出最合适的词",
+  "answer": "taller",
+  "opts": [
+   [
+    "tall"
+   ],
+   [
+    "tallest"
+   ],
+   [
+    "taller"
+   ]
+  ]
+ },
+ {
+  "sec": "read",
+  "type": "passage",
+  "passage": "Our school has a small garden. Last spring, we planted tomatoes there. Every Friday, two students water the plants. In June, we picked red tomatoes. We ate them at lunch. They were yummy!",
+  "en": "What did the students plant?",
+  "cn": "慢慢读，回答问题",
+  "answer": "tomatoes",
+  "opts": [
+   [
+    "apples"
+   ],
+   [
+    "tomatoes"
+   ],
+   [
+    "flowers"
+   ]
+  ]
+ },
+ {
+  "sec": "read",
+  "type": "passage",
+  "passage": "Our school has a small garden. Last spring, we planted tomatoes there. Every Friday, two students water the plants. In June, we picked red tomatoes. We ate them at lunch. They were yummy!",
+  "en": "When do two students water the plants?",
+  "cn": "慢慢读，回答问题",
+  "answer": "every Friday",
+  "opts": [
+   [
+    "every Monday"
+   ],
+   [
+    "every Friday"
+   ],
+   [
+    "every Sunday"
+   ]
+  ]
+ },
+ {
+  "sec": "read",
+  "type": "passage",
+  "passage": "Our school has a small garden. Last spring, we planted tomatoes there. Every Friday, two students water the plants. In June, we picked red tomatoes. We ate them at lunch. They were yummy!",
+  "en": "Where did they eat the tomatoes?",
+  "cn": "慢慢读，回答问题",
+  "answer": "at lunch",
+  "opts": [
+   [
+    "at home"
+   ],
+   [
+    "in the garden"
+   ],
+   [
+    "at lunch"
+   ]
+  ]
+ },
+ {
+  "sec": "read",
+  "type": "passage",
+  "passage": "Leo has a blue kite. On Sunday, he went to the park with his dad. The wind was strong. The kite flew high in the sky. Then the string broke. The kite fell into a tree. A kind man helped Leo. Leo was happy.",
+  "en": "What colour is Leo's kite?",
+  "cn": "慢慢读，回答问题",
+  "answer": "blue",
+  "opts": [
+   [
+    "red"
+   ],
+   [
+    "blue"
+   ],
+   [
+    "green"
+   ]
+  ]
+ },
+ {
+  "sec": "read",
+  "type": "passage",
+  "passage": "Leo has a blue kite. On Sunday, he went to the park with his dad. The wind was strong. The kite flew high in the sky. Then the string broke. The kite fell into a tree. A kind man helped Leo. Leo was happy.",
+  "en": "Who went to the park with Leo?",
+  "cn": "慢慢读，回答问题",
+  "answer": "his dad",
+  "opts": [
+   [
+    "his mum"
+   ],
+   [
+    "his dad"
+   ],
+   [
+    "his teacher"
+   ]
+  ]
+ },
+ {
+  "sec": "read",
+  "type": "passage",
+  "passage": "Leo has a blue kite. On Sunday, he went to the park with his dad. The wind was strong. The kite flew high in the sky. Then the string broke. The kite fell into a tree. A kind man helped Leo. Leo was happy.",
+  "en": "Why did the kite fall into a tree?",
+  "cn": "慢慢读，回答问题",
+  "answer": "The string broke.",
+  "opts": [
+   [
+    "The wind stopped."
+   ],
+   [
+    "Leo dropped it."
+   ],
+   [
+    "The string broke."
+   ]
+  ]
+ },
+ {
+  "sec": "read",
+  "type": "passage",
+  "passage": "Leo has a blue kite. On Sunday, he went to the park with his dad. The wind was strong. The kite flew high in the sky. Then the string broke. The kite fell into a tree. A kind man helped Leo. Leo was happy.",
+  "en": "How did Leo feel at the end?",
+  "cn": "慢慢读，回答问题",
+  "answer": "happy",
+  "opts": [
+   [
+    "sad"
+   ],
+   [
+    "angry"
+   ],
+   [
+    "happy"
+   ]
+  ]
+ },
+ {
+  "sec": "write",
+  "type": "write-sentence",
+  "cn": "用重点词写一个句子：yesterday（昨天）· park（公园）· friends（朋友）",
+  "keys": [
+   [
+    "yesterday"
+   ],
+   [
+    "park"
+   ],
+   [
+    "friend",
+    "friends"
+   ]
+  ],
+  "minWords": 4
+ },
+ {
+  "sec": "write",
+  "type": "write-sentence",
+  "cn": "用 Shall we 提一个建议：Shall we · picnic（野餐）· Saturday（周六）",
+  "keys": [
+   [
+    "shall we"
+   ],
+   [
+    "picnic"
+   ],
+   [
+    "saturday"
+   ]
+  ],
+  "minWords": 4
+ },
+ {
+  "sec": "write",
+  "type": "write-sentence",
+  "cn": "用比较级写一个句子：bigger（更大）· elephant（大象）· dog（狗）",
+  "keys": [
+   [
+    "bigger"
+   ],
+   [
+    "elephant"
+   ],
+   [
+    "dog"
+   ]
+  ],
+  "minWords": 4
+ },
+ {
+  "sec": "write",
+  "type": "write-sandwich",
+  "cn": "三明治短文：写写你最喜欢的动物。上面一层写主题，中间夹心写2句细节，下面一层写结尾。慢慢写，你可以的。",
+  "topic": "My favourite animal",
+  "keys": [
+   [
+    "animal",
+    "dog",
+    "cat",
+    "rabbit",
+    "panda",
+    "bird",
+    "fish",
+    "elephant",
+    "tiger",
+    "lion",
+    "monkey",
+    "horse",
+    "bear",
+    "duck",
+    "pig"
+   ]
+  ],
+  "fillMin": 5
+ },
+ {
+  "sec": "write",
+  "type": "write-sandwich",
+  "cn": "三明治短文：写写你的周末。上面一层写主题，中间夹心写2句你打算做的事，下面一层写结尾。",
+  "topic": "My weekend",
+  "keys": [
+   [
+    "will",
+    "going to",
+    "plan",
+    "want",
+    "play",
+    "go"
+   ]
+  ],
+  "fillMin": 5
+ },
+ {
+  "sec": "speak",
+  "type": "speak",
+  "audio": "s_yesterday",
+  "word": "Yesterday I went to the park with my friends."
+ },
+ {
+  "sec": "speak",
+  "type": "speak",
+  "audio": "s_taller",
+  "word": "My brother is taller than me."
+ },
+ {
+  "sec": "speak",
+  "type": "speak",
+  "audio": "s_topic",
+  "word": "What is your favourite food?",
+  "topic": 1
+ }
+];
+var SECNAME={listen:"👂 听力 Listening",vocab:"📚 词汇语法 Vocabulary & Grammar",read:"📖 阅读 Reading",write:"✏️ 写作 Writing",speak:"🎤 口语 Speaking"};
+var queue=[],idx=0,results={},answered=false,builtWord="",recState={};
+/* ===== 流程与计时（所有年级统一）：五部分连贯完成才出综合报告；1-3年级30分钟，4-6年级改45 ===== */
+var TEST_MINUTES=45;
+var SECORDER=["listen","vocab","read","write","speak"];
+var timerInt=null,deadline=0,timedOut=false,warned5=false,finished=false,doneIdx={};
+function secTotal(sec){return Q.filter(function(q){return q.sec===sec;}).length;}
+function secDone(sec){var n=0;queue.forEach(function(q,i){if(q.sec===sec&&doneIdx[i])n++;});return n;}
+function fmtTime(ms){var s=Math.max(0,Math.ceil(ms/1000));return Math.floor(s/60)+":"+("0"+(s%60)).slice(-2);}
+function tick(){
+  var left=deadline-Date.now();
+  document.getElementById("timer").textContent=fmtTime(left);
+  if(left<=5*60*1000&&left>0){
+    document.getElementById("timerBar").classList.add("warn");
+    if(!warned5){warned5=true;var t=document.getElementById("timeToast");t.textContent="⏰ 还剩5分钟，慢慢做，不着急，马上就完成啦！";t.style.display="block";
+      setTimeout(function(){t.style.display="none";},6000);}
+  }
+  if(left<=0){clearInterval(timerInt);timerInt=null;timedOut=true;finishTest();}
+}
+function startTimer(){
+  clearInterval(timerInt);warned5=false;timedOut=false;finished=false;
+  deadline=Date.now()+TEST_MINUTES*60*1000;
+  document.getElementById("timer").textContent=fmtTime(TEST_MINUTES*60*1000);
+  document.getElementById("timerBar").classList.remove("warn");
+  document.getElementById("timeToast").style.display="none";
+  timerInt=setInterval(tick,250);
+}
+function stopTimer(){clearInterval(timerInt);timerInt=null;}
+function nextLabel(){
+  if(idx>=queue.length-1)return "完成测试，看综合报告 🎉";
+  var nx=queue[idx+1];
+  if(nx.sec!==queue[idx].sec)return "进入下一部分："+SECNAME[nx.sec]+" ▶";
+  return "下一题 ▶";
+}
+function finishTest(){ if(finished)return; finished=true; stopTimer(); report(); }
+function transition(nextSec){
+  var prev=SECORDER[SECORDER.indexOf(nextSec)-1];
+  document.getElementById("secName").textContent="第 "+(SECORDER.indexOf(nextSec)+1)+" / 5 部分 · "+SECNAME[nextSec];
+  document.getElementById("bar").style.width=(idx/queue.length*100)+"%";
+  document.getElementById("fb").textContent="";
+  var nb=document.getElementById("nextBtn");nb.style.display="none";
+  document.getElementById("qcard").innerHTML='<div class="center" style="padding:18px 6px"><div style="font-size:52px">🎉</div>'
+    +'<p class="qen">'+SECNAME[prev]+' 完成啦！</p>'
+    +'<p class="qcn">做得好！慢慢来，你可以的。休息一下眼睛。<br>接下来是第 '+(SECORDER.indexOf(nextSec)+1)+' 部分：'+SECNAME[nextSec]+'<br>全部五部分做完后，一起看综合报告。</p>'
+    +'<button class="btn" id="contBtn">继续 ▶</button></div>';
+  document.getElementById("contBtn").onclick=function(){render();};
+}
+
+function show(id){document.querySelectorAll(".screen").forEach(function(s){s.classList.remove("active");});document.getElementById(id).classList.add("active");window.scrollTo(0,0);}
+function start(){
+  queue=Q.slice();
+  idx=0;results={};answered=false;doneIdx={};recState={};
+  show("quiz");startTimer();render();
+}
+document.getElementById("startAll").onclick=function(){start();};
+document.getElementById("startTop").onclick=function(){start();};
+Array.prototype.forEach.call(document.querySelectorAll("[data-startall]"),function(el){el.onclick=function(){start();};});
+document.getElementById("againBtn").onclick=function(){stopTimer();show("home");};
+document.getElementById("nextBtn").onclick=function(){
+  doneIdx[idx]=true;
+  var prevSec=queue[idx].sec;
+  idx++;answered=false;
+  if(idx>=queue.length){finishTest();}
+  else if(queue[idx].sec!==prevSec){transition(queue[idx].sec);}
+  else{render();}
+};
+function playAudio(id,lockEls,done){
+  var a=new Audio((window.AUDIO_DATA&&window.AUDIO_DATA[id])||("assets/audio/"+id+".mp3"));
+  lockEls.forEach(function(e){e.disabled=true;});
+  var fin=function(){lockEls.forEach(function(e){e.disabled=false;});if(done)done();};
+  a.onended=fin;a.onerror=fin;
+  a.play().catch(fin);
+}
+function mark(q,ok){
+  if(!results[q.sec])results[q.sec]={right:0,total:0};
+  results[q.sec].total++;if(ok)results[q.sec].right++;
+  answered=true;
+  document.getElementById("fb").textContent=ok?"⭐ 答对啦，做得好！慢慢来，你可以的！":"💪 没关系，慢慢来，继续加油，你可以的！";
+  document.getElementById("nextBtn").style.display="inline-block";
+  document.getElementById("nextBtn").textContent=nextLabel();
+}
+function render(){
+  var q=queue[idx],card=document.getElementById("qcard");
+  var _si=SECORDER.indexOf(q.sec),_inSec=queue.slice(0,idx+1).filter(function(x){return x.sec===q.sec;}).length;
+  document.getElementById("secName").textContent="第 "+(_si+1)+" / 5 部分 · "+SECNAME[q.sec]+" · 本部分第 "+_inSec+" / "+secTotal(q.sec)+" 题 · 总第 "+(idx+1)+" / "+queue.length+" 题";
+  document.getElementById("bar").style.width=(idx/queue.length*100)+"%";
+  document.getElementById("fb").textContent="";
+  document.getElementById("nextBtn").style.display="none";
+  card.innerHTML="";
+  var head=document.createElement("div");
+  if(q.type==="hear-pic"){head.innerHTML='<p class="qen">Listen and tap the picture.</p><p class="qcn">听一听，点出听到的图片</p><div class="center"><button class="spk" id="spk">🔊</button></div>';}
+  else if(q.type==="hear-letter"){head.innerHTML='<p class="qen">Listen. What is the first letter?</p><p class="qcn">听单词，选出第一个字母</p><div class="center"><button class="spk" id="spk">🔊</button></div>';}
+  else if(q.type==="pic-word"){head.innerHTML='<p class="qen">What is it?</p><p class="qcn">看图，选出正确的单词</p><div class="display">'+q.pic+'</div>';}
+  else if(q.type==="word-pic"){head.innerHTML='<p class="qen">Read and tap the picture.</p><p class="qcn">读单词，点出对应的图片</p><div class="display">'+q.word+'</div>';}
+  else if(q.type==="sent-pic"){head.innerHTML='<p class="qen">Read and tap the picture.</p><p class="qcn">读句子，点出对应的图片</p><div class="display" style="font-size:32px">'+q.word+'</div>';}
+  else if(q.type==="order"){head.innerHTML='<p class="qen">Put the words in order.</p><p class="qcn">点词卡，把句子排好</p><div class="display">'+q.pic+'</div><div class="built words" id="built"></div><div class="chips" id="chips"></div><div class="center"><button class="btn ghost" id="clearBtn">↺ 重排</button></div>';}
+  else if(q.type==="pic-sent"){head.innerHTML='<p class="qen">Look and choose the sentence.</p><p class="qcn">看图，选出正确的句子</p><div class="display">'+q.pic+'</div>';}
+  else if(q.type==="hear-qa"){head.innerHTML='<p class="qen">Listen and choose.</p><p class="qcn">'+q.cn+'</p><div class="center"><button class="spk" id="spk">🔊</button></div><p class="qen" style="font-size:20px">'+q.en+'</p>';}
+  else if(q.type==="vocab"){head.innerHTML='<p class="qen">'+q.en+'</p><p class="qcn">'+q.cn+'</p><div class="display" style="font-size:26px">'+q.word+'</div>';}
+  else if(q.type==="passage"){head.innerHTML='<div class="passage">'+q.passage+'</div><p class="qen" style="font-size:20px">'+q.en+'</p><p class="qcn">'+q.cn+'</p>';}
+  else if(q.type==="write-sentence"){head.innerHTML='<p class="qen">Write a sentence.</p><p class="qcn">'+q.cn+'</p><div class="keywords">重点词：'+q.keys.map(function(g){return g[0];}).join(" · ")+'</div><textarea class="winput" id="wText" placeholder="在这里写你的英文句子。慢慢写，你可以的"></textarea><div class="center"><button class="btn purple" id="checkBtn">检查 ✓</button></div>';}
+  else if(q.type==="write-sandwich"){head.innerHTML='<p class="qen">🥪 Sandwich writing</p><p class="qcn">'+q.cn+'</p><div class="display" style="font-size:26px">'+q.topic+'</div><p class="wlabel">🍞 上层 · 主题句 Topic sentence</p><textarea class="winput" id="wTop" placeholder="Write your topic sentence."></textarea><p class="wlabel">🧀 中间夹心 · 细节 Details（2-3句）</p><textarea class="winput" id="wFill" placeholder="Write 2-3 sentences with details."></textarea><p class="wlabel">🍞 下层 · 结尾句 Ending sentence</p><textarea class="winput" id="wBottom" placeholder="Write your ending sentence."></textarea><div class="center"><button class="btn purple" id="checkBtn">检查 ✓</button></div>';}
+  else if(q.type==="speak"){head.innerHTML=(q.topic?'<p class="qen">Listen and talk.</p><p class="qcn">听问题，点红色按钮慢慢说出你的想法</p>':'<p class="qen">Listen and repeat.</p><p class="qcn">先听一遍，再点红色按钮跟着说。慢慢说，你可以的</p>')+'<div class="display" style="font-size:30px">'+q.word+'</div><div class="center"><button class="spk" id="spk">🔊</button></div><div class="center" style="margin-top:14px"><button class="rec" id="recBtn">🎤</button><p class="qcn" id="recHint">点一下开始录音，再点一下停止</p><div id="recOut"></div></div>';}
+  card.appendChild(head);
+
+  if(q.opts){
+    var wrap=document.createElement("div");wrap.className="opts"+((q.type==="pic-sent"||q.type==="hear-qa"||q.type==="vocab"||q.type==="passage")?" wide":"");
+    var btns=[];
+    shuffle(q.opts).forEach(function(o){
+      var b=document.createElement("button");b.className="opt";b.dataset.val=o[0];
+      b.innerHTML=o[1]?'<span class="pic">'+o[1]+'</span>':o[0];
+      b.onclick=function(){
+        if(answered)return;
+        var ok=(o[0]===q.answer);
+        b.classList.add(ok?"right":"wrong");
+        btns.forEach(function(x){x.disabled=true;});
+        mark(q,ok);
+      };
+      btns.push(b);wrap.appendChild(b);
+    });
+    card.appendChild(wrap);
+    if(q.audio){
+      var spk=document.getElementById("spk");
+      /* 音频播放中锁定选项，播完才可答；先自动播一遍 */
+      playAudio(q.audio,btns);
+      spk.onclick=function(){if(!answered)playAudio(q.audio,btns);};
+    }
+  }
+  if(q.type==="order"){
+    var seq=[];
+    var chips=document.getElementById("chips"),built=document.getElementById("built");
+    shuffle(q.answer).forEach(function(w){
+      var c=document.createElement("button");c.className="chip word";c.textContent=w;
+      c.onclick=function(){
+        if(answered||c.disabled)return;
+        c.disabled=true;seq.push(w);built.textContent=seq.join(" ");
+        if(seq.length===q.answer.length){
+          var ok=seq.join(" ")===q.answer.join(" ");
+          built.style.borderColor=ok?"var(--green)":"var(--coral)";
+          mark(q,ok);
+        }
+      };
+      chips.appendChild(c);
+    });
+    document.getElementById("clearBtn").onclick=function(){
+      if(answered)return;seq=[];built.textContent="";built.style.borderColor="";
+      chips.querySelectorAll(".chip").forEach(function(c){c.disabled=false;});
+    };
+  }
+
+  if(q.type==="write-sentence"||q.type==="write-sandwich"){
+    var attempts=0;
+    var wordCount=function(t){var m=t.toLowerCase().match(/[a-z']+/g);return m?m.length:0;};
+    var hasKey=function(t,groups){var low=" "+t.toLowerCase()+" ";return groups.every(function(g){return g.some(function(k){return low.indexOf(k.toLowerCase())>=0;});});};
+    document.getElementById("checkBtn").onclick=function(){
+      if(answered)return;
+      attempts++;
+      var ok=false,hint="";
+      if(q.type==="write-sentence"){
+        var t=document.getElementById("wText").value;
+        ok=hasKey(t,q.keys)&&wordCount(t)>=q.minWords;
+        hint="做得好，慢慢来。检查一下：重点词都用上了吗？再改一次，你可以的。";
+      }else{
+        var top=document.getElementById("wTop").value,fill=document.getElementById("wFill").value,bot=document.getElementById("wBottom").value;
+        ok=wordCount(top)>=3&&wordCount(fill)>=q.fillMin&&wordCount(bot)>=3&&hasKey(top+" "+fill+" "+bot,q.keys);
+        hint="做得好，慢慢来。检查三明治三层都写了吗？再补一补，你可以的。";
+      }
+      if(ok||attempts>=2){
+        card.querySelectorAll("textarea").forEach(function(e){e.disabled=true;});
+        document.getElementById("checkBtn").disabled=true;
+        mark(q,ok);
+      }else{
+        document.getElementById("fb").textContent="💪 "+hint;
+      }
+    };
+  }
+  if(q.type==="speak"){
+    var spk2=document.getElementById("spk");
+    spk2.onclick=function(){playAudio(q.audio,[]);};
+    setupRec(q);
+    /* 口语不计分：录完（或跳过）点下一题 */
+    document.getElementById("nextBtn").style.display="inline-block";
+    document.getElementById("nextBtn").textContent=nextLabel();
+  }
+}
+function setupRec(q){
+  var btn=document.getElementById("recBtn"),hint=document.getElementById("recHint"),out=document.getElementById("recOut");
+  var mr=null,chunks=[];
+  btn.onclick=function(){
+    if(mr&&mr.state==="recording"){mr.stop();return;}
+    if(!navigator.mediaDevices||!window.MediaRecorder){
+      hint.textContent="这个浏览器不支持录音，请换Chrome或Safari再试。";return;
+    }
+    navigator.mediaDevices.getUserMedia({audio:true}).then(function(stream){
+      chunks=[];mr=new MediaRecorder(stream);
+      mr.ondataavailable=function(e){chunks.push(e.data);};
+      mr.onstop=function(){
+        stream.getTracks().forEach(function(t){t.stop();});
+        btn.classList.remove("on");btn.textContent="🎤";
+        var url=URL.createObjectURL(new Blob(chunks,{type:mr.mimeType||"audio/webm"}));
+        recState[q.audio]=url;
+        out.innerHTML='<p class="qcn">录好啦，听听自己说的：</p><audio controls src="'+url+'" style="width:100%"></audio><div class="note">正式版点「提交给老师」后，录音会发到老师后台，老师亲自听、亲自点评。样品版先在本机回放。</div><button class="btn purple" id="submitRec">提交给老师</button>';
+        hint.textContent="可以重录，再点一次红色按钮即可";
+        document.getElementById("submitRec").onclick=function(){
+          this.disabled=true;this.textContent="已记录 ✓（样品版未真提交）";
+        };
+      };
+      mr.start();btn.classList.add("on");btn.textContent="⏹";
+      hint.textContent="正在录音……说完再点一下停止";
+    }).catch(function(){
+      hint.textContent="没有拿到麦克风权限，请在浏览器设置里允许麦克风，或先跳过这一题。";
+    });
+  };
+}
+function pct(sec){var r=results[sec];return r&&r.total?Math.round(r.right/r.total*100):null;}
+function report(){
+  show("report");
+  var secs=["listen","vocab","read","write"];
+  var names={listen:"听力",vocab:"词汇语法",read:"阅读",write:"写作"};
+  var rows="",totR=0,totT=0;
+  secs.forEach(function(s){
+    var r=results[s]||{right:0,total:0};totR+=r.right;totT+=r.total;
+    var unfin=secDone(s)<secTotal(s);
+    rows+="<tr><td>"+names[s]+(unfin?"（未完成 "+secDone(s)+"/"+secTotal(s)+"）":"")+"</td><td>"+r.right+" / "+r.total+"</td><td>"+(r.total?"⭐".repeat(Math.max(1,Math.round(pct(s)/34))):"—")+"</td></tr>";
+  });
+  var speakDone=secDone("speak"),speakTotal=secTotal("speak");
+  var unfinSecs=SECORDER.filter(function(s){return secDone(s)<secTotal(s);});
+  var timeoutNote=timedOut?("<div class='note'>⏰ 时间到啦，已自动交卷。下面按已答部分计分"+(unfinSecs.length?"，未完成部分："+unfinSecs.map(function(s){return SECNAME[s]+"（已答 "+secDone(s)+"/"+secTotal(s)+" 题）";}).join("、"):"")+"。没做完没关系，老师会结合已完成的部分一起看。</div>"):"";
+  var overall=totT?Math.round(totR/totT*100):0;
+  /* 先夸赞：找最强项具体夸 */
+  var best=secs.filter(function(s){return pct(s)!==null;}).sort(function(a,b){return pct(b)-pct(a);})[0];
+  var praiseMap={"listen": "听力很棒，短句里的关键信息都能听准，耳朵很灵，做得好", "vocab": "课文词句记得牢，some、any、can、Shall we 在句子里都用得对，基本功扎实", "read": "阅读很稳，小短文的细节找得准，读得很认真", "write": "写作有进步，能用重点词连成句子，三明治短文结构完整，这是很好的习惯"};
+  /* 再说不足：低于70%的项，最多3个，配证据 */
+  var gaps=secs.filter(function(s){return s!==best&&pct(s)!==null&&pct(s)<70;}).slice(0,3);
+  var gapMap={listen:"听力慢慢练就会好：这次听力 "+(results.listen?results.listen.right+"/"+results.listen.total:"")+"，多听课文短句，抓关键词，慢慢来",vocab:"词汇语法再练一练：这次 "+(results.vocab?results.vocab.right+"/"+results.vocab.total:"")+"，把课文句型在句子里多读几遍就会顺",read:"阅读慢慢加量：这次阅读 "+(results.read?results.read.right+"/"+results.read.total:"")+"，先在短文里找到答案句，再选，不着急",write:"写作慢慢练：这次写作 "+(results.write?results.write.right+"/"+results.write.total:"")+"，先把重点词连成完整句子，再用三明治写短文"};
+  /* 最后建议：只从体系内出 */
+  var rec,recWhy;
+  if(overall>=92&&(pct("read")===null||pct("read")>=80)){
+    rec="Super Minds 3 后半程起步，衔接 Super Minds 4";
+    recWhy="本次按 Super Minds 2-3 之间、偏 Super Minds 2 的过渡水平测评，孩子答得非常稳，说明上一册已经掌握好，可以加快进度往 Super Minds 4 走。";
+  }else if(overall>=85){
+    rec="Super Minds 3 主线";
+    recWhy="本次按 Super Minds 2-3 之间、偏 Super Minds 2 的过渡水平测评，孩子达标了，说明可以顺利进 Super Minds 3：短篇阅读、核心句型在句子里练，写作从连句到三明治短文一步步来。";
+  }else{
+    rec="先在 Super Minds 2 把基本功夯实，再进 Super Minds 3";
+    recWhy="本次按 Super Minds 2-3 之间、偏 Super Minds 2 的过渡水平测评。先在这一册把核心词汇和句型练扎实、建立信心，适应后再进阶 Super Minds 3 会更稳、学得更顺。慢慢来，孩子可以的。";
+  }
+  if(timedOut&&unfinSecs.length)recWhy+="（本次未在45分钟内做完，教材建议先按已答部分初步判断，最终以30分钟免费诊断为准。）";
+  var html=timeoutNote+"<p class='center' style='font-size:20px;font-weight:900'>总分 "+totR+" / "+totT+"（"+overall+"%）</p>"
+    +"<table><tr><th>项目</th><th>答对</th><th>表现</th></tr>"+rows
+    +"<tr><td>口语</td><td colspan='2'>"+(speakDone>=speakTotal?"录音已完成，老师人工点评":"未完成（已做 "+speakDone+"/"+speakTotal+" 题），老师人工点评已录部分")+"</td></tr></table>"
+    +"<h3>🌟 孩子的亮点</h3><p>"+(best?praiseMap[best]:"孩子愿意开口、愿意尝试，这就是最好的开始")+"。</p>"
+    +"<h3>🎯 还可以更好的地方</h3>"+(gaps.length?"<ul>"+gaps.map(function(s){return "<li>"+gapMap[s]+"。</li>";}).join("")+"</ul>":"<p>四项都比较均衡，下一步是把强项拉得更强、开始接触更长的句子。</p>")
+    +"<h3>📚 建议教材</h3><p><b>"+rec+"</b></p><p>"+recWhy+"</p>"
+    +"<p>用 LumiStone 教学训练体系夯实基本功，真正掌握英语。想听老师结合口语录音详细解读，预约 <b>30分钟免费诊断</b>，我们一起把路线定下来。</p>";
+  document.getElementById("reportBody").innerHTML=html;
+}
+</script>
+</body></html>

@@ -1,0 +1,42 @@
+{
+ "l_train": [
+  "When does the train leave? It will leave at half past nine.",
+  0.85
+ ],
+ "l_shopping": [
+  "How much is this notebook? It was ten pounds. Today it is six pounds.",
+  0.85
+ ],
+ "l_club": [
+  "Is the art club on Tuesday? No. It meets on Thursday afternoon.",
+  0.85
+ ],
+ "l_health": [
+  "You have a cold. Drink more water and rest at home.",
+  0.85
+ ],
+ "l_weather": [
+  "It will rain on Saturday. Sunday will be sunny and warm.",
+  0.85
+ ],
+ "l_lost": [
+  "I lost my bag. It is green with a white star on it.",
+  0.85
+ ],
+ "l_announce": [
+  "The school concert is on Friday. Many parents are coming, so it will be in the sports hall, not the music room.",
+  0.85
+ ],
+ "s_visited": [
+  "I have visited the Science Museum twice.",
+  0.85
+ ],
+ "s_should": [
+  "You should drink more water and exercise every day.",
+  0.85
+ ],
+ "s_topic": [
+  "What can we do to keep our school clean?",
+  0.85
+ ]
+}

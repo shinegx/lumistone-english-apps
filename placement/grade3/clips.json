@@ -1,0 +1,58 @@
+{
+ "l_zoo": [
+  "Yesterday, Tom went to the zoo.",
+  0.9
+ ],
+ "l_sunny": [
+  "It was sunny, so we played outside.",
+  0.9
+ ],
+ "l_dress": [
+  "She bought a new dress.",
+  0.9
+ ],
+ "l_baby": [
+  "The baby is sleeping.",
+  0.9
+ ],
+ "l_swimfast": [
+  "He can swim very fast.",
+  0.9
+ ],
+ "l_lunch": [
+  "They are having lunch now.",
+  0.9
+ ],
+ "w_cake": [
+  "A cake.",
+  0.95
+ ],
+ "w_night": [
+  "Night.",
+  0.95
+ ],
+ "w_boat": [
+  "Boat.",
+  0.95
+ ],
+ "w_rain": [
+  "Rain.",
+  0.95
+ ],
+ "w_book": [
+  "Book.",
+  0.95
+ ],
+ "s_park": [
+  "Yesterday I went to the park.",
+  0.9
+ ],
+ "s_subject": [
+  "My favourite subject is English.",
+  0.9
+ ],
+ "s_swim": [
+  "I can swim very fast.",
+  0.9
+ ]
+}

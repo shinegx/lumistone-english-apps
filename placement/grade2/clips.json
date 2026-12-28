@@ -1,0 +1,58 @@
+{
+ "l_reading": [
+  "The girl is reading a book.",
+  0.9
+ ],
+ "l_bike": [
+  "He is riding a bike.",
+  0.9
+ ],
+ "l_three": [
+  "There are three apples on the table.",
+  0.9
+ ],
+ "l_rain": [
+  "It is raining today.",
+  0.9
+ ],
+ "l_banana": [
+  "She is eating a banana.",
+  0.9
+ ],
+ "l_dogrun": [
+  "The dog is running fast.",
+  0.9
+ ],
+ "w_ship": [
+  "Ship.",
+  0.95
+ ],
+ "w_frog": [
+  "Frog.",
+  0.95
+ ],
+ "w_tree": [
+  "Tree.",
+  0.95
+ ],
+ "w_swim": [
+  "Swim.",
+  0.95
+ ],
+ "w_clap": [
+  "Clap.",
+  0.95
+ ],
+ "s_bike": [
+  "I can ride a bike.",
+  0.9
+ ],
+ "s_friend": [
+  "She is my friend.",
+  0.9
+ ],
+ "s_park": [
+  "We play in the park.",
+  0.9
+ ]
+}

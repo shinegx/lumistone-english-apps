@@ -1,0 +1,12 @@
+{
+ "l_train": "Q1听力",
+ "l_shopping": "Q2听力",
+ "l_club": "Q3听力",
+ "l_health": "Q4听力",
+ "l_weather": "Q5听力",
+ "l_lost": "Q6听力",
+ "l_announce": "Q7听力",
+ "s_visited": "Q27口语跟读",
+ "s_should": "Q28口语跟读",
+ "s_topic": "Q29口语话题"
+}
