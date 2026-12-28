@@ -8,7 +8,7 @@
 // 只列已上线单元；在建单元上线后往对应书目 units 里加一行即可。
 // trial: true 的单元是免费试玩，可走独立直达链接；已购该书时账号页照常显示全部单元（含 trial）。
 window.LUMI_CATALOG = [
-  { id: "placement", name: "LumiStone 入学测试", tag: "PLACEMENT TEST", lines: ["cn-placement"], cover: "../placement/assets/mascot.png", stage: "敬请期待 · 联系老师开通", free: true, units: [
+  { id: "placement", name: "LumiStone 入学测试", tag: "PLACEMENT TEST", lines: ["cn-placement"], cover: "../placement/assets/mascot.png", stage: "输入激活码开通 · 联系老师开通", free: true, units: [
     { id: "placement-home", name: "入学测试主页", path: "../placement/" }
   ]},
   { id: "sm2", name: "Super Minds 2 互动系列", tag: "SUPER MINDS 2", lines: ["cn-sm"], cover: "../shared/covers/sm2.jpg", stage: "小学 · 原版主线", units: [

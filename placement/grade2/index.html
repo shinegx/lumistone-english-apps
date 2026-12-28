@@ -64,7 +64,7 @@ td,th{padding:9px 6px;border-bottom:2px solid #eef3fb;text-align:left}
   function unlock() { var st = document.getElementById("lumiLockStyle"); if (st) st.remove(); }
   function retryBox() {
     unlock();
-    document.body.innerHTML = '<div style="max-width:420px;margin:80px auto;padding:24px;text-align:center;font-family:sans-serif;color:#12315E"><h2>\uD83D\uDD12 入学测试敬请期待</h2><p>网络不稳定，无法确认开通状态。请检查网络后重试，或联系老师开通。</p><button onclick="location.reload()" style="padding:12px 28px;border:none;border-radius:999px;background:#FF6B6B;color:#fff;font-weight:800;font-size:16px">重试</button> <button onclick="location.replace(\'../\')" style="padding:12px 28px;border:3px solid #e3ecfa;border-radius:999px;background:#fff;font-weight:800;font-size:16px">回主页</button></div>';
+    document.body.innerHTML = '<div style="max-width:420px;margin:80px auto;padding:24px;text-align:center;font-family:sans-serif;color:#12315E"><h2>\uD83D\uDD12 入学测试 · 输入激活码开通</h2><p>网络不稳定，无法确认开通状态。请检查网络后重试，或联系老师开通。</p><button onclick="location.reload()" style="padding:12px 28px;border:none;border-radius:999px;background:#FF6B6B;color:#fff;font-weight:800;font-size:16px">重试</button> <button onclick="location.replace(\'../\')" style="padding:12px 28px;border:3px solid #e3ecfa;border-radius:999px;background:#fff;font-weight:800;font-size:16px">回主页</button></div>';
   }
   if (!window.LumiAccount || !LumiAccount.isLoggedIn()) { back(); return; }
   if ((LumiAccount.placementGradesCached() || []).indexOf(2) >= 0) { unlock(); return; }
