@@ -794,14 +794,14 @@ function report(){
   /* 最后建议：只从体系内出 */
   var rec,recWhy;
   if(overall>=85&&(pct("read")===null||pct("read")>=80)){
-    rec="Super Minds 3 主线 + KET 方向预备";
-    recWhy="基础已经超过三年级平均水平，可以在 Super Minds 3 的同时开始往 KET 方向储备词汇和题型。";
+    rec="Super Minds 2 后半程，衔接 Super Minds 3";
+    recWhy="基础已经超过三年级平均水平，Super Minds 2 前半程已经掌握好，可以进后半程并往 Super Minds 3 衔接，短篇阅读和核心语法一起往上走。";
   }else if(overall<55){
-    rec="Super Minds 2 补基础，再进 Super Minds 3";
-    recWhy="先把二年级的核心词汇、基础句型和过去时补牢，再进 Super Minds 3 会顺很多，不容易越学越吃力。";
+    rec="Super Minds 1 收尾补基础，再进 Super Minds 2";
+    recWhy="先把 Super Minds 1 的核心词汇、基础句型和拼读补牢、建立信心，再进 Super Minds 2 会顺很多，不容易越学越吃力。慢慢来，孩子可以的。";
   }else{
-    rec="Super Minds 3 主线";
-    recWhy="正适合三年级的孩子：短篇阅读、核心语法在句子里练，听说读写一起往上走。";
+    rec="Super Minds 2 前6个单元主线";
+    recWhy="正适合三年级的孩子：Super Minds 2 前6个单元带核心词汇和基础句型，短篇阅读、听说读写一起往上走。";
   }
   if(timedOut&&unfinSecs.length)recWhy+="（本次未在30分钟内做完，教材建议先按已答部分初步判断，最终以30分钟免费诊断为准。）";
   var html=timeoutNote+"<p class='center' style='font-size:20px;font-weight:900'>总分 "+totR+" / "+totT+"（"+overall+"%）</p>"
