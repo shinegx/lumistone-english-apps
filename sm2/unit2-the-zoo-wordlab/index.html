@@ -602,7 +602,7 @@ let curAudio=null, curBtn=null, curHighlightClear=null;
 function stopAudio(){ if(curAudio){ try{curAudio.pause();}catch(e){} curAudio=null; } if(curBtn){curBtn.classList.remove("playing"); curBtn=null;} if(curHighlightClear){curHighlightClear(); curHighlightClear=null;} }
 function play(id, btn, done, opts){
   stopAudio();
-  let a; try{ a=new Audio("../unit2-the-zoo/assets/audio/"+id+".mp3"); }catch(e){ if(done) done(); return null; }
+  let a; try{ a=new Audio(((opts&&opts.dir)||"../unit2-the-zoo/assets/audio/")+id+".mp3"); }catch(e){ if(done) done(); return null; }
   // Slow playback must not distort pronunciation: keep pitch, only stretch time.
   a.preservesPitch=true; a.mozPreservesPitch=true; a.webkitPreservesPitch=true;
   a.playbackRate=(opts&&opts.rate)||1;
@@ -622,6 +622,8 @@ function playSeq(ids, done){
 }
 // capture phase: speaker taps must never bubble into option/card handlers
 document.addEventListener("click", e=>{
+  const sp=e.target.closest(".syl-part[data-syl-word]");
+  if(sp){ e.stopPropagation(); playSyl(sp.dataset.sylWord, +sp.dataset.sylI, sp.closest(".vocab-detail")||document); return; }
   const sw=e.target.closest("[data-slow-word]");
   if(sw){ e.stopPropagation(); const id=sw.dataset.slowWord;
     playSlowWord(id, "w_"+id, sw.closest(".vocab-detail")||document, sw.classList.contains("spk")?sw:null); return; }
@@ -744,7 +746,7 @@ function wordOf(id){
 
 const SYL={zebra:["ze","bra"],monkey:["mon","key"],hippo:["hip","po"],parrot:["par","rot"],snake:["sn","ake"],bear:["b","ear"],tiger:["ti","ger"],crocodile:["croc","o","dile"],polar_bear:["po","lar","bear"],elephant:["el","e","phant"],lion:["li","on"],giraffe:["gi","raffe"],penguin:["pen","guin"],kangaroo:["kan","ga","roo"],panda:["pan","da"],zoo:["z","oo"],grassland:["grass","land"],jungle:["jun","gle"],ocean:["o","cean"],river:["riv","er"],snow:["sn","ow"],pie:["p","ie"],tie:["t","ie"],fries:["fr","ies"],fly:["fl","y"],sky:["sk","y"],cry:["cr","y"],my:["m","y"],dry:["dr","y"],try:["tr","y"]};
 const SYL_COLORS=["#F59E0B","#0EA5E9","#22C55E","#EC4899","#7B61C9"];
-function sylHtml(id){const parts=SYL[id]||[wordOf(id)];return `<span class="syl-word" data-slow-word="${id}" title="Tap to listen slowly 点单词慢读">${parts.map((x,i)=>`<span class="syl-part" data-i="${i}" style="--c:${SYL_COLORS[i%5]};color:${SYL_COLORS[i%5]}">${x}</span>`).join('<span class="syl-dot">·</span>')}</span>`;}
+function sylHtml(id){const parts=SYL[id]||[wordOf(id)];return `<span class="syl-word" data-slow-word="${id}" title="Tap to listen slowly 点单词慢读">${parts.map((x,i)=>`<span class="syl-part" data-i="${i}" data-syl-word="${id}" data-syl-i="${i}" title="Tap to hear this part 点音节块听发音" style="--c:${SYL_COLORS[i%5]};color:${SYL_COLORS[i%5]}">${x}</span>`).join('<span class="syl-dot">·</span>')}</span>`;}
 /* Tap a word: slow read (0.75x, pitch preserved so pronunciation stays true)
    with syllable chunks lighting up in turn, timed by audio progress. Local only, no requests. */
 function playSlowWord(wordId, audioId, scope, btn){
@@ -773,6 +775,17 @@ function playSlowWord(wordId, audioId, scope, btn){
     };
     au.addEventListener("playing", ()=>{ cancelAnimationFrame(raf); raf=requestAnimationFrame(tick); });
   }});
+  curHighlightClear=clear;
+  return a;
+}
+/* Tap one syllable chunk: play only that chunk's own clip + light that chunk. */
+function playSyl(wordId, i, scope){
+  const root=(scope&&scope.querySelector)?scope:document;
+  const wordEl=root.querySelector(`.syl-word[data-slow-word="${wordId}"]`)||document.querySelector(`.syl-word[data-slow-word="${wordId}"]`);
+  const parts=wordEl?[...wordEl.querySelectorAll(".syl-part")]:[];
+  const clear=()=>{ if(wordEl){ wordEl.classList.remove("reading"); parts.forEach(el=>el.classList.remove("reading")); } };
+  const a=play(`syl_${wordId}_${i}`, null, null, {dir:"assets/audio/"});
+  if(wordEl){ wordEl.classList.add("reading"); parts.forEach((el,j)=>el.classList.toggle("reading", j===i)); }
   curHighlightClear=clear;
   return a;
 }
@@ -837,7 +850,7 @@ function renderVocabExplore(){
       $("#vocabDetail").innerHTML=`
         <div class="vocab-detail pop">
           <div class="d-icon">${iconOf(v.icon)}</div>
-          <div class="d-word">${sylHtml(v.id)}${spkBtn(v.wAudio,false,v.id)}</div><div style="font-weight:800;color:#6B7A99">点单词慢读，跟着变色的音节读</div>
+          <div class="d-word">${sylHtml(v.id)}${spkBtn(v.wAudio,false,v.id)}</div><div style="font-weight:800;color:#6B7A99">点音节块听一块 · 点整词慢读跟读</div>
           <div class="d-cn">${v.cn}${v.pat?` · <span class="pat-chip">${v.pat}</span>`:""}</div>
           <div class="d-ex"><span>${v.ex}</span>${spkBtn(v.xAudio,true)}</div>
         </div>`;
@@ -879,11 +892,11 @@ function renderWordStep(step){
     let pos=0; const parts=SYL[r.target]||[v.word];
     $("#gameBody").innerHTML=head+`<div class="vocab-detail"><div class="d-icon">${iconOf(v.icon)}</div>
       <div>${sylHtml(r.target)} ${spkBtn(r.audio,false,r.target)}</div><div class="d-cn">${v.cn}</div>
-      <p style="font-weight:800;color:#6B7A99;margin:10px 0">先听，再按顺序点音节块读出来</p>
+      <p style="font-weight:800;color:#6B7A99;margin:10px 0">先听整词，再按顺序点音节块，一块一块读</p>
       <div class="chunk-pool">${parts.map((x,i)=>`<button class="chunk-btn" data-i="${i}" style="color:${SYL_COLORS[i%5]}">${x}</button>`).join("")}</div></div>`;
     setTimeout(()=>playSlowWord(r.target,r.audio,$("#gameBody")),400);
     document.querySelectorAll(".chunk-btn").forEach(b=>b.addEventListener("click",()=>{
-      if(+b.dataset.i===pos){b.classList.add("used");pos++;playSlowWord(r.target,r.audio,$("#gameBody"));
+      if(+b.dataset.i===pos){const ci=pos;b.classList.add("used");pos++;playSyl(r.target,ci,$("#gameBody"));
         if(pos>=parts.length){setFeedback("读得好！","good");showNext(()=>wlNext(0));}}
       else{b.classList.add("shake");setTimeout(()=>b.classList.remove("shake"),500);wlWrong("按顺序点音节块");}
     }));

@@ -1,0 +1,386 @@
+{
+ "syl_zebra_0": {
+  "word": "zebra",
+  "chunk": "ze",
+  "ipa": "ziː",
+  "duration": 0.83
+ },
+ "syl_zebra_1": {
+  "word": "zebra",
+  "chunk": "bra",
+  "ipa": "bɹə",
+  "duration": 0.66
+ },
+ "syl_monkey_0": {
+  "word": "monkey",
+  "chunk": "mon",
+  "ipa": "mʌŋ",
+  "duration": 0.81
+ },
+ "syl_monkey_1": {
+  "word": "monkey",
+  "chunk": "key",
+  "ipa": "kiː",
+  "duration": 0.79
+ },
+ "syl_hippo_0": {
+  "word": "hippo",
+  "chunk": "hip",
+  "ipa": "hɪp",
+  "duration": 0.7
+ },
+ "syl_hippo_1": {
+  "word": "hippo",
+  "chunk": "po",
+  "ipa": "poʊ",
+  "duration": 0.81
+ },
+ "syl_parrot_0": {
+  "word": "parrot",
+  "chunk": "par",
+  "ipa": "pæɹ",
+  "duration": 0.73
+ },
+ "syl_parrot_1": {
+  "word": "parrot",
+  "chunk": "rot",
+  "ipa": "ət",
+  "duration": 0.56
+ },
+ "syl_snake_0": {
+  "word": "snake",
+  "chunk": "sn",
+  "ipa": "sn",
+  "duration": 0.53
+ },
+ "syl_snake_1": {
+  "word": "snake",
+  "chunk": "ake",
+  "ipa": "eɪk",
+  "duration": 0.68
+ },
+ "syl_bear_0": {
+  "word": "bear",
+  "chunk": "b",
+  "ipa": "b",
+  "duration": 0.33
+ },
+ "syl_bear_1": {
+  "word": "bear",
+  "chunk": "ear",
+  "ipa": "ɛɹ",
+  "duration": 0.7
+ },
+ "syl_tiger_0": {
+  "word": "tiger",
+  "chunk": "ti",
+  "ipa": "taɪ",
+  "duration": 0.83
+ },
+ "syl_tiger_1": {
+  "word": "tiger",
+  "chunk": "ger",
+  "ipa": "ɡɚ",
+  "duration": 0.62
+ },
+ "syl_crocodile_0": {
+  "word": "crocodile",
+  "chunk": "croc",
+  "ipa": "kɹɑk",
+  "duration": 0.85
+ },
+ "syl_crocodile_1": {
+  "word": "crocodile",
+  "chunk": "o",
+  "ipa": "ə",
+  "duration": 0.43
+ },
+ "syl_crocodile_2": {
+  "word": "crocodile",
+  "chunk": "dile",
+  "ipa": "daɪl",
+  "duration": 0.9
+ },
+ "syl_polar_bear_0": {
+  "word": "polar_bear",
+  "chunk": "po",
+  "ipa": "poʊ",
+  "duration": 0.81
+ },
+ "syl_polar_bear_1": {
+  "word": "polar_bear",
+  "chunk": "lar",
+  "ipa": "lɚ",
+  "duration": 0.66
+ },
+ "syl_polar_bear_2": {
+  "word": "polar_bear",
+  "chunk": "bear",
+  "ipa": "bɛɹ",
+  "duration": 0.7
+ },
+ "syl_elephant_0": {
+  "word": "elephant",
+  "chunk": "el",
+  "ipa": "ɛl",
+  "duration": 0.58
+ },
+ "syl_elephant_1": {
+  "word": "elephant",
+  "chunk": "e",
+  "ipa": "ə",
+  "duration": 0.43
+ },
+ "syl_elephant_2": {
+  "word": "elephant",
+  "chunk": "phant",
+  "ipa": "fənt",
+  "duration": 0.83
+ },
+ "syl_lion_0": {
+  "word": "lion",
+  "chunk": "li",
+  "ipa": "laɪ",
+  "duration": 0.85
+ },
+ "syl_lion_1": {
+  "word": "lion",
+  "chunk": "on",
+  "ipa": "ən",
+  "duration": 0.64
+ },
+ "syl_giraffe_0": {
+  "word": "giraffe",
+  "chunk": "gi",
+  "ipa": "dʒə",
+  "duration": 0.68
+ },
+ "syl_giraffe_1": {
+  "word": "giraffe",
+  "chunk": "raffe",
+  "ipa": "ɹæf",
+  "duration": 0.62
+ },
+ "syl_penguin_0": {
+  "word": "penguin",
+  "chunk": "pen",
+  "ipa": "pɛŋ",
+  "duration": 0.85
+ },
+ "syl_penguin_1": {
+  "word": "penguin",
+  "chunk": "guin",
+  "ipa": "ɡwɪn",
+  "duration": 0.88
+ },
+ "syl_kangaroo_0": {
+  "word": "kangaroo",
+  "chunk": "kan",
+  "ipa": "kæŋ",
+  "duration": 0.83
+ },
+ "syl_kangaroo_1": {
+  "word": "kangaroo",
+  "chunk": "ga",
+  "ipa": "ɡə",
+  "duration": 0.62
+ },
+ "syl_kangaroo_2": {
+  "word": "kangaroo",
+  "chunk": "roo",
+  "ipa": "ɹuː",
+  "duration": 0.73
+ },
+ "syl_panda_0": {
+  "word": "panda",
+  "chunk": "pan",
+  "ipa": "pæn",
+  "duration": 0.79
+ },
+ "syl_panda_1": {
+  "word": "panda",
+  "chunk": "da",
+  "ipa": "də",
+  "duration": 0.62
+ },
+ "syl_zoo_0": {
+  "word": "zoo",
+  "chunk": "z",
+  "ipa": "z",
+  "duration": 0.47
+ },
+ "syl_zoo_1": {
+  "word": "zoo",
+  "chunk": "oo",
+  "ipa": "uː",
+  "duration": 0.7
+ },
+ "syl_grassland_0": {
+  "word": "grassland",
+  "chunk": "grass",
+  "ipa": "ɡɹæs",
+  "duration": 0.85
+ },
+ "syl_grassland_1": {
+  "word": "grassland",
+  "chunk": "land",
+  "ipa": "lænd",
+  "duration": 0.83
+ },
+ "syl_jungle_0": {
+  "word": "jungle",
+  "chunk": "jun",
+  "ipa": "dʒʌŋ",
+  "duration": 0.9
+ },
+ "syl_jungle_1": {
+  "word": "jungle",
+  "chunk": "gle",
+  "ipa": "ɡəl",
+  "duration": 0.68
+ },
+ "syl_ocean_0": {
+  "word": "ocean",
+  "chunk": "o",
+  "ipa": "oʊ",
+  "duration": 0.7
+ },
+ "syl_ocean_1": {
+  "word": "ocean",
+  "chunk": "cean",
+  "ipa": "ʃən",
+  "duration": 0.88
+ },
+ "syl_river_0": {
+  "word": "river",
+  "chunk": "riv",
+  "ipa": "ɹɪv",
+  "duration": 0.7
+ },
+ "syl_river_1": {
+  "word": "river",
+  "chunk": "er",
+  "ipa": "ɚ",
+  "duration": 0.49
+ },
+ "syl_snow_0": {
+  "word": "snow",
+  "chunk": "sn",
+  "ipa": "sn",
+  "duration": 0.53
+ },
+ "syl_snow_1": {
+  "word": "snow",
+  "chunk": "ow",
+  "ipa": "oʊ",
+  "duration": 0.7
+ },
+ "syl_pie_0": {
+  "word": "pie",
+  "chunk": "p",
+  "ipa": "p",
+  "duration": 0.36
+ },
+ "syl_pie_1": {
+  "word": "pie",
+  "chunk": "ie",
+  "ipa": "aɪ",
+  "duration": 0.66
+ },
+ "syl_tie_0": {
+  "word": "tie",
+  "chunk": "t",
+  "ipa": "t",
+  "duration": 0.33
+ },
+ "syl_tie_1": {
+  "word": "tie",
+  "chunk": "ie",
+  "ipa": "aɪ",
+  "duration": 0.66
+ },
+ "syl_fries_0": {
+  "word": "fries",
+  "chunk": "fr",
+  "ipa": "fɹ",
+  "duration": 0.47
+ },
+ "syl_fries_1": {
+  "word": "fries",
+  "chunk": "ies",
+  "ipa": "aɪz",
+  "duration": 0.83
+ },
+ "syl_fly_0": {
+  "word": "fly",
+  "chunk": "fl",
+  "ipa": "fl",
+  "duration": 0.56
+ },
+ "syl_fly_1": {
+  "word": "fly",
+  "chunk": "y",
+  "ipa": "aɪ",
+  "duration": 0.66
+ },
+ "syl_sky_0": {
+  "word": "sky",
+  "chunk": "sk",
+  "ipa": "sk",
+  "duration": 0.47
+ },
+ "syl_sky_1": {
+  "word": "sky",
+  "chunk": "y",
+  "ipa": "aɪ",
+  "duration": 0.66
+ },
+ "syl_cry_0": {
+  "word": "cry",
+  "chunk": "cr",
+  "ipa": "kɹ",
+  "duration": 0.53
+ },
+ "syl_cry_1": {
+  "word": "cry",
+  "chunk": "y",
+  "ipa": "aɪ",
+  "duration": 0.66
+ },
+ "syl_my_0": {
+  "word": "my",
+  "chunk": "m",
+  "ipa": "m",
+  "duration": 0.3
+ },
+ "syl_my_1": {
+  "word": "my",
+  "chunk": "y",
+  "ipa": "aɪ",
+  "duration": 0.66
+ },
+ "syl_dry_0": {
+  "word": "dry",
+  "chunk": "dr",
+  "ipa": "dɹ",
+  "duration": 0.49
+ },
+ "syl_dry_1": {
+  "word": "dry",
+  "chunk": "y",
+  "ipa": "aɪ",
+  "duration": 0.66
+ },
+ "syl_try_0": {
+  "word": "try",
+  "chunk": "tr",
+  "ipa": "tɹ",
+  "duration": 0.56
+ },
+ "syl_try_1": {
+  "word": "try",
+  "chunk": "y",
+  "ipa": "aɪ",
+  "duration": 0.66
+ }
+}
