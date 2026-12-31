@@ -832,7 +832,7 @@ function addWrong(id){const a=loadWrong();if(!a.includes(id)){a.push(id);saveWro
 function removeWrong(id){saveWrong(loadWrong().filter(x=>x!==id));}
 /* ================= VOCAB ================= */
 function startVocab(){
-  run.state={tab:"transport", seen:new Set(), phase:"explore"};
+  run.state={tab:"transport", seen:new Set(), phase:"explore", lastLearned:null};
   run.stars=0; run.total=6;
   setProgress(0,6); setFeedback("Tap a card, listen and learn! 点卡片听一听","good"); hideNext();
   renderVocabExplore();
@@ -863,7 +863,7 @@ function renderVocabExplore(){
   if(wb.length){const d=document.createElement("div");d.className="wrong-box";
     d.innerHTML=`错词本：${wb.map(id=>wordOf(id)).join(" · ")} <button class="btn teal" id="wrongBtn" style="margin-left:8px">复习错词</button>`;
     $("#gameBody").appendChild(d);
-    d.querySelector("#wrongBtn").addEventListener("click",()=>startWordLab(wb.map(id=>({target:id,audio:"w_"+id,options:DATA.vocabCheck.find(r=>r.target===id)?.options||[id,"potatoes","lemons","grapes"]})),true));}
+    d.querySelector("#wrongBtn").addEventListener("click",()=>startWordLab(wb.map(id=>wlRound(id)),true));}
 
   const items=vocabSet(st.tab);
   const main=$("#vocabMain");
@@ -881,7 +881,7 @@ function renderVocabExplore(){
   document.querySelectorAll(".vocab-card").forEach(card=>{
     card.addEventListener("click", ()=>{
       const v=items.find(x=>x.id===card.dataset.vid);
-      st.seen.add(v.id);
+      st.seen.add(v.id); st.lastLearned=v.id;
       document.querySelectorAll(".vocab-card").forEach(c=>c.classList.remove("on"));
       card.classList.add("on","seen");
       $("#vocabDetail").innerHTML=`
@@ -895,7 +895,19 @@ function renderVocabExplore(){
     });
   });
 }
-function startVocabCheck(){ startWordLab(DATA.vocabCheck,false); }
+function wlRound(id){
+  const hit=DATA.vocabCheck.find(r=>r.target===id);
+  if(hit) return hit;
+  const tab=["transport","actions","places","phonics"].find(t=>DATA[t].some(x=>x.id===id))||"transport";
+  const others=DATA[tab].filter(x=>x.id!==id).slice(0,3).map(x=>x.id);
+  return {target:id, audio:"w_"+id, options:[id,...others]};
+}
+function startVocabCheck(){
+  const last=run.state&&run.state.lastLearned;
+  if(!last||!vocabItem(last)){ startWordLab(DATA.vocabCheck,false); return; }
+  const rest=DATA.vocabCheck.filter(r=>r.target!==last).slice(0,5);
+  startWordLab([wlRound(last),...rest],false);
+}
 function startWordLab(rounds,isReview){
   run.state.phase="wordlab"; run.state.rounds=rounds; run.state.isReview=!!isReview;
   run.idx=0; run.stars=0; run.total=6;
