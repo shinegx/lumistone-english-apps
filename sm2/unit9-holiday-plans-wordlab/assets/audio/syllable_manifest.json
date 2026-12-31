@@ -1,0 +1,584 @@
+{
+ "syl_visitcousins_0": {
+  "word": "visitcousins",
+  "chunk": "vis",
+  "ipa": "vɪz",
+  "duration": 0.83
+ },
+ "syl_visitcousins_1": {
+  "word": "visitcousins",
+  "chunk": "it",
+  "ipa": "ɪt",
+  "duration": 0.58
+ },
+ "syl_visitcousins_2": {
+  "word": "visitcousins",
+  "chunk": "my",
+  "ipa": "maɪ",
+  "duration": 0.68
+ },
+ "syl_visitcousins_3": {
+  "word": "visitcousins",
+  "chunk": "cous",
+  "ipa": "kʌz",
+  "duration": 0.85
+ },
+ "syl_visitcousins_4": {
+  "word": "visitcousins",
+  "chunk": "ins",
+  "ipa": "ɪnz",
+  "duration": 0.68
+ },
+ "syl_gohiking_0": {
+  "word": "gohiking",
+  "chunk": "go",
+  "ipa": "ɡoʊ",
+  "duration": 0.79
+ },
+ "syl_gohiking_1": {
+  "word": "gohiking",
+  "chunk": "hi",
+  "ipa": "haɪ",
+  "duration": 0.77
+ },
+ "syl_gohiking_2": {
+  "word": "gohiking",
+  "chunk": "king",
+  "ipa": "kɪŋ",
+  "duration": 0.7
+ },
+ "syl_keepscrapbook_0": {
+  "word": "keepscrapbook",
+  "chunk": "keep",
+  "ipa": "kip",
+  "duration": 0.77
+ },
+ "syl_keepscrapbook_1": {
+  "word": "keepscrapbook",
+  "chunk": "a",
+  "ipa": "ə",
+  "duration": 0.41
+ },
+ "syl_keepscrapbook_2": {
+  "word": "keepscrapbook",
+  "chunk": "scrap",
+  "ipa": "skɹæp",
+  "duration": 0.87
+ },
+ "syl_keepscrapbook_3": {
+  "word": "keepscrapbook",
+  "chunk": "book",
+  "ipa": "bʊk",
+  "duration": 0.68
+ },
+ "syl_helpgarden_0": {
+  "word": "helpgarden",
+  "chunk": "help",
+  "ipa": "hɛlp",
+  "duration": 0.77
+ },
+ "syl_helpgarden_1": {
+  "word": "helpgarden",
+  "chunk": "in",
+  "ipa": "ɪn",
+  "duration": 0.6
+ },
+ "syl_helpgarden_2": {
+  "word": "helpgarden",
+  "chunk": "the",
+  "ipa": "ðə",
+  "duration": 0.49
+ },
+ "syl_helpgarden_3": {
+  "word": "helpgarden",
+  "chunk": "gar",
+  "ipa": "ɡɑɹ",
+  "duration": 0.7
+ },
+ "syl_helpgarden_4": {
+  "word": "helpgarden",
+  "chunk": "den",
+  "ipa": "dən",
+  "duration": 0.75
+ },
+ "syl_buildtreehouse_0": {
+  "word": "buildtreehouse",
+  "chunk": "build",
+  "ipa": "bɪld",
+  "duration": 0.64
+ },
+ "syl_buildtreehouse_1": {
+  "word": "buildtreehouse",
+  "chunk": "a",
+  "ipa": "ə",
+  "duration": 0.41
+ },
+ "syl_buildtreehouse_2": {
+  "word": "buildtreehouse",
+  "chunk": "tree",
+  "ipa": "tɹi",
+  "duration": 0.73
+ },
+ "syl_buildtreehouse_3": {
+  "word": "buildtreehouse",
+  "chunk": "house",
+  "ipa": "haʊs",
+  "duration": 0.83
+ },
+ "syl_readcomic_0": {
+  "word": "readcomic",
+  "chunk": "read",
+  "ipa": "ɹid",
+  "duration": 0.81
+ },
+ "syl_readcomic_1": {
+  "word": "readcomic",
+  "chunk": "a",
+  "ipa": "ə",
+  "duration": 0.41
+ },
+ "syl_readcomic_2": {
+  "word": "readcomic",
+  "chunk": "com",
+  "ipa": "kɑm",
+  "duration": 0.79
+ },
+ "syl_readcomic_3": {
+  "word": "readcomic",
+  "chunk": "ic",
+  "ipa": "ɪk",
+  "duration": 0.51
+ },
+ "syl_learnswim_0": {
+  "word": "learnswim",
+  "chunk": "learn",
+  "ipa": "lɚn",
+  "duration": 0.62
+ },
+ "syl_learnswim_1": {
+  "word": "learnswim",
+  "chunk": "to",
+  "ipa": "tə",
+  "duration": 0.62
+ },
+ "syl_learnswim_2": {
+  "word": "learnswim",
+  "chunk": "swim",
+  "ipa": "swɪm",
+  "duration": 0.87
+ },
+ "syl_gocamping_0": {
+  "word": "gocamping",
+  "chunk": "go",
+  "ipa": "ɡoʊ",
+  "duration": 0.79
+ },
+ "syl_gocamping_1": {
+  "word": "gocamping",
+  "chunk": "camp",
+  "ipa": "kæm",
+  "duration": 0.79
+ },
+ "syl_gocamping_2": {
+  "word": "gocamping",
+  "chunk": "ing",
+  "ipa": "pɪŋ",
+  "duration": 0.79
+ },
+ "syl_ridinglessons_0": {
+  "word": "ridinglessons",
+  "chunk": "take",
+  "ipa": "teɪk",
+  "duration": 0.81
+ },
+ "syl_ridinglessons_1": {
+  "word": "ridinglessons",
+  "chunk": "ri",
+  "ipa": "ɹaɪ",
+  "duration": 0.85
+ },
+ "syl_ridinglessons_2": {
+  "word": "ridinglessons",
+  "chunk": "ding",
+  "ipa": "dɪŋ",
+  "duration": 0.68
+ },
+ "syl_ridinglessons_3": {
+  "word": "ridinglessons",
+  "chunk": "less",
+  "ipa": "lɛs",
+  "duration": 0.75
+ },
+ "syl_ridinglessons_4": {
+  "word": "ridinglessons",
+  "chunk": "ons",
+  "ipa": "ənz",
+  "duration": 0.73
+ },
+ "syl_recycle_0": {
+  "word": "recycle",
+  "chunk": "re",
+  "ipa": "ɹi",
+  "duration": 0.62
+ },
+ "syl_recycle_1": {
+  "word": "recycle",
+  "chunk": "cy",
+  "ipa": "saɪ",
+  "duration": 0.77
+ },
+ "syl_recycle_2": {
+  "word": "recycle",
+  "chunk": "cle",
+  "ipa": "kəl",
+  "duration": 0.64
+ },
+ "syl_walkpath_0": {
+  "word": "walkpath",
+  "chunk": "walk",
+  "ipa": "wɔk",
+  "duration": 0.75
+ },
+ "syl_walkpath_1": {
+  "word": "walkpath",
+  "chunk": "on",
+  "ipa": "ɑn",
+  "duration": 0.62
+ },
+ "syl_walkpath_2": {
+  "word": "walkpath",
+  "chunk": "the",
+  "ipa": "ðə",
+  "duration": 0.49
+ },
+ "syl_walkpath_3": {
+  "word": "walkpath",
+  "chunk": "path",
+  "ipa": "pæθ",
+  "duration": 0.75
+ },
+ "syl_takerubbish_0": {
+  "word": "takerubbish",
+  "chunk": "take",
+  "ipa": "teɪk",
+  "duration": 0.81
+ },
+ "syl_takerubbish_1": {
+  "word": "takerubbish",
+  "chunk": "your",
+  "ipa": "jɔɹ",
+  "duration": 0.77
+ },
+ "syl_takerubbish_2": {
+  "word": "takerubbish",
+  "chunk": "rub",
+  "ipa": "ɹʌ",
+  "duration": 0.58
+ },
+ "syl_takerubbish_3": {
+  "word": "takerubbish",
+  "chunk": "bish",
+  "ipa": "bɪʃ",
+  "duration": 0.79
+ },
+ "syl_takerubbish_4": {
+  "word": "takerubbish",
+  "chunk": "home",
+  "ipa": "hoʊm",
+  "duration": 0.83
+ },
+ "syl_putinbin_0": {
+  "word": "putinbin",
+  "chunk": "put",
+  "ipa": "pʊt",
+  "duration": 0.73
+ },
+ "syl_putinbin_1": {
+  "word": "putinbin",
+  "chunk": "rub",
+  "ipa": "ɹʌ",
+  "duration": 0.58
+ },
+ "syl_putinbin_2": {
+  "word": "putinbin",
+  "chunk": "bish",
+  "ipa": "bɪʃ",
+  "duration": 0.79
+ },
+ "syl_putinbin_3": {
+  "word": "putinbin",
+  "chunk": "in",
+  "ipa": "ɪn",
+  "duration": 0.6
+ },
+ "syl_putinbin_4": {
+  "word": "putinbin",
+  "chunk": "the",
+  "ipa": "ðə",
+  "duration": 0.49
+ },
+ "syl_putinbin_5": {
+  "word": "putinbin",
+  "chunk": "bin",
+  "ipa": "bɪn",
+  "duration": 0.66
+ },
+ "syl_learnanimals_0": {
+  "word": "learnanimals",
+  "chunk": "learn",
+  "ipa": "lɚn",
+  "duration": 0.62
+ },
+ "syl_learnanimals_1": {
+  "word": "learnanimals",
+  "chunk": "a",
+  "ipa": "ə",
+  "duration": 0.41
+ },
+ "syl_learnanimals_2": {
+  "word": "learnanimals",
+  "chunk": "bout",
+  "ipa": "baʊt",
+  "duration": 0.81
+ },
+ "syl_learnanimals_3": {
+  "word": "learnanimals",
+  "chunk": "an",
+  "ipa": "æn",
+  "duration": 0.64
+ },
+ "syl_learnanimals_4": {
+  "word": "learnanimals",
+  "chunk": "i",
+  "ipa": "ɪ",
+  "duration": 0.47
+ },
+ "syl_learnanimals_5": {
+  "word": "learnanimals",
+  "chunk": "mals",
+  "ipa": "məlz",
+  "duration": 0.85
+ },
+ "syl_helpearth_0": {
+  "word": "helpearth",
+  "chunk": "help",
+  "ipa": "hɛlp",
+  "duration": 0.77
+ },
+ "syl_helpearth_1": {
+  "word": "helpearth",
+  "chunk": "the",
+  "ipa": "ði",
+  "duration": 0.53
+ },
+ "syl_helpearth_2": {
+  "word": "helpearth",
+  "chunk": "en",
+  "ipa": "ɪn",
+  "duration": 0.6
+ },
+ "syl_helpearth_3": {
+  "word": "helpearth",
+  "chunk": "vi",
+  "ipa": "vaɪ",
+  "duration": 0.79
+ },
+ "syl_helpearth_4": {
+  "word": "helpearth",
+  "chunk": "ron",
+  "ipa": "ɹən",
+  "duration": 0.64
+ },
+ "syl_helpearth_5": {
+  "word": "helpearth",
+  "chunk": "ment",
+  "ipa": "mənt",
+  "duration": 0.85
+ },
+ "syl_rubbish_0": {
+  "word": "rubbish",
+  "chunk": "rub",
+  "ipa": "ɹʌ",
+  "duration": 0.58
+ },
+ "syl_rubbish_1": {
+  "word": "rubbish",
+  "chunk": "bish",
+  "ipa": "bɪʃ",
+  "duration": 0.79
+ },
+ "syl_bin_0": {
+  "word": "bin",
+  "chunk": "b",
+  "ipa": "b",
+  "duration": 0.3
+ },
+ "syl_bin_1": {
+  "word": "bin",
+  "chunk": "in",
+  "ipa": "ɪn",
+  "duration": 0.6
+ },
+ "syl_path_0": {
+  "word": "path",
+  "chunk": "p",
+  "ipa": "p",
+  "duration": 0.33
+ },
+ "syl_path_1": {
+  "word": "path",
+  "chunk": "ath",
+  "ipa": "æθ",
+  "duration": 0.58
+ },
+ "syl_forest_0": {
+  "word": "forest",
+  "chunk": "for",
+  "ipa": "fɔ",
+  "duration": 0.47
+ },
+ "syl_forest_1": {
+  "word": "forest",
+  "chunk": "est",
+  "ipa": "ɹəst",
+  "duration": 0.79
+ },
+ "syl_park_0": {
+  "word": "park",
+  "chunk": "p",
+  "ipa": "p",
+  "duration": 0.33
+ },
+ "syl_park_1": {
+  "word": "park",
+  "chunk": "ark",
+  "ipa": "ɑɹk",
+  "duration": 0.68
+ },
+ "syl_animals_0": {
+  "word": "animals",
+  "chunk": "an",
+  "ipa": "æn",
+  "duration": 0.64
+ },
+ "syl_animals_1": {
+  "word": "animals",
+  "chunk": "i",
+  "ipa": "ɪ",
+  "duration": 0.47
+ },
+ "syl_animals_2": {
+  "word": "animals",
+  "chunk": "mals",
+  "ipa": "məlz",
+  "duration": 0.85
+ },
+ "syl_zoo_0": {
+  "word": "zoo",
+  "chunk": "z",
+  "ipa": "z",
+  "duration": 0.45
+ },
+ "syl_zoo_1": {
+  "word": "zoo",
+  "chunk": "oo",
+  "ipa": "u",
+  "duration": 0.45
+ },
+ "syl_zebra_0": {
+  "word": "zebra",
+  "chunk": "ze",
+  "ipa": "zi",
+  "duration": 0.58
+ },
+ "syl_zebra_1": {
+  "word": "zebra",
+  "chunk": "bra",
+  "ipa": "bɹə",
+  "duration": 0.64
+ },
+ "syl_zip_0": {
+  "word": "zip",
+  "chunk": "z",
+  "ipa": "z",
+  "duration": 0.45
+ },
+ "syl_zip_1": {
+  "word": "zip",
+  "chunk": "ip",
+  "ipa": "ɪp",
+  "duration": 0.41
+ },
+ "syl_buzz_0": {
+  "word": "buzz",
+  "chunk": "b",
+  "ipa": "b",
+  "duration": 0.3
+ },
+ "syl_buzz_1": {
+  "word": "buzz",
+  "chunk": "uzz",
+  "ipa": "ʌz",
+  "duration": 0.66
+ },
+ "syl_sun_0": {
+  "word": "sun",
+  "chunk": "s",
+  "ipa": "s",
+  "duration": 0.33
+ },
+ "syl_sun_1": {
+  "word": "sun",
+  "chunk": "un",
+  "ipa": "ʌn",
+  "duration": 0.6
+ },
+ "syl_sock_0": {
+  "word": "sock",
+  "chunk": "s",
+  "ipa": "s",
+  "duration": 0.33
+ },
+ "syl_sock_1": {
+  "word": "sock",
+  "chunk": "ock",
+  "ipa": "ɑk",
+  "duration": 0.53
+ },
+ "syl_snake_0": {
+  "word": "snake",
+  "chunk": "sn",
+  "ipa": "sn",
+  "duration": 0.51
+ },
+ "syl_snake_1": {
+  "word": "snake",
+  "chunk": "ake",
+  "ipa": "eɪk",
+  "duration": 0.66
+ },
+ "syl_bus_0": {
+  "word": "bus",
+  "chunk": "b",
+  "ipa": "b",
+  "duration": 0.3
+ },
+ "syl_bus_1": {
+  "word": "bus",
+  "chunk": "us",
+  "ipa": "ʌs",
+  "duration": 0.6
+ },
+ "syl_six_0": {
+  "word": "six",
+  "chunk": "s",
+  "ipa": "s",
+  "duration": 0.33
+ },
+ "syl_six_1": {
+  "word": "six",
+  "chunk": "ix",
+  "ipa": "ɪks",
+  "duration": 0.62
+ }
+}

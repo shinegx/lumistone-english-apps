@@ -1,0 +1,422 @@
+{
+ "syl_football_0": {
+  "word": "football",
+  "chunk": "foot",
+  "ipa": "fʊt",
+  "duration": 0.68
+ },
+ "syl_football_1": {
+  "word": "football",
+  "chunk": "ball",
+  "ipa": "bɔl",
+  "duration": 0.62
+ },
+ "syl_basketball_0": {
+  "word": "basketball",
+  "chunk": "bas",
+  "ipa": "bæs",
+  "duration": 0.81
+ },
+ "syl_basketball_1": {
+  "word": "basketball",
+  "chunk": "ket",
+  "ipa": "kət",
+  "duration": 0.73
+ },
+ "syl_basketball_2": {
+  "word": "basketball",
+  "chunk": "ball",
+  "ipa": "bɔl",
+  "duration": 0.62
+ },
+ "syl_tennis_0": {
+  "word": "tennis",
+  "chunk": "ten",
+  "ipa": "tɛ",
+  "duration": 0.6
+ },
+ "syl_tennis_1": {
+  "word": "tennis",
+  "chunk": "nis",
+  "ipa": "nɪs",
+  "duration": 0.77
+ },
+ "syl_tabletennis_0": {
+  "word": "tabletennis",
+  "chunk": "ta",
+  "ipa": "teɪ",
+  "duration": 0.79
+ },
+ "syl_tabletennis_1": {
+  "word": "tabletennis",
+  "chunk": "ble",
+  "ipa": "bəl",
+  "duration": 0.66
+ },
+ "syl_tabletennis_2": {
+  "word": "tabletennis",
+  "chunk": "ten",
+  "ipa": "tɛ",
+  "duration": 0.6
+ },
+ "syl_tabletennis_3": {
+  "word": "tabletennis",
+  "chunk": "nis",
+  "ipa": "nɪs",
+  "duration": 0.77
+ },
+ "syl_badminton_0": {
+  "word": "badminton",
+  "chunk": "bad",
+  "ipa": "bæd",
+  "duration": 0.68
+ },
+ "syl_badminton_1": {
+  "word": "badminton",
+  "chunk": "min",
+  "ipa": "mɪn",
+  "duration": 0.79
+ },
+ "syl_badminton_2": {
+  "word": "badminton",
+  "chunk": "ton",
+  "ipa": "tən",
+  "duration": 0.75
+ },
+ "syl_swimming_0": {
+  "word": "swimming",
+  "chunk": "swim",
+  "ipa": "swɪ",
+  "duration": 0.62
+ },
+ "syl_swimming_1": {
+  "word": "swimming",
+  "chunk": "ming",
+  "ipa": "mɪŋ",
+  "duration": 0.75
+ },
+ "syl_baseball_0": {
+  "word": "baseball",
+  "chunk": "base",
+  "ipa": "beɪs",
+  "duration": 0.87
+ },
+ "syl_baseball_1": {
+  "word": "baseball",
+  "chunk": "ball",
+  "ipa": "bɔl",
+  "duration": 0.62
+ },
+ "syl_volleyball_0": {
+  "word": "volleyball",
+  "chunk": "vol",
+  "ipa": "vɑ",
+  "duration": 0.55
+ },
+ "syl_volleyball_1": {
+  "word": "volleyball",
+  "chunk": "ley",
+  "ipa": "li",
+  "duration": 0.58
+ },
+ "syl_volleyball_2": {
+  "word": "volleyball",
+  "chunk": "ball",
+  "ipa": "bɔl",
+  "duration": 0.62
+ },
+ "syl_hockey_0": {
+  "word": "hockey",
+  "chunk": "hock",
+  "ipa": "hɑ",
+  "duration": 0.53
+ },
+ "syl_hockey_1": {
+  "word": "hockey",
+  "chunk": "ey",
+  "ipa": "ki",
+  "duration": 0.53
+ },
+ "syl_athletics_0": {
+  "word": "athletics",
+  "chunk": "ath",
+  "ipa": "æθ",
+  "duration": 0.58
+ },
+ "syl_athletics_1": {
+  "word": "athletics",
+  "chunk": "let",
+  "ipa": "lɛ",
+  "duration": 0.62
+ },
+ "syl_athletics_2": {
+  "word": "athletics",
+  "chunk": "ics",
+  "ipa": "tɪks",
+  "duration": 0.75
+ },
+ "syl_fun_0": {
+  "word": "fun",
+  "chunk": "f",
+  "ipa": "f",
+  "duration": 0.3
+ },
+ "syl_fun_1": {
+  "word": "fun",
+  "chunk": "un",
+  "ipa": "ʌn",
+  "duration": 0.6
+ },
+ "syl_great_0": {
+  "word": "great",
+  "chunk": "gr",
+  "ipa": "ɡɹ",
+  "duration": 0.53
+ },
+ "syl_great_1": {
+  "word": "great",
+  "chunk": "eat",
+  "ipa": "eɪt",
+  "duration": 0.73
+ },
+ "syl_exciting_0": {
+  "word": "exciting",
+  "chunk": "ex",
+  "ipa": "ɪk",
+  "duration": 0.51
+ },
+ "syl_exciting_1": {
+  "word": "exciting",
+  "chunk": "cit",
+  "ipa": "saɪt",
+  "duration": 0.83
+ },
+ "syl_exciting_2": {
+  "word": "exciting",
+  "chunk": "ing",
+  "ipa": "ɪŋ",
+  "duration": 0.64
+ },
+ "syl_easy_0": {
+  "word": "easy",
+  "chunk": "eas",
+  "ipa": "i",
+  "duration": 0.47
+ },
+ "syl_easy_1": {
+  "word": "easy",
+  "chunk": "y",
+  "ipa": "zi",
+  "duration": 0.58
+ },
+ "syl_difficult_0": {
+  "word": "difficult",
+  "chunk": "dif",
+  "ipa": "dɪ",
+  "duration": 0.58
+ },
+ "syl_difficult_1": {
+  "word": "difficult",
+  "chunk": "fi",
+  "ipa": "fɪ",
+  "duration": 0.55
+ },
+ "syl_difficult_2": {
+  "word": "difficult",
+  "chunk": "cult",
+  "ipa": "kəlt",
+  "duration": 0.83
+ },
+ "syl_boring_0": {
+  "word": "boring",
+  "chunk": "bor",
+  "ipa": "bɔ",
+  "duration": 0.53
+ },
+ "syl_boring_1": {
+  "word": "boring",
+  "chunk": "ing",
+  "ipa": "ɹɪŋ",
+  "duration": 0.68
+ },
+ "syl_ball_0": {
+  "word": "ball",
+  "chunk": "b",
+  "ipa": "b",
+  "duration": 0.3
+ },
+ "syl_ball_1": {
+  "word": "ball",
+  "chunk": "all",
+  "ipa": "ɔl",
+  "duration": 0.64
+ },
+ "syl_racket_0": {
+  "word": "racket",
+  "chunk": "rack",
+  "ipa": "ɹæk",
+  "duration": 0.64
+ },
+ "syl_racket_1": {
+  "word": "racket",
+  "chunk": "et",
+  "ipa": "ɪt",
+  "duration": 0.58
+ },
+ "syl_bat_0": {
+  "word": "bat",
+  "chunk": "b",
+  "ipa": "b",
+  "duration": 0.3
+ },
+ "syl_bat_1": {
+  "word": "bat",
+  "chunk": "at",
+  "ipa": "æt",
+  "duration": 0.55
+ },
+ "syl_net_0": {
+  "word": "net",
+  "chunk": "n",
+  "ipa": "n",
+  "duration": 0.48
+ },
+ "syl_net_1": {
+  "word": "net",
+  "chunk": "et",
+  "ipa": "ɛt",
+  "duration": 0.58
+ },
+ "syl_goggles_0": {
+  "word": "goggles",
+  "chunk": "gog",
+  "ipa": "ɡɑ",
+  "duration": 0.6
+ },
+ "syl_goggles_1": {
+  "word": "goggles",
+  "chunk": "gles",
+  "ipa": "ɡəlz",
+  "duration": 0.9
+ },
+ "syl_board_0": {
+  "word": "board",
+  "chunk": "b",
+  "ipa": "b",
+  "duration": 0.3
+ },
+ "syl_board_1": {
+  "word": "board",
+  "chunk": "oard",
+  "ipa": "ɔɹd",
+  "duration": 0.49
+ },
+ "syl_go_0": {
+  "word": "go",
+  "chunk": "g",
+  "ipa": "ɡ",
+  "duration": 0.28
+ },
+ "syl_go_1": {
+  "word": "go",
+  "chunk": "o",
+  "ipa": "oʊ",
+  "duration": 0.68
+ },
+ "syl_no_0": {
+  "word": "no",
+  "chunk": "n",
+  "ipa": "n",
+  "duration": 0.48
+ },
+ "syl_no_1": {
+  "word": "no",
+  "chunk": "o",
+  "ipa": "oʊ",
+  "duration": 0.68
+ },
+ "syl_so_0": {
+  "word": "so",
+  "chunk": "s",
+  "ipa": "s",
+  "duration": 0.33
+ },
+ "syl_so_1": {
+  "word": "so",
+  "chunk": "o",
+  "ipa": "oʊ",
+  "duration": 0.68
+ },
+ "syl_boat_0": {
+  "word": "boat",
+  "chunk": "b",
+  "ipa": "b",
+  "duration": 0.3
+ },
+ "syl_boat_1": {
+  "word": "boat",
+  "chunk": "oat",
+  "ipa": "oʊt",
+  "duration": 0.73
+ },
+ "syl_coat_0": {
+  "word": "coat",
+  "chunk": "c",
+  "ipa": "k",
+  "duration": 0.3
+ },
+ "syl_coat_1": {
+  "word": "coat",
+  "chunk": "oat",
+  "ipa": "oʊt",
+  "duration": 0.73
+ },
+ "syl_goat_0": {
+  "word": "goat",
+  "chunk": "g",
+  "ipa": "ɡ",
+  "duration": 0.28
+ },
+ "syl_goat_1": {
+  "word": "goat",
+  "chunk": "oat",
+  "ipa": "oʊt",
+  "duration": 0.73
+ },
+ "syl_nose_0": {
+  "word": "nose",
+  "chunk": "n",
+  "ipa": "n",
+  "duration": 0.48
+ },
+ "syl_nose_1": {
+  "word": "nose",
+  "chunk": "ose",
+  "ipa": "oʊz",
+  "duration": 0.68
+ },
+ "syl_home_0": {
+  "word": "home",
+  "chunk": "h",
+  "ipa": "h",
+  "duration": 0.65
+ },
+ "syl_home_1": {
+  "word": "home",
+  "chunk": "ome",
+  "ipa": "oʊm",
+  "duration": 0.79
+ },
+ "syl_rose_0": {
+  "word": "rose",
+  "chunk": "r",
+  "ipa": "ɹ",
+  "duration": 0.35
+ },
+ "syl_rose_1": {
+  "word": "rose",
+  "chunk": "ose",
+  "ipa": "oʊz",
+  "duration": 0.68
+ }
+}
