@@ -1,0 +1,314 @@
+{
+ "syl_bed_0": {
+  "word": "bed",
+  "chunk": "b",
+  "ipa": "b",
+  "duration": 0.3
+ },
+ "syl_bed_1": {
+  "word": "bed",
+  "chunk": "ed",
+  "ipa": "ɛd",
+  "duration": 0.64
+ },
+ "syl_lamp_0": {
+  "word": "lamp",
+  "chunk": "l",
+  "ipa": "l",
+  "duration": 0.41
+ },
+ "syl_lamp_1": {
+  "word": "lamp",
+  "chunk": "amp",
+  "ipa": "æmp",
+  "duration": 0.66
+ },
+ "syl_wardrobe_0": {
+  "word": "wardrobe",
+  "chunk": "ward",
+  "ipa": "wɔɹd",
+  "duration": 0.73
+ },
+ "syl_wardrobe_1": {
+  "word": "wardrobe",
+  "chunk": "robe",
+  "ipa": "ɹoʊb",
+  "duration": 0.64
+ },
+ "syl_desk_0": {
+  "word": "desk",
+  "chunk": "d",
+  "ipa": "d",
+  "duration": 0.68
+ },
+ "syl_desk_1": {
+  "word": "desk",
+  "chunk": "esk",
+  "ipa": "ɛsk",
+  "duration": 0.62
+ },
+ "syl_chair_0": {
+  "word": "chair",
+  "chunk": "ch",
+  "ipa": "tʃ",
+  "duration": 0.45
+ },
+ "syl_chair_1": {
+  "word": "chair",
+  "chunk": "air",
+  "ipa": "ɛɹ",
+  "duration": 0.68
+ },
+ "syl_book_0": {
+  "word": "book",
+  "chunk": "b",
+  "ipa": "b",
+  "duration": 0.3
+ },
+ "syl_book_1": {
+  "word": "book",
+  "chunk": "ook",
+  "ipa": "ʊk",
+  "duration": 0.49
+ },
+ "syl_bag_0": {
+  "word": "bag",
+  "chunk": "b",
+  "ipa": "b",
+  "duration": 0.3
+ },
+ "syl_bag_1": {
+  "word": "bag",
+  "chunk": "ag",
+  "ipa": "æɡ",
+  "duration": 0.66
+ },
+ "syl_clock_0": {
+  "word": "clock",
+  "chunk": "cl",
+  "ipa": "kl",
+  "duration": 0.55
+ },
+ "syl_clock_1": {
+  "word": "clock",
+  "chunk": "ock",
+  "ipa": "ɑk",
+  "duration": 0.53
+ },
+ "syl_mirror_0": {
+  "word": "mirror",
+  "chunk": "mir",
+  "ipa": "mɪ",
+  "duration": 0.49
+ },
+ "syl_mirror_1": {
+  "word": "mirror",
+  "chunk": "ror",
+  "ipa": "ɹɚ",
+  "duration": 0.53
+ },
+ "syl_toybox_0": {
+  "word": "toybox",
+  "chunk": "toy",
+  "ipa": "tɔɪ",
+  "duration": 0.77
+ },
+ "syl_toybox_1": {
+  "word": "toybox",
+  "chunk": "box",
+  "ipa": "bɑks",
+  "duration": 0.83
+ },
+ "syl_bedside_0": {
+  "word": "bedside",
+  "chunk": "bed",
+  "ipa": "bɛd",
+  "duration": 0.81
+ },
+ "syl_bedside_1": {
+  "word": "bedside",
+  "chunk": "side",
+  "ipa": "saɪd",
+  "duration": 0.81
+ },
+ "syl_bedside_2": {
+  "word": "bedside",
+  "chunk": "ta",
+  "ipa": "teɪ",
+  "duration": 0.79
+ },
+ "syl_bedside_3": {
+  "word": "bedside",
+  "chunk": "ble",
+  "ipa": "bəl",
+  "duration": 0.66
+ },
+ "syl_ball_0": {
+  "word": "ball",
+  "chunk": "b",
+  "ipa": "b",
+  "duration": 0.3
+ },
+ "syl_ball_1": {
+  "word": "ball",
+  "chunk": "all",
+  "ipa": "ɔl",
+  "duration": 0.64
+ },
+ "syl_bottle_0": {
+  "word": "bottle",
+  "chunk": "bot",
+  "ipa": "bɑ",
+  "duration": 0.51
+ },
+ "syl_bottle_1": {
+  "word": "bottle",
+  "chunk": "tle",
+  "ipa": "təl",
+  "duration": 0.68
+ },
+ "syl_cup_0": {
+  "word": "cup",
+  "chunk": "c",
+  "ipa": "k",
+  "duration": 0.3
+ },
+ "syl_cup_1": {
+  "word": "cup",
+  "chunk": "up",
+  "ipa": "ʌp",
+  "duration": 0.45
+ },
+ "syl_key_0": {
+  "word": "key",
+  "chunk": "k",
+  "ipa": "k",
+  "duration": 0.3
+ },
+ "syl_key_1": {
+  "word": "key",
+  "chunk": "ey",
+  "ipa": "i",
+  "duration": 0.47
+ },
+ "syl_spoon_0": {
+  "word": "spoon",
+  "chunk": "sp",
+  "ipa": "sp",
+  "duration": 0.47
+ },
+ "syl_spoon_1": {
+  "word": "spoon",
+  "chunk": "oon",
+  "ipa": "un",
+  "duration": 0.68
+ },
+ "syl_toycar_0": {
+  "word": "toycar",
+  "chunk": "toy",
+  "ipa": "tɔɪ",
+  "duration": 0.77
+ },
+ "syl_toycar_1": {
+  "word": "toycar",
+  "chunk": "car",
+  "ipa": "kɑɹ",
+  "duration": 0.73
+ },
+ "syl_window_0": {
+  "word": "window",
+  "chunk": "win",
+  "ipa": "wɪn",
+  "duration": 0.79
+ },
+ "syl_window_1": {
+  "word": "window",
+  "chunk": "dow",
+  "ipa": "doʊ",
+  "duration": 0.81
+ },
+ "syl_bookshelf_0": {
+  "word": "bookshelf",
+  "chunk": "book",
+  "ipa": "bʊk",
+  "duration": 0.68
+ },
+ "syl_bookshelf_1": {
+  "word": "bookshelf",
+  "chunk": "shelf",
+  "ipa": "ʃɛlf",
+  "duration": 0.83
+ },
+ "syl_poster_0": {
+  "word": "poster",
+  "chunk": "pos",
+  "ipa": "poʊ",
+  "duration": 0.79
+ },
+ "syl_poster_1": {
+  "word": "poster",
+  "chunk": "ter",
+  "ipa": "stɚ",
+  "duration": 0.75
+ },
+ "syl_wood_0": {
+  "word": "wood",
+  "chunk": "w",
+  "ipa": "w",
+  "duration": 0.28
+ },
+ "syl_wood_1": {
+  "word": "wood",
+  "chunk": "ood",
+  "ipa": "ʊd",
+  "duration": 0.66
+ },
+ "syl_metal_0": {
+  "word": "metal",
+  "chunk": "met",
+  "ipa": "mɛ",
+  "duration": 0.62
+ },
+ "syl_metal_1": {
+  "word": "metal",
+  "chunk": "al",
+  "ipa": "təl",
+  "duration": 0.68
+ },
+ "syl_plastic_0": {
+  "word": "plastic",
+  "chunk": "plas",
+  "ipa": "plæs",
+  "duration": 0.98
+ },
+ "syl_plastic_1": {
+  "word": "plastic",
+  "chunk": "tic",
+  "ipa": "tɪk",
+  "duration": 0.75
+ },
+ "syl_glass_0": {
+  "word": "glass",
+  "chunk": "gl",
+  "ipa": "ɡl",
+  "duration": 0.53
+ },
+ "syl_glass_1": {
+  "word": "glass",
+  "chunk": "ass",
+  "ipa": "æs",
+  "duration": 0.6
+ },
+ "syl_paper_0": {
+  "word": "paper",
+  "chunk": "pa",
+  "ipa": "peɪ",
+  "duration": 0.77
+ },
+ "syl_paper_1": {
+  "word": "paper",
+  "chunk": "per",
+  "ipa": "pɚ",
+  "duration": 0.58
+ }
+}
