@@ -20,8 +20,8 @@
  "syl_hospital_0": {
   "word": "hospital",
   "chunk": "hos",
-  "ipa": "hɑs",
-  "duration": 0.79
+  "ipa": "ˈhɑs",
+  "duration": 0.92
  },
  "syl_hospital_1": {
   "word": "hospital",
@@ -86,8 +86,8 @@
  "syl_shop_1": {
   "word": "shop",
   "chunk": "op",
-  "ipa": "ɑp",
-  "duration": 0.56
+  "ipa": "ˈɑp",
+  "duration": 0.77
  },
  "syl_street_0": {
   "word": "street",
@@ -104,8 +104,8 @@
  "syl_bus_stop_0": {
   "word": "bus_stop",
   "chunk": "bus",
-  "ipa": "bʌs",
-  "duration": 0.79
+  "ipa": "ˈbʌs",
+  "duration": 0.85
  },
  "syl_bus_stop_1": {
   "word": "bus_stop",
@@ -182,8 +182,8 @@
  "syl_library_2": {
   "word": "library",
   "chunk": "ry",
-  "ipa": "ɹi",
-  "duration": 0.64
+  "ipa": "ɹiː",
+  "duration": 0.66
  },
  "syl_museum_0": {
   "word": "museum",
@@ -212,8 +212,8 @@
  "syl_zoo_1": {
   "word": "zoo",
   "chunk": "oo",
-  "ipa": "u",
-  "duration": 0.47
+  "ipa": "ˈuː",
+  "duration": 0.62
  },
  "syl_town_0": {
   "word": "town",
@@ -356,8 +356,8 @@
  "syl_grass_1": {
   "word": "grass",
   "chunk": "ass",
-  "ipa": "æs",
-  "duration": 0.62
+  "ipa": "ˈæs",
+  "duration": 0.77
  },
  "syl_dress_0": {
   "word": "dress",
@@ -386,8 +386,8 @@
  "syl_dragon_0": {
   "word": "dragon",
   "chunk": "dra",
-  "ipa": "dɹæ",
-  "duration": 0.64
+  "ipa": "ˈdɹæ",
+  "duration": 0.68
  },
  "syl_dragon_1": {
   "word": "dragon",

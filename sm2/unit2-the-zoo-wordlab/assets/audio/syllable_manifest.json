@@ -134,8 +134,8 @@
  "syl_elephant_2": {
   "word": "elephant",
   "chunk": "phant",
-  "ipa": "fənt",
-  "duration": 0.83
+  "ipa": "ˈfənt",
+  "duration": 0.96
  },
  "syl_lion_0": {
   "word": "lion",
@@ -152,14 +152,14 @@
  "syl_giraffe_0": {
   "word": "giraffe",
   "chunk": "gi",
-  "ipa": "dʒə",
-  "duration": 0.68
+  "ipa": "ˈdʒə",
+  "duration": 0.83
  },
  "syl_giraffe_1": {
   "word": "giraffe",
   "chunk": "raffe",
   "ipa": "ɹæf",
-  "duration": 0.62
+  "duration": 0.77
  },
  "syl_penguin_0": {
   "word": "penguin",
@@ -212,8 +212,8 @@
  "syl_zoo_1": {
   "word": "zoo",
   "chunk": "oo",
-  "ipa": "uː",
-  "duration": 0.7
+  "ipa": "ˈuː",
+  "duration": 0.62
  },
  "syl_grassland_0": {
   "word": "grassland",

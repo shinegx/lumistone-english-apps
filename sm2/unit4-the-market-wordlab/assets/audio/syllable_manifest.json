@@ -74,8 +74,8 @@
  "syl_lemons_0": {
   "word": "lemons",
   "chunk": "lem",
-  "ipa": "lɛm",
-  "duration": 0.88
+  "ipa": "ˈlɛm",
+  "duration": 0.94
  },
  "syl_lemons_1": {
   "word": "lemons",
@@ -140,14 +140,14 @@
  "syl_bread_1": {
   "word": "bread",
   "chunk": "ead",
-  "ipa": "ɛd",
+  "ipa": "ˈɛd",
   "duration": 0.66
  },
  "syl_mangos_0": {
   "word": "mangos",
   "chunk": "man",
   "ipa": "mæŋ",
-  "duration": 0.75
+  "duration": 0.79
  },
  "syl_mangos_1": {
   "word": "mangos",
@@ -254,8 +254,8 @@
  "syl_shop_1": {
   "word": "shop",
   "chunk": "op",
-  "ipa": "ɑp",
-  "duration": 0.56
+  "ipa": "ˈɑp",
+  "duration": 0.77
  },
  "syl_list_0": {
   "word": "list",
