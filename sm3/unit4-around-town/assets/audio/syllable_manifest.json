@@ -1,0 +1,586 @@
+[
+ {
+  "id": "syl_bank_0",
+  "word_id": "bank",
+  "word": "bank",
+  "chunk": "b",
+  "ipa": "b",
+  "file": "assets/audio/syl_bank_0.mp3"
+ },
+ {
+  "id": "syl_bank_1",
+  "word_id": "bank",
+  "word": "bank",
+  "chunk": "ank",
+  "ipa": "æŋk",
+  "file": "assets/audio/syl_bank_1.mp3"
+ },
+ {
+  "id": "syl_tower_0",
+  "word_id": "tower",
+  "word": "tower",
+  "chunk": "tow",
+  "ipa": "taʊ",
+  "file": "assets/audio/syl_tower_0.mp3"
+ },
+ {
+  "id": "syl_tower_1",
+  "word_id": "tower",
+  "word": "tower",
+  "chunk": "er",
+  "ipa": "ɚ",
+  "file": "assets/audio/syl_tower_1.mp3"
+ },
+ {
+  "id": "syl_library_0",
+  "word_id": "library",
+  "word": "library",
+  "chunk": "li",
+  "ipa": "laɪ",
+  "file": "assets/audio/syl_library_0.mp3"
+ },
+ {
+  "id": "syl_library_1",
+  "word_id": "library",
+  "word": "library",
+  "chunk": "bra",
+  "ipa": "bɹɛ",
+  "file": "assets/audio/syl_library_1.mp3"
+ },
+ {
+  "id": "syl_library_2",
+  "word_id": "library",
+  "word": "library",
+  "chunk": "ry",
+  "ipa": "ɹi",
+  "file": "assets/audio/syl_library_2.mp3"
+ },
+ {
+  "id": "syl_marketsquare_0",
+  "word_id": "marketsquare",
+  "word": "market square",
+  "chunk": "mar",
+  "ipa": "mɑɹ",
+  "file": "assets/audio/syl_marketsquare_0.mp3"
+ },
+ {
+  "id": "syl_marketsquare_1",
+  "word_id": "marketsquare",
+  "word": "market square",
+  "chunk": "ket ",
+  "ipa": "kət",
+  "file": "assets/audio/syl_marketsquare_1.mp3"
+ },
+ {
+  "id": "syl_marketsquare_2",
+  "word_id": "marketsquare",
+  "word": "market square",
+  "chunk": "squ",
+  "ipa": "skw",
+  "file": "assets/audio/syl_marketsquare_2.mp3"
+ },
+ {
+  "id": "syl_marketsquare_3",
+  "word_id": "marketsquare",
+  "word": "market square",
+  "chunk": "are",
+  "ipa": "ɛɹ",
+  "file": "assets/audio/syl_marketsquare_3.mp3"
+ },
+ {
+  "id": "syl_supermarket_0",
+  "word_id": "supermarket",
+  "word": "supermarket",
+  "chunk": "su",
+  "ipa": "su",
+  "file": "assets/audio/syl_supermarket_0.mp3"
+ },
+ {
+  "id": "syl_supermarket_1",
+  "word_id": "supermarket",
+  "word": "supermarket",
+  "chunk": "per",
+  "ipa": "pɚ",
+  "file": "assets/audio/syl_supermarket_1.mp3"
+ },
+ {
+  "id": "syl_supermarket_2",
+  "word_id": "supermarket",
+  "word": "supermarket",
+  "chunk": "mar",
+  "ipa": "mɑɹ",
+  "file": "assets/audio/syl_supermarket_2.mp3"
+ },
+ {
+  "id": "syl_supermarket_3",
+  "word_id": "supermarket",
+  "word": "supermarket",
+  "chunk": "ket",
+  "ipa": "kət",
+  "file": "assets/audio/syl_supermarket_3.mp3"
+ },
+ {
+  "id": "syl_busstation_0",
+  "word_id": "busstation",
+  "word": "bus station",
+  "chunk": "b",
+  "ipa": "b",
+  "file": "assets/audio/syl_busstation_0.mp3"
+ },
+ {
+  "id": "syl_busstation_1",
+  "word_id": "busstation",
+  "word": "bus station",
+  "chunk": "us ",
+  "ipa": "ʌs",
+  "file": "assets/audio/syl_busstation_1.mp3"
+ },
+ {
+  "id": "syl_busstation_2",
+  "word_id": "busstation",
+  "word": "bus station",
+  "chunk": "sta",
+  "ipa": "steɪ",
+  "file": "assets/audio/syl_busstation_2.mp3"
+ },
+ {
+  "id": "syl_busstation_3",
+  "word_id": "busstation",
+  "word": "bus station",
+  "chunk": "tion",
+  "ipa": "ʃən",
+  "file": "assets/audio/syl_busstation_3.mp3"
+ },
+ {
+  "id": "syl_sportscentre_0",
+  "word_id": "sportscentre",
+  "word": "sports centre",
+  "chunk": "sp",
+  "ipa": "sp",
+  "file": "assets/audio/syl_sportscentre_0.mp3"
+ },
+ {
+  "id": "syl_sportscentre_1",
+  "word_id": "sportscentre",
+  "word": "sports centre",
+  "chunk": "orts ",
+  "ipa": "ɔɹts",
+  "file": "assets/audio/syl_sportscentre_1.mp3"
+ },
+ {
+  "id": "syl_sportscentre_2",
+  "word_id": "sportscentre",
+  "word": "sports centre",
+  "chunk": "cen",
+  "ipa": "sɛn",
+  "file": "assets/audio/syl_sportscentre_2.mp3"
+ },
+ {
+  "id": "syl_sportscentre_3",
+  "word_id": "sportscentre",
+  "word": "sports centre",
+  "chunk": "tre",
+  "ipa": "tɚ",
+  "file": "assets/audio/syl_sportscentre_3.mp3"
+ },
+ {
+  "id": "syl_map_0",
+  "word_id": "map",
+  "word": "map",
+  "chunk": "m",
+  "ipa": "m",
+  "file": "assets/audio/syl_map_0.mp3"
+ },
+ {
+  "id": "syl_map_1",
+  "word_id": "map",
+  "word": "map",
+  "chunk": "ap",
+  "ipa": "æp",
+  "file": "assets/audio/syl_map_1.mp3"
+ },
+ {
+  "id": "syl_opposite_0",
+  "word_id": "opposite",
+  "word": "opposite",
+  "chunk": "op",
+  "ipa": "ɑp",
+  "file": "assets/audio/syl_opposite_0.mp3"
+ },
+ {
+  "id": "syl_opposite_1",
+  "word_id": "opposite",
+  "word": "opposite",
+  "chunk": "po",
+  "ipa": "pə",
+  "file": "assets/audio/syl_opposite_1.mp3"
+ },
+ {
+  "id": "syl_opposite_2",
+  "word_id": "opposite",
+  "word": "opposite",
+  "chunk": "site",
+  "ipa": "zət",
+  "file": "assets/audio/syl_opposite_2.mp3"
+ },
+ {
+  "id": "syl_near_0",
+  "word_id": "near",
+  "word": "near",
+  "chunk": "n",
+  "ipa": "n",
+  "file": "assets/audio/syl_near_0.mp3"
+ },
+ {
+  "id": "syl_near_1",
+  "word_id": "near",
+  "word": "near",
+  "chunk": "ear",
+  "ipa": "ɪɹ",
+  "file": "assets/audio/syl_near_1.mp3"
+ },
+ {
+  "id": "syl_between_0",
+  "word_id": "between",
+  "word": "between",
+  "chunk": "be",
+  "ipa": "bɪ",
+  "file": "assets/audio/syl_between_0.mp3"
+ },
+ {
+  "id": "syl_between_1",
+  "word_id": "between",
+  "word": "between",
+  "chunk": "tween",
+  "ipa": "twin",
+  "file": "assets/audio/syl_between_1.mp3"
+ },
+ {
+  "id": "syl_nextto_0",
+  "word_id": "nextto",
+  "word": "next to",
+  "chunk": "n",
+  "ipa": "n",
+  "file": "assets/audio/syl_nextto_0.mp3"
+ },
+ {
+  "id": "syl_nextto_1",
+  "word_id": "nextto",
+  "word": "next to",
+  "chunk": "ext ",
+  "ipa": "ɛkst",
+  "file": "assets/audio/syl_nextto_1.mp3"
+ },
+ {
+  "id": "syl_nextto_2",
+  "word_id": "nextto",
+  "word": "next to",
+  "chunk": "to",
+  "ipa": "tu",
+  "file": "assets/audio/syl_nextto_2.mp3"
+ },
+ {
+  "id": "syl_behind_0",
+  "word_id": "behind",
+  "word": "behind",
+  "chunk": "be",
+  "ipa": "bɪ",
+  "file": "assets/audio/syl_behind_0.mp3"
+ },
+ {
+  "id": "syl_behind_1",
+  "word_id": "behind",
+  "word": "behind",
+  "chunk": "hind",
+  "ipa": "haɪnd",
+  "file": "assets/audio/syl_behind_1.mp3"
+ },
+ {
+  "id": "syl_infrontof_0",
+  "word_id": "infrontof",
+  "word": "in front of",
+  "chunk": "in ",
+  "ipa": "ɪn",
+  "file": "assets/audio/syl_infrontof_0.mp3"
+ },
+ {
+  "id": "syl_infrontof_1",
+  "word_id": "infrontof",
+  "word": "in front of",
+  "chunk": "fr",
+  "ipa": "fɹ",
+  "file": "assets/audio/syl_infrontof_1.mp3"
+ },
+ {
+  "id": "syl_infrontof_2",
+  "word_id": "infrontof",
+  "word": "in front of",
+  "chunk": "ont ",
+  "ipa": "ʌnt",
+  "file": "assets/audio/syl_infrontof_2.mp3"
+ },
+ {
+  "id": "syl_infrontof_3",
+  "word_id": "infrontof",
+  "word": "in front of",
+  "chunk": "of",
+  "ipa": "ʌv",
+  "file": "assets/audio/syl_infrontof_3.mp3"
+ },
+ {
+  "id": "syl_cinema_0",
+  "word_id": "cinema",
+  "word": "cinema",
+  "chunk": "cin",
+  "ipa": "sɪn",
+  "file": "assets/audio/syl_cinema_0.mp3"
+ },
+ {
+  "id": "syl_cinema_1",
+  "word_id": "cinema",
+  "word": "cinema",
+  "chunk": "e",
+  "ipa": "ə",
+  "file": "assets/audio/syl_cinema_1.mp3"
+ },
+ {
+  "id": "syl_cinema_2",
+  "word_id": "cinema",
+  "word": "cinema",
+  "chunk": "ma",
+  "ipa": "mə",
+  "file": "assets/audio/syl_cinema_2.mp3"
+ },
+ {
+  "id": "syl_cafe_0",
+  "word_id": "cafe",
+  "word": "café",
+  "chunk": "ca",
+  "ipa": "kæ",
+  "file": "assets/audio/syl_cafe_0.mp3"
+ },
+ {
+  "id": "syl_cafe_1",
+  "word_id": "cafe",
+  "word": "café",
+  "chunk": "fé",
+  "ipa": "feɪ",
+  "file": "assets/audio/syl_cafe_1.mp3"
+ },
+ {
+  "id": "syl_park_0",
+  "word_id": "park",
+  "word": "park",
+  "chunk": "p",
+  "ipa": "p",
+  "file": "assets/audio/syl_park_0.mp3"
+ },
+ {
+  "id": "syl_park_1",
+  "word_id": "park",
+  "word": "park",
+  "chunk": "ark",
+  "ipa": "ɑɹk",
+  "file": "assets/audio/syl_park_1.mp3"
+ },
+ {
+  "id": "syl_shop_0",
+  "word_id": "shop",
+  "word": "shop",
+  "chunk": "sh",
+  "ipa": "ʃ",
+  "file": "assets/audio/syl_shop_0.mp3"
+ },
+ {
+  "id": "syl_shop_1",
+  "word_id": "shop",
+  "word": "shop",
+  "chunk": "op",
+  "ipa": "ɑp",
+  "file": "assets/audio/syl_shop_1.mp3"
+ },
+ {
+  "id": "syl_museum_0",
+  "word_id": "museum",
+  "word": "museum",
+  "chunk": "mu",
+  "ipa": "mju",
+  "file": "assets/audio/syl_museum_0.mp3"
+ },
+ {
+  "id": "syl_museum_1",
+  "word_id": "museum",
+  "word": "museum",
+  "chunk": "se",
+  "ipa": "zi",
+  "file": "assets/audio/syl_museum_1.mp3"
+ },
+ {
+  "id": "syl_museum_2",
+  "word_id": "museum",
+  "word": "museum",
+  "chunk": "um",
+  "ipa": "əm",
+  "file": "assets/audio/syl_museum_2.mp3"
+ },
+ {
+  "id": "syl_postoffice_0",
+  "word_id": "postoffice",
+  "word": "post office",
+  "chunk": "p",
+  "ipa": "p",
+  "file": "assets/audio/syl_postoffice_0.mp3"
+ },
+ {
+  "id": "syl_postoffice_1",
+  "word_id": "postoffice",
+  "word": "post office",
+  "chunk": "ost ",
+  "ipa": "oʊst",
+  "file": "assets/audio/syl_postoffice_1.mp3"
+ },
+ {
+  "id": "syl_postoffice_2",
+  "word_id": "postoffice",
+  "word": "post office",
+  "chunk": "of",
+  "ipa": "ɔf",
+  "file": "assets/audio/syl_postoffice_2.mp3"
+ },
+ {
+  "id": "syl_postoffice_3",
+  "word_id": "postoffice",
+  "word": "post office",
+  "chunk": "fice",
+  "ipa": "fəs",
+  "file": "assets/audio/syl_postoffice_3.mp3"
+ },
+ {
+  "id": "syl_car_0",
+  "word_id": "car",
+  "word": "car",
+  "chunk": "c",
+  "ipa": "k",
+  "file": "assets/audio/syl_car_0.mp3"
+ },
+ {
+  "id": "syl_car_1",
+  "word_id": "car",
+  "word": "car",
+  "chunk": "ar",
+  "ipa": "ɑɹ",
+  "file": "assets/audio/syl_car_1.mp3"
+ },
+ {
+  "id": "syl_parkword_0",
+  "word_id": "parkword",
+  "word": "park",
+  "chunk": "p",
+  "ipa": "p",
+  "file": "assets/audio/syl_parkword_0.mp3"
+ },
+ {
+  "id": "syl_parkword_1",
+  "word_id": "parkword",
+  "word": "park",
+  "chunk": "ark",
+  "ipa": "ɑɹk",
+  "file": "assets/audio/syl_parkword_1.mp3"
+ },
+ {
+  "id": "syl_garden_0",
+  "word_id": "garden",
+  "word": "garden",
+  "chunk": "gar",
+  "ipa": "ɡɑɹ",
+  "file": "assets/audio/syl_garden_0.mp3"
+ },
+ {
+  "id": "syl_garden_1",
+  "word_id": "garden",
+  "word": "garden",
+  "chunk": "den",
+  "ipa": "dən",
+  "file": "assets/audio/syl_garden_1.mp3"
+ },
+ {
+  "id": "syl_market_0",
+  "word_id": "market",
+  "word": "market",
+  "chunk": "mar",
+  "ipa": "mɑɹ",
+  "file": "assets/audio/syl_market_0.mp3"
+ },
+ {
+  "id": "syl_market_1",
+  "word_id": "market",
+  "word": "market",
+  "chunk": "ket",
+  "ipa": "kət",
+  "file": "assets/audio/syl_market_1.mp3"
+ },
+ {
+  "id": "syl_robot_0",
+  "word_id": "robot",
+  "word": "robot",
+  "chunk": "ro",
+  "ipa": "ɹoʊ",
+  "file": "assets/audio/syl_robot_0.mp3"
+ },
+ {
+  "id": "syl_robot_1",
+  "word_id": "robot",
+  "word": "robot",
+  "chunk": "bot",
+  "ipa": "bɑt",
+  "file": "assets/audio/syl_robot_1.mp3"
+ },
+ {
+  "id": "syl_river_0",
+  "word_id": "river",
+  "word": "river",
+  "chunk": "riv",
+  "ipa": "ɹɪv",
+  "file": "assets/audio/syl_river_0.mp3"
+ },
+ {
+  "id": "syl_river_1",
+  "word_id": "river",
+  "word": "river",
+  "chunk": "er",
+  "ipa": "ɚ",
+  "file": "assets/audio/syl_river_1.mp3"
+ },
+ {
+  "id": "syl_red_0",
+  "word_id": "red",
+  "word": "red",
+  "chunk": "r",
+  "ipa": "ɹ",
+  "file": "assets/audio/syl_red_0.mp3"
+ },
+ {
+  "id": "syl_red_1",
+  "word_id": "red",
+  "word": "red",
+  "chunk": "ed",
+  "ipa": "ɛd",
+  "file": "assets/audio/syl_red_1.mp3"
+ },
+ {
+  "id": "syl_run_0",
+  "word_id": "run",
+  "word": "run",
+  "chunk": "r",
+  "ipa": "ɹ",
+  "file": "assets/audio/syl_run_0.mp3"
+ },
+ {
+  "id": "syl_run_1",
+  "word_id": "run",
+  "word": "run",
+  "chunk": "un",
+  "ipa": "ʌn",
+  "file": "assets/audio/syl_run_1.mp3"
+ }
+]

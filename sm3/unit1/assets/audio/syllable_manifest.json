@@ -1,0 +1,818 @@
+{
+ "syl_english_0": {
+  "word": "English",
+  "id": "english",
+  "chunk": "Eng",
+  "ipa": "ɪŋ",
+  "file": "syl_english_0.mp3",
+  "duration": 0.64
+ },
+ "syl_english_1": {
+  "word": "English",
+  "id": "english",
+  "chunk": "lish",
+  "ipa": "ɡlɪʃ",
+  "file": "syl_english_1.mp3",
+  "duration": 0.87
+ },
+ "syl_maths_0": {
+  "word": "Maths",
+  "id": "maths",
+  "chunk": "M",
+  "ipa": "m",
+  "file": "syl_maths_0.mp3",
+  "duration": 0.27
+ },
+ "syl_maths_1": {
+  "word": "Maths",
+  "id": "maths",
+  "chunk": "aths",
+  "ipa": "ˈæθs",
+  "file": "syl_maths_1.mp3",
+  "duration": 0.85
+ },
+ "syl_geography_0": {
+  "word": "Geography",
+  "id": "geography",
+  "chunk": "Ge",
+  "ipa": "dʒiː",
+  "file": "syl_geography_0.mp3",
+  "duration": 0.85
+ },
+ "syl_geography_1": {
+  "word": "Geography",
+  "id": "geography",
+  "chunk": "og",
+  "ipa": "ɑɡ",
+  "file": "syl_geography_1.mp3",
+  "duration": 0.7
+ },
+ "syl_geography_2": {
+  "word": "Geography",
+  "id": "geography",
+  "chunk": "ra",
+  "ipa": "ɹə",
+  "file": "syl_geography_2.mp3",
+  "duration": 0.58
+ },
+ "syl_geography_3": {
+  "word": "Geography",
+  "id": "geography",
+  "chunk": "phy",
+  "ipa": "fi",
+  "file": "syl_geography_3.mp3",
+  "duration": 0.55
+ },
+ "syl_science_0": {
+  "word": "Science",
+  "id": "science",
+  "chunk": "Sci",
+  "ipa": "saɪ",
+  "file": "syl_science_0.mp3",
+  "duration": 0.77
+ },
+ "syl_science_1": {
+  "word": "Science",
+  "id": "science",
+  "chunk": "ence",
+  "ipa": "əns",
+  "file": "syl_science_1.mp3",
+  "duration": 0.75
+ },
+ "syl_it_0": {
+  "word": "I.T.",
+  "id": "it",
+  "chunk": "I.",
+  "ipa": "aɪ",
+  "file": "syl_it_0.mp3",
+  "duration": 0.64
+ },
+ "syl_it_1": {
+  "word": "I.T.",
+  "id": "it",
+  "chunk": "T.",
+  "ipa": "tiː",
+  "file": "syl_it_1.mp3",
+  "duration": 0.75
+ },
+ "syl_music_0": {
+  "word": "Music",
+  "id": "music",
+  "chunk": "Mu",
+  "ipa": "mjuː",
+  "file": "syl_music_0.mp3",
+  "duration": 0.79
+ },
+ "syl_music_1": {
+  "word": "Music",
+  "id": "music",
+  "chunk": "sic",
+  "ipa": "zɪk",
+  "file": "syl_music_1.mp3",
+  "duration": 0.75
+ },
+ "syl_art_0": {
+  "word": "Art",
+  "id": "art",
+  "chunk": "A",
+  "ipa": "ˈɑɹ",
+  "file": "syl_art_0.mp3",
+  "duration": 0.73
+ },
+ "syl_art_1": {
+  "word": "Art",
+  "id": "art",
+  "chunk": "rt",
+  "ipa": "t",
+  "file": "syl_art_1.mp3",
+  "duration": 0.3
+ },
+ "syl_pe_0": {
+  "word": "P.E.",
+  "id": "pe",
+  "chunk": "P.",
+  "ipa": "piː",
+  "file": "syl_pe_0.mp3",
+  "duration": 0.73
+ },
+ "syl_pe_1": {
+  "word": "P.E.",
+  "id": "pe",
+  "chunk": "E.",
+  "ipa": "iː",
+  "file": "syl_pe_1.mp3",
+  "duration": 0.68
+ },
+ "syl_history_0": {
+  "word": "History",
+  "id": "history",
+  "chunk": "His",
+  "ipa": "hɪs",
+  "file": "syl_history_0.mp3",
+  "duration": 0.77
+ },
+ "syl_history_1": {
+  "word": "History",
+  "id": "history",
+  "chunk": "to",
+  "ipa": "tə",
+  "file": "syl_history_1.mp3",
+  "duration": 0.62
+ },
+ "syl_history_2": {
+  "word": "History",
+  "id": "history",
+  "chunk": "ry",
+  "ipa": "ɹi",
+  "file": "syl_history_2.mp3",
+  "duration": 0.62
+ },
+ "syl_uniform_0": {
+  "word": "school uniform",
+  "id": "uniform",
+  "chunk": "school",
+  "ipa": "skul",
+  "file": "syl_uniform_0.mp3",
+  "duration": 0.9
+ },
+ "syl_uniform_1": {
+  "word": "school uniform",
+  "id": "uniform",
+  "chunk": "u",
+  "ipa": "ju",
+  "file": "syl_uniform_1.mp3",
+  "duration": 0.66
+ },
+ "syl_uniform_2": {
+  "word": "school uniform",
+  "id": "uniform",
+  "chunk": "ni",
+  "ipa": "nɪ",
+  "file": "syl_uniform_2.mp3",
+  "duration": 0.58
+ },
+ "syl_uniform_3": {
+  "word": "school uniform",
+  "id": "uniform",
+  "chunk": "form",
+  "ipa": "fɔɹm",
+  "file": "syl_uniform_3.mp3",
+  "duration": 0.81
+ },
+ "syl_homeworkbook_0": {
+  "word": "homework book",
+  "id": "homeworkbook",
+  "chunk": "home",
+  "ipa": "hoʊm",
+  "file": "syl_homeworkbook_0.mp3",
+  "duration": 0.83
+ },
+ "syl_homeworkbook_1": {
+  "word": "homework book",
+  "id": "homeworkbook",
+  "chunk": "work",
+  "ipa": "wɚk",
+  "file": "syl_homeworkbook_1.mp3",
+  "duration": 0.77
+ },
+ "syl_homeworkbook_2": {
+  "word": "homework book",
+  "id": "homeworkbook",
+  "chunk": "book",
+  "ipa": "bʊk",
+  "file": "syl_homeworkbook_2.mp3",
+  "duration": 0.68
+ },
+ "syl_teachersdesk_0": {
+  "word": "teacher's desk",
+  "id": "teachersdesk",
+  "chunk": "teach",
+  "ipa": "tiːtʃ",
+  "file": "syl_teachersdesk_0.mp3",
+  "duration": 0.56
+ },
+ "syl_teachersdesk_1": {
+  "word": "teacher's desk",
+  "id": "teachersdesk",
+  "chunk": "er's",
+  "ipa": "ɚz",
+  "file": "syl_teachersdesk_1.mp3",
+  "duration": 0.55
+ },
+ "syl_teachersdesk_2": {
+  "word": "teacher's desk",
+  "id": "teachersdesk",
+  "chunk": "desk",
+  "ipa": "dɛsk",
+  "file": "syl_teachersdesk_2.mp3",
+  "duration": 0.75
+ },
+ "syl_favourite_0": {
+  "word": "favourite subject",
+  "id": "favourite",
+  "chunk": "fa",
+  "ipa": "feɪ",
+  "file": "syl_favourite_0.mp3",
+  "duration": 0.7
+ },
+ "syl_favourite_1": {
+  "word": "favourite subject",
+  "id": "favourite",
+  "chunk": "vour",
+  "ipa": "vɚ",
+  "file": "syl_favourite_1.mp3",
+  "duration": 0.64
+ },
+ "syl_favourite_2": {
+  "word": "favourite subject",
+  "id": "favourite",
+  "chunk": "ite",
+  "ipa": "ɪt",
+  "file": "syl_favourite_2.mp3",
+  "duration": 0.58
+ },
+ "syl_favourite_3": {
+  "word": "favourite subject",
+  "id": "favourite",
+  "chunk": "sub",
+  "ipa": "sʌb",
+  "file": "syl_favourite_3.mp3",
+  "duration": 0.66
+ },
+ "syl_favourite_4": {
+  "word": "favourite subject",
+  "id": "favourite",
+  "chunk": "ject",
+  "ipa": "dʒɪkt",
+  "file": "syl_favourite_4.mp3",
+  "duration": 0.75
+ },
+ "syl_timetable_0": {
+  "word": "timetable",
+  "id": "timetable",
+  "chunk": "time",
+  "ipa": "taɪm",
+  "file": "syl_timetable_0.mp3",
+  "duration": 0.85
+ },
+ "syl_timetable_1": {
+  "word": "timetable",
+  "id": "timetable",
+  "chunk": "ta",
+  "ipa": "teɪ",
+  "file": "syl_timetable_1.mp3",
+  "duration": 0.79
+ },
+ "syl_timetable_2": {
+  "word": "timetable",
+  "id": "timetable",
+  "chunk": "ble",
+  "ipa": "bəl",
+  "file": "syl_timetable_2.mp3",
+  "duration": 0.66
+ },
+ "syl_library_0": {
+  "word": "library",
+  "id": "library",
+  "chunk": "li",
+  "ipa": "laɪ",
+  "file": "syl_library_0.mp3",
+  "duration": 0.83
+ },
+ "syl_library_1": {
+  "word": "library",
+  "id": "library",
+  "chunk": "bra",
+  "ipa": "bɹə",
+  "file": "syl_library_1.mp3",
+  "duration": 0.64
+ },
+ "syl_library_2": {
+  "word": "library",
+  "id": "library",
+  "chunk": "ry",
+  "ipa": "ɹi",
+  "file": "syl_library_2.mp3",
+  "duration": 0.62
+ },
+ "syl_breaktime_0": {
+  "word": "break time",
+  "id": "breaktime",
+  "chunk": "break",
+  "ipa": "bɹeɪk",
+  "file": "syl_breaktime_0.mp3",
+  "duration": 0.81
+ },
+ "syl_breaktime_1": {
+  "word": "break time",
+  "id": "breaktime",
+  "chunk": "time",
+  "ipa": "taɪm",
+  "file": "syl_breaktime_1.mp3",
+  "duration": 0.85
+ },
+ "syl_classroom_0": {
+  "word": "classroom",
+  "id": "classroom",
+  "chunk": "class",
+  "ipa": "klæs",
+  "file": "syl_classroom_0.mp3",
+  "duration": 0.9
+ },
+ "syl_classroom_1": {
+  "word": "classroom",
+  "id": "classroom",
+  "chunk": "room",
+  "ipa": "ɹum",
+  "file": "syl_classroom_1.mp3",
+  "duration": 0.79
+ },
+ "syl_listeningmusic_0": {
+  "word": "listening to music",
+  "id": "listeningmusic",
+  "chunk": "lis",
+  "ipa": "lɪs",
+  "file": "syl_listeningmusic_0.mp3",
+  "duration": 0.79
+ },
+ "syl_listeningmusic_1": {
+  "word": "listening to music",
+  "id": "listeningmusic",
+  "chunk": "ten",
+  "ipa": "ən",
+  "file": "syl_listeningmusic_1.mp3",
+  "duration": 0.62
+ },
+ "syl_listeningmusic_2": {
+  "word": "listening to music",
+  "id": "listeningmusic",
+  "chunk": "ing",
+  "ipa": "ɪŋ",
+  "file": "syl_listeningmusic_2.mp3",
+  "duration": 0.64
+ },
+ "syl_listeningmusic_3": {
+  "word": "listening to music",
+  "id": "listeningmusic",
+  "chunk": "to",
+  "ipa": "tə",
+  "file": "syl_listeningmusic_3.mp3",
+  "duration": 0.62
+ },
+ "syl_listeningmusic_4": {
+  "word": "listening to music",
+  "id": "listeningmusic",
+  "chunk": "mu",
+  "ipa": "mjuː",
+  "file": "syl_listeningmusic_4.mp3",
+  "duration": 0.79
+ },
+ "syl_listeningmusic_5": {
+  "word": "listening to music",
+  "id": "listeningmusic",
+  "chunk": "sic",
+  "ipa": "zɪk",
+  "file": "syl_listeningmusic_5.mp3",
+  "duration": 0.75
+ },
+ "syl_drawingpictures_0": {
+  "word": "drawing pictures",
+  "id": "drawingpictures",
+  "chunk": "draw",
+  "ipa": "dɹɔ",
+  "file": "syl_drawingpictures_0.mp3",
+  "duration": 0.64
+ },
+ "syl_drawingpictures_1": {
+  "word": "drawing pictures",
+  "id": "drawingpictures",
+  "chunk": "ing",
+  "ipa": "ɪŋ",
+  "file": "syl_drawingpictures_1.mp3",
+  "duration": 0.64
+ },
+ "syl_drawingpictures_2": {
+  "word": "drawing pictures",
+  "id": "drawingpictures",
+  "chunk": "pic",
+  "ipa": "pɪk",
+  "file": "syl_drawingpictures_2.mp3",
+  "duration": 0.73
+ },
+ "syl_drawingpictures_3": {
+  "word": "drawing pictures",
+  "id": "drawingpictures",
+  "chunk": "tures",
+  "ipa": "tʃɚz",
+  "file": "syl_drawingpictures_3.mp3",
+  "duration": 0.96
+ },
+ "syl_numberpuzzles_0": {
+  "word": "doing number puzzles",
+  "id": "numberpuzzles",
+  "chunk": "do",
+  "ipa": "duː",
+  "file": "syl_numberpuzzles_0.mp3",
+  "duration": 0.68
+ },
+ "syl_numberpuzzles_1": {
+  "word": "doing number puzzles",
+  "id": "numberpuzzles",
+  "chunk": "ing",
+  "ipa": "ɪŋ",
+  "file": "syl_numberpuzzles_1.mp3",
+  "duration": 0.64
+ },
+ "syl_numberpuzzles_2": {
+  "word": "doing number puzzles",
+  "id": "numberpuzzles",
+  "chunk": "num",
+  "ipa": "nʌm",
+  "file": "syl_numberpuzzles_2.mp3",
+  "duration": 0.68
+ },
+ "syl_numberpuzzles_3": {
+  "word": "doing number puzzles",
+  "id": "numberpuzzles",
+  "chunk": "ber",
+  "ipa": "bɚ",
+  "file": "syl_numberpuzzles_3.mp3",
+  "duration": 0.58
+ },
+ "syl_numberpuzzles_4": {
+  "word": "doing number puzzles",
+  "id": "numberpuzzles",
+  "chunk": "puz",
+  "ipa": "pʌz",
+  "file": "syl_numberpuzzles_4.mp3",
+  "duration": 0.87
+ },
+ "syl_numberpuzzles_5": {
+  "word": "doing number puzzles",
+  "id": "numberpuzzles",
+  "chunk": "zles",
+  "ipa": "əlz",
+  "file": "syl_numberpuzzles_5.mp3",
+  "duration": 0.62
+ },
+ "syl_writingstories_0": {
+  "word": "writing stories",
+  "id": "writingstories",
+  "chunk": "wri",
+  "ipa": "ɹaɪ",
+  "file": "syl_writingstories_0.mp3",
+  "duration": 0.85
+ },
+ "syl_writingstories_1": {
+  "word": "writing stories",
+  "id": "writingstories",
+  "chunk": "ting",
+  "ipa": "tɪŋ",
+  "file": "syl_writingstories_1.mp3",
+  "duration": 0.75
+ },
+ "syl_writingstories_2": {
+  "word": "writing stories",
+  "id": "writingstories",
+  "chunk": "sto",
+  "ipa": "stɔ",
+  "file": "syl_writingstories_2.mp3",
+  "duration": 0.73
+ },
+ "syl_writingstories_3": {
+  "word": "writing stories",
+  "id": "writingstories",
+  "chunk": "ries",
+  "ipa": "ɹiz",
+  "file": "syl_writingstories_3.mp3",
+  "duration": 0.81
+ },
+ "syl_playingfootball_0": {
+  "word": "playing football",
+  "id": "playingfootball",
+  "chunk": "play",
+  "ipa": "pleɪ",
+  "file": "syl_playingfootball_0.mp3",
+  "duration": 0.85
+ },
+ "syl_playingfootball_1": {
+  "word": "playing football",
+  "id": "playingfootball",
+  "chunk": "ing",
+  "ipa": "ɪŋ",
+  "file": "syl_playingfootball_1.mp3",
+  "duration": 0.64
+ },
+ "syl_playingfootball_2": {
+  "word": "playing football",
+  "id": "playingfootball",
+  "chunk": "foot",
+  "ipa": "fʊt",
+  "file": "syl_playingfootball_2.mp3",
+  "duration": 0.68
+ },
+ "syl_playingfootball_3": {
+  "word": "playing football",
+  "id": "playingfootball",
+  "chunk": "ball",
+  "ipa": "bɔl",
+  "file": "syl_playingfootball_3.mp3",
+  "duration": 0.62
+ },
+ "syl_readingbooks_0": {
+  "word": "reading books",
+  "id": "readingbooks",
+  "chunk": "rea",
+  "ipa": "ɹi",
+  "file": "syl_readingbooks_0.mp3",
+  "duration": 0.62
+ },
+ "syl_readingbooks_1": {
+  "word": "reading books",
+  "id": "readingbooks",
+  "chunk": "ding",
+  "ipa": "dɪŋ",
+  "file": "syl_readingbooks_1.mp3",
+  "duration": 0.68
+ },
+ "syl_readingbooks_2": {
+  "word": "reading books",
+  "id": "readingbooks",
+  "chunk": "books",
+  "ipa": "bʊks",
+  "file": "syl_readingbooks_2.mp3",
+  "duration": 0.73
+ },
+ "syl_singingsongs_0": {
+  "word": "singing songs",
+  "id": "singingsongs",
+  "chunk": "sing",
+  "ipa": "sɪŋ",
+  "file": "syl_singingsongs_0.mp3",
+  "duration": 0.75
+ },
+ "syl_singingsongs_1": {
+  "word": "singing songs",
+  "id": "singingsongs",
+  "chunk": "ing",
+  "ipa": "ɪŋ",
+  "file": "syl_singingsongs_1.mp3",
+  "duration": 0.64
+ },
+ "syl_singingsongs_2": {
+  "word": "singing songs",
+  "id": "singingsongs",
+  "chunk": "songs",
+  "ipa": "sɔŋz",
+  "file": "syl_singingsongs_2.mp3",
+  "duration": 0.94
+ },
+ "syl_experiments_0": {
+  "word": "doing experiments",
+  "id": "experiments",
+  "chunk": "do",
+  "ipa": "duː",
+  "file": "syl_experiments_0.mp3",
+  "duration": 0.68
+ },
+ "syl_experiments_1": {
+  "word": "doing experiments",
+  "id": "experiments",
+  "chunk": "ing",
+  "ipa": "ɪŋ",
+  "file": "syl_experiments_1.mp3",
+  "duration": 0.64
+ },
+ "syl_experiments_2": {
+  "word": "doing experiments",
+  "id": "experiments",
+  "chunk": "ex",
+  "ipa": "ɪks",
+  "file": "syl_experiments_2.mp3",
+  "duration": 0.62
+ },
+ "syl_experiments_3": {
+  "word": "doing experiments",
+  "id": "experiments",
+  "chunk": "pe",
+  "ipa": "pɛ",
+  "file": "syl_experiments_3.mp3",
+  "duration": 0.58
+ },
+ "syl_experiments_4": {
+  "word": "doing experiments",
+  "id": "experiments",
+  "chunk": "ri",
+  "ipa": "ɹə",
+  "file": "syl_experiments_4.mp3",
+  "duration": 0.58
+ },
+ "syl_experiments_5": {
+  "word": "doing experiments",
+  "id": "experiments",
+  "chunk": "ments",
+  "ipa": "mənts",
+  "file": "syl_experiments_5.mp3",
+  "duration": 0.87
+ },
+ "syl_animals_0": {
+  "word": "learning about animals",
+  "id": "animals",
+  "chunk": "learn",
+  "ipa": "lɚn",
+  "file": "syl_animals_0.mp3",
+  "duration": 0.62
+ },
+ "syl_animals_1": {
+  "word": "learning about animals",
+  "id": "animals",
+  "chunk": "ing",
+  "ipa": "ɪŋ",
+  "file": "syl_animals_1.mp3",
+  "duration": 0.64
+ },
+ "syl_animals_2": {
+  "word": "learning about animals",
+  "id": "animals",
+  "chunk": "a",
+  "ipa": "ə",
+  "file": "syl_animals_2.mp3",
+  "duration": 0.41
+ },
+ "syl_animals_3": {
+  "word": "learning about animals",
+  "id": "animals",
+  "chunk": "bout",
+  "ipa": "baʊt",
+  "file": "syl_animals_3.mp3",
+  "duration": 0.81
+ },
+ "syl_animals_4": {
+  "word": "learning about animals",
+  "id": "animals",
+  "chunk": "an",
+  "ipa": "æn",
+  "file": "syl_animals_4.mp3",
+  "duration": 0.64
+ },
+ "syl_animals_5": {
+  "word": "learning about animals",
+  "id": "animals",
+  "chunk": "i",
+  "ipa": "ɪ",
+  "file": "syl_animals_5.mp3",
+  "duration": 0.47
+ },
+ "syl_animals_6": {
+  "word": "learning about animals",
+  "id": "animals",
+  "chunk": "mals",
+  "ipa": "məlz",
+  "file": "syl_animals_6.mp3",
+  "duration": 0.85
+ },
+ "syl_climbingtrees_0": {
+  "word": "climbing trees",
+  "id": "climbingtrees",
+  "chunk": "climb",
+  "ipa": "klaɪm",
+  "file": "syl_climbingtrees_0.mp3",
+  "duration": 0.94
+ },
+ "syl_climbingtrees_1": {
+  "word": "climbing trees",
+  "id": "climbingtrees",
+  "chunk": "ing",
+  "ipa": "ɪŋ",
+  "file": "syl_climbingtrees_1.mp3",
+  "duration": 0.64
+ },
+ "syl_climbingtrees_2": {
+  "word": "climbing trees",
+  "id": "climbingtrees",
+  "chunk": "trees",
+  "ipa": "tɹiz",
+  "file": "syl_climbingtrees_2.mp3",
+  "duration": 0.92
+ },
+ "syl_computergames_0": {
+  "word": "playing computer games",
+  "id": "computergames",
+  "chunk": "play",
+  "ipa": "pleɪ",
+  "file": "syl_computergames_0.mp3",
+  "duration": 0.85
+ },
+ "syl_computergames_1": {
+  "word": "playing computer games",
+  "id": "computergames",
+  "chunk": "ing",
+  "ipa": "ɪŋ",
+  "file": "syl_computergames_1.mp3",
+  "duration": 0.64
+ },
+ "syl_computergames_2": {
+  "word": "playing computer games",
+  "id": "computergames",
+  "chunk": "com",
+  "ipa": "kəm",
+  "file": "syl_computergames_2.mp3",
+  "duration": 0.79
+ },
+ "syl_computergames_3": {
+  "word": "playing computer games",
+  "id": "computergames",
+  "chunk": "pu",
+  "ipa": "pjuː",
+  "file": "syl_computergames_3.mp3",
+  "duration": 0.79
+ },
+ "syl_computergames_4": {
+  "word": "playing computer games",
+  "id": "computergames",
+  "chunk": "ter",
+  "ipa": "tɚ",
+  "file": "syl_computergames_4.mp3",
+  "duration": 0.66
+ },
+ "syl_computergames_5": {
+  "word": "playing computer games",
+  "id": "computergames",
+  "chunk": "games",
+  "ipa": "ɡeɪmz",
+  "file": "syl_computergames_5.mp3",
+  "duration": 0.96
+ },
+ "syl_projects_0": {
+  "word": "doing projects",
+  "id": "projects",
+  "chunk": "do",
+  "ipa": "duː",
+  "file": "syl_projects_0.mp3",
+  "duration": 0.68
+ },
+ "syl_projects_1": {
+  "word": "doing projects",
+  "id": "projects",
+  "chunk": "ing",
+  "ipa": "ɪŋ",
+  "file": "syl_projects_1.mp3",
+  "duration": 0.64
+ },
+ "syl_projects_2": {
+  "word": "doing projects",
+  "id": "projects",
+  "chunk": "pro",
+  "ipa": "pɹɑ",
+  "file": "syl_projects_2.mp3",
+  "duration": 0.73
+ },
+ "syl_projects_3": {
+  "word": "doing projects",
+  "id": "projects",
+  "chunk": "jects",
+  "ipa": "dʒɛkts",
+  "file": "syl_projects_3.mp3",
+  "duration": 0.81
+ }
+}
