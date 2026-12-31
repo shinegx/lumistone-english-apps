@@ -1,0 +1,392 @@
+{
+ "syl_tomatoes_0": {
+  "word": "tomatoes",
+  "chunk": "to",
+  "ipa": "tə",
+  "duration": 0.64
+ },
+ "syl_tomatoes_1": {
+  "word": "tomatoes",
+  "chunk": "ma",
+  "ipa": "meɪ",
+  "duration": 0.68
+ },
+ "syl_tomatoes_2": {
+  "word": "tomatoes",
+  "chunk": "toes",
+  "ipa": "toʊz",
+  "duration": 0.98
+ },
+ "syl_beans_0": {
+  "word": "beans",
+  "chunk": "b",
+  "ipa": "b",
+  "duration": 0.33
+ },
+ "syl_beans_1": {
+  "word": "beans",
+  "chunk": "eans",
+  "ipa": "inz",
+  "duration": 0.79
+ },
+ "syl_greens_0": {
+  "word": "greens",
+  "chunk": "gr",
+  "ipa": "ɡɹ",
+  "duration": 0.56
+ },
+ "syl_greens_1": {
+  "word": "greens",
+  "chunk": "eens",
+  "ipa": "inz",
+  "duration": 0.79
+ },
+ "syl_potatoes_0": {
+  "word": "potatoes",
+  "chunk": "po",
+  "ipa": "pə",
+  "duration": 0.64
+ },
+ "syl_potatoes_1": {
+  "word": "potatoes",
+  "chunk": "ta",
+  "ipa": "teɪ",
+  "duration": 0.81
+ },
+ "syl_potatoes_2": {
+  "word": "potatoes",
+  "chunk": "toes",
+  "ipa": "toʊz",
+  "duration": 0.98
+ },
+ "syl_kiwis_0": {
+  "word": "kiwis",
+  "chunk": "ki",
+  "ipa": "ki",
+  "duration": 0.56
+ },
+ "syl_kiwis_1": {
+  "word": "kiwis",
+  "chunk": "wis",
+  "ipa": "wiz",
+  "duration": 0.68
+ },
+ "syl_lemons_0": {
+  "word": "lemons",
+  "chunk": "lem",
+  "ipa": "ˈlɛm",
+  "duration": 0.94
+ },
+ "syl_lemons_1": {
+  "word": "lemons",
+  "chunk": "ons",
+  "ipa": "ənz",
+  "duration": 0.75
+ },
+ "syl_grapes_0": {
+  "word": "grapes",
+  "chunk": "gr",
+  "ipa": "ɡɹ",
+  "duration": 0.56
+ },
+ "syl_grapes_1": {
+  "word": "grapes",
+  "chunk": "apes",
+  "ipa": "eɪps",
+  "duration": 0.79
+ },
+ "syl_eggs_0": {
+  "word": "eggs",
+  "chunk": "e",
+  "ipa": "ɛ",
+  "duration": 0.47
+ },
+ "syl_eggs_1": {
+  "word": "eggs",
+  "chunk": "ggs",
+  "ipa": "ɡz",
+  "duration": 0.53
+ },
+ "syl_watermelons_0": {
+  "word": "watermelons",
+  "chunk": "wa",
+  "ipa": "wɔ",
+  "duration": 0.6
+ },
+ "syl_watermelons_1": {
+  "word": "watermelons",
+  "chunk": "ter",
+  "ipa": "tɚ",
+  "duration": 0.68
+ },
+ "syl_watermelons_2": {
+  "word": "watermelons",
+  "chunk": "mel",
+  "ipa": "mɛl",
+  "duration": 0.66
+ },
+ "syl_watermelons_3": {
+  "word": "watermelons",
+  "chunk": "ons",
+  "ipa": "ənz",
+  "duration": 0.75
+ },
+ "syl_bread_0": {
+  "word": "bread",
+  "chunk": "br",
+  "ipa": "bɹ",
+  "duration": 0.43
+ },
+ "syl_bread_1": {
+  "word": "bread",
+  "chunk": "ead",
+  "ipa": "ˈɛd",
+  "duration": 0.66
+ },
+ "syl_mangos_0": {
+  "word": "mangos",
+  "chunk": "man",
+  "ipa": "mæŋ",
+  "duration": 0.79
+ },
+ "syl_mangos_1": {
+  "word": "mangos",
+  "chunk": "gos",
+  "ipa": "ɡoʊz",
+  "duration": 0.94
+ },
+ "syl_fish_0": {
+  "word": "fish",
+  "chunk": "f",
+  "ipa": "f",
+  "duration": 0.33
+ },
+ "syl_fish_1": {
+  "word": "fish",
+  "chunk": "ish",
+  "ipa": "ɪʃ",
+  "duration": 0.58
+ },
+ "syl_apple_0": {
+  "word": "apple",
+  "chunk": "ap",
+  "ipa": "æp",
+  "duration": 0.58
+ },
+ "syl_apple_1": {
+  "word": "apple",
+  "chunk": "ple",
+  "ipa": "əl",
+  "duration": 0.64
+ },
+ "syl_pear_0": {
+  "word": "pear",
+  "chunk": "p",
+  "ipa": "p",
+  "duration": 0.36
+ },
+ "syl_pear_1": {
+  "word": "pear",
+  "chunk": "ear",
+  "ipa": "ɛɹ",
+  "duration": 0.7
+ },
+ "syl_banana_0": {
+  "word": "banana",
+  "chunk": "ba",
+  "ipa": "bə",
+  "duration": 0.53
+ },
+ "syl_banana_1": {
+  "word": "banana",
+  "chunk": "na",
+  "ipa": "næ",
+  "duration": 0.58
+ },
+ "syl_banana_2": {
+  "word": "banana",
+  "chunk": "na",
+  "ipa": "nə",
+  "duration": 0.6
+ },
+ "syl_market_0": {
+  "word": "market",
+  "chunk": "mar",
+  "ipa": "mɑɹ",
+  "duration": 0.79
+ },
+ "syl_market_1": {
+  "word": "market",
+  "chunk": "ket",
+  "ipa": "kɪt",
+  "duration": 0.79
+ },
+ "syl_basket_0": {
+  "word": "basket",
+  "chunk": "bas",
+  "ipa": "bæs",
+  "duration": 0.83
+ },
+ "syl_basket_1": {
+  "word": "basket",
+  "chunk": "ket",
+  "ipa": "kɪt",
+  "duration": 0.79
+ },
+ "syl_fridge_0": {
+  "word": "fridge",
+  "chunk": "fr",
+  "ipa": "fɹ",
+  "duration": 0.47
+ },
+ "syl_fridge_1": {
+  "word": "fridge",
+  "chunk": "idge",
+  "ipa": "ɪdʒ",
+  "duration": 0.75
+ },
+ "syl_shop_0": {
+  "word": "shop",
+  "chunk": "sh",
+  "ipa": "ʃ",
+  "duration": 0.35
+ },
+ "syl_shop_1": {
+  "word": "shop",
+  "chunk": "op",
+  "ipa": "ˈɑp",
+  "duration": 0.77
+ },
+ "syl_list_0": {
+  "word": "list",
+  "chunk": "l",
+  "ipa": "l",
+  "duration": 0.43
+ },
+ "syl_list_1": {
+  "word": "list",
+  "chunk": "ist",
+  "ipa": "ɪst",
+  "duration": 0.68
+ },
+ "syl_money_0": {
+  "word": "money",
+  "chunk": "mon",
+  "ipa": "mʌn",
+  "duration": 0.81
+ },
+ "syl_money_1": {
+  "word": "money",
+  "chunk": "ey",
+  "ipa": "i",
+  "duration": 0.49
+ },
+ "syl_water_0": {
+  "word": "water",
+  "chunk": "wa",
+  "ipa": "wɔ",
+  "duration": 0.6
+ },
+ "syl_water_1": {
+  "word": "water",
+  "chunk": "ter",
+  "ipa": "tɚ",
+  "duration": 0.68
+ },
+ "syl_window_0": {
+  "word": "window",
+  "chunk": "win",
+  "ipa": "wɪn",
+  "duration": 0.81
+ },
+ "syl_window_1": {
+  "word": "window",
+  "chunk": "dow",
+  "ipa": "doʊ",
+  "duration": 0.83
+ },
+ "syl_watch_0": {
+  "word": "watch",
+  "chunk": "w",
+  "ipa": "w",
+  "duration": 0.31
+ },
+ "syl_watch_1": {
+  "word": "watch",
+  "chunk": "atch",
+  "ipa": "ɑtʃ",
+  "duration": 0.73
+ },
+ "syl_white_0": {
+  "word": "white",
+  "chunk": "wh",
+  "ipa": "w",
+  "duration": 0.31
+ },
+ "syl_white_1": {
+  "word": "white",
+  "chunk": "ite",
+  "ipa": "aɪt",
+  "duration": 0.77
+ },
+ "syl_whale_0": {
+  "word": "whale",
+  "chunk": "wh",
+  "ipa": "w",
+  "duration": 0.31
+ },
+ "syl_whale_1": {
+  "word": "whale",
+  "chunk": "ale",
+  "ipa": "eɪl",
+  "duration": 0.77
+ },
+ "syl_wheel_0": {
+  "word": "wheel",
+  "chunk": "wh",
+  "ipa": "w",
+  "duration": 0.31
+ },
+ "syl_wheel_1": {
+  "word": "wheel",
+  "chunk": "eel",
+  "ipa": "il",
+  "duration": 0.64
+ },
+ "syl_wheat_0": {
+  "word": "wheat",
+  "chunk": "wh",
+  "ipa": "w",
+  "duration": 0.31
+ },
+ "syl_wheat_1": {
+  "word": "wheat",
+  "chunk": "eat",
+  "ipa": "it",
+  "duration": 0.62
+ },
+ "syl_web_0": {
+  "word": "web",
+  "chunk": "w",
+  "ipa": "w",
+  "duration": 0.31
+ },
+ "syl_web_1": {
+  "word": "web",
+  "chunk": "eb",
+  "ipa": "ɛb",
+  "duration": 0.62
+ },
+ "syl_whistle_0": {
+  "word": "whistle",
+  "chunk": "whis",
+  "ipa": "wɪs",
+  "duration": 0.77
+ },
+ "syl_whistle_1": {
+  "word": "whistle",
+  "chunk": "tle",
+  "ipa": "əl",
+  "duration": 0.64
+ }
+}

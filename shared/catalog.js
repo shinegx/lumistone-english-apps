@@ -12,6 +12,7 @@ window.LUMI_CATALOG = [
     { id: "placement-home", name: "入学测试主页", path: "../placement/" }
   ]},
   { id: "sm2", name: "Super Minds 2 互动系列", tag: "SUPER MINDS 2", lines: ["cn-sm"], cover: "../shared/covers/sm2.jpg", stage: "小学 · 原版主线", units: [
+    { id: "sm2-unit1", name: "Unit 1 · My Day", path: "../sm2/unit1-my-day/" },
     { id: "sm2-unit2", name: "Unit 2 · The Zoo", path: "../sm2/unit2-the-zoo/" },
     { id: "sm2-unit3", name: "Unit 3 · Where We Live", path: "../sm2/unit3-where-we-live/" },
     { id: "sm2-unit4", name: "Unit 4 · The Market", path: "../sm2/unit4-the-market/" },

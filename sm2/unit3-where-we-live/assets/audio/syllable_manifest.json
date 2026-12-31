@@ -1,0 +1,398 @@
+{
+ "syl_train_station_0": {
+  "word": "train_station",
+  "chunk": "train",
+  "ipa": "tɹeɪn",
+  "duration": 0.96
+ },
+ "syl_train_station_1": {
+  "word": "train_station",
+  "chunk": "sta",
+  "ipa": "steɪ",
+  "duration": 0.9
+ },
+ "syl_train_station_2": {
+  "word": "train_station",
+  "chunk": "tion",
+  "ipa": "ʃən",
+  "duration": 0.88
+ },
+ "syl_hospital_0": {
+  "word": "hospital",
+  "chunk": "hos",
+  "ipa": "ˈhɑs",
+  "duration": 0.92
+ },
+ "syl_hospital_1": {
+  "word": "hospital",
+  "chunk": "pi",
+  "ipa": "pɪ",
+  "duration": 0.53
+ },
+ "syl_hospital_2": {
+  "word": "hospital",
+  "chunk": "tal",
+  "ipa": "təl",
+  "duration": 0.7
+ },
+ "syl_cinema_0": {
+  "word": "cinema",
+  "chunk": "cin",
+  "ipa": "sɪn",
+  "duration": 0.75
+ },
+ "syl_cinema_1": {
+  "word": "cinema",
+  "chunk": "e",
+  "ipa": "ə",
+  "duration": 0.43
+ },
+ "syl_cinema_2": {
+  "word": "cinema",
+  "chunk": "ma",
+  "ipa": "mə",
+  "duration": 0.62
+ },
+ "syl_playground_0": {
+  "word": "playground",
+  "chunk": "play",
+  "ipa": "pleɪ",
+  "duration": 0.88
+ },
+ "syl_playground_1": {
+  "word": "playground",
+  "chunk": "ground",
+  "ipa": "ɡɹaʊnd",
+  "duration": 1.05
+ },
+ "syl_cafe_0": {
+  "word": "cafe",
+  "chunk": "ca",
+  "ipa": "kæ",
+  "duration": 0.58
+ },
+ "syl_cafe_1": {
+  "word": "cafe",
+  "chunk": "fé",
+  "ipa": "feɪ",
+  "duration": 0.73
+ },
+ "syl_shop_0": {
+  "word": "shop",
+  "chunk": "sh",
+  "ipa": "ʃ",
+  "duration": 0.35
+ },
+ "syl_shop_1": {
+  "word": "shop",
+  "chunk": "op",
+  "ipa": "ˈɑp",
+  "duration": 0.77
+ },
+ "syl_street_0": {
+  "word": "street",
+  "chunk": "str",
+  "ipa": "stɹ",
+  "duration": 0.66
+ },
+ "syl_street_1": {
+  "word": "street",
+  "chunk": "eet",
+  "ipa": "it",
+  "duration": 0.62
+ },
+ "syl_bus_stop_0": {
+  "word": "bus_stop",
+  "chunk": "bus",
+  "ipa": "ˈbʌs",
+  "duration": 0.85
+ },
+ "syl_bus_stop_1": {
+  "word": "bus_stop",
+  "chunk": "stop",
+  "ipa": "stɑp",
+  "duration": 0.79
+ },
+ "syl_park_0": {
+  "word": "park",
+  "chunk": "p",
+  "ipa": "p",
+  "duration": 0.36
+ },
+ "syl_park_1": {
+  "word": "park",
+  "chunk": "ark",
+  "ipa": "ɑɹk",
+  "duration": 0.7
+ },
+ "syl_school_0": {
+  "word": "school",
+  "chunk": "sch",
+  "ipa": "sk",
+  "duration": 0.47
+ },
+ "syl_school_1": {
+  "word": "school",
+  "chunk": "ool",
+  "ipa": "ul",
+  "duration": 0.68
+ },
+ "syl_swimming_pool_0": {
+  "word": "swimming_pool",
+  "chunk": "swim",
+  "ipa": "swɪm",
+  "duration": 0.9
+ },
+ "syl_swimming_pool_1": {
+  "word": "swimming_pool",
+  "chunk": "ming",
+  "ipa": "ɪŋ",
+  "duration": 0.66
+ },
+ "syl_swimming_pool_2": {
+  "word": "swimming_pool",
+  "chunk": "pool",
+  "ipa": "pul",
+  "duration": 0.68
+ },
+ "syl_toy_shop_0": {
+  "word": "toy_shop",
+  "chunk": "toy",
+  "ipa": "tɔɪ",
+  "duration": 0.79
+ },
+ "syl_toy_shop_1": {
+  "word": "toy_shop",
+  "chunk": "shop",
+  "ipa": "ʃɑp",
+  "duration": 0.73
+ },
+ "syl_library_0": {
+  "word": "library",
+  "chunk": "li",
+  "ipa": "laɪ",
+  "duration": 0.85
+ },
+ "syl_library_1": {
+  "word": "library",
+  "chunk": "bra",
+  "ipa": "bɹɛ",
+  "duration": 0.6
+ },
+ "syl_library_2": {
+  "word": "library",
+  "chunk": "ry",
+  "ipa": "ɹiː",
+  "duration": 0.66
+ },
+ "syl_museum_0": {
+  "word": "museum",
+  "chunk": "mu",
+  "ipa": "mju",
+  "duration": 0.77
+ },
+ "syl_museum_1": {
+  "word": "museum",
+  "chunk": "se",
+  "ipa": "zi",
+  "duration": 0.6
+ },
+ "syl_museum_2": {
+  "word": "museum",
+  "chunk": "um",
+  "ipa": "əm",
+  "duration": 0.64
+ },
+ "syl_zoo_0": {
+  "word": "zoo",
+  "chunk": "z",
+  "ipa": "z",
+  "duration": 0.47
+ },
+ "syl_zoo_1": {
+  "word": "zoo",
+  "chunk": "oo",
+  "ipa": "ˈuː",
+  "duration": 0.62
+ },
+ "syl_town_0": {
+  "word": "town",
+  "chunk": "t",
+  "ipa": "t",
+  "duration": 0.33
+ },
+ "syl_town_1": {
+  "word": "town",
+  "chunk": "own",
+  "ipa": "aʊn",
+  "duration": 0.85
+ },
+ "syl_map_0": {
+  "word": "map",
+  "chunk": "m",
+  "ipa": "m",
+  "duration": 0.3
+ },
+ "syl_map_1": {
+  "word": "map",
+  "chunk": "ap",
+  "ipa": "æp",
+  "duration": 0.58
+ },
+ "syl_road_0": {
+  "word": "road",
+  "chunk": "r",
+  "ipa": "ɹ",
+  "duration": 0.38
+ },
+ "syl_road_1": {
+  "word": "road",
+  "chunk": "oad",
+  "ipa": "oʊd",
+  "duration": 0.83
+ },
+ "syl_bridge_0": {
+  "word": "bridge",
+  "chunk": "br",
+  "ipa": "bɹ",
+  "duration": 0.43
+ },
+ "syl_bridge_1": {
+  "word": "bridge",
+  "chunk": "idge",
+  "ipa": "ɪdʒ",
+  "duration": 0.75
+ },
+ "syl_river_0": {
+  "word": "river",
+  "chunk": "riv",
+  "ipa": "ɹɪv",
+  "duration": 0.7
+ },
+ "syl_river_1": {
+  "word": "river",
+  "chunk": "er",
+  "ipa": "ɚ",
+  "duration": 0.49
+ },
+ "syl_corner_0": {
+  "word": "corner",
+  "chunk": "cor",
+  "ipa": "kɔɹ",
+  "duration": 0.75
+ },
+ "syl_corner_1": {
+  "word": "corner",
+  "chunk": "ner",
+  "ipa": "nɚ",
+  "duration": 0.66
+ },
+ "syl_train_0": {
+  "word": "train",
+  "chunk": "tr",
+  "ipa": "tɹ",
+  "duration": 0.56
+ },
+ "syl_train_1": {
+  "word": "train",
+  "chunk": "ain",
+  "ipa": "eɪn",
+  "duration": 0.83
+ },
+ "syl_tree_0": {
+  "word": "tree",
+  "chunk": "tr",
+  "ipa": "tɹ",
+  "duration": 0.56
+ },
+ "syl_tree_1": {
+  "word": "tree",
+  "chunk": "ee",
+  "ipa": "i",
+  "duration": 0.49
+ },
+ "syl_truck_0": {
+  "word": "truck",
+  "chunk": "tr",
+  "ipa": "tɹ",
+  "duration": 0.56
+ },
+ "syl_truck_1": {
+  "word": "truck",
+  "chunk": "uck",
+  "ipa": "ʌk",
+  "duration": 0.51
+ },
+ "syl_green_0": {
+  "word": "green",
+  "chunk": "gr",
+  "ipa": "ɡɹ",
+  "duration": 0.56
+ },
+ "syl_green_1": {
+  "word": "green",
+  "chunk": "een",
+  "ipa": "in",
+  "duration": 0.68
+ },
+ "syl_grapes_0": {
+  "word": "grapes",
+  "chunk": "gr",
+  "ipa": "ɡɹ",
+  "duration": 0.56
+ },
+ "syl_grapes_1": {
+  "word": "grapes",
+  "chunk": "apes",
+  "ipa": "eɪps",
+  "duration": 0.79
+ },
+ "syl_grass_0": {
+  "word": "grass",
+  "chunk": "gr",
+  "ipa": "ɡɹ",
+  "duration": 0.56
+ },
+ "syl_grass_1": {
+  "word": "grass",
+  "chunk": "ass",
+  "ipa": "ˈæs",
+  "duration": 0.77
+ },
+ "syl_dress_0": {
+  "word": "dress",
+  "chunk": "dr",
+  "ipa": "dɹ",
+  "duration": 0.49
+ },
+ "syl_dress_1": {
+  "word": "dress",
+  "chunk": "ess",
+  "ipa": "ɛs",
+  "duration": 0.6
+ },
+ "syl_drum_0": {
+  "word": "drum",
+  "chunk": "dr",
+  "ipa": "dɹ",
+  "duration": 0.49
+ },
+ "syl_drum_1": {
+  "word": "drum",
+  "chunk": "um",
+  "ipa": "ʌm",
+  "duration": 0.64
+ },
+ "syl_dragon_0": {
+  "word": "dragon",
+  "chunk": "dra",
+  "ipa": "ˈdɹæ",
+  "duration": 0.68
+ },
+ "syl_dragon_1": {
+  "word": "dragon",
+  "chunk": "gon",
+  "ipa": "ɡən",
+  "duration": 0.85
+ }
+}

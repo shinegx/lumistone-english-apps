@@ -1,0 +1,464 @@
+{
+ "syl_eyes_0": {
+  "word": "eyes",
+  "chunk": "eye",
+  "ipa": "aɪ",
+  "duration": 0.64
+ },
+ "syl_eyes_1": {
+  "word": "eyes",
+  "chunk": "s",
+  "ipa": "z",
+  "duration": 0.45
+ },
+ "syl_hair_0": {
+  "word": "hair",
+  "chunk": "h",
+  "ipa": "h",
+  "duration": 0.65
+ },
+ "syl_hair_1": {
+  "word": "hair",
+  "chunk": "air",
+  "ipa": "ɛɹ",
+  "duration": 0.68
+ },
+ "syl_ears_0": {
+  "word": "ears",
+  "chunk": "ear",
+  "ipa": "ɪɹ",
+  "duration": 0.62
+ },
+ "syl_ears_1": {
+  "word": "ears",
+  "chunk": "s",
+  "ipa": "z",
+  "duration": 0.45
+ },
+ "syl_glasses_0": {
+  "word": "glasses",
+  "chunk": "glass",
+  "ipa": "ɡlæs",
+  "duration": 0.87
+ },
+ "syl_glasses_1": {
+  "word": "glasses",
+  "chunk": "es",
+  "ipa": "ɪz",
+  "duration": 0.58
+ },
+ "syl_nose_0": {
+  "word": "nose",
+  "chunk": "n",
+  "ipa": "n",
+  "duration": 0.48
+ },
+ "syl_nose_1": {
+  "word": "nose",
+  "chunk": "ose",
+  "ipa": "oʊz",
+  "duration": 0.68
+ },
+ "syl_mouth_0": {
+  "word": "mouth",
+  "chunk": "m",
+  "ipa": "m",
+  "duration": 0.27
+ },
+ "syl_mouth_1": {
+  "word": "mouth",
+  "chunk": "outh",
+  "ipa": "aʊθ",
+  "duration": 0.75
+ },
+ "syl_cheeks_0": {
+  "word": "cheeks",
+  "chunk": "ch",
+  "ipa": "tʃ",
+  "duration": 0.45
+ },
+ "syl_cheeks_1": {
+  "word": "cheeks",
+  "chunk": "eeks",
+  "ipa": "iks",
+  "duration": 0.66
+ },
+ "syl_chin_0": {
+  "word": "chin",
+  "chunk": "ch",
+  "ipa": "tʃ",
+  "duration": 0.45
+ },
+ "syl_chin_1": {
+  "word": "chin",
+  "chunk": "in",
+  "ipa": "ɪn",
+  "duration": 0.6
+ },
+ "syl_face_0": {
+  "word": "face",
+  "chunk": "f",
+  "ipa": "f",
+  "duration": 0.3
+ },
+ "syl_face_1": {
+  "word": "face",
+  "chunk": "ace",
+  "ipa": "eɪs",
+  "duration": 0.75
+ },
+ "syl_happy_0": {
+  "word": "happy",
+  "chunk": "hap",
+  "ipa": "hæp",
+  "duration": 0.68
+ },
+ "syl_happy_1": {
+  "word": "happy",
+  "chunk": "py",
+  "ipa": "i",
+  "duration": 0.47
+ },
+ "syl_sad_0": {
+  "word": "sad",
+  "chunk": "s",
+  "ipa": "s",
+  "duration": 0.33
+ },
+ "syl_sad_1": {
+  "word": "sad",
+  "chunk": "ad",
+  "ipa": "æd",
+  "duration": 0.64
+ },
+ "syl_angry_0": {
+  "word": "angry",
+  "chunk": "an",
+  "ipa": "æŋ",
+  "duration": 0.62
+ },
+ "syl_angry_1": {
+  "word": "angry",
+  "chunk": "gry",
+  "ipa": "ɡɹi",
+  "duration": 0.75
+ },
+ "syl_scared_0": {
+  "word": "scared",
+  "chunk": "sc",
+  "ipa": "sk",
+  "duration": 0.45
+ },
+ "syl_scared_1": {
+  "word": "scared",
+  "chunk": "ared",
+  "ipa": "ɛɹd",
+  "duration": 0.73
+ },
+ "syl_tired_0": {
+  "word": "tired",
+  "chunk": "ti",
+  "ipa": "taɪ",
+  "duration": 0.81
+ },
+ "syl_tired_1": {
+  "word": "tired",
+  "chunk": "red",
+  "ipa": "ɹəd",
+  "duration": 0.73
+ },
+ "syl_excited_0": {
+  "word": "excited",
+  "chunk": "ex",
+  "ipa": "ɪk",
+  "duration": 0.51
+ },
+ "syl_excited_1": {
+  "word": "excited",
+  "chunk": "cit",
+  "ipa": "saɪt",
+  "duration": 0.83
+ },
+ "syl_excited_2": {
+  "word": "excited",
+  "chunk": "ed",
+  "ipa": "ɪd",
+  "duration": 0.62
+ },
+ "syl_january_0": {
+  "word": "january",
+  "chunk": "Jan",
+  "ipa": "dʒæn",
+  "duration": 0.87
+ },
+ "syl_january_1": {
+  "word": "january",
+  "chunk": "u",
+  "ipa": "jə",
+  "duration": 0.62
+ },
+ "syl_january_2": {
+  "word": "january",
+  "chunk": "a",
+  "ipa": "wɛ",
+  "duration": 0.58
+ },
+ "syl_january_3": {
+  "word": "january",
+  "chunk": "ry",
+  "ipa": "ɹi",
+  "duration": 0.62
+ },
+ "syl_february_0": {
+  "word": "february",
+  "chunk": "Feb",
+  "ipa": "fɛb",
+  "duration": 0.73
+ },
+ "syl_february_1": {
+  "word": "february",
+  "chunk": "ru",
+  "ipa": "ɹu",
+  "duration": 0.6
+ },
+ "syl_february_2": {
+  "word": "february",
+  "chunk": "a",
+  "ipa": "wɛ",
+  "duration": 0.58
+ },
+ "syl_february_3": {
+  "word": "february",
+  "chunk": "ry",
+  "ipa": "ɹi",
+  "duration": 0.62
+ },
+ "syl_march_0": {
+  "word": "march",
+  "chunk": "m",
+  "ipa": "m",
+  "duration": 0.27
+ },
+ "syl_march_1": {
+  "word": "march",
+  "chunk": "arch",
+  "ipa": "ɑɹtʃ",
+  "duration": 0.81
+ },
+ "syl_april_0": {
+  "word": "april",
+  "chunk": "A",
+  "ipa": "eɪ",
+  "duration": 0.68
+ },
+ "syl_april_1": {
+  "word": "april",
+  "chunk": "pril",
+  "ipa": "pɹəl",
+  "duration": 0.83
+ },
+ "syl_may_0": {
+  "word": "may",
+  "chunk": "m",
+  "ipa": "m",
+  "duration": 0.27
+ },
+ "syl_may_1": {
+  "word": "may",
+  "chunk": "ay",
+  "ipa": "eɪ",
+  "duration": 0.68
+ },
+ "syl_june_0": {
+  "word": "june",
+  "chunk": "j",
+  "ipa": "dʒ",
+  "duration": 0.51
+ },
+ "syl_june_1": {
+  "word": "june",
+  "chunk": "une",
+  "ipa": "un",
+  "duration": 0.68
+ },
+ "syl_july_0": {
+  "word": "july",
+  "chunk": "Ju",
+  "ipa": "dʒə",
+  "duration": 0.66
+ },
+ "syl_july_1": {
+  "word": "july",
+  "chunk": "ly",
+  "ipa": "laɪ",
+  "duration": 0.83
+ },
+ "syl_august_0": {
+  "word": "august",
+  "chunk": "Au",
+  "ipa": "ɔ",
+  "duration": 0.47
+ },
+ "syl_august_1": {
+  "word": "august",
+  "chunk": "gust",
+  "ipa": "ɡəst",
+  "duration": 0.81
+ },
+ "syl_september_0": {
+  "word": "september",
+  "chunk": "Sep",
+  "ipa": "sɛp",
+  "duration": 0.68
+ },
+ "syl_september_1": {
+  "word": "september",
+  "chunk": "tem",
+  "ipa": "tɛm",
+  "duration": 0.83
+ },
+ "syl_september_2": {
+  "word": "september",
+  "chunk": "ber",
+  "ipa": "bɚ",
+  "duration": 0.58
+ },
+ "syl_october_0": {
+  "word": "october",
+  "chunk": "Oc",
+  "ipa": "ɑk",
+  "duration": 0.53
+ },
+ "syl_october_1": {
+  "word": "october",
+  "chunk": "to",
+  "ipa": "toʊ",
+  "duration": 0.79
+ },
+ "syl_october_2": {
+  "word": "october",
+  "chunk": "ber",
+  "ipa": "bɚ",
+  "duration": 0.58
+ },
+ "syl_november_0": {
+  "word": "november",
+  "chunk": "No",
+  "ipa": "noʊ",
+  "duration": 0.62
+ },
+ "syl_november_1": {
+  "word": "november",
+  "chunk": "vem",
+  "ipa": "vɛm",
+  "duration": 0.81
+ },
+ "syl_november_2": {
+  "word": "november",
+  "chunk": "ber",
+  "ipa": "bɚ",
+  "duration": 0.58
+ },
+ "syl_december_0": {
+  "word": "december",
+  "chunk": "De",
+  "ipa": "dɪ",
+  "duration": 0.58
+ },
+ "syl_december_1": {
+  "word": "december",
+  "chunk": "cem",
+  "ipa": "sɛm",
+  "duration": 0.58
+ },
+ "syl_december_2": {
+  "word": "december",
+  "chunk": "ber",
+  "ipa": "bɚ",
+  "duration": 0.58
+ },
+ "syl_cake_0": {
+  "word": "cake",
+  "chunk": "c",
+  "ipa": "k",
+  "duration": 0.3
+ },
+ "syl_cake_1": {
+  "word": "cake",
+  "chunk": "ake",
+  "ipa": "eɪk",
+  "duration": 0.66
+ },
+ "syl_plane_0": {
+  "word": "plane",
+  "chunk": "pl",
+  "ipa": "pl",
+  "duration": 0.6
+ },
+ "syl_plane_1": {
+  "word": "plane",
+  "chunk": "ane",
+  "ipa": "eɪn",
+  "duration": 0.81
+ },
+ "syl_train_0": {
+  "word": "train",
+  "chunk": "tr",
+  "ipa": "tɹ",
+  "duration": 0.53
+ },
+ "syl_train_1": {
+  "word": "train",
+  "chunk": "ain",
+  "ipa": "eɪn",
+  "duration": 0.81
+ },
+ "syl_snail_0": {
+  "word": "snail",
+  "chunk": "sn",
+  "ipa": "sn",
+  "duration": 0.51
+ },
+ "syl_snail_1": {
+  "word": "snail",
+  "chunk": "ail",
+  "ipa": "eɪl",
+  "duration": 0.75
+ },
+ "syl_mail_0": {
+  "word": "mail",
+  "chunk": "m",
+  "ipa": "m",
+  "duration": 0.27
+ },
+ "syl_mail_1": {
+  "word": "mail",
+  "chunk": "ail",
+  "ipa": "eɪl",
+  "duration": 0.75
+ },
+ "syl_day_0": {
+  "word": "day",
+  "chunk": "d",
+  "ipa": "d",
+  "duration": 0.68
+ },
+ "syl_day_1": {
+  "word": "day",
+  "chunk": "ay",
+  "ipa": "eɪ",
+  "duration": 0.68
+ },
+ "syl_play_0": {
+  "word": "play",
+  "chunk": "pl",
+  "ipa": "pl",
+  "duration": 0.6
+ },
+ "syl_play_1": {
+  "word": "play",
+  "chunk": "ay",
+  "ipa": "eɪ",
+  "duration": 0.68
+ }
+}

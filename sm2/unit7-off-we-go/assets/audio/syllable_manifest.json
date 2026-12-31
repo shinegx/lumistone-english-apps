@@ -1,0 +1,368 @@
+{
+ "syl_helicopter_0": {
+  "word": "helicopter",
+  "chunk": "hel",
+  "ipa": "hɛl",
+  "duration": 0.62
+ },
+ "syl_helicopter_1": {
+  "word": "helicopter",
+  "chunk": "i",
+  "ipa": "ɪ",
+  "duration": 0.47
+ },
+ "syl_helicopter_2": {
+  "word": "helicopter",
+  "chunk": "cop",
+  "ipa": "kɑp",
+  "duration": 0.73
+ },
+ "syl_helicopter_3": {
+  "word": "helicopter",
+  "chunk": "ter",
+  "ipa": "tɚ",
+  "duration": 0.66
+ },
+ "syl_boat_0": {
+  "word": "boat",
+  "chunk": "b",
+  "ipa": "b",
+  "duration": 0.3
+ },
+ "syl_boat_1": {
+  "word": "boat",
+  "chunk": "oat",
+  "ipa": "oʊt",
+  "duration": 0.73
+ },
+ "syl_lorry_0": {
+  "word": "lorry",
+  "chunk": "lor",
+  "ipa": "lɔ",
+  "duration": 0.66
+ },
+ "syl_lorry_1": {
+  "word": "lorry",
+  "chunk": "ry",
+  "ipa": "ɹi",
+  "duration": 0.62
+ },
+ "syl_scooter_0": {
+  "word": "scooter",
+  "chunk": "scoo",
+  "ipa": "sku",
+  "duration": 0.73
+ },
+ "syl_scooter_1": {
+  "word": "scooter",
+  "chunk": "ter",
+  "ipa": "tɚ",
+  "duration": 0.66
+ },
+ "syl_bus_0": {
+  "word": "bus",
+  "chunk": "b",
+  "ipa": "b",
+  "duration": 0.3
+ },
+ "syl_bus_1": {
+  "word": "bus",
+  "chunk": "us",
+  "ipa": "ʌs",
+  "duration": 0.6
+ },
+ "syl_skateboard_0": {
+  "word": "skateboard",
+  "chunk": "skate",
+  "ipa": "skeɪt",
+  "duration": 0.92
+ },
+ "syl_skateboard_1": {
+  "word": "skateboard",
+  "chunk": "board",
+  "ipa": "bɔɹd",
+  "duration": 0.45
+ },
+ "syl_taxi_0": {
+  "word": "taxi",
+  "chunk": "tax",
+  "ipa": "tæk",
+  "duration": 0.73
+ },
+ "syl_taxi_1": {
+  "word": "taxi",
+  "chunk": "i",
+  "ipa": "si",
+  "duration": 0.53
+ },
+ "syl_motorbike_0": {
+  "word": "motorbike",
+  "chunk": "mo",
+  "ipa": "moʊ",
+  "duration": 0.79
+ },
+ "syl_motorbike_1": {
+  "word": "motorbike",
+  "chunk": "tor",
+  "ipa": "tɚ",
+  "duration": 0.66
+ },
+ "syl_motorbike_2": {
+  "word": "motorbike",
+  "chunk": "bike",
+  "ipa": "baɪk",
+  "duration": 0.75
+ },
+ "syl_fly_0": {
+  "word": "fly",
+  "chunk": "fl",
+  "ipa": "fl",
+  "duration": 0.53
+ },
+ "syl_fly_1": {
+  "word": "fly",
+  "chunk": "y",
+  "ipa": "aɪ",
+  "duration": 0.64
+ },
+ "syl_sail_0": {
+  "word": "sail",
+  "chunk": "s",
+  "ipa": "s",
+  "duration": 0.33
+ },
+ "syl_sail_1": {
+  "word": "sail",
+  "chunk": "ail",
+  "ipa": "eɪl",
+  "duration": 0.75
+ },
+ "syl_drive_0": {
+  "word": "drive",
+  "chunk": "dr",
+  "ipa": "dɹ",
+  "duration": 0.47
+ },
+ "syl_drive_1": {
+  "word": "drive",
+  "chunk": "ive",
+  "ipa": "aɪv",
+  "duration": 0.79
+ },
+ "syl_ride_0": {
+  "word": "ride",
+  "chunk": "r",
+  "ipa": "ɹ",
+  "duration": 0.35
+ },
+ "syl_ride_1": {
+  "word": "ride",
+  "chunk": "ide",
+  "ipa": "aɪd",
+  "duration": 0.77
+ },
+ "syl_wait_0": {
+  "word": "wait",
+  "chunk": "w",
+  "ipa": "w",
+  "duration": 0.28
+ },
+ "syl_wait_1": {
+  "word": "wait",
+  "chunk": "ait",
+  "ipa": "eɪt",
+  "duration": 0.73
+ },
+ "syl_go_0": {
+  "word": "go",
+  "chunk": "g",
+  "ipa": "ɡ",
+  "duration": 0.28
+ },
+ "syl_go_1": {
+  "word": "go",
+  "chunk": "o",
+  "ipa": "oʊ",
+  "duration": 0.68
+ },
+ "syl_street_0": {
+  "word": "street",
+  "chunk": "str",
+  "ipa": "stɹ",
+  "duration": 0.64
+ },
+ "syl_street_1": {
+  "word": "street",
+  "chunk": "eet",
+  "ipa": "it",
+  "duration": 0.6
+ },
+ "syl_park_0": {
+  "word": "park",
+  "chunk": "p",
+  "ipa": "p",
+  "duration": 0.33
+ },
+ "syl_park_1": {
+  "word": "park",
+  "chunk": "ark",
+  "ipa": "ɑɹk",
+  "duration": 0.68
+ },
+ "syl_sea_0": {
+  "word": "sea",
+  "chunk": "s",
+  "ipa": "s",
+  "duration": 0.33
+ },
+ "syl_sea_1": {
+  "word": "sea",
+  "chunk": "ea",
+  "ipa": "i",
+  "duration": 0.47
+ },
+ "syl_sky_0": {
+  "word": "sky",
+  "chunk": "sk",
+  "ipa": "sk",
+  "duration": 0.45
+ },
+ "syl_sky_1": {
+  "word": "sky",
+  "chunk": "y",
+  "ipa": "aɪ",
+  "duration": 0.64
+ },
+ "syl_beach_0": {
+  "word": "beach",
+  "chunk": "b",
+  "ipa": "b",
+  "duration": 0.3
+ },
+ "syl_beach_1": {
+  "word": "beach",
+  "chunk": "each",
+  "ipa": "itʃ",
+  "duration": 0.7
+ },
+ "syl_airport_0": {
+  "word": "airport",
+  "chunk": "air",
+  "ipa": "ɛɹ",
+  "duration": 0.68
+ },
+ "syl_airport_1": {
+  "word": "airport",
+  "chunk": "port",
+  "ipa": "pɔɹt",
+  "duration": 0.77
+ },
+ "syl_cube_0": {
+  "word": "cube",
+  "chunk": "c",
+  "ipa": "k",
+  "duration": 0.3
+ },
+ "syl_cube_1": {
+  "word": "cube",
+  "chunk": "ube",
+  "ipa": "jub",
+  "duration": 0.87
+ },
+ "syl_tube_0": {
+  "word": "tube",
+  "chunk": "t",
+  "ipa": "t",
+  "duration": 0.3
+ },
+ "syl_tube_1": {
+  "word": "tube",
+  "chunk": "ube",
+  "ipa": "ub",
+  "duration": 0.64
+ },
+ "syl_new_0": {
+  "word": "new",
+  "chunk": "n",
+  "ipa": "n",
+  "duration": 0.48
+ },
+ "syl_new_1": {
+  "word": "new",
+  "chunk": "ew",
+  "ipa": "u",
+  "duration": 0.45
+ },
+ "syl_flew_0": {
+  "word": "flew",
+  "chunk": "fl",
+  "ipa": "fl",
+  "duration": 0.53
+ },
+ "syl_flew_1": {
+  "word": "flew",
+  "chunk": "ew",
+  "ipa": "u",
+  "duration": 0.45
+ },
+ "syl_blue_0": {
+  "word": "blue",
+  "chunk": "bl",
+  "ipa": "bl",
+  "duration": 0.53
+ },
+ "syl_blue_1": {
+  "word": "blue",
+  "chunk": "ue",
+  "ipa": "u",
+  "duration": 0.45
+ },
+ "syl_glue_0": {
+  "word": "glue",
+  "chunk": "gl",
+  "ipa": "ɡl",
+  "duration": 0.53
+ },
+ "syl_glue_1": {
+  "word": "glue",
+  "chunk": "ue",
+  "ipa": "u",
+  "duration": 0.45
+ },
+ "syl_moon_0": {
+  "word": "moon",
+  "chunk": "m",
+  "ipa": "m",
+  "duration": 0.27
+ },
+ "syl_moon_1": {
+  "word": "moon",
+  "chunk": "oon",
+  "ipa": "un",
+  "duration": 0.68
+ },
+ "syl_zoo_0": {
+  "word": "zoo",
+  "chunk": "z",
+  "ipa": "z",
+  "duration": 0.45
+ },
+ "syl_zoo_1": {
+  "word": "zoo",
+  "chunk": "oo",
+  "ipa": "u",
+  "duration": 0.45
+ },
+ "syl_spoon_0": {
+  "word": "spoon",
+  "chunk": "sp",
+  "ipa": "sp",
+  "duration": 0.47
+ },
+ "syl_spoon_1": {
+  "word": "spoon",
+  "chunk": "oon",
+  "ipa": "un",
+  "duration": 0.68
+ }
+}
