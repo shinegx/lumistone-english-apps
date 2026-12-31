@@ -1,0 +1,410 @@
+{
+ "syl_get_up_0": {
+  "word": "get_up",
+  "chunk": "get",
+  "ipa": "ɡɛt",
+  "duration": 0.7
+ },
+ "syl_get_up_1": {
+  "word": "get_up",
+  "chunk": "up",
+  "ipa": "ʌp",
+  "duration": 0.47
+ },
+ "syl_get_dressed_0": {
+  "word": "get_dressed",
+  "chunk": "get",
+  "ipa": "ɡɛt",
+  "duration": 0.7
+ },
+ "syl_get_dressed_1": {
+  "word": "get_dressed",
+  "chunk": "dressed",
+  "ipa": "dɹɛst",
+  "duration": 0.75
+ },
+ "syl_have_breakfast_0": {
+  "word": "have_breakfast",
+  "chunk": "have",
+  "ipa": "hæv",
+  "duration": 0.73
+ },
+ "syl_have_breakfast_1": {
+  "word": "have_breakfast",
+  "chunk": "break",
+  "ipa": "bɹeɪk",
+  "duration": 0.83
+ },
+ "syl_have_breakfast_2": {
+  "word": "have_breakfast",
+  "chunk": "fast",
+  "ipa": "fəst",
+  "duration": 0.79
+ },
+ "syl_brush_teeth_0": {
+  "word": "brush_teeth",
+  "chunk": "brush",
+  "ipa": "bɹʌʃ",
+  "duration": 0.88
+ },
+ "syl_brush_teeth_1": {
+  "word": "brush_teeth",
+  "chunk": "your",
+  "ipa": "jɔɹ",
+  "duration": 0.79
+ },
+ "syl_brush_teeth_2": {
+  "word": "brush_teeth",
+  "chunk": "teeth",
+  "ipa": "tiθ",
+  "duration": 0.77
+ },
+ "syl_go_to_school_0": {
+  "word": "go_to_school",
+  "chunk": "go",
+  "ipa": "ɡoʊ",
+  "duration": 0.81
+ },
+ "syl_go_to_school_1": {
+  "word": "go_to_school",
+  "chunk": "to",
+  "ipa": "tə",
+  "duration": 0.64
+ },
+ "syl_go_to_school_2": {
+  "word": "go_to_school",
+  "chunk": "school",
+  "ipa": "skul",
+  "duration": 0.79
+ },
+ "syl_have_lunch_0": {
+  "word": "have_lunch",
+  "chunk": "have",
+  "ipa": "hæv",
+  "duration": 0.73
+ },
+ "syl_have_lunch_1": {
+  "word": "have_lunch",
+  "chunk": "lunch",
+  "ipa": "lʌntʃ",
+  "duration": 0.92
+ },
+ "syl_play_park_0": {
+  "word": "play_park",
+  "chunk": "play",
+  "ipa": "pleɪ",
+  "duration": 0.88
+ },
+ "syl_play_park_1": {
+  "word": "play_park",
+  "chunk": "in",
+  "ipa": "ɪn",
+  "duration": 0.62
+ },
+ "syl_play_park_2": {
+  "word": "play_park",
+  "chunk": "the",
+  "ipa": "ðə",
+  "duration": 0.51
+ },
+ "syl_play_park_3": {
+  "word": "play_park",
+  "chunk": "park",
+  "ipa": "pɑɹk",
+  "duration": 0.79
+ },
+ "syl_have_dinner_0": {
+  "word": "have_dinner",
+  "chunk": "have",
+  "ipa": "hæv",
+  "duration": 0.73
+ },
+ "syl_have_dinner_1": {
+  "word": "have_dinner",
+  "chunk": "din",
+  "ipa": "dɪn",
+  "duration": 0.64
+ },
+ "syl_have_dinner_2": {
+  "word": "have_dinner",
+  "chunk": "ner",
+  "ipa": "ɚ",
+  "duration": 0.49
+ },
+ "syl_go_to_bed_0": {
+  "word": "go_to_bed",
+  "chunk": "go",
+  "ipa": "ɡoʊ",
+  "duration": 0.81
+ },
+ "syl_go_to_bed_1": {
+  "word": "go_to_bed",
+  "chunk": "to",
+  "ipa": "tə",
+  "duration": 0.64
+ },
+ "syl_go_to_bed_2": {
+  "word": "go_to_bed",
+  "chunk": "bed",
+  "ipa": "bɛd",
+  "duration": 0.83
+ },
+ "syl_clock_0": {
+  "word": "clock",
+  "chunk": "cl",
+  "ipa": "kl",
+  "duration": 0.58
+ },
+ "syl_clock_1": {
+  "word": "clock",
+  "chunk": "ock",
+  "ipa": "ɑk",
+  "duration": 0.56
+ },
+ "syl_watch_0": {
+  "word": "watch",
+  "chunk": "w",
+  "ipa": "w",
+  "duration": 0.31
+ },
+ "syl_watch_1": {
+  "word": "watch",
+  "chunk": "atch",
+  "ipa": "ɑtʃ",
+  "duration": 0.73
+ },
+ "syl_morning_0": {
+  "word": "morning",
+  "chunk": "mor",
+  "ipa": "mɔɹ",
+  "duration": 0.7
+ },
+ "syl_morning_1": {
+  "word": "morning",
+  "chunk": "ning",
+  "ipa": "nɪŋ",
+  "duration": 0.81
+ },
+ "syl_afternoon_0": {
+  "word": "afternoon",
+  "chunk": "af",
+  "ipa": "æf",
+  "duration": 0.56
+ },
+ "syl_afternoon_1": {
+  "word": "afternoon",
+  "chunk": "ter",
+  "ipa": "tɚ",
+  "duration": 0.68
+ },
+ "syl_afternoon_2": {
+  "word": "afternoon",
+  "chunk": "noon",
+  "ipa": "nun",
+  "duration": 0.83
+ },
+ "syl_evening_0": {
+  "word": "evening",
+  "chunk": "eve",
+  "ipa": "iv",
+  "duration": 0.62
+ },
+ "syl_evening_1": {
+  "word": "evening",
+  "chunk": "ning",
+  "ipa": "nɪŋ",
+  "duration": 0.81
+ },
+ "syl_night_0": {
+  "word": "night",
+  "chunk": "n",
+  "ipa": "n",
+  "duration": 0.5
+ },
+ "syl_night_1": {
+  "word": "night",
+  "chunk": "ight",
+  "ipa": "aɪt",
+  "duration": 0.77
+ },
+ "syl_toast_0": {
+  "word": "toast",
+  "chunk": "t",
+  "ipa": "t",
+  "duration": 0.33
+ },
+ "syl_toast_1": {
+  "word": "toast",
+  "chunk": "oast",
+  "ipa": "oʊst",
+  "duration": 0.85
+ },
+ "syl_egg_0": {
+  "word": "egg",
+  "chunk": "e",
+  "ipa": "ɛ",
+  "duration": 0.47
+ },
+ "syl_egg_1": {
+  "word": "egg",
+  "chunk": "gg",
+  "ipa": "ɡ",
+  "duration": 0.3
+ },
+ "syl_milk_0": {
+  "word": "milk",
+  "chunk": "m",
+  "ipa": "m",
+  "duration": 0.3
+ },
+ "syl_milk_1": {
+  "word": "milk",
+  "chunk": "ilk",
+  "ipa": "ɪlk",
+  "duration": 0.81
+ },
+ "syl_rice_0": {
+  "word": "rice",
+  "chunk": "r",
+  "ipa": "ɹ",
+  "duration": 0.38
+ },
+ "syl_rice_1": {
+  "word": "rice",
+  "chunk": "ice",
+  "ipa": "aɪs",
+  "duration": 0.81
+ },
+ "syl_chicken_0": {
+  "word": "chicken",
+  "chunk": "chick",
+  "ipa": "tʃɪk",
+  "duration": 0.79
+ },
+ "syl_chicken_1": {
+  "word": "chicken",
+  "chunk": "en",
+  "ipa": "ən",
+  "duration": 0.64
+ },
+ "syl_cake_0": {
+  "word": "cake",
+  "chunk": "c",
+  "ipa": "k",
+  "duration": 0.33
+ },
+ "syl_cake_1": {
+  "word": "cake",
+  "chunk": "ake",
+  "ipa": "eɪk",
+  "duration": 0.68
+ },
+ "syl_tree_0": {
+  "word": "tree",
+  "chunk": "tr",
+  "ipa": "tɹ",
+  "duration": 0.56
+ },
+ "syl_tree_1": {
+  "word": "tree",
+  "chunk": "ee",
+  "ipa": "i",
+  "duration": 0.49
+ },
+ "syl_bee_0": {
+  "word": "bee",
+  "chunk": "b",
+  "ipa": "b",
+  "duration": 0.33
+ },
+ "syl_bee_1": {
+  "word": "bee",
+  "chunk": "ee",
+  "ipa": "i",
+  "duration": 0.49
+ },
+ "syl_cheese_0": {
+  "word": "cheese",
+  "chunk": "ch",
+  "ipa": "tʃ",
+  "duration": 0.47
+ },
+ "syl_cheese_1": {
+  "word": "cheese",
+  "chunk": "eese",
+  "ipa": "iz",
+  "duration": 0.73
+ },
+ "syl_sleep_0": {
+  "word": "sleep",
+  "chunk": "sl",
+  "ipa": "sl",
+  "duration": 0.53
+ },
+ "syl_sleep_1": {
+  "word": "sleep",
+  "chunk": "eep",
+  "ipa": "ip",
+  "duration": 0.66
+ },
+ "syl_green_0": {
+  "word": "green",
+  "chunk": "gr",
+  "ipa": "ɡɹ",
+  "duration": 0.56
+ },
+ "syl_green_1": {
+  "word": "green",
+  "chunk": "een",
+  "ipa": "in",
+  "duration": 0.68
+ },
+ "syl_tea_0": {
+  "word": "tea",
+  "chunk": "t",
+  "ipa": "t",
+  "duration": 0.33
+ },
+ "syl_tea_1": {
+  "word": "tea",
+  "chunk": "ea",
+  "ipa": "i",
+  "duration": 0.49
+ },
+ "syl_sea_0": {
+  "word": "sea",
+  "chunk": "s",
+  "ipa": "s",
+  "duration": 0.35
+ },
+ "syl_sea_1": {
+  "word": "sea",
+  "chunk": "ea",
+  "ipa": "i",
+  "duration": 0.49
+ },
+ "syl_leaf_0": {
+  "word": "leaf",
+  "chunk": "l",
+  "ipa": "l",
+  "duration": 0.43
+ },
+ "syl_leaf_1": {
+  "word": "leaf",
+  "chunk": "eaf",
+  "ipa": "if",
+  "duration": 0.58
+ },
+ "syl_eat_0": {
+  "word": "eat",
+  "chunk": "ea",
+  "ipa": "i",
+  "duration": 0.49
+ },
+ "syl_eat_1": {
+  "word": "eat",
+  "chunk": "t",
+  "ipa": "t",
+  "duration": 0.33
+ }
+}
