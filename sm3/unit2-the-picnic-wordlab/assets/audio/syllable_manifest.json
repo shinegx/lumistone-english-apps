@@ -1,0 +1,482 @@
+{
+ "syl_applejuice_0": {
+  "word": "apple juice",
+  "id": "applejuice",
+  "chunk": "ap",
+  "ipa": "æp",
+  "file": "syl_applejuice_0.mp3",
+  "duration": 0.55
+ },
+ "syl_applejuice_1": {
+  "word": "apple juice",
+  "id": "applejuice",
+  "chunk": "ple",
+  "ipa": "əl",
+  "file": "syl_applejuice_1.mp3",
+  "duration": 0.62
+ },
+ "syl_applejuice_2": {
+  "word": "apple juice",
+  "id": "applejuice",
+  "chunk": "juice",
+  "ipa": "dʒuːs",
+  "file": "syl_applejuice_2.mp3",
+  "duration": 0.64
+ },
+ "syl_cheese_0": {
+  "word": "cheese",
+  "id": "cheese",
+  "chunk": "ch",
+  "ipa": "tʃ",
+  "file": "syl_cheese_0.mp3",
+  "duration": 0.45
+ },
+ "syl_cheese_1": {
+  "word": "cheese",
+  "id": "cheese",
+  "chunk": "eese",
+  "ipa": "iːz",
+  "file": "syl_cheese_1.mp3",
+  "duration": 0.79
+ },
+ "syl_lemonade_0": {
+  "word": "lemonade",
+  "id": "lemonade",
+  "chunk": "lem",
+  "ipa": "lɛm",
+  "file": "syl_lemonade_0.mp3",
+  "duration": 0.85
+ },
+ "syl_lemonade_1": {
+  "word": "lemonade",
+  "id": "lemonade",
+  "chunk": "on",
+  "ipa": "ən",
+  "file": "syl_lemonade_1.mp3",
+  "duration": 0.62
+ },
+ "syl_lemonade_2": {
+  "word": "lemonade",
+  "id": "lemonade",
+  "chunk": "ade",
+  "ipa": "eɪd",
+  "file": "syl_lemonade_2.mp3",
+  "duration": 0.81
+ },
+ "syl_salad_0": {
+  "word": "salad",
+  "id": "salad",
+  "chunk": "sal",
+  "ipa": "sæl",
+  "file": "syl_salad_0.mp3",
+  "duration": 0.68
+ },
+ "syl_salad_1": {
+  "word": "salad",
+  "id": "salad",
+  "chunk": "ad",
+  "ipa": "əd",
+  "file": "syl_salad_1.mp3",
+  "duration": 0.6
+ },
+ "syl_rolls_0": {
+  "word": "rolls",
+  "id": "rolls",
+  "chunk": "r",
+  "ipa": "ɹ",
+  "file": "syl_rolls_0.mp3",
+  "duration": 0.35
+ },
+ "syl_rolls_1": {
+  "word": "rolls",
+  "id": "rolls",
+  "chunk": "olls",
+  "ipa": "oʊlz",
+  "file": "syl_rolls_1.mp3",
+  "duration": 0.87
+ },
+ "syl_soup_0": {
+  "word": "soup",
+  "id": "soup",
+  "chunk": "s",
+  "ipa": "s",
+  "file": "syl_soup_0.mp3",
+  "duration": 0.33
+ },
+ "syl_soup_1": {
+  "word": "soup",
+  "id": "soup",
+  "chunk": "oup",
+  "ipa": "up",
+  "file": "syl_soup_1.mp3",
+  "duration": 0.62
+ },
+ "syl_vegetables_0": {
+  "word": "vegetables",
+  "id": "vegetables",
+  "chunk": "veg",
+  "ipa": "vɛdʒ",
+  "file": "syl_vegetables_0.mp3",
+  "duration": 0.7
+ },
+ "syl_vegetables_1": {
+  "word": "vegetables",
+  "id": "vegetables",
+  "chunk": "e",
+  "ipa": "ə",
+  "file": "syl_vegetables_1.mp3",
+  "duration": 0.41
+ },
+ "syl_vegetables_2": {
+  "word": "vegetables",
+  "id": "vegetables",
+  "chunk": "ta",
+  "ipa": "tə",
+  "file": "syl_vegetables_2.mp3",
+  "duration": 0.62
+ },
+ "syl_vegetables_3": {
+  "word": "vegetables",
+  "id": "vegetables",
+  "chunk": "bles",
+  "ipa": "bəlz",
+  "file": "syl_vegetables_3.mp3",
+  "duration": 0.92
+ },
+ "syl_water_0": {
+  "word": "water",
+  "id": "water",
+  "chunk": "wa",
+  "ipa": "wɔ",
+  "file": "syl_water_0.mp3",
+  "duration": 0.58
+ },
+ "syl_water_1": {
+  "word": "water",
+  "id": "water",
+  "chunk": "ter",
+  "ipa": "tɚ",
+  "file": "syl_water_1.mp3",
+  "duration": 0.66
+ },
+ "syl_bread_0": {
+  "word": "bread",
+  "id": "bread",
+  "chunk": "br",
+  "ipa": "bɹ",
+  "file": "syl_bread_0.mp3",
+  "duration": 0.41
+ },
+ "syl_bread_1": {
+  "word": "bread",
+  "id": "bread",
+  "chunk": "ead",
+  "ipa": "ɛd",
+  "file": "syl_bread_1.mp3",
+  "duration": 0.64
+ },
+ "syl_milk_0": {
+  "word": "milk",
+  "id": "milk",
+  "chunk": "m",
+  "ipa": "m",
+  "file": "syl_milk_0.mp3",
+  "duration": 0.27
+ },
+ "syl_milk_1": {
+  "word": "milk",
+  "id": "milk",
+  "chunk": "ilk",
+  "ipa": "ɪlk",
+  "file": "syl_milk_1.mp3",
+  "duration": 0.79
+ },
+ "syl_egg_0": {
+  "word": "egg",
+  "id": "egg",
+  "chunk": "e",
+  "ipa": "ɛ",
+  "file": "syl_egg_0.mp3",
+  "duration": 0.45
+ },
+ "syl_egg_1": {
+  "word": "egg",
+  "id": "egg",
+  "chunk": "gg",
+  "ipa": "ɡ",
+  "file": "syl_egg_1.mp3",
+  "duration": 0.28
+ },
+ "syl_cake_0": {
+  "word": "cake",
+  "id": "cake",
+  "chunk": "c",
+  "ipa": "k",
+  "file": "syl_cake_0.mp3",
+  "duration": 0.3
+ },
+ "syl_cake_1": {
+  "word": "cake",
+  "id": "cake",
+  "chunk": "ake",
+  "ipa": "eɪk",
+  "file": "syl_cake_1.mp3",
+  "duration": 0.66
+ },
+ "syl_apple_0": {
+  "word": "apple",
+  "id": "apple",
+  "chunk": "ap",
+  "ipa": "æp",
+  "file": "syl_apple_0.mp3",
+  "duration": 0.55
+ },
+ "syl_apple_1": {
+  "word": "apple",
+  "id": "apple",
+  "chunk": "ple",
+  "ipa": "əl",
+  "file": "syl_apple_1.mp3",
+  "duration": 0.62
+ },
+ "syl_orange_0": {
+  "word": "orange",
+  "id": "orange",
+  "chunk": "or",
+  "ipa": "ɔɹ",
+  "file": "syl_orange_0.mp3",
+  "duration": 0.6
+ },
+ "syl_orange_1": {
+  "word": "orange",
+  "id": "orange",
+  "chunk": "ange",
+  "ipa": "ɪndʒ",
+  "file": "syl_orange_1.mp3",
+  "duration": 0.79
+ },
+ "syl_eat_0": {
+  "word": "eat",
+  "id": "eat",
+  "chunk": "ea",
+  "ipa": "i",
+  "file": "syl_eat_0.mp3",
+  "duration": 0.47
+ },
+ "syl_eat_1": {
+  "word": "eat",
+  "id": "eat",
+  "chunk": "t",
+  "ipa": "t",
+  "file": "syl_eat_1.mp3",
+  "duration": 0.3
+ },
+ "syl_drink_0": {
+  "word": "drink",
+  "id": "drink",
+  "chunk": "dr",
+  "ipa": "dɹ",
+  "file": "syl_drink_0.mp3",
+  "duration": 0.47
+ },
+ "syl_drink_1": {
+  "word": "drink",
+  "id": "drink",
+  "chunk": "ink",
+  "ipa": "ɪŋk",
+  "file": "syl_drink_1.mp3",
+  "duration": 0.68
+ },
+ "syl_make_0": {
+  "word": "make",
+  "id": "make",
+  "chunk": "m",
+  "ipa": "m",
+  "file": "syl_make_0.mp3",
+  "duration": 0.27
+ },
+ "syl_make_1": {
+  "word": "make",
+  "id": "make",
+  "chunk": "ake",
+  "ipa": "eɪk",
+  "file": "syl_make_1.mp3",
+  "duration": 0.66
+ },
+ "syl_carry_0": {
+  "word": "carry",
+  "id": "carry",
+  "chunk": "car",
+  "ipa": "kæ",
+  "file": "syl_carry_0.mp3",
+  "duration": 0.68
+ },
+ "syl_carry_1": {
+  "word": "carry",
+  "id": "carry",
+  "chunk": "ry",
+  "ipa": "ɹi",
+  "file": "syl_carry_1.mp3",
+  "duration": 0.62
+ },
+ "syl_share_0": {
+  "word": "share",
+  "id": "share",
+  "chunk": "sh",
+  "ipa": "ʃ",
+  "file": "syl_share_0.mp3",
+  "duration": 0.33
+ },
+ "syl_share_1": {
+  "word": "share",
+  "id": "share",
+  "chunk": "are",
+  "ipa": "ɛːɹ",
+  "file": "syl_share_1.mp3",
+  "duration": 0.77
+ },
+ "syl_taste_0": {
+  "word": "taste",
+  "id": "taste",
+  "chunk": "t",
+  "ipa": "t",
+  "file": "syl_taste_0.mp3",
+  "duration": 0.3
+ },
+ "syl_taste_1": {
+  "word": "taste",
+  "id": "taste",
+  "chunk": "aste",
+  "ipa": "eɪst",
+  "file": "syl_taste_1.mp3",
+  "duration": 0.77
+ },
+ "syl_fish_0": {
+  "word": "fish",
+  "id": "fish",
+  "chunk": "f",
+  "ipa": "f",
+  "file": "syl_fish_0.mp3",
+  "duration": 0.3
+ },
+ "syl_fish_1": {
+  "word": "fish",
+  "id": "fish",
+  "chunk": "ish",
+  "ipa": "ɪʃ",
+  "file": "syl_fish_1.mp3",
+  "duration": 0.55
+ },
+ "syl_pig_0": {
+  "word": "pig",
+  "id": "pig",
+  "chunk": "p",
+  "ipa": "p",
+  "file": "syl_pig_0.mp3",
+  "duration": 0.33
+ },
+ "syl_pig_1": {
+  "word": "pig",
+  "id": "pig",
+  "chunk": "ig",
+  "ipa": "ɪɡ",
+  "file": "syl_pig_1.mp3",
+  "duration": 0.64
+ },
+ "syl_six_0": {
+  "word": "six",
+  "id": "six",
+  "chunk": "s",
+  "ipa": "s",
+  "file": "syl_six_0.mp3",
+  "duration": 0.33
+ },
+ "syl_six_1": {
+  "word": "six",
+  "id": "six",
+  "chunk": "ix",
+  "ipa": "ɪks",
+  "file": "syl_six_1.mp3",
+  "duration": 0.62
+ },
+ "syl_ship_0": {
+  "word": "ship",
+  "id": "ship",
+  "chunk": "sh",
+  "ipa": "ʃ",
+  "file": "syl_ship_0.mp3",
+  "duration": 0.33
+ },
+ "syl_ship_1": {
+  "word": "ship",
+  "id": "ship",
+  "chunk": "ip",
+  "ipa": "ɪp",
+  "file": "syl_ship_1.mp3",
+  "duration": 0.41
+ },
+ "syl_bike_0": {
+  "word": "bike",
+  "id": "bike",
+  "chunk": "b",
+  "ipa": "b",
+  "file": "syl_bike_0.mp3",
+  "duration": 0.3
+ },
+ "syl_bike_1": {
+  "word": "bike",
+  "id": "bike",
+  "chunk": "ike",
+  "ipa": "aɪk",
+  "file": "syl_bike_1.mp3",
+  "duration": 0.68
+ },
+ "syl_five_0": {
+  "word": "five",
+  "id": "five",
+  "chunk": "f",
+  "ipa": "f",
+  "file": "syl_five_0.mp3",
+  "duration": 0.3
+ },
+ "syl_five_1": {
+  "word": "five",
+  "id": "five",
+  "chunk": "ive",
+  "ipa": "aɪv",
+  "file": "syl_five_1.mp3",
+  "duration": 0.79
+ },
+ "syl_kite_0": {
+  "word": "kite",
+  "id": "kite",
+  "chunk": "k",
+  "ipa": "k",
+  "file": "syl_kite_0.mp3",
+  "duration": 0.3
+ },
+ "syl_kite_1": {
+  "word": "kite",
+  "id": "kite",
+  "chunk": "ite",
+  "ipa": "aɪt",
+  "file": "syl_kite_1.mp3",
+  "duration": 0.75
+ },
+ "syl_nine_0": {
+  "word": "nine",
+  "id": "nine",
+  "chunk": "n",
+  "ipa": "n",
+  "file": "syl_nine_0.mp3",
+  "duration": 0.48
+ },
+ "syl_nine_1": {
+  "word": "nine",
+  "id": "nine",
+  "chunk": "ine",
+  "ipa": "aɪn",
+  "file": "syl_nine_1.mp3",
+  "duration": 0.81
+ }
+}

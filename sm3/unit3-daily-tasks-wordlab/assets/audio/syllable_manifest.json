@@ -1,0 +1,658 @@
+{
+ "syl_tidyup_0": {
+  "word": "tidy up",
+  "id": "tidyup",
+  "chunk": "ti",
+  "ipa": "taɪ",
+  "file": "syl_tidyup_0.mp3",
+  "duration": 0.81
+ },
+ "syl_tidyup_1": {
+  "word": "tidy up",
+  "id": "tidyup",
+  "chunk": "dy",
+  "ipa": "di",
+  "file": "syl_tidyup_1.mp3",
+  "duration": 0.58
+ },
+ "syl_tidyup_2": {
+  "word": "tidy up",
+  "id": "tidyup",
+  "chunk": "up",
+  "ipa": "ʌp",
+  "file": "syl_tidyup_2.mp3",
+  "duration": 0.45
+ },
+ "syl_shopping_0": {
+  "word": "do the shopping",
+  "id": "shopping",
+  "chunk": "do",
+  "ipa": "duː",
+  "file": "syl_shopping_0.mp3",
+  "duration": 0.68
+ },
+ "syl_shopping_1": {
+  "word": "do the shopping",
+  "id": "shopping",
+  "chunk": "the",
+  "ipa": "ðə",
+  "file": "syl_shopping_1.mp3",
+  "duration": 0.49
+ },
+ "syl_shopping_2": {
+  "word": "do the shopping",
+  "id": "shopping",
+  "chunk": "shop",
+  "ipa": "ʃɑ",
+  "file": "syl_shopping_2.mp3",
+  "duration": 0.55
+ },
+ "syl_shopping_3": {
+  "word": "do the shopping",
+  "id": "shopping",
+  "chunk": "ping",
+  "ipa": "pɪŋ",
+  "file": "syl_shopping_3.mp3",
+  "duration": 0.79
+ },
+ "syl_dogwalk_0": {
+  "word": "take the dog for a walk",
+  "id": "dogwalk",
+  "chunk": "take",
+  "ipa": "teɪk",
+  "file": "syl_dogwalk_0.mp3",
+  "duration": 0.81
+ },
+ "syl_dogwalk_1": {
+  "word": "take the dog for a walk",
+  "id": "dogwalk",
+  "chunk": "the",
+  "ipa": "ðə",
+  "file": "syl_dogwalk_1.mp3",
+  "duration": 0.49
+ },
+ "syl_dogwalk_2": {
+  "word": "take the dog for a walk",
+  "id": "dogwalk",
+  "chunk": "dog",
+  "ipa": "dɔɡ",
+  "file": "syl_dogwalk_2.mp3",
+  "duration": 0.87
+ },
+ "syl_dogwalk_3": {
+  "word": "take the dog for a walk",
+  "id": "dogwalk",
+  "chunk": "for",
+  "ipa": "fɔɹ",
+  "file": "syl_dogwalk_3.mp3",
+  "duration": 0.62
+ },
+ "syl_dogwalk_4": {
+  "word": "take the dog for a walk",
+  "id": "dogwalk",
+  "chunk": "a",
+  "ipa": "ə",
+  "file": "syl_dogwalk_4.mp3",
+  "duration": 0.41
+ },
+ "syl_dogwalk_5": {
+  "word": "take the dog for a walk",
+  "id": "dogwalk",
+  "chunk": "walk",
+  "ipa": "wɔk",
+  "file": "syl_dogwalk_5.mp3",
+  "duration": 0.75
+ },
+ "syl_sweep_0": {
+  "word": "sweep",
+  "id": "sweep",
+  "chunk": "sw",
+  "ipa": "sw",
+  "file": "syl_sweep_0.mp3",
+  "duration": 0.45
+ },
+ "syl_sweep_1": {
+  "word": "sweep",
+  "id": "sweep",
+  "chunk": "eep",
+  "ipa": "iːp",
+  "file": "syl_sweep_1.mp3",
+  "duration": 0.68
+ },
+ "syl_cook_0": {
+  "word": "cook",
+  "id": "cook",
+  "chunk": "c",
+  "ipa": "k",
+  "file": "syl_cook_0.mp3",
+  "duration": 0.3
+ },
+ "syl_cook_1": {
+  "word": "cook",
+  "id": "cook",
+  "chunk": "ook",
+  "ipa": "ˈʊk",
+  "file": "syl_cook_1.mp3",
+  "duration": 0.75
+ },
+ "syl_drydishes_0": {
+  "word": "dry the dishes",
+  "id": "drydishes",
+  "chunk": "dry",
+  "ipa": "dɹaɪ",
+  "file": "syl_drydishes_0.mp3",
+  "duration": 0.85
+ },
+ "syl_drydishes_1": {
+  "word": "dry the dishes",
+  "id": "drydishes",
+  "chunk": "the",
+  "ipa": "ðə",
+  "file": "syl_drydishes_1.mp3",
+  "duration": 0.49
+ },
+ "syl_drydishes_2": {
+  "word": "dry the dishes",
+  "id": "drydishes",
+  "chunk": "dish",
+  "ipa": "dɪʃ",
+  "file": "syl_drydishes_2.mp3",
+  "duration": 0.83
+ },
+ "syl_drydishes_3": {
+  "word": "dry the dishes",
+  "id": "drydishes",
+  "chunk": "es",
+  "ipa": "ɪz",
+  "file": "syl_drydishes_3.mp3",
+  "duration": 0.58
+ },
+ "syl_washup_0": {
+  "word": "wash up",
+  "id": "washup",
+  "chunk": "wash",
+  "ipa": "wɑʃ",
+  "file": "syl_washup_0.mp3",
+  "duration": 0.83
+ },
+ "syl_washup_1": {
+  "word": "wash up",
+  "id": "washup",
+  "chunk": "up",
+  "ipa": "ʌp",
+  "file": "syl_washup_1.mp3",
+  "duration": 0.45
+ },
+ "syl_feeddog_0": {
+  "word": "feed the dog",
+  "id": "feeddog",
+  "chunk": "feed",
+  "ipa": "fid",
+  "file": "syl_feeddog_0.mp3",
+  "duration": 0.79
+ },
+ "syl_feeddog_1": {
+  "word": "feed the dog",
+  "id": "feeddog",
+  "chunk": "the",
+  "ipa": "ðə",
+  "file": "syl_feeddog_1.mp3",
+  "duration": 0.49
+ },
+ "syl_feeddog_2": {
+  "word": "feed the dog",
+  "id": "feeddog",
+  "chunk": "dog",
+  "ipa": "dɔɡ",
+  "file": "syl_feeddog_2.mp3",
+  "duration": 0.87
+ },
+ "syl_time800_0": {
+  "word": "eight o'clock",
+  "id": "time800",
+  "chunk": "eight",
+  "ipa": "eɪt",
+  "file": "syl_time800_0.mp3",
+  "duration": 0.73
+ },
+ "syl_time800_1": {
+  "word": "eight o'clock",
+  "id": "time800",
+  "chunk": "o'",
+  "ipa": "ə",
+  "file": "syl_time800_1.mp3",
+  "duration": 0.41
+ },
+ "syl_time800_2": {
+  "word": "eight o'clock",
+  "id": "time800",
+  "chunk": "clock",
+  "ipa": "klɑk",
+  "file": "syl_time800_2.mp3",
+  "duration": 0.77
+ },
+ "syl_time815_0": {
+  "word": "quarter past eight",
+  "id": "time815",
+  "chunk": "quar",
+  "ipa": "kwɔɹ",
+  "file": "syl_time815_0.mp3",
+  "duration": 0.73
+ },
+ "syl_time815_1": {
+  "word": "quarter past eight",
+  "id": "time815",
+  "chunk": "ter",
+  "ipa": "tɚ",
+  "file": "syl_time815_1.mp3",
+  "duration": 0.66
+ },
+ "syl_time815_2": {
+  "word": "quarter past eight",
+  "id": "time815",
+  "chunk": "past",
+  "ipa": "pæst",
+  "file": "syl_time815_2.mp3",
+  "duration": 0.75
+ },
+ "syl_time815_3": {
+  "word": "quarter past eight",
+  "id": "time815",
+  "chunk": "eight",
+  "ipa": "eɪt",
+  "file": "syl_time815_3.mp3",
+  "duration": 0.73
+ },
+ "syl_time830_0": {
+  "word": "half past eight",
+  "id": "time830",
+  "chunk": "half",
+  "ipa": "ˈhæf",
+  "file": "syl_time830_0.mp3",
+  "duration": 0.85
+ },
+ "syl_time830_1": {
+  "word": "half past eight",
+  "id": "time830",
+  "chunk": "past",
+  "ipa": "pæst",
+  "file": "syl_time830_1.mp3",
+  "duration": 0.75
+ },
+ "syl_time830_2": {
+  "word": "half past eight",
+  "id": "time830",
+  "chunk": "eight",
+  "ipa": "eɪt",
+  "file": "syl_time830_2.mp3",
+  "duration": 0.73
+ },
+ "syl_time845_0": {
+  "word": "quarter to nine",
+  "id": "time845",
+  "chunk": "quar",
+  "ipa": "kwɔɹ",
+  "file": "syl_time845_0.mp3",
+  "duration": 0.73
+ },
+ "syl_time845_1": {
+  "word": "quarter to nine",
+  "id": "time845",
+  "chunk": "ter",
+  "ipa": "tɚ",
+  "file": "syl_time845_1.mp3",
+  "duration": 0.66
+ },
+ "syl_time845_2": {
+  "word": "quarter to nine",
+  "id": "time845",
+  "chunk": "to",
+  "ipa": "tə",
+  "file": "syl_time845_2.mp3",
+  "duration": 0.62
+ },
+ "syl_time845_3": {
+  "word": "quarter to nine",
+  "id": "time845",
+  "chunk": "nine",
+  "ipa": "naɪn",
+  "file": "syl_time845_3.mp3",
+  "duration": 0.96
+ },
+ "syl_time915_0": {
+  "word": "quarter past nine",
+  "id": "time915",
+  "chunk": "quar",
+  "ipa": "kwɔɹ",
+  "file": "syl_time915_0.mp3",
+  "duration": 0.73
+ },
+ "syl_time915_1": {
+  "word": "quarter past nine",
+  "id": "time915",
+  "chunk": "ter",
+  "ipa": "tɚ",
+  "file": "syl_time915_1.mp3",
+  "duration": 0.66
+ },
+ "syl_time915_2": {
+  "word": "quarter past nine",
+  "id": "time915",
+  "chunk": "past",
+  "ipa": "pæst",
+  "file": "syl_time915_2.mp3",
+  "duration": 0.75
+ },
+ "syl_time915_3": {
+  "word": "quarter past nine",
+  "id": "time915",
+  "chunk": "nine",
+  "ipa": "naɪn",
+  "file": "syl_time915_3.mp3",
+  "duration": 0.96
+ },
+ "syl_time1030_0": {
+  "word": "half past ten",
+  "id": "time1030",
+  "chunk": "half",
+  "ipa": "ˈhæf",
+  "file": "syl_time1030_0.mp3",
+  "duration": 0.85
+ },
+ "syl_time1030_1": {
+  "word": "half past ten",
+  "id": "time1030",
+  "chunk": "past",
+  "ipa": "pæst",
+  "file": "syl_time1030_1.mp3",
+  "duration": 0.75
+ },
+ "syl_time1030_2": {
+  "word": "half past ten",
+  "id": "time1030",
+  "chunk": "ten",
+  "ipa": "tɛn",
+  "file": "syl_time1030_2.mp3",
+  "duration": 0.81
+ },
+ "syl_getup_0": {
+  "word": "get up",
+  "id": "getup",
+  "chunk": "get",
+  "ipa": "ɡɛt",
+  "file": "syl_getup_0.mp3",
+  "duration": 0.68
+ },
+ "syl_getup_1": {
+  "word": "get up",
+  "id": "getup",
+  "chunk": "up",
+  "ipa": "ʌp",
+  "file": "syl_getup_1.mp3",
+  "duration": 0.45
+ },
+ "syl_breakfast_0": {
+  "word": "have breakfast",
+  "id": "breakfast",
+  "chunk": "have",
+  "ipa": "ˈhæv",
+  "file": "syl_breakfast_0.mp3",
+  "duration": 0.9
+ },
+ "syl_breakfast_1": {
+  "word": "have breakfast",
+  "id": "breakfast",
+  "chunk": "break",
+  "ipa": "ˈbɹɛk",
+  "file": "syl_breakfast_1.mp3",
+  "duration": 0.85
+ },
+ "syl_breakfast_2": {
+  "word": "have breakfast",
+  "id": "breakfast",
+  "chunk": "fast",
+  "ipa": "fəst",
+  "file": "syl_breakfast_2.mp3",
+  "duration": 0.77
+ },
+ "syl_school_0": {
+  "word": "go to school",
+  "id": "school",
+  "chunk": "go",
+  "ipa": "ɡoʊ",
+  "file": "syl_school_0.mp3",
+  "duration": 0.79
+ },
+ "syl_school_1": {
+  "word": "go to school",
+  "id": "school",
+  "chunk": "to",
+  "ipa": "tə",
+  "file": "syl_school_1.mp3",
+  "duration": 0.62
+ },
+ "syl_school_2": {
+  "word": "go to school",
+  "id": "school",
+  "chunk": "school",
+  "ipa": "skul",
+  "file": "syl_school_2.mp3",
+  "duration": 0.9
+ },
+ "syl_homework_0": {
+  "word": "do my homework",
+  "id": "homework",
+  "chunk": "do",
+  "ipa": "duː",
+  "file": "syl_homework_0.mp3",
+  "duration": 0.68
+ },
+ "syl_homework_1": {
+  "word": "do my homework",
+  "id": "homework",
+  "chunk": "my",
+  "ipa": "maɪ",
+  "file": "syl_homework_1.mp3",
+  "duration": 0.68
+ },
+ "syl_homework_2": {
+  "word": "do my homework",
+  "id": "homework",
+  "chunk": "home",
+  "ipa": "hoʊm",
+  "file": "syl_homework_2.mp3",
+  "duration": 0.83
+ },
+ "syl_homework_3": {
+  "word": "do my homework",
+  "id": "homework",
+  "chunk": "work",
+  "ipa": "wɚk",
+  "file": "syl_homework_3.mp3",
+  "duration": 0.77
+ },
+ "syl_shower_0": {
+  "word": "have a shower",
+  "id": "shower",
+  "chunk": "have",
+  "ipa": "ˈhæv",
+  "file": "syl_shower_0.mp3",
+  "duration": 0.9
+ },
+ "syl_shower_1": {
+  "word": "have a shower",
+  "id": "shower",
+  "chunk": "a",
+  "ipa": "ə",
+  "file": "syl_shower_1.mp3",
+  "duration": 0.41
+ },
+ "syl_shower_2": {
+  "word": "have a shower",
+  "id": "shower",
+  "chunk": "show",
+  "ipa": "ʃaʊ",
+  "file": "syl_shower_2.mp3",
+  "duration": 0.77
+ },
+ "syl_shower_3": {
+  "word": "have a shower",
+  "id": "shower",
+  "chunk": "er",
+  "ipa": "ɚ",
+  "file": "syl_shower_3.mp3",
+  "duration": 0.47
+ },
+ "syl_bed_0": {
+  "word": "go to bed",
+  "id": "bed",
+  "chunk": "go",
+  "ipa": "ɡoʊ",
+  "file": "syl_bed_0.mp3",
+  "duration": 0.79
+ },
+ "syl_bed_1": {
+  "word": "go to bed",
+  "id": "bed",
+  "chunk": "to",
+  "ipa": "tə",
+  "file": "syl_bed_1.mp3",
+  "duration": 0.62
+ },
+ "syl_bed_2": {
+  "word": "go to bed",
+  "id": "bed",
+  "chunk": "bed",
+  "ipa": "bɛd",
+  "file": "syl_bed_2.mp3",
+  "duration": 0.81
+ },
+ "syl_fan_0": {
+  "word": "fan",
+  "id": "fan",
+  "chunk": "f",
+  "ipa": "f",
+  "file": "syl_fan_0.mp3",
+  "duration": 0.3
+ },
+ "syl_fan_1": {
+  "word": "fan",
+  "id": "fan",
+  "chunk": "an",
+  "ipa": "æn",
+  "file": "syl_fan_1.mp3",
+  "duration": 0.64
+ },
+ "syl_fish_0": {
+  "word": "fish",
+  "id": "fish",
+  "chunk": "f",
+  "ipa": "f",
+  "file": "syl_fish_0.mp3",
+  "duration": 0.3
+ },
+ "syl_fish_1": {
+  "word": "fish",
+  "id": "fish",
+  "chunk": "ish",
+  "ipa": "ɪʃ",
+  "file": "syl_fish_1.mp3",
+  "duration": 0.55
+ },
+ "syl_leaf_0": {
+  "word": "leaf",
+  "id": "leaf",
+  "chunk": "l",
+  "ipa": "l",
+  "file": "syl_leaf_0.mp3",
+  "duration": 0.41
+ },
+ "syl_leaf_1": {
+  "word": "leaf",
+  "id": "leaf",
+  "chunk": "eaf",
+  "ipa": "iːf",
+  "file": "syl_leaf_1.mp3",
+  "duration": 0.75
+ },
+ "syl_roof_0": {
+  "word": "roof",
+  "id": "roof",
+  "chunk": "r",
+  "ipa": "ɹ",
+  "file": "syl_roof_0.mp3",
+  "duration": 0.35
+ },
+ "syl_roof_1": {
+  "word": "roof",
+  "id": "roof",
+  "chunk": "oof",
+  "ipa": "uf",
+  "file": "syl_roof_1.mp3",
+  "duration": 0.62
+ },
+ "syl_van_0": {
+  "word": "van",
+  "id": "van",
+  "chunk": "v",
+  "ipa": "v",
+  "file": "syl_van_0.mp3",
+  "duration": 0.29
+ },
+ "syl_van_1": {
+  "word": "van",
+  "id": "van",
+  "chunk": "an",
+  "ipa": "æn",
+  "file": "syl_van_1.mp3",
+  "duration": 0.64
+ },
+ "syl_vet_0": {
+  "word": "vet",
+  "id": "vet",
+  "chunk": "v",
+  "ipa": "v",
+  "file": "syl_vet_0.mp3",
+  "duration": 0.29
+ },
+ "syl_vet_1": {
+  "word": "vet",
+  "id": "vet",
+  "chunk": "et",
+  "ipa": "ɛt",
+  "file": "syl_vet_1.mp3",
+  "duration": 0.58
+ },
+ "syl_seven_0": {
+  "word": "seven",
+  "id": "seven",
+  "chunk": "sev",
+  "ipa": "sɛv",
+  "file": "syl_seven_0.mp3",
+  "duration": 0.75
+ },
+ "syl_seven_1": {
+  "word": "seven",
+  "id": "seven",
+  "chunk": "en",
+  "ipa": "ən",
+  "file": "syl_seven_1.mp3",
+  "duration": 0.62
+ },
+ "syl_river_0": {
+  "word": "river",
+  "id": "river",
+  "chunk": "riv",
+  "ipa": "ɹɪv",
+  "file": "syl_river_0.mp3",
+  "duration": 0.68
+ },
+ "syl_river_1": {
+  "word": "river",
+  "id": "river",
+  "chunk": "er",
+  "ipa": "ɚ",
+  "file": "syl_river_1.mp3",
+  "duration": 0.47
+ }
+}
