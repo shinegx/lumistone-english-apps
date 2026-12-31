@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Lighthouse Key — Kids AI Creation Hackathon</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: "Segoe UI", "Helvetica Neue", Arial, "Noto Sans SC", sans-serif; background: #f4f7fb; color: #16324f; }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 16px 16px 40px; }
+  .back { color: #17548f; text-decoration: none; font-size: 14px; font-weight: 700; }
+  .top { display: flex; align-items: center; gap: 12px; margin: 10px 0 14px; }
+  .top img { width: 46px; height: 46px; border-radius: 50%; background: #fff8e6; }
+  .top h1 { font-size: 26px; color: #0e2c52; }
+  .top .zh { font-size: 13px; color: #7b93ab; }
+  .book { background: #fff; border: 1px solid #d9e4f0; border-radius: 18px; overflow: hidden; box-shadow: 0 4px 18px rgba(14,44,82,.07); }
+  .scene svg { display: block; width: 100%; height: auto; }
+  .page { padding: 22px 24px 8px; }
+  .speaker { font-size: 12.5px; letter-spacing: 1.5px; text-transform: uppercase; color: #b07d10; font-weight: 800; margin-bottom: 6px; }
+  .line { font-size: clamp(19px, 4.4vw, 23px); line-height: 1.5; color: #16324f; font-weight: 600; }
+  .line-zh { font-size: 14px; color: #7b93ab; margin-top: 6px; line-height: 1.6; }
+  .choices { padding: 16px 24px 4px; display: flex; flex-direction: column; gap: 10px; }
+  .choice { text-align: left; background: #eef4fb; border: 2px solid #c9dcf0; border-radius: 12px; padding: 14px 16px; font-size: 16.5px; font-weight: 700; color: #0e2c52; cursor: pointer; font-family: inherit; }
+  .choice:hover { border-color: #f5a623; background: #fff7e6; }
+  .choice .zh { display: block; font-size: 13px; color: #7b93ab; font-weight: 400; margin-top: 2px; }
+  .nav { display: flex; align-items: center; justify-content: space-between; padding: 16px 24px 20px; gap: 12px; }
+  .nav button { background: #0e2c52; color: #fff; border: none; border-radius: 11px; padding: 12px 22px; font-size: 15.5px; font-weight: 700; cursor: pointer; font-family: inherit; }
+  .nav button:disabled { background: #b9c9da; cursor: default; }
+  .nav button.next { background: #f5a623; color: #3a2700; }
+  .dots { display: flex; gap: 7px; }
+  .dot { width: 10px; height: 10px; border-radius: 50%; background: #cfdfef; }
+  .dot.on { background: #f5a623; }
+  .note { margin-top: 18px; background: #fff; border: 1px solid #d9e4f0; border-radius: 14px; padding: 16px 18px; font-size: 15px; line-height: 1.65; color: #46617c; }
+  .note b { color: #0e2c52; }
+  .note .zh { font-size: 13px; color: #7b93ab; }
+  footer { text-align: center; color: #7b93ab; font-size: 13px; margin-top: 26px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <a class="back" href="index.html">&larr; All Samples</a>
+  <div class="top">
+    <img src="assets/logo.png" alt="LumiStone">
+    <div>
+      <h1>The Lighthouse Key</h1>
+      <div class="zh">样品 2 · 英文互动故事（读台词、做选择、换结局）</div>
+    </div>
+  </div>
+
+  <div class="book">
+    <div class="scene" id="scene"></div>
+    <div class="page">
+      <div class="speaker" id="speaker">Mia</div>
+      <div class="line" id="line"></div>
+      <div class="line-zh" id="lineZh"></div>
+    </div>
+    <div class="choices" id="choices"></div>
+    <div class="nav">
+      <button id="prevBtn">&larr; Back</button>
+      <div class="dots" id="dots"></div>
+      <button id="nextBtn" class="next">Next &rarr;</button>
+    </div>
+  </div>
+
+  <div class="note">
+    <b>Your turn to direct AI:</b> "My story is about a robot on the moon. The hero must find a lost star. Give the reader two choices, and two different endings."
+    <br><span class="zh">现场这样指挥 AI：换主角、换任务、换台词，故事和结局就变成你的版本。路演时朗读你最喜欢的一页。</span>
+  </div>
+
+  <footer>LumiStone 语言学苑出品 · 语言之中，遇见文化根脉</footer>
+</div>
+
+<script>
+(function () {
+  function svg(inner, sky) {
+    return '<svg viewBox="0 0 640 300" role="img" aria-label="story scene">' +
+      '<rect width="640" height="300" fill="' + sky + '"/>' + inner + '</svg>';
+  }
+  var sea = '<rect y="222" width="640" height="78" fill="#2b7bbb"/>' +
+    '<path d="M0 238 Q60 228 120 238 T240 238 T360 238 T480 238 T640 238 V300 H0 Z" fill="#3d93d4"/>';
+  var rock = '<path d="M250 300 L300 190 L400 190 L450 300 Z" fill="#5b748c"/>';
+  var tower = function (light) {
+    return '<g><rect x="322" y="70" width="56" height="125" fill="#f4f7fb"/>' +
+      '<rect x="322" y="98" width="56" height="20" fill="#d64545"/>' +
+      '<rect x="322" y="140" width="56" height="20" fill="#d64545"/>' +
+      '<rect x="316" y="52" width="68" height="20" rx="4" fill="#16324f"/>' +
+      '<circle cx="350" cy="62" r="8" fill="' + (light ? '#ffd23e' : '#9db9d6') + '"/>' +
+      (light ? '<path d="M358 62 L620 10 L620 120 Z" fill="#ffd23e" opacity="0.35"/><path d="M342 62 L60 20 L60 115 Z" fill="#ffd23e" opacity="0.35"/>' : '') +
+      '<rect x="340" y="168" width="20" height="27" rx="9" fill="#16324f"/></g>';
+  };
+  var mia = function (x, y) {
+    return '<g transform="translate(' + x + ',' + y + ')">' +
+      '<circle cx="0" cy="-34" r="13" fill="#f2c79b"/>' +
+      '<path d="M-13 -38 Q0 -56 13 -38 L13 -30 Q0 -40 -13 -30 Z" fill="#5b3a29"/>' +
+      '<rect x="-11" y="-21" width="22" height="30" rx="7" fill="#f5a623"/>' +
+      '<rect x="-10" y="9" width="8" height="20" fill="#17548f"/><rect x="2" y="9" width="8" height="20" fill="#17548f"/></g>';
+  };
+  var boat = function (x, y, sail) {
+    return '<g transform="translate(' + x + ',' + y + ')">' +
+      '<path d="M-46 0 L46 0 L32 24 L-32 24 Z" fill="#8a5a3b"/>' +
+      '<rect x="-3" y="-58" width="6" height="58" fill="#5b3a29"/>' +
+      '<path d="M4 -56 L4 -6 L42 -6 Z" fill="' + sail + '"/></g>';
+  };
+  var moonStars = '<circle cx="90" cy="52" r="24" fill="#f7ead0"/><circle cx="80" cy="46" r="20" fill="#10294a"/>' +
+    '<g fill="#fff"><circle cx="180" cy="40" r="2.4"/><circle cx="300" cy="26" r="2"/><circle cx="470" cy="44" r="2.6"/>' +
+    '<circle cx="560" cy="28" r="2"/><circle cx="40" cy="120" r="2"/><circle cx="610" cy="110" r="2.2"/></g>';
+  var key = '<g transform="translate(470,120) rotate(24)"><circle cx="0" cy="0" r="17" fill="none" stroke="#f5a623" stroke-width="9"/>' +
+    '<rect x="14" y="-5" width="52" height="10" fill="#f5a623"/><rect x="50" y="5" width="9" height="16" fill="#f5a623"/>' +
+    '<rect x="64" y="5" width="9" height="12" fill="#f5a623"/></g>';
+  var gull = function (x, y) {
+    return '<path d="M' + (x - 18) + ' ' + y + ' Q' + x + ' ' + (y - 12) + ' ' + (x + 18) + ' ' + y +
+      '" fill="none" stroke="#46617c" stroke-width="3.4" stroke-linecap="round"/>';
+  };
+
+  var PAGES = {
+    p1: { speaker: 'Mia', line: '"Tonight the lighthouse is dark. Grandpa\'s boat is coming home. I must turn on the light!"',
+      zh: '今晚灯塔没有亮。爷爷的船要回家了，我必须把灯打开！',
+      scene: svg(moonStars + sea + rock + tower(false) + mia(292, 196), '#10294a'), next: 'p2' },
+    p2: { speaker: 'Mia', line: '"The door is locked. Where is the big brass key? I need to think like a detective."',
+      zh: '门锁上了。那把大铜钥匙在哪里？我要像侦探一样思考。',
+      scene: svg(moonStars + sea + rock + tower(false) + mia(310, 196) + key, '#10294a'),
+      choices: [
+        { text: 'Look under the blue boat', zh: '去蓝船下面找', go: 'boat1' },
+        { text: 'Ask the seagull for help', zh: '请海鸥帮忙', go: 'gull1' }
+      ] },
+    boat1: { speaker: 'Mia', line: '"Under the boat... a wet map! It says: The key sleeps where the waves sing."',
+      zh: '船下面有一张湿地图！上面写着：钥匙睡在海浪唱歌的地方。',
+      scene: svg(moonStars + sea + boat(300, 228, '#7fd4ff') + mia(210, 232), '#10294a'), next: 'cave' },
+    gull1: { speaker: 'Seagull', line: '"Caw! Follow me, little keeper. I saw something shiny near the singing cave!"',
+      zh: '呱！跟我来，小守塔人。我在唱歌的山洞边看到闪闪发光的东西！',
+      scene: svg(moonStars + sea + rock + tower(false) + gull(430, 90) + gull(500, 130) + mia(292, 196), '#10294a'), next: 'cave' },
+    cave: { speaker: 'Mia', line: '"The waves are singing in the cave. And there — the brass key! But the water is rising fast."',
+      zh: '海浪在山洞里唱歌。看，铜钥匙在那里！可是水涨得很快。',
+      scene: svg(moonStars + '<path d="M120 300 L180 90 Q320 20 460 90 L520 300 Z" fill="#33506e"/>' +
+        '<path d="M210 300 L250 150 Q320 110 390 150 L430 300 Z" fill="#0b1e38"/>' + sea + key + mia(170, 240), '#10294a'),
+      choices: [
+        { text: 'Run and grab the key now', zh: '马上跑过去拿钥匙', go: 'endRun' },
+        { text: 'Wait for the wave, then jump', zh: '等海浪退下再跳过去', go: 'endWait' }
+      ] },
+    endRun: { speaker: 'Mia', line: '"Got it! Wet shoes, brave heart. Now — light up the sea for Grandpa!" The lighthouse shines again.',
+      zh: '拿到了！鞋子湿了，心却很勇敢。现在，为爷爷点亮大海吧！灯塔重新亮了起来。',
+      scene: svg(moonStars + sea + rock + tower(true) + boat(520, 232, '#ffffff') + mia(292, 196), '#10294a'), end: true },
+    endWait: { speaker: 'Mia', line: '"One, two, three — jump! Dry shoes and a shining key. Grandpa, follow my light!"',
+      zh: '一、二、三——跳！鞋子没湿，钥匙闪闪发光。爷爷，跟着我的光走！',
+      scene: svg(moonStars + sea + rock + tower(true) + boat(120, 232, '#ffd98a') + mia(408, 196), '#10294a'), end: true }
+  };
+
+  var history = ['p1'];
+  var sceneEl = document.getElementById('scene'), spEl = document.getElementById('speaker'),
+      lineEl = document.getElementById('line'), zhEl = document.getElementById('lineZh'),
+      chEl = document.getElementById('choices'), dotsEl = document.getElementById('dots'),
+      prevBtn = document.getElementById('prevBtn'), nextBtn = document.getElementById('nextBtn');
+
+  function render() {
+    var page = PAGES[history[history.length - 1]];
+    sceneEl.innerHTML = page.scene;
+    spEl.textContent = page.speaker + (page.end ? ' · The End' : '');
+    lineEl.textContent = page.line;
+    zhEl.textContent = page.zh;
+    chEl.innerHTML = '';
+    if (page.choices) {
+      page.choices.forEach(function (c) {
+        var b = document.createElement('button');
+        b.className = 'choice';
+        b.innerHTML = c.text + '<span class="zh">' + c.zh + '</span>';
+        b.addEventListener('click', function () { history.push(c.go); render(); });
+        chEl.appendChild(b);
+      });
+    }
+    dotsEl.innerHTML = '';
+    for (var i = 0; i < Math.max(history.length, 4); i++) {
+      var d = document.createElement('span');
+      d.className = 'dot' + (i < history.length ? ' on' : '');
+      dotsEl.appendChild(d);
+    }
+    prevBtn.disabled = history.length <= 1;
+    if (page.end) { nextBtn.textContent = 'Read Again'; nextBtn.disabled = false; }
+    else if (page.choices) { nextBtn.textContent = 'Choose Above'; nextBtn.disabled = true; }
+    else { nextBtn.textContent = 'Next →'; nextBtn.disabled = false; }
+  }
+  nextBtn.addEventListener('click', function () {
+    var page = PAGES[history[history.length - 1]];
+    if (page.end) { history = ['p1']; render(); }
+    else if (page.next) { history.push(page.next); render(); }
+  });
+  prevBtn.addEventListener('click', function () {
+    if (history.length > 1) { history.pop(); render(); }
+  });
+  render();
+})();
+</script>
+</body>
+</html>

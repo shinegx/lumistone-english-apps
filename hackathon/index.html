@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kids AI Creation Hackathon — LumiStone</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: "Segoe UI", "Helvetica Neue", Arial, "Noto Sans SC", sans-serif; background: #f4f7fb; color: #16324f; }
+  .wrap { max-width: 960px; margin: 0 auto; padding: 0 20px 48px; }
+  header { background: linear-gradient(135deg, #0e2c52, #17548f); color: #fff; }
+  .head-inner { max-width: 960px; margin: 0 auto; padding: 28px 20px 32px; display: flex; gap: 20px; align-items: center; flex-wrap: wrap; }
+  .head-inner img { width: 84px; height: 84px; border-radius: 50%; background: #fff8e6; flex: 0 0 auto; }
+  .brand { font-size: 15px; letter-spacing: 2px; text-transform: uppercase; color: #ffd98a; font-weight: 700; }
+  h1 { font-size: clamp(26px, 5vw, 40px); line-height: 1.15; margin: 4px 0 6px; }
+  .sub { font-size: 17px; color: #d7e6f5; }
+  .sub .zh { font-size: 13px; color: #a9c6e2; display: block; margin-top: 2px; }
+  .facts { display: flex; gap: 10px; flex-wrap: wrap; margin: 22px 0 6px; }
+  .fact { background: #fff; border: 1px solid #d9e4f0; border-radius: 12px; padding: 12px 16px; flex: 1 1 150px; }
+  .fact b { display: block; font-size: 19px; color: #0e2c52; }
+  .fact span { font-size: 13px; color: #5b748c; }
+  h2 { font-size: 24px; color: #0e2c52; margin: 34px 0 4px; }
+  h2 .zh { font-size: 14px; color: #7b93ab; font-weight: 400; margin-left: 8px; }
+  .lead { color: #46617c; font-size: 15.5px; line-height: 1.6; margin-bottom: 16px; }
+  .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px; }
+  .card { background: #fff; border: 1px solid #d9e4f0; border-radius: 16px; padding: 22px; display: flex; flex-direction: column; gap: 8px; box-shadow: 0 2px 10px rgba(14,44,82,.05); }
+  .tag { align-self: flex-start; background: #fff3d6; color: #9a6a00; font-size: 12px; font-weight: 700; letter-spacing: 1px; padding: 4px 10px; border-radius: 999px; text-transform: uppercase; }
+  .card h3 { font-size: 21px; color: #0e2c52; }
+  .card p { font-size: 15px; line-height: 1.55; color: #46617c; flex: 1; }
+  .card p .zh { font-size: 13px; color: #7b93ab; display: block; margin-top: 4px; }
+  .btn { display: inline-block; text-align: center; background: #f5a623; color: #3a2700; font-weight: 700; font-size: 16px; padding: 13px 18px; border-radius: 12px; text-decoration: none; }
+  .btn:hover { background: #ffb63e; }
+  .flow { background: #fff; border: 1px solid #d9e4f0; border-radius: 16px; padding: 8px 22px; }
+  .step { display: flex; gap: 16px; padding: 14px 0; border-bottom: 1px solid #e8eff6; align-items: baseline; }
+  .step:last-child { border-bottom: none; }
+  .time { flex: 0 0 92px; font-weight: 700; color: #17548f; font-size: 14.5px; }
+  .step div b { color: #0e2c52; }
+  .step div { font-size: 15px; line-height: 1.55; color: #46617c; }
+  .step .zh { font-size: 13px; color: #7b93ab; }
+  footer { text-align: center; color: #7b93ab; font-size: 13.5px; margin-top: 40px; line-height: 1.7; }
+  footer img { width: 44px; height: 44px; border-radius: 50%; }
+</style>
+</head>
+<body>
+<header>
+  <div class="head-inner">
+    <img src="assets/logo.png" alt="LumiStone mascot">
+    <div>
+      <div class="brand">LumiStone</div>
+      <h1>Kids AI Creation Hackathon</h1>
+      <div class="sub">Direct AI in English. Build it. Pitch it live.
+        <span class="zh">用英文指挥 AI，2 小时做出作品，最后用英文路演</span>
+      </div>
+    </div>
+  </div>
+</header>
+<div class="wrap">
+  <div class="facts">
+    <div class="fact"><b>Ages 8–11</b><span>零基础可参加</span></div>
+    <div class="fact"><b>2 Hours</b><span>一场 2 小时</span></div>
+    <div class="fact"><b>Only 4 Kids</b><span>每场只收 4 人</span></div>
+    <div class="fact"><b>$88 / child</b><span>定金 $30 占位</span></div>
+    <div class="fact"><b>Markham</b><span>老师家中工作室</span></div>
+  </div>
+
+  <h2>Pick Your Creation<span class="zh">三选一，现场换主角、换规则、换台词</span></h2>
+  <p class="lead">These are the three sample works. In the hackathon, every child picks one direction and makes it their own — a new hero, new rules, new English lines — then pitches it in English for one minute.
+  <br><span style="font-size:13.5px;color:#7b93ab;">下面是三个样品。现场每个孩子选一个方向，换成自己的主角、规则和英文台词，最后英文路演 1 分钟。</span></p>
+
+  <div class="cards">
+    <div class="card">
+      <span class="tag">Sample 1 · Game</span>
+      <h3>Star Collector</h3>
+      <p>Move your hero, collect the stars, dodge the meteors. Choose your hero and set your own rules.
+      <span class="zh">星星收集小游戏：选主角、定规则，收集星星躲陨石。</span></p>
+      <a class="btn" href="game.html">Play the Game</a>
+    </div>
+    <div class="card">
+      <span class="tag">Sample 2 · Story</span>
+      <h3>The Lighthouse Key</h3>
+      <p>An interactive English story. Read, choose, and change the ending with your own lines.
+      <span class="zh">英文互动故事：读台词、做选择，换台词换结局。</span></p>
+      <a class="btn" href="story.html">Read the Story</a>
+    </div>
+    <div class="card">
+      <span class="tag">Sample 3 · AI Tool</span>
+      <h3>Gesture AI Trainer</h3>
+      <p>Teach a computer to see Rock, Paper, Scissors with Google Teachable Machine.
+      <span class="zh">AI 识别工具：用 Teachable Machine 训练手势识别。</span></p>
+      <a class="btn" href="ai-tool.html">Train the AI</a>
+    </div>
+  </div>
+
+  <h2>How the 2 Hours Work<span class="zh">现场流程</span></h2>
+  <div class="flow">
+    <div class="step"><div class="time">0:00–0:15</div><div><b>Play &amp; Pick</b> — Try the three samples and choose your direction. <span class="zh">玩样品，选方向。</span></div></div>
+    <div class="step"><div class="time">0:15–0:30</div><div><b>English Creation Card</b> — Fill in your hero, rules and lines in English. <span class="zh">填英文创作卡。</span></div></div>
+    <div class="step"><div class="time">0:30–1:20</div><div><b>Build with AI</b> — Give English commands, test, and improve your work. <span class="zh">用英文指令创作、测试、修改。</span></div></div>
+    <div class="step"><div class="time">1:20–1:40</div><div><b>Polish &amp; Work Card</b> — Finish your work and make a scannable work card. <span class="zh">打磨作品，做作品卡。</span></div></div>
+    <div class="step"><div class="time">1:40–2:00</div><div><b>Live Pitch</b> — Parents arrive. Pitch your work in English for one minute. <span class="zh">家长到场，英文路演，发证书。</span></div></div>
+  </div>
+
+  <h2>What to Bring<span class="zh">报名须知</span></h2>
+  <p class="lead">Bring a charged laptop and headphones. Sessions run Saturdays at 10:00, 13:00 and 16:00 in Markham; the exact address is sent after the $30 deposit. Every child takes home a work card with a QR code to share with family.
+  <br><span style="font-size:13.5px;color:#7b93ab;">自带充满电的笔记本和耳机。周六 10:00 / 13:00 / 16:00 三场，交定金后发具体地址。作品卡扫码即可分享给家人。</span></p>
+
+  <footer>
+    <img src="assets/logo.png" alt="LumiStone"><br>
+    LumiStone 语言学苑出品 · 语言之中，遇见文化根脉<br>
+    Where Language Meets Heritage
+  </footer>
+</div>
+</body>
+</html>

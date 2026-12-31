@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Gesture AI Trainer — Kids AI Creation Hackathon</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: "Segoe UI", "Helvetica Neue", Arial, "Noto Sans SC", sans-serif; background: #f4f7fb; color: #16324f; }
+  .wrap { max-width: 820px; margin: 0 auto; padding: 16px 16px 40px; }
+  .back { color: #17548f; text-decoration: none; font-size: 14px; font-weight: 700; }
+  .top { display: flex; align-items: center; gap: 12px; margin: 10px 0 6px; }
+  .top img { width: 46px; height: 46px; border-radius: 50%; background: #fff8e6; }
+  .top h1 { font-size: 26px; color: #0e2c52; }
+  .top .zh { font-size: 13px; color: #7b93ab; }
+  .lead { font-size: 15.5px; line-height: 1.65; color: #46617c; margin: 8px 0 18px; }
+  .lead .zh { font-size: 13.5px; color: #7b93ab; }
+  h2 { font-size: 21px; color: #0e2c52; margin: 26px 0 12px; }
+  h2 .zh { font-size: 13.5px; color: #7b93ab; font-weight: 400; margin-left: 8px; }
+  .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 14px; }
+  .wcard { background: #fff; border: 2px solid #d9e4f0; border-radius: 16px; padding: 18px; text-align: center; }
+  .wcard svg { width: 84px; height: 84px; }
+  .wcard .word { font-size: 26px; font-weight: 800; color: #0e2c52; margin-top: 6px; }
+  .wcard .say { font-size: 14.5px; color: #46617c; margin-top: 4px; line-height: 1.5; }
+  .wcard .zh { font-size: 13px; color: #7b93ab; }
+  .steps { background: #fff; border: 1px solid #d9e4f0; border-radius: 16px; padding: 6px 22px; }
+  .step { display: flex; gap: 16px; padding: 15px 0; border-bottom: 1px solid #e8eff6; align-items: flex-start; }
+  .step:last-child { border-bottom: none; }
+  .num { flex: 0 0 34px; width: 34px; height: 34px; border-radius: 50%; background: #0e2c52; color: #ffd98a; font-weight: 800; display: flex; align-items: center; justify-content: center; font-size: 16px; }
+  .step div { font-size: 15.5px; line-height: 1.6; color: #46617c; }
+  .step b { color: #0e2c52; }
+  .step .zh { font-size: 13px; color: #7b93ab; display: block; }
+  .cta { display: block; text-align: center; background: #f5a623; color: #3a2700; font-weight: 800; font-size: 18px; padding: 16px; border-radius: 14px; text-decoration: none; margin-top: 18px; }
+  .cta:hover { background: #ffb63e; }
+  .lab { background: #0b1e38; border-radius: 16px; padding: 20px; color: #eaf2fb; }
+  .lab p { font-size: 15px; line-height: 1.65; color: #c3d7ec; }
+  .lab .zh { font-size: 13px; color: #8fb0d0; }
+  .cam-box { position: relative; margin: 14px auto 0; max-width: 480px; border-radius: 14px; overflow: hidden; border: 2px solid #23507f; background: #071426; aspect-ratio: 4/3; display: flex; align-items: center; justify-content: center; }
+  video { width: 100%; height: 100%; object-fit: cover; transform: scaleX(-1); display: none; }
+  .cam-msg { text-align: center; padding: 24px; color: #9db9d6; font-size: 15px; line-height: 1.6; }
+  .cam-btn { display: block; margin: 14px auto 0; background: #f5a623; color: #3a2700; border: none; border-radius: 12px; padding: 13px 28px; font-size: 16.5px; font-weight: 800; cursor: pointer; font-family: inherit; }
+  .counters { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 12px; margin-top: 18px; }
+  .counter { background: #12325c; border: 1px solid #23507f; border-radius: 14px; padding: 14px; text-align: center; }
+  .counter .word { font-size: 19px; font-weight: 800; }
+  .counter .count { font-size: 30px; font-weight: 800; color: #ffd98a; margin: 4px 0; }
+  .counter .bar { height: 9px; background: #071426; border-radius: 99px; overflow: hidden; margin: 8px 0 12px; }
+  .counter .fill { height: 100%; width: 0; background: #f5a623; border-radius: 99px; transition: width .2s; }
+  .counter button { background: #17548f; color: #fff; border: none; border-radius: 10px; padding: 10px 16px; font-size: 14.5px; font-weight: 700; cursor: pointer; font-family: inherit; }
+  .note { margin-top: 18px; background: #fff; border: 1px solid #d9e4f0; border-radius: 14px; padding: 16px 18px; font-size: 15px; line-height: 1.65; color: #46617c; }
+  .note b { color: #0e2c52; }
+  .note .zh { font-size: 13px; color: #7b93ab; }
+  footer { text-align: center; color: #7b93ab; font-size: 13px; margin-top: 26px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <a class="back" href="index.html">&larr; All Samples</a>
+  <div class="top">
+    <img src="assets/logo.png" alt="LumiStone">
+    <div>
+      <h1>Gesture AI Trainer</h1>
+      <div class="zh">样品 3 · AI 识别工具（训练电脑看懂手势）</div>
+    </div>
+  </div>
+  <p class="lead">You are the teacher. Show the computer many examples of Rock, Paper and Scissors, and it learns to tell them apart. We train the real model with <b>Google Teachable Machine</b> — free, no account needed.
+  <br><span class="zh">你来当老师：给电脑看很多石头、布、剪刀的例子，它就学会分辨。真正的模型在 Google Teachable Machine 上训练，免费、不用注册。</span></p>
+
+  <h2>Step 1 · Learn the Class Words<span class="zh">先学三个英文类别词</span></h2>
+  <div class="cards">
+    <div class="wcard">
+      <svg viewBox="0 0 100 100"><circle cx="50" cy="56" r="30" fill="#8a9bb0"/><path d="M28 44 Q50 30 72 44" stroke="#5b748c" stroke-width="5" fill="none"/><circle cx="40" cy="60" r="5" fill="#5b748c"/><circle cx="62" cy="68" r="4" fill="#5b748c"/></svg>
+      <div class="word">Rock</div>
+      <div class="say">"This is a rock. My fist is closed."</div>
+      <div class="zh">石头 · 握紧拳头</div>
+    </div>
+    <div class="wcard">
+      <svg viewBox="0 0 100 100"><rect x="26" y="18" width="48" height="64" rx="4" fill="#fff" stroke="#c9dcf0" stroke-width="3"/><path d="M36 36 H64 M36 50 H64 M36 64 H56" stroke="#9db9d6" stroke-width="4" stroke-linecap="round"/></svg>
+      <div class="word">Paper</div>
+      <div class="say">"This is paper. My hand is flat and open."</div>
+      <div class="zh">布 · 手掌张开</div>
+    </div>
+    <div class="wcard">
+      <svg viewBox="0 0 100 100"><g stroke="#46617c" stroke-width="6" stroke-linecap="round"><path d="M34 22 L66 66"/><path d="M66 22 L34 66"/></g><circle cx="30" cy="76" r="10" fill="none" stroke="#f5a623" stroke-width="6"/><circle cx="70" cy="76" r="10" fill="none" stroke="#f5a623" stroke-width="6"/></svg>
+      <div class="word">Scissors</div>
+      <div class="say">"These are scissors. Two fingers make a V."</div>
+      <div class="zh">剪刀 · 两根手指成 V</div>
+    </div>
+  </div>
+
+  <h2>Step 2 · Train the Real Model<span class="zh">在 Teachable Machine 上训练</span></h2>
+  <div class="steps">
+    <div class="step"><div class="num">1</div><div><b>Open Teachable Machine</b> and choose <b>Image Project</b>. <span class="zh">打开官网，选 Image Project（图像项目）。</span></div></div>
+    <div class="step"><div class="num">2</div><div><b>Name three classes:</b> Rock, Paper, Scissors. <span class="zh">建三个类别，名字用英文。</span></div></div>
+    <div class="step"><div class="num">3</div><div><b>Record samples:</b> hold each gesture and collect 50+ photos. Move your hand a little each time. <span class="zh">每个手势拍 50 张以上，位置稍微变化。</span></div></div>
+    <div class="step"><div class="num">4</div><div><b>Click Train Model</b> and wait a few seconds. <span class="zh">点 Train Model，等几秒钟。</span></div></div>
+    <div class="step"><div class="num">5</div><div><b>Test it:</b> show a gesture. Does the AI guess right? If not, add more samples. <span class="zh">测试：AI 猜对了吗？不对就补样本。</span></div></div>
+    <div class="step"><div class="num">6</div><div><b>Export your model</b> and take the link home on your work card. <span class="zh">导出模型，链接放进作品卡带回家。</span></div></div>
+  </div>
+  <a class="cta" href="https://teachablemachine.withgoogle.com" target="_blank" rel="noopener">Open teachablemachine.withgoogle.com</a>
+
+  <h2>Step 3 · Practice Lab<span class="zh">先在这里练手势和数样本</span></h2>
+  <div class="lab">
+    <p>This practice lab only shows your camera so you can frame your hand. It does <b>not</b> recognize gestures — the real training happens in Teachable Machine above. Use the counters to plan 50 samples for each class.
+    <br><span class="zh">这里只是摄像头预览，帮你找手势位置，不做识别。真正的训练在上面的 Teachable Machine。用计数器规划每个类别 50 个样本。</span></p>
+    <div class="cam-box">
+      <video id="cam" autoplay playsinline muted></video>
+      <div class="cam-msg" id="camMsg">Camera is off.<br>摄像头未开启</div>
+    </div>
+    <button class="cam-btn" id="camBtn">Turn On Camera</button>
+    <div class="counters" id="counters"></div>
+  </div>
+
+  <div class="note">
+    <b>Your turn to direct AI:</b> "My AI tool can see three gestures: rock, paper, scissors. I trained it with 60 samples for each class. Watch — it knows my hand!"
+    <br><span class="zh">换类别就是你的版本：可以训笑脸/严肃脸、左手/右手、猫/狗图片。路演时现场演示给家长看。</span>
+  </div>
+
+  <footer>LumiStone 语言学苑出品 · 语言之中，遇见文化根脉</footer>
+</div>
+
+<script>
+(function () {
+  var camBtn = document.getElementById('camBtn'), video = document.getElementById('cam'),
+      msg = document.getElementById('camMsg'), stream = null;
+  camBtn.addEventListener('click', function () {
+    if (stream) {
+      stream.getTracks().forEach(function (t) { t.stop(); });
+      stream = null; video.style.display = 'none'; msg.style.display = 'block';
+      msg.innerHTML = 'Camera is off.<br>摄像头未开启';
+      camBtn.textContent = 'Turn On Camera';
+      return;
+    }
+    if (!navigator.mediaDevices || !navigator.mediaDevices.getUserMedia) {
+      msg.innerHTML = 'This browser cannot open the camera here.<br>这个浏览器打不开摄像头，请在 Teachable Machine 里训练。';
+      return;
+    }
+    navigator.mediaDevices.getUserMedia({ video: true }).then(function (s) {
+      stream = s; video.srcObject = s;
+      video.style.display = 'block'; msg.style.display = 'none';
+      camBtn.textContent = 'Turn Off Camera';
+    }).catch(function () {
+      msg.innerHTML = 'Camera permission was not given. That is OK — train in Teachable Machine.<br>没有摄像头权限也没关系，去 Teachable Machine 训练。';
+    });
+  });
+
+  var classes = ['Rock', 'Paper', 'Scissors'];
+  var box = document.getElementById('counters');
+  classes.forEach(function (name) {
+    var count = 0;
+    var div = document.createElement('div');
+    div.className = 'counter';
+    div.innerHTML = '<div class="word">' + name + '</div>' +
+      '<div class="count">0 / 50</div>' +
+      '<div class="bar"><div class="fill"></div></div>' +
+      '<button type="button">+10 Samples</button>';
+    var countEl = div.querySelector('.count'), fill = div.querySelector('.fill'),
+        btn = div.querySelector('button');
+    btn.addEventListener('click', function () {
+      count = Math.min(50, count + 10);
+      countEl.textContent = count + ' / 50';
+      fill.style.width = (count / 50 * 100) + '%';
+      if (count >= 50) btn.textContent = 'Ready to Train!';
+    });
+    box.appendChild(div);
+  });
+})();
+</script>
+</body>
+</html>

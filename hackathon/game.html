@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+<title>Star Collector — Kids AI Creation Hackathon</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: "Segoe UI", "Helvetica Neue", Arial, "Noto Sans SC", sans-serif; background: #0b1e38; color: #eaf2fb; }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 16px 16px 40px; }
+  .top { display: flex; align-items: center; gap: 12px; margin-bottom: 6px; }
+  .top img { width: 46px; height: 46px; border-radius: 50%; background: #fff8e6; }
+  .top h1 { font-size: 26px; }
+  .top .zh { font-size: 13px; color: #9db9d6; }
+  .back { color: #ffd98a; text-decoration: none; font-size: 14px; font-weight: 700; }
+  .hud { display: flex; gap: 10px; margin: 14px 0 10px; flex-wrap: wrap; }
+  .hud div { background: #12325c; border: 1px solid #23507f; border-radius: 10px; padding: 8px 14px; font-size: 15px; }
+  .hud b { color: #ffd98a; font-size: 18px; }
+  .stage { position: relative; border-radius: 16px; overflow: hidden; border: 2px solid #23507f; background: #071426; }
+  canvas { display: block; width: 100%; height: auto; touch-action: none; }
+  .overlay { position: absolute; inset: 0; background: rgba(7,20,38,.88); display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; padding: 20px; gap: 12px; }
+  .overlay h2 { font-size: clamp(22px, 5vw, 32px); }
+  .overlay p { color: #c3d7ec; font-size: 15.5px; line-height: 1.55; max-width: 460px; }
+  .overlay .zh { font-size: 13px; color: #8fb0d0; }
+  .pick-label { font-size: 13px; letter-spacing: 1px; text-transform: uppercase; color: #ffd98a; font-weight: 700; margin-top: 6px; }
+  .picks { display: flex; gap: 10px; flex-wrap: wrap; justify-content: center; }
+  .pick { background: #12325c; color: #eaf2fb; border: 2px solid #23507f; border-radius: 12px; padding: 10px 18px; font-size: 16px; font-weight: 700; cursor: pointer; font-family: inherit; }
+  .pick.sel { border-color: #f5a623; background: #1a4476; color: #ffd98a; }
+  .big-btn { background: #f5a623; color: #3a2700; border: none; border-radius: 12px; padding: 14px 34px; font-size: 19px; font-weight: 800; cursor: pointer; font-family: inherit; margin-top: 8px; }
+  .big-btn:hover { background: #ffb63e; }
+  .hidden { display: none !important; }
+  .pad { display: none; justify-content: center; gap: 12px; margin-top: 14px; }
+  .pad button { width: 72px; height: 56px; font-size: 24px; border-radius: 12px; border: 2px solid #23507f; background: #12325c; color: #fff; cursor: pointer; }
+  @media (pointer: coarse) { .pad { display: flex; } }
+  .note { margin-top: 18px; background: #0e2c52; border: 1px solid #23507f; border-radius: 14px; padding: 16px 18px; font-size: 15px; line-height: 1.65; color: #c3d7ec; }
+  .note b { color: #ffd98a; }
+  .note .zh { font-size: 13px; color: #8fb0d0; }
+  footer { text-align: center; color: #7d9cbd; font-size: 13px; margin-top: 26px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <a class="back" href="index.html">&larr; All Samples</a>
+  <div class="top" style="margin-top:10px;">
+    <img src="assets/logo.png" alt="LumiStone">
+    <div>
+      <h1>Star Collector</h1>
+      <div class="zh">样品 1 · 星星收集小游戏</div>
+    </div>
+  </div>
+
+  <div class="hud">
+    <div>Score <b id="score">0</b></div>
+    <div>Goal <b id="goal">15</b> stars</div>
+    <div>Lives <b id="lives">3</b></div>
+    <div>Time <b id="time">60</b>s</div>
+  </div>
+
+  <div class="stage">
+    <canvas id="cv" width="640" height="440"></canvas>
+
+    <div class="overlay" id="startScreen">
+      <h2>Collect the Stars!</h2>
+      <p>Move with arrow keys, WASD, or drag on the screen. Catch stars, dodge meteors.<br>
+      <span class="zh">用方向键、WASD 或拖动屏幕移动。收集星星，躲开陨石。</span></p>
+      <div class="pick-label">Choose Your Hero · 选主角</div>
+      <div class="picks" id="heroPicks">
+        <button class="pick sel" data-hero="rocket">Rocket</button>
+        <button class="pick" data-hero="cat">Space Cat</button>
+        <button class="pick" data-hero="robot">Robot</button>
+      </div>
+      <div class="pick-label">Set Your Rule · 定规则</div>
+      <div class="picks" id="rulePicks">
+        <button class="pick sel" data-goal="15" data-speed="1">Easy · 15 stars</button>
+        <button class="pick" data-goal="25" data-speed="1.5">Hard · 25 stars, faster</button>
+      </div>
+      <button class="big-btn" id="startBtn">Start Game</button>
+    </div>
+
+    <div class="overlay hidden" id="endScreen">
+      <h2 id="endTitle">You Win!</h2>
+      <p id="endText"></p>
+      <p class="zh" id="endZh"></p>
+      <button class="big-btn" id="againBtn">Play Again</button>
+      <button class="pick" id="changeBtn">Change Hero &amp; Rules</button>
+    </div>
+  </div>
+
+  <div class="pad">
+    <button id="padLeft" aria-label="Move left">&#8592;</button>
+    <button id="padRight" aria-label="Move right">&#8594;</button>
+  </div>
+
+  <div class="note">
+    <b>Your turn to direct AI:</b> "My game is about a cat in space. The player must collect 20 stars. The meteors move faster every 10 seconds."
+    <br><span class="zh">现场这样指挥 AI：换主角、换目标、换速度，游戏就变成你的版本。路演时用英文介绍你的规则。</span>
+  </div>
+
+  <footer>LumiStone 语言学苑出品 · 语言之中，遇见文化根脉</footer>
+</div>
+
+<script>
+(function () {
+  var cv = document.getElementById('cv'), ctx = cv.getContext('2d');
+  var W = cv.width, H = cv.height;
+  var hero = 'rocket', goal = 15, speedMul = 1;
+  var playing = false, score = 0, lives = 3, timeLeft = 60, lastT = 0, spawnT = 0, invuln = 0;
+  var player = { x: W / 2, y: H - 56, w: 46, h: 46, vx: 0 };
+  var items = [], keys = {}, dragX = null;
+  var bgStars = [];
+  for (var i = 0; i < 70; i++) bgStars.push({ x: Math.random() * W, y: Math.random() * H, r: Math.random() * 1.6 + .4 });
+
+  function bindPicks(id, fn) {
+    var box = document.getElementById(id);
+    box.addEventListener('click', function (e) {
+      var b = e.target.closest('.pick'); if (!b) return;
+      box.querySelectorAll('.pick').forEach(function (p) { p.classList.remove('sel'); });
+      b.classList.add('sel'); fn(b);
+    });
+  }
+  bindPicks('heroPicks', function (b) { hero = b.dataset.hero; drawScene(); });
+  bindPicks('rulePicks', function (b) {
+    goal = parseInt(b.dataset.goal, 10); speedMul = parseFloat(b.dataset.speed);
+    document.getElementById('goal').textContent = goal;
+  });
+
+  function drawStarShape(x, y, r, color) {
+    ctx.save(); ctx.translate(x, y); ctx.fillStyle = color; ctx.beginPath();
+    for (var i = 0; i < 10; i++) {
+      var rad = i % 2 === 0 ? r : r * 0.45, a = Math.PI / 5 * i - Math.PI / 2;
+      ctx[i === 0 ? 'moveTo' : 'lineTo'](Math.cos(a) * rad, Math.sin(a) * rad);
+    }
+    ctx.closePath(); ctx.fill(); ctx.restore();
+  }
+  function drawHero(x, y) {
+    ctx.save(); ctx.translate(x, y);
+    if (invuln > 0 && Math.floor(invuln * 10) % 2 === 0) ctx.globalAlpha = 0.35;
+    if (hero === 'rocket') {
+      ctx.fillStyle = '#ff8a3d'; ctx.beginPath();
+      ctx.moveTo(-8, 16); ctx.lineTo(0, 30 + Math.random() * 6); ctx.lineTo(8, 16); ctx.closePath(); ctx.fill();
+      ctx.fillStyle = '#e8eef6'; ctx.beginPath();
+      ctx.moveTo(0, -26); ctx.quadraticCurveTo(15, -6, 13, 16); ctx.lineTo(-13, 16);
+      ctx.quadraticCurveTo(-15, -6, 0, -26); ctx.fill();
+      ctx.fillStyle = '#d64545'; ctx.beginPath();
+      ctx.moveTo(-13, 16); ctx.lineTo(-24, 24); ctx.lineTo(-12, 24); ctx.closePath(); ctx.fill();
+      ctx.beginPath(); ctx.moveTo(13, 16); ctx.lineTo(24, 24); ctx.lineTo(12, 24); ctx.closePath(); ctx.fill();
+      ctx.fillStyle = '#2b7bbb'; ctx.beginPath(); ctx.arc(0, -6, 7, 0, 7); ctx.fill();
+    } else if (hero === 'cat') {
+      ctx.fillStyle = '#f2b04e';
+      ctx.beginPath(); ctx.moveTo(-16, -12); ctx.lineTo(-20, -28); ctx.lineTo(-4, -18); ctx.closePath(); ctx.fill();
+      ctx.beginPath(); ctx.moveTo(16, -12); ctx.lineTo(20, -28); ctx.lineTo(4, -18); ctx.closePath(); ctx.fill();
+      ctx.beginPath(); ctx.arc(0, 0, 21, 0, 7); ctx.fill();
+      ctx.fillStyle = '#16324f';
+      ctx.beginPath(); ctx.arc(-7, -3, 3, 0, 7); ctx.fill();
+      ctx.beginPath(); ctx.arc(7, -3, 3, 0, 7); ctx.fill();
+      ctx.strokeStyle = '#16324f'; ctx.lineWidth = 2; ctx.beginPath();
+      ctx.arc(0, 4, 6, 0.15 * Math.PI, 0.85 * Math.PI); ctx.stroke();
+      ctx.strokeStyle = '#7fd4ff'; ctx.lineWidth = 3; ctx.beginPath(); ctx.arc(0, 0, 27, 0, 7); ctx.stroke();
+    } else {
+      ctx.fillStyle = '#b9c9da'; ctx.fillRect(-17, -16, 34, 34);
+      ctx.strokeStyle = '#5b748c'; ctx.lineWidth = 3; ctx.beginPath();
+      ctx.moveTo(0, -16); ctx.lineTo(0, -28); ctx.stroke();
+      ctx.fillStyle = '#f5a623'; ctx.beginPath(); ctx.arc(0, -31, 5, 0, 7); ctx.fill();
+      ctx.fillStyle = '#16324f'; ctx.fillRect(-12, -8, 24, 12);
+      ctx.fillStyle = '#7fd4ff';
+      ctx.beginPath(); ctx.arc(-6, -2, 3.4, 0, 7); ctx.fill();
+      ctx.beginPath(); ctx.arc(6, -2, 3.4, 0, 7); ctx.fill();
+      ctx.fillStyle = '#5b748c'; ctx.fillRect(-8, 9, 16, 4);
+    }
+    ctx.restore();
+  }
+  function drawScene() {
+    ctx.fillStyle = '#071426'; ctx.fillRect(0, 0, W, H);
+    ctx.fillStyle = '#cfe2f5';
+    bgStars.forEach(function (s) { ctx.globalAlpha = .5; ctx.beginPath(); ctx.arc(s.x, s.y, s.r, 0, 7); ctx.fill(); });
+    ctx.globalAlpha = 1;
+    items.forEach(function (it) {
+      if (it.type === 'star') drawStarShape(it.x, it.y, 14, '#ffd23e');
+      else {
+        ctx.fillStyle = '#8a6a55'; ctx.beginPath(); ctx.arc(it.x, it.y, 15, 0, 7); ctx.fill();
+        ctx.fillStyle = '#6e5342';
+        ctx.beginPath(); ctx.arc(it.x - 5, it.y - 3, 4, 0, 7); ctx.fill();
+        ctx.beginPath(); ctx.arc(it.x + 6, it.y + 5, 3, 0, 7); ctx.fill();
+      }
+    });
+    drawHero(player.x, player.y);
+  }
+  function hud() {
+    document.getElementById('score').textContent = score;
+    document.getElementById('lives').textContent = lives;
+    document.getElementById('time').textContent = Math.max(0, Math.ceil(timeLeft));
+    document.getElementById('goal').textContent = goal;
+  }
+  function spawn() {
+    var isStar = Math.random() < 0.68;
+    items.push({
+      type: isStar ? 'star' : 'meteor',
+      x: 30 + Math.random() * (W - 60), y: -24,
+      vy: (110 + Math.random() * 90) * speedMul
+    });
+  }
+  function endGame(win, reason) {
+    playing = false;
+    document.getElementById('endTitle').textContent = win ? 'You Win!' : 'Game Over';
+    document.getElementById('endText').textContent =
+      'You collected ' + score + ' of ' + goal + ' stars. ' + reason +
+      ' Pitch it: "My game is about collecting stars in space. The player must dodge the meteors."';
+    document.getElementById('endZh').textContent = win
+      ? '你赢了！路演时用英文介绍你的主角和规则。'
+      : '再试一次，或者换个主角、改个规则。';
+    document.getElementById('endScreen').classList.remove('hidden');
+  }
+  function loop(t) {
+    if (!playing) return;
+    var dt = Math.min(0.05, (t - lastT) / 1000 || 0.016); lastT = t;
+    timeLeft -= dt; invuln = Math.max(0, invuln - dt);
+    spawnT -= dt;
+    if (spawnT <= 0) { spawn(); spawnT = 0.55 / speedMul; }
+    var dir = (keys.right ? 1 : 0) - (keys.left ? 1 : 0);
+    if (dragX !== null) player.x += (dragX - player.x) * Math.min(1, dt * 14);
+    else player.x += dir * 380 * dt;
+    player.x = Math.max(28, Math.min(W - 28, player.x));
+    items = items.filter(function (it) {
+      it.y += it.vy * dt;
+      var dx = it.x - player.x, dy = it.y - player.y;
+      if (Math.abs(dx) < 34 && Math.abs(dy) < 38) {
+        if (it.type === 'star') { score++; if (score >= goal) { hud(); drawScene(); endGame(true, 'Great flying!'); } }
+        else if (invuln <= 0) {
+          lives--; invuln = 1.2;
+          if (lives <= 0) { hud(); drawScene(); endGame(false, 'The meteors got you.'); }
+        }
+        return false;
+      }
+      return it.y < H + 30;
+    });
+    hud(); drawScene();
+    if (playing && timeLeft <= 0) endGame(score >= goal, 'Time is up.');
+    if (playing) requestAnimationFrame(loop);
+  }
+  function start() {
+    score = 0; lives = 3; timeLeft = 60; items = []; invuln = 0; spawnT = 0;
+    player.x = W / 2;
+    document.getElementById('startScreen').classList.add('hidden');
+    document.getElementById('endScreen').classList.add('hidden');
+    playing = true; lastT = performance.now(); hud();
+    requestAnimationFrame(loop);
+  }
+  document.getElementById('startBtn').addEventListener('click', start);
+  document.getElementById('againBtn').addEventListener('click', start);
+  document.getElementById('changeBtn').addEventListener('click', function () {
+    document.getElementById('endScreen').classList.add('hidden');
+    document.getElementById('startScreen').classList.remove('hidden');
+  });
+  document.addEventListener('keydown', function (e) {
+    if (['ArrowLeft', 'a', 'A'].includes(e.key)) keys.left = true;
+    if (['ArrowRight', 'd', 'D'].includes(e.key)) keys.right = true;
+    if (['ArrowLeft', 'ArrowRight', ' '].includes(e.key)) e.preventDefault();
+  });
+  document.addEventListener('keyup', function (e) {
+    if (['ArrowLeft', 'a', 'A'].includes(e.key)) keys.left = false;
+    if (['ArrowRight', 'd', 'D'].includes(e.key)) keys.right = false;
+  });
+  function posX(e) {
+    var r = cv.getBoundingClientRect();
+    var cx = (e.touches ? e.touches[0].clientX : e.clientX);
+    return (cx - r.left) / r.width * W;
+  }
+  cv.addEventListener('pointerdown', function (e) { dragX = posX(e); });
+  cv.addEventListener('pointermove', function (e) { if (dragX !== null) dragX = posX(e); });
+  ['pointerup', 'pointercancel', 'pointerleave'].forEach(function (ev) {
+    cv.addEventListener(ev, function () { dragX = null; });
+  });
+  function pad(id, key) {
+    var b = document.getElementById(id);
+    b.addEventListener('pointerdown', function (e) { e.preventDefault(); keys[key] = true; });
+    ['pointerup', 'pointerleave', 'pointercancel'].forEach(function (ev) {
+      b.addEventListener(ev, function () { keys[key] = false; });
+    });
+  }
+  pad('padLeft', 'left'); pad('padRight', 'right');
+  hud(); drawScene();
+})();
+</script>
+</body>
+</html>

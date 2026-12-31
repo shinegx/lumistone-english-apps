@@ -1,0 +1,24 @@
+腾讯云增量部署顺序（每包<800KB，index/catalog在各单元最后一包，catalog在全部最后一包）
+1. deploy_sm2u2_p1.zip  763KB  49 files
+2. deploy_sm2u2_p2.zip  767KB  45 files
+3. deploy_sm2u2_p3.zip  761KB  68 files
+4. deploy_sm2u2_p4.zip  770KB  55 files
+5. deploy_sm2u2_p5.zip  393KB  20 files  entry: shared/lumi-account.js, sm2/index.html, sm2/unit2-the-zoo/index.html
+6. deploy_sm3u6_p1.zip  759KB  43 files
+7. deploy_sm3u6_p2.zip  771KB  32 files
+8. deploy_sm3u6_p3.zip  742KB  51 files
+9. deploy_sm3u6_p4.zip  742KB  43 files
+10. deploy_sm3u6_p5.zip  771KB  38 files
+11. deploy_sm3u6_p6.zip  663KB  34 files  entry: shared/lumi-account.js, sm3/index.html, sm3/unit6-gadgets/index.html
+12. deploy_ref12a_p1.zip  635KB  6 files
+13. deploy_ref12a_p2.zip  636KB  2 files
+14. deploy_ref12a_p3.zip  740KB  10 files
+15. deploy_ref12a_p4.zip  744KB  15 files
+16. deploy_ref12a_p5.zip  773KB  57 files
+17. deploy_ref12a_p6.zip  633KB  20 files  entry: ref/index.html, ref/unit12a/index.html, shared/lumi-account.js
+18. deploy_re2_5a_p1.zip  541KB  7 files
+19. deploy_re2_5a_p2.zip  725KB  4 files
+20. deploy_re2_5a_p3.zip  722KB  16 files
+21. deploy_re2_5a_p4.zip  761KB  44 files
+22. deploy_re2_5a_p5.zip  358KB  16 files  entry: re2/index.html, re2/unit5a/index.html, shared/catalog.js, shared/lumi-account.js
+全部部署后验证: /sm2/unit2-the-zoo/ /sm3/unit6-gadgets/ /ref/unit12a/ /re2/unit5a/
