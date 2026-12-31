@@ -297,6 +297,9 @@ body{
 .letter-btn.shake{animation:shake .45s}
 .build-line{min-height:58px;display:flex;justify-content:center;gap:6px;align-items:center;font-size:30px;font-weight:900;flex-wrap:wrap}
 .build-line .placed{padding:6px 14px;border-radius:14px;background:#EFFBFA;border:3px solid #2EC4B6}
+.build-line .slot{min-width:26px;text-align:center;color:#93A3C0;border-bottom:4px solid #C9D6EA;padding:2px 2px;font-size:26px}
+.build-line .slot.filled{color:#26324D;border-bottom-color:#2EC4B6}
+.build-line .slot-gap{width:22px}
 .write-input{font-size:26px;font-weight:800;text-align:center;padding:12px;border-radius:16px;border:3px solid #FFC93C;width:min(320px,90%)}
 .wrong-box{margin-top:14px;background:#FFF3D6;border:2px dashed #FFB703;border-radius:16px;padding:12px;font-weight:800;color:#7A5200}
 </style>
@@ -893,10 +896,10 @@ function renderWordStep(step){
     $("#gameBody").innerHTML=head+`<div class="vocab-detail"><div class="d-icon">${iconOf(v.icon)}</div>
       <div>${sylHtml(r.target)} ${spkBtn(r.audio,false,r.target)}</div><div class="d-cn">${v.cn}</div>
       <p style="font-weight:800;color:#6B7A99;margin:10px 0">先听整词，再按顺序点音节块，一块一块读</p>
-      <div class="chunk-pool">${parts.map((x,i)=>`<button class="chunk-btn" data-i="${i}" style="color:${SYL_COLORS[i%5]}">${x}</button>`).join("")}</div></div>`;
+      <div class="chunk-pool">${parts.map((x,i)=>`<button class="chunk-btn" data-i="${i}" data-x="${x}" style="color:${SYL_COLORS[i%5]}">${x}</button>`).join("")}</div></div>`;
     setTimeout(()=>playSlowWord(r.target,r.audio,$("#gameBody")),400);
     document.querySelectorAll(".chunk-btn").forEach(b=>b.addEventListener("click",()=>{
-      if(+b.dataset.i===pos){const ci=pos;b.classList.add("used");pos++;playSyl(r.target,ci,$("#gameBody"));
+      if(b.dataset.x===parts[pos]){const ci=pos;b.classList.add("used");pos++;playSyl(r.target,ci,$("#gameBody"));
         if(pos>=parts.length){setFeedback("读得好！","good");showNext(()=>wlNext(0));}}
       else{b.classList.add("shake");setTimeout(()=>b.classList.remove("shake"),500);wlWrong("按顺序点音节块");}
     }));
@@ -919,12 +922,11 @@ function renderWordStep(step){
     let pos=0;
     $("#gameBody").innerHTML=head+`<div style="text-align:center"><div class="d-icon" style="width:90px;height:90px;margin:0 auto">${iconOf(v.icon)}</div>
       <p style="font-weight:800;color:#6B7A99">点音节块，按顺序拼出单词 ${spkBtn(r.audio,true)}</p>
-      <div class="build-line" id="buildLine"><span style="color:#93A3C0;font-size:18px">_ _ _</span></div>
-      <div class="chunk-pool">${shuffle(parts).map(o=>`<button class="chunk-btn" data-i="${o.i}" style="color:${SYL_COLORS[o.i%5]}">${o.x}</button>`).join("")}</div></div>`;
+      <div class="build-line" id="buildLine">${parts.map(()=>`<span class="slot">_</span>`).join("")}</div>
+      <div class="chunk-pool">${shuffle(parts).map(o=>`<button class="chunk-btn" data-i="${o.i}" data-x="${o.x}" style="color:${SYL_COLORS[o.i%5]}">${o.x}</button>`).join("")}</div></div>`;
     document.querySelectorAll(".chunk-btn").forEach(b=>b.addEventListener("click",()=>{
-      if(+b.dataset.i===pos){b.classList.add("used");if(pos===0)$("#buildLine").innerHTML="";
-        const c=document.createElement("span");c.className="placed";c.textContent=parts[pos].x;c.style.color=SYL_COLORS[pos%5];
-        $("#buildLine").appendChild(c);pos++;
+      if(b.dataset.x===parts[pos].x){b.classList.add("used");
+        const slot=document.querySelectorAll("#buildLine .slot")[pos];slot.textContent=parts[pos].x;slot.classList.add("filled");slot.style.color=SYL_COLORS[pos%5];pos++;
         if(pos>=parts.length){setFeedback(v.word+" 拼对了！","good");play(r.audio);showNext(()=>wlNext(2));}}
       else{b.classList.add("shake");setTimeout(()=>b.classList.remove("shake"),500);wlWrong("先想想第一个音节");}
     }));
@@ -935,14 +937,13 @@ function renderWordStep(step){
     $("#gameBody").innerHTML=head+`<div style="text-align:center">
       <button class="listen-big" id="listenBtn">${SVG.spk}</button>
       <p style="font-weight:800;color:#6B7A99;margin:8px 0">听一听，按顺序点字母拼写（${v.cn}）</p>
-      <div class="build-line" id="buildLine"><span style="color:#93A3C0;font-size:18px">_ _ _</span></div>
-      <div class="chunk-pool">${shuffle(letters).map(o=>`<button class="letter-btn" data-i="${o.i}">${o.x}</button>`).join("")}</div></div>`;
+      <div class="build-line" id="buildLine">${v.word.split(" ").map(g=>g.split("").map(()=>`<span class="slot">_</span>`).join("")).join('<span class="slot-gap"></span>')}</div>
+      <div class="chunk-pool">${shuffle(letters).map(o=>`<button class="letter-btn" data-i="${o.i}" data-x="${o.x}">${o.x}</button>`).join("")}</div></div>`;
     const btn=$("#listenBtn"); btn.addEventListener("click",()=>play(r.audio,btn));
     setTimeout(()=>play(r.audio,btn),450);
     document.querySelectorAll(".letter-btn").forEach(b=>b.addEventListener("click",()=>{
-      if(+b.dataset.i===pos){b.classList.add("used");if(pos===0)$("#buildLine").innerHTML="";
-        const c=document.createElement("span");c.className="placed";c.textContent=letters[pos].x;
-        $("#buildLine").appendChild(c);pos++;
+      if(b.dataset.x===letters[pos].x){b.classList.add("used");
+        const slot=document.querySelectorAll("#buildLine .slot")[pos];slot.textContent=letters[pos].x;slot.classList.add("filled");pos++;
         if(pos>=letters.length){setFeedback("拼写正确！","good");play(r.audio);showNext(()=>wlNext(3));}}
       else{b.classList.add("shake");setTimeout(()=>b.classList.remove("shake"),500);wlWrong("听清下一个字母");}
     }));
