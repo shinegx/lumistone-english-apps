@@ -1,0 +1,2249 @@
+{
+ "title": {
+  "intended": "Super Minds 3, Unit 4. Around town. What do we find in towns?",
+  "heard": "Super Minds 3 Unit 4 Around Town What do we find in towns?",
+  "duration": 5.48,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "method": "batch"
+ },
+ "mode_vocab": {
+  "intended": "Word Explorer. Tap a card and listen!",
+  "heard": "Word Explorer Tap a card and listen",
+  "duration": 3.01,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "method": "batch"
+ },
+ "mode_workshop": {
+  "intended": "Sentence Workshop. Build and spell!",
+  "heard": "Sentence Workshop Build and spell",
+  "duration": 2.92,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "method": "batch"
+ },
+ "mode_story": {
+  "intended": "Story Time. Up high.",
+  "heard": "Story Time Up high",
+  "duration": 2.22,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "method": "batch"
+ },
+ "mode_games": {
+  "intended": "Game Zone. Play and win stars!",
+  "heard": "Game Zone Play and win stars",
+  "duration": 2.54,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "method": "batch"
+ },
+ "mode_quiz": {
+  "intended": "Challenge Quiz. Show what you know!",
+  "heard": "Challenge Quiz Show what you know",
+  "duration": 2.6,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "method": "batch"
+ },
+ "g_scramble": {
+  "intended": "Word Scramble. Tap the letters in order!",
+  "heard": "Word Scramble Tap the letters in order",
+  "duration": 2.98,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "method": "batch"
+ },
+ "g_memory": {
+  "intended": "Memory Match. Find the pairs!",
+  "heard": "Memory Match Find the pairs",
+  "duration": 2.58,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "method": "batch"
+ },
+ "g_listen": {
+  "intended": "Listen and Tap. Listen and tap the right one!",
+  "heard": "Listen and tap Listen and tap the right one",
+  "duration": 3.6,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "method": "batch"
+ },
+ "fb_yes": {
+  "intended": "Yes! That's right!",
+  "heard": "Yes, that's right",
+  "duration": 1.75,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "method": "batch"
+ },
+ "fb_try": {
+  "intended": "Try again!",
+  "heard": "Try again.",
+  "duration": 1.45,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "method": "batch"
+ },
+ "fb_done": {
+  "intended": "Great job! You did it!",
+  "heard": "Great job, you did it.",
+  "duration": 2.05,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "method": "batch"
+ },
+ "fb_perfect": {
+  "intended": "Perfect! Well done!",
+  "heard": "Perfect, well done.",
+  "duration": 1.87,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "method": "batch"
+ },
+ "q_big": {
+  "intended": "What do we find in towns?",
+  "heard": "What do we find in towns?",
+  "duration": 2.0,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "method": "batch"
+ },
+ "w_bank": {
+  "intended": "bank",
+  "heard": "The bank.",
+  "duration": 1.34,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "method": "batch",
+  "adjudicated": "isolated word; Whisper adds article \"the\"; per-clip same"
+ },
+ "x_bank": {
+  "intended": "The bank is near the park.",
+  "heard": "The bank is near the park.",
+  "duration": 1.96,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "method": "batch"
+ },
+ "w_tower": {
+  "intended": "tower",
+  "heard": "Tower.",
+  "duration": 1.3,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "method": "batch"
+ },
+ "x_tower": {
+  "intended": "The tower is very high.",
+  "heard": "The tower is very high.",
+  "duration": 2.0,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "method": "batch"
+ },
+ "w_library": {
+  "intended": "library",
+  "heard": "Library.",
+  "duration": 1.45,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "method": "batch"
+ },
+ "x_library": {
+  "intended": "I read books in the library.",
+  "heard": "I read books in the library.",
+  "duration": 2.3,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "method": "batch"
+ },
+ "w_marketsquare": {
+  "intended": "market square",
+  "heard": "Market Square",
+  "duration": 1.51,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "method": "batch"
+ },
+ "x_marketsquare": {
+  "intended": "The market square is busy.",
+  "heard": "The Market Square is busy.",
+  "duration": 2.02,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "method": "batch"
+ },
+ "w_supermarket": {
+  "intended": "supermarket",
+  "heard": "Supermarket",
+  "duration": 1.51,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "method": "batch"
+ },
+ "x_supermarket": {
+  "intended": "We buy food in the supermarket.",
+  "heard": "We buy food in the supermarket.",
+  "duration": 2.45,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "method": "batch"
+ },
+ "w_busstation": {
+  "intended": "bus station",
+  "heard": "Bus Station",
+  "duration": 1.47,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "method": "batch"
+ },
+ "x_busstation": {
+  "intended": "The bus station is opposite the bank.",
+  "heard": "The bus station is opposite the bank.",
+  "duration": 2.77,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "method": "batch"
+ },
+ "w_sportscentre": {
+  "intended": "sports centre",
+  "heard": "Sports Center",
+  "duration": 1.64,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "method": "batch",
+  "adjudicated": "centre/center spelling; per-clip \"eSports Center\" artifact"
+ },
+ "x_sportscentre": {
+  "intended": "I swim at the sports centre.",
+  "heard": "I swim at the sports center.",
+  "duration": 2.24,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "method": "batch",
+  "adjudicated": "centre/center spelling only"
+ },
+ "w_map": {
+  "intended": "map",
+  "heard": "Map",
+  "duration": 1.26,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "method": "batch"
+ },
+ "x_map": {
+  "intended": "Look at the map.",
+  "heard": "Look at the map. The",
+  "duration": 1.47,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "method": "batch",
+  "adjudicated": "batch bleed \"The\"; per-clip PASS exact"
+ },
+ "w_opposite": {
+  "intended": "opposite",
+  "heard": "Opposite",
+  "duration": 1.3,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "method": "batch"
+ },
+ "x_opposite": {
+  "intended": "The bank is opposite the park.",
+  "heard": "The bank is opposite the park.",
+  "duration": 2.22,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "method": "batch"
+ },
+ "w_near": {
+  "intended": "near",
+  "heard": "Near",
+  "duration": 1.34,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "method": "batch"
+ },
+ "x_near": {
+  "intended": "The library is near my school.",
+  "heard": "The library is near my school.",
+  "duration": 2.28,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "method": "batch"
+ },
+ "w_between": {
+  "intended": "between",
+  "heard": "Between",
+  "duration": 1.41,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "method": "batch"
+ },
+ "x_between": {
+  "intended": "The shop is between the bank and the café.",
+  "heard": "The shop is between the bank and the café.",
+  "duration": 2.81,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "method": "batch"
+ },
+ "w_nextto": {
+  "intended": "next to",
+  "heard": "Next to",
+  "duration": 1.36,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "method": "batch"
+ },
+ "x_nextto": {
+  "intended": "The cinema is next to the tower.",
+  "heard": "The cinema is next to the tower.",
+  "duration": 2.45,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "method": "batch"
+ },
+ "w_behind": {
+  "intended": "behind",
+  "heard": "Behind",
+  "duration": 1.43,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "method": "batch"
+ },
+ "x_behind": {
+  "intended": "The car park is behind the museum.",
+  "heard": "The car park is behind the museum.",
+  "duration": 2.81,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "method": "batch"
+ },
+ "w_infrontof": {
+  "intended": "in front of",
+  "heard": "in front of",
+  "duration": 1.41,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "method": "batch"
+ },
+ "x_infrontof": {
+  "intended": "The bus is in front of the school.",
+  "heard": "The bus is in front of the school.",
+  "duration": 2.28,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "method": "batch"
+ },
+ "w_cinema": {
+  "intended": "cinema",
+  "heard": "cinema",
+  "duration": 1.28,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "method": "batch"
+ },
+ "x_cinema": {
+  "intended": "We watch films at the cinema.",
+  "heard": "We watch films at the cinema.",
+  "duration": 2.15,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "method": "batch"
+ },
+ "w_cafe": {
+  "intended": "café",
+  "heard": "cafe",
+  "duration": 1.34,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "method": "batch",
+  "adjudicated": "café/cafe spelling; per-clip PASS after norm"
+ },
+ "x_cafe": {
+  "intended": "Mum drinks coffee at the café.",
+  "heard": "Mom drinks coffee at the cafe.",
+  "duration": 2.34,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "method": "batch",
+  "adjudicated": "Mum/Mom + café/cafe spelling only"
+ },
+ "w_park": {
+  "intended": "park",
+  "heard": "park",
+  "duration": 1.26,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "method": "batch"
+ },
+ "x_park": {
+  "intended": "We play in the park.",
+  "heard": "We play in the park.",
+  "duration": 1.73,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "method": "batch"
+ },
+ "w_shop": {
+  "intended": "shop",
+  "heard": "shop",
+  "duration": 1.09,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "method": "batch"
+ },
+ "x_shop": {
+  "intended": "I buy bread at the shop.",
+  "heard": "I buy bread at the shop.",
+  "duration": 1.98,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "method": "batch"
+ },
+ "w_museum": {
+  "intended": "museum",
+  "heard": "Museum",
+  "duration": 1.49,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "method": "batch"
+ },
+ "x_museum": {
+  "intended": "The museum is below the tower.",
+  "heard": "The museum is below the tower.",
+  "duration": 2.47,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "method": "batch"
+ },
+ "w_postoffice": {
+  "intended": "post office",
+  "heard": "Post office",
+  "duration": 1.47,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "method": "batch"
+ },
+ "x_postoffice": {
+  "intended": "The post office is near the bank.",
+  "heard": "The post office is near the bank.",
+  "duration": 2.37,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "method": "batch"
+ },
+ "w_car": {
+  "intended": "car",
+  "heard": "Car",
+  "duration": 1.32,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "method": "batch"
+ },
+ "x_car": {
+  "intended": "The car is red.",
+  "heard": "The car is red.",
+  "duration": 1.6,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "method": "batch"
+ },
+ "w_parkword": {
+  "intended": "park",
+  "heard": "Park",
+  "duration": 1.26,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "method": "batch"
+ },
+ "x_parkword": {
+  "intended": "The park is near the tower.",
+  "heard": "The park is near the tower.",
+  "duration": 2.11,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "method": "batch"
+ },
+ "w_garden": {
+  "intended": "garden",
+  "heard": "Garden",
+  "duration": 1.3,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "method": "batch"
+ },
+ "x_garden": {
+  "intended": "The garden is behind the house.",
+  "heard": "The garden is behind the house.",
+  "duration": 2.45,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "method": "batch"
+ },
+ "w_market": {
+  "intended": "market",
+  "heard": "market",
+  "duration": 1.13,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "method": "batch"
+ },
+ "x_market": {
+  "intended": "The market is in the square.",
+  "heard": "The market is in the square.",
+  "duration": 2.13,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "method": "batch"
+ },
+ "w_robot": {
+  "intended": "robot",
+  "heard": "robot",
+  "duration": 1.32,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "method": "batch"
+ },
+ "x_robot": {
+  "intended": "The robot is in the supermarket.",
+  "heard": "The robot is in the supermarket.",
+  "duration": 2.58,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "method": "batch"
+ },
+ "w_river": {
+  "intended": "river",
+  "heard": "river",
+  "duration": 1.13,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "method": "batch"
+ },
+ "x_river": {
+  "intended": "The river is below the bridge.",
+  "heard": "The river is below the bridge.",
+  "duration": 2.24,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "method": "batch"
+ },
+ "w_red": {
+  "intended": "red",
+  "heard": "red",
+  "duration": 1.17,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "method": "batch"
+ },
+ "x_red": {
+  "intended": "The bus is red.",
+  "heard": "The bus is red.",
+  "duration": 1.6,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "method": "batch"
+ },
+ "w_run": {
+  "intended": "run",
+  "heard": "run",
+  "duration": 1.3,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "method": "batch"
+ },
+ "x_run": {
+  "intended": "I run in the park.",
+  "heard": "I run in the park.",
+  "duration": 1.77,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "method": "batch"
+ },
+ "L_A": {
+  "intended": "The letter A.",
+  "heard": "the letter A,",
+  "duration": 1.45,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "method": "batch"
+ },
+ "L_B": {
+  "intended": "The letter B.",
+  "heard": "the letter B,",
+  "duration": 1.47,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "method": "batch"
+ },
+ "L_C": {
+  "intended": "The letter C.",
+  "heard": "the letter C,",
+  "duration": 1.49,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "method": "batch"
+ },
+ "L_D": {
+  "intended": "The letter D.",
+  "heard": "the letter D,",
+  "duration": 1.47,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "method": "batch"
+ },
+ "L_E": {
+  "intended": "The letter E.",
+  "heard": "the letter E,",
+  "duration": 1.47,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "method": "batch"
+ },
+ "L_F": {
+  "intended": "The letter F.",
+  "heard": "the letter F,",
+  "duration": 1.41,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "method": "batch"
+ },
+ "L_G": {
+  "intended": "The letter G.",
+  "heard": "letter G,",
+  "duration": 1.51,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "method": "batch",
+  "adjudicated": "batch bleed; per-clip PASS exact"
+ },
+ "L_H": {
+  "intended": "The letter H.",
+  "heard": "the letter H,",
+  "duration": 1.49,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "method": "batch"
+ },
+ "L_I": {
+  "intended": "The letter I.",
+  "heard": "the letter I,",
+  "duration": 1.45,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "method": "batch"
+ },
+ "L_J": {
+  "intended": "The letter J.",
+  "heard": "the letter J.",
+  "duration": 1.49,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "method": "batch"
+ },
+ "L_K": {
+  "intended": "The letter K.",
+  "heard": "the letter K,",
+  "duration": 1.47,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "method": "batch"
+ },
+ "L_L": {
+  "intended": "The letter L.",
+  "heard": "the letter L,",
+  "duration": 1.45,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "method": "batch"
+ },
+ "L_M": {
+  "intended": "The letter M.",
+  "heard": "the letter M,",
+  "duration": 1.49,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "method": "batch"
+ },
+ "L_N": {
+  "intended": "The letter N.",
+  "heard": "the letter N,",
+  "duration": 1.45,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "method": "batch"
+ },
+ "L_O": {
+  "intended": "The letter O.",
+  "heard": "the letter O,",
+  "duration": 1.45,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "method": "batch"
+ },
+ "L_P": {
+  "intended": "The letter P.",
+  "heard": "the letter P,",
+  "duration": 1.47,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "method": "batch"
+ },
+ "L_Q": {
+  "intended": "The letter Q.",
+  "heard": "letter Q,",
+  "duration": 1.51,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "method": "batch",
+  "adjudicated": "batch bleed; per-clip PASS exact"
+ },
+ "L_R": {
+  "intended": "The letter R.",
+  "heard": "the letter R,",
+  "duration": 1.45,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "method": "batch"
+ },
+ "L_S": {
+  "intended": "The letter S.",
+  "heard": "the letter S,",
+  "duration": 1.45,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "method": "batch"
+ },
+ "L_T": {
+  "intended": "The letter T.",
+  "heard": "the letter T.",
+  "duration": 1.53,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "method": "batch"
+ },
+ "L_U": {
+  "intended": "The letter U.",
+  "heard": "the letter U,",
+  "duration": 1.51,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "method": "batch"
+ },
+ "L_V": {
+  "intended": "The letter V.",
+  "heard": "the letter V,",
+  "duration": 1.47,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "method": "batch"
+ },
+ "L_W": {
+  "intended": "The letter W.",
+  "heard": "the letter W,",
+  "duration": 1.7,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "method": "batch"
+ },
+ "L_X": {
+  "intended": "The letter X.",
+  "heard": "the letter X,",
+  "duration": 1.47,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "method": "batch"
+ },
+ "L_Y": {
+  "intended": "The letter Y.",
+  "heard": "the letter Y,",
+  "duration": 1.47,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "method": "batch"
+ },
+ "L_Z": {
+  "intended": "The letter Z.",
+  "heard": "the letter Z.",
+  "duration": 1.51,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "method": "batch"
+ },
+ "tm_0": {
+  "intended": "The bank is opposite the park.",
+  "heard": "The bank is opposite the park.",
+  "duration": 2.22,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "method": "batch"
+ },
+ "tm_1": {
+  "intended": "The library is near the school.",
+  "heard": "The library is near the school.",
+  "duration": 2.19,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "method": "batch"
+ },
+ "tm_2": {
+  "intended": "The shop is between the bank and the café.",
+  "heard": "The shop is between the bank and the café.",
+  "duration": 2.81,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "method": "batch"
+ },
+ "tm_3": {
+  "intended": "The cinema is next to the tower.",
+  "heard": "The cinema is next to the tower.",
+  "duration": 2.45,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "method": "batch"
+ },
+ "tm_4": {
+  "intended": "The car park is behind the museum.",
+  "heard": "The car park is behind the museum.",
+  "duration": 2.81,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "method": "batch"
+ },
+ "tm_5": {
+  "intended": "The bus is in front of the school.",
+  "heard": "The bus is in front of the school.",
+  "duration": 2.28,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "method": "batch"
+ },
+ "av_0": {
+  "intended": "I'm going to the shop to buy bread.",
+  "heard": "I'm going to the shop to buy bread.",
+  "duration": 2.51,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "method": "batch"
+ },
+ "av_1": {
+  "intended": "She's going to the library to read a book.",
+  "heard": "She's going to the library to read a book.",
+  "duration": 2.86,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "method": "batch"
+ },
+ "av_2": {
+  "intended": "We're going to the sports centre to swim.",
+  "heard": "We're going to the sports center to swim.",
+  "duration": 2.66,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "method": "batch",
+  "adjudicated": "centre/center spelling only"
+ },
+ "av_3": {
+  "intended": "He's going to the cinema to watch a film.",
+  "heard": "He's going to the cinema to watch a film.",
+  "duration": 2.98,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "method": "batch"
+ },
+ "av_4": {
+  "intended": "Dad is going to the bank to get money.",
+  "heard": "Dad is going to the bank to get money.",
+  "duration": 2.51,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "method": "batch"
+ },
+ "t_dad": {
+  "intended": "Dad",
+  "heard": "Dad.",
+  "duration": 1.17,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "method": "batch"
+ },
+ "t_hes": {
+  "intended": "He's",
+  "heard": "He's.",
+  "duration": 1.26,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "method": "batch"
+ },
+ "t_im": {
+  "intended": "I'm",
+  "heard": "I'm.",
+  "duration": 1.17,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "method": "batch"
+ },
+ "t_shes": {
+  "intended": "She's",
+  "heard": "Eshies",
+  "duration": 1.02,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "method": "batch",
+  "adjudicated": "isolated contraction transcription artifact; ear-check candidate"
+ },
+ "t_the": {
+  "intended": "the",
+  "heard": "The",
+  "duration": 0.83,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "method": "batch"
+ },
+ "t_were": {
+  "intended": "We're",
+  "heard": "We're",
+  "duration": 1.11,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "method": "batch"
+ },
+ "t_a": {
+  "intended": "a",
+  "heard": "A",
+  "duration": 1.02,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "method": "batch"
+ },
+ "t_and": {
+  "intended": "and",
+  "heard": "And",
+  "duration": 1.09,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "method": "batch"
+ },
+ "t_bank": {
+  "intended": "bank",
+  "heard": "Bank",
+  "duration": 1.34,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "method": "batch"
+ },
+ "t_behind": {
+  "intended": "behind",
+  "heard": "Behind",
+  "duration": 1.43,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "method": "batch"
+ },
+ "t_below": {
+  "intended": "below",
+  "heard": "Below",
+  "duration": 1.43,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "method": "batch"
+ },
+ "t_between": {
+  "intended": "between",
+  "heard": "Between",
+  "duration": 1.41,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "method": "batch"
+ },
+ "t_book": {
+  "intended": "book",
+  "heard": "Book",
+  "duration": 1.09,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "method": "batch"
+ },
+ "t_bread": {
+  "intended": "bread",
+  "heard": "Bread",
+  "duration": 0.9,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "method": "batch"
+ },
+ "t_bus": {
+  "intended": "bus",
+  "heard": "bus",
+  "duration": 1.19,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "method": "batch"
+ },
+ "t_buy": {
+  "intended": "buy",
+  "heard": "buy",
+  "duration": 1.19,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "method": "batch"
+ },
+ "t_buying": {
+  "intended": "buying",
+  "heard": "Buying",
+  "duration": 1.19,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "method": "batch"
+ },
+ "t_caf": {
+  "intended": "café",
+  "heard": "Cafe",
+  "duration": 1.34,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "method": "batch",
+  "adjudicated": "café/cafe spelling only"
+ },
+ "t_car": {
+  "intended": "car",
+  "heard": "car",
+  "duration": 1.32,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "method": "batch"
+ },
+ "t_centre": {
+  "intended": "centre",
+  "heard": "Center",
+  "duration": 1.3,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "method": "batch",
+  "adjudicated": "centre/center spelling only"
+ },
+ "t_cinema": {
+  "intended": "cinema",
+  "heard": "Cinema",
+  "duration": 1.28,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "method": "batch"
+ },
+ "t_film": {
+  "intended": "film",
+  "heard": "film",
+  "duration": 1.19,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "method": "batch"
+ },
+ "t_front": {
+  "intended": "front",
+  "heard": "",
+  "duration": 1.26,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "method": "batch",
+  "adjudicated": "batch assignment empty; per-clip PASS exact"
+ },
+ "t_get": {
+  "intended": "get",
+  "heard": "get",
+  "duration": 1.15,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "method": "batch"
+ },
+ "t_getting": {
+  "intended": "getting",
+  "heard": "getting",
+  "duration": 1.34,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "method": "batch"
+ },
+ "t_going": {
+  "intended": "going",
+  "heard": "Going",
+  "duration": 1.3,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "method": "batch"
+ },
+ "t_in": {
+  "intended": "in",
+  "heard": "in",
+  "duration": 1.09,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "method": "batch"
+ },
+ "t_is": {
+  "intended": "is",
+  "heard": "is",
+  "duration": 0.94,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "method": "batch"
+ },
+ "t_library": {
+  "intended": "library",
+  "heard": "Library",
+  "duration": 1.45,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "method": "batch"
+ },
+ "t_money": {
+  "intended": "money",
+  "heard": "money",
+  "duration": 1.09,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "method": "batch"
+ },
+ "t_museum": {
+  "intended": "museum",
+  "heard": "a museum",
+  "duration": 1.49,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "method": "batch",
+  "adjudicated": "batch article bleed; per-clip PASS exact"
+ },
+ "t_near": {
+  "intended": "near",
+  "heard": "and near",
+  "duration": 1.34,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "method": "batch",
+  "adjudicated": "identical file to w_near which PASSed; artifact"
+ },
+ "t_next": {
+  "intended": "next",
+  "heard": "next",
+  "duration": 1.19,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "method": "batch"
+ },
+ "t_of": {
+  "intended": "of",
+  "heard": "of",
+  "duration": 1.02,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "method": "batch"
+ },
+ "t_opposite": {
+  "intended": "opposite",
+  "heard": "opposite",
+  "duration": 1.3,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "method": "batch"
+ },
+ "t_park": {
+  "intended": "park",
+  "heard": "park",
+  "duration": 1.26,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "method": "batch"
+ },
+ "t_read": {
+  "intended": "read",
+  "heard": "reed",
+  "duration": 0.94,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "method": "batch",
+  "adjudicated": "isolated word, Whisper adds \"a\"; homophone reed in batch"
+ },
+ "t_reads": {
+  "intended": "reads",
+  "heard": "reeds",
+  "duration": 1.36,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "method": "batch",
+  "adjudicated": "batch homophone reeds; per-clip PASS exact"
+ },
+ "t_school": {
+  "intended": "school",
+  "heard": "school",
+  "duration": 1.36,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "method": "batch"
+ },
+ "t_shop": {
+  "intended": "shop",
+  "heard": "shop",
+  "duration": 1.09,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "method": "batch"
+ },
+ "t_sports": {
+  "intended": "sports",
+  "heard": "sports",
+  "duration": 1.45,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "method": "batch"
+ },
+ "t_swim": {
+  "intended": "swim",
+  "heard": "swim",
+  "duration": 1.26,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "method": "batch"
+ },
+ "t_swimming": {
+  "intended": "swimming",
+  "heard": "swimming",
+  "duration": 1.36,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "method": "batch"
+ },
+ "t_to": {
+  "intended": "to",
+  "heard": "to",
+  "duration": 1.11,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "method": "batch"
+ },
+ "t_tower": {
+  "intended": "tower",
+  "heard": "tower",
+  "duration": 1.3,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "method": "batch"
+ },
+ "t_watch": {
+  "intended": "watch",
+  "heard": "watch",
+  "duration": 1.15,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "method": "batch"
+ },
+ "t_watches": {
+  "intended": "watches",
+  "heard": "watches",
+  "duration": 1.34,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "method": "batch"
+ },
+ "st_0_0": {
+  "intended": "Ben and Lucy are in the town.",
+  "heard": "Ben and Lucy are in the town.",
+  "duration": 2.19,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "method": "batch"
+ },
+ "st_0_1": {
+  "intended": "The clue says: Go up high in the town.",
+  "heard": "The clue says, go up high in the town.",
+  "duration": 2.79,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "method": "batch"
+ },
+ "st_0_2": {
+  "intended": "\"Up high? Where?\" asks Lucy.",
+  "heard": "Up high where? asks Lucy.",
+  "duration": 2.56,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "method": "batch"
+ },
+ "stq_0": {
+  "intended": "What does the clue say?",
+  "heard": "What does the clue say?",
+  "duration": 1.75,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "method": "batch"
+ },
+ "sto_0_0": {
+  "intended": "Go up high in the town.",
+  "heard": "Go up high in the town.",
+  "duration": 1.92,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "method": "batch"
+ },
+ "sto_0_1": {
+  "intended": "Go under the sea.",
+  "heard": "Go under the sea.",
+  "duration": 1.6,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "method": "batch"
+ },
+ "sto_0_2": {
+  "intended": "Go to the library.",
+  "heard": "Go to the library.",
+  "duration": 1.7,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "method": "batch"
+ },
+ "st_1_0": {
+  "intended": "\"Look! The tower!\" says Ben.",
+  "heard": "Look the tower, says Ben.",
+  "duration": 2.39,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "method": "batch"
+ },
+ "st_1_1": {
+  "intended": "The letter is on top of the tower.",
+  "heard": "The letter is on top of the tower.",
+  "duration": 2.34,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "method": "batch"
+ },
+ "st_1_2": {
+  "intended": "\"It's too high to climb,\" says Lucy.",
+  "heard": "It's too high to climb, says Lucy.",
+  "duration": 2.77,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "method": "batch"
+ },
+ "stq_1": {
+  "intended": "Where is the letter?",
+  "heard": "Where is the letter?",
+  "duration": 1.58,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "method": "batch"
+ },
+ "sto_1_0": {
+  "intended": "On top of the tower.",
+  "heard": "On top of the tower.",
+  "duration": 1.85,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "method": "batch"
+ },
+ "sto_1_1": {
+  "intended": "In the library.",
+  "heard": "In the library.",
+  "duration": 1.51,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "method": "batch"
+ },
+ "sto_1_2": {
+  "intended": "Behind the bank.",
+  "heard": "Behind the bank.",
+  "duration": 1.55,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "method": "batch"
+ },
+ "st_2_0": {
+  "intended": "Lucy sees a pirate ship at the fair.",
+  "heard": "Lucy sees a pirate ship at the fair.",
+  "duration": 2.71,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "method": "batch"
+ },
+ "st_2_1": {
+  "intended": "\"The pirate ship is higher!\" she says.",
+  "heard": "The pirate ship is higher, she says.",
+  "duration": 2.69,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "method": "batch"
+ },
+ "st_2_2": {
+  "intended": "\"Let's go on the ship!\" says Ben.",
+  "heard": "Let's go on the ship says Ben",
+  "duration": 2.66,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "method": "batch"
+ },
+ "stq_2": {
+  "intended": "What is higher than the tower?",
+  "heard": "What is higher than the tower?",
+  "duration": 2.02,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "method": "batch"
+ },
+ "sto_2_0": {
+  "intended": "The pirate ship.",
+  "heard": "the pirate ship",
+  "duration": 1.53,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "method": "batch"
+ },
+ "sto_2_1": {
+  "intended": "The bus station.",
+  "heard": "the bus station",
+  "duration": 1.58,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "method": "batch"
+ },
+ "sto_2_2": {
+  "intended": "The market square.",
+  "heard": "the market square",
+  "duration": 1.55,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "method": "batch"
+ },
+ "st_3_0": {
+  "intended": "The ship goes up, up, up.",
+  "heard": "The ship goes up up up",
+  "duration": 2.11,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "method": "batch"
+ },
+ "st_3_1": {
+  "intended": "\"We're above the tower!\" says Ben.",
+  "heard": "We're above the tower says Ben",
+  "duration": 2.6,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "method": "batch"
+ },
+ "st_3_2": {
+  "intended": "\"It's really high. It's scary!\" says Lucy.",
+  "heard": "It's really high. It's scary says Lucy",
+  "duration": 3.22,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "method": "batch"
+ },
+ "stq_3": {
+  "intended": "Where are Ben and Lucy now?",
+  "heard": "Where are Ben and Lucy now?",
+  "duration": 2.09,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "method": "batch"
+ },
+ "sto_3_0": {
+  "intended": "Above the tower.",
+  "heard": "above the tower",
+  "duration": 1.55,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "method": "batch"
+ },
+ "sto_3_1": {
+  "intended": "Below the tower.",
+  "heard": "below the tower",
+  "duration": 1.55,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "method": "batch"
+ },
+ "sto_3_2": {
+  "intended": "In the supermarket.",
+  "heard": "in the supermarket",
+  "duration": 1.75,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "method": "batch"
+ },
+ "st_4_0": {
+  "intended": "\"There's the letter! Look!\" says Ben.",
+  "heard": "There's the letter look says Ben",
+  "duration": 2.64,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "method": "batch"
+ },
+ "st_4_1": {
+  "intended": "Lucy takes the letter R.",
+  "heard": "Lucy takes the letter R",
+  "duration": 2.11,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "method": "batch"
+ },
+ "st_4_2": {
+  "intended": "\"It's an R. Great!\" she says.",
+  "heard": "It's an R great. She says",
+  "duration": 2.58,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "method": "batch"
+ },
+ "stq_4": {
+  "intended": "What letter do they find?",
+  "heard": "What letter do they find?",
+  "duration": 1.9,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "method": "batch"
+ },
+ "sto_4_0": {
+  "intended": "The letter R.",
+  "heard": "the letter R",
+  "duration": 1.45,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "method": "batch"
+ },
+ "sto_4_1": {
+  "intended": "The letter F.",
+  "heard": "the letter F",
+  "duration": 1.41,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "method": "batch"
+ },
+ "sto_4_2": {
+  "intended": "The letter S.",
+  "heard": "the letter S",
+  "duration": 1.45,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "method": "batch"
+ },
+ "st_5_0": {
+  "intended": "Horax and Zelda are at the tower.",
+  "heard": "Horax and Zelda are at the tower",
+  "duration": 2.56,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "method": "batch"
+ },
+ "st_5_1": {
+  "intended": "\"Oh no!\" says Horax.",
+  "heard": "Oh no, says Horax.",
+  "duration": 2.15,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "method": "batch"
+ },
+ "st_5_2": {
+  "intended": "\"We're in the wrong place!\" says Zelda.",
+  "heard": "We're in the wrong place, says Zelda.",
+  "duration": 2.71,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "method": "batch"
+ },
+ "stq_5": {
+  "intended": "Where are Horax and Zelda?",
+  "heard": "Where are Horax and Zelda?",
+  "duration": 2.0,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "method": "batch"
+ },
+ "sto_5_0": {
+  "intended": "In the wrong place.",
+  "heard": "In the wrong place.",
+  "duration": 1.62,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "method": "batch"
+ },
+ "sto_5_1": {
+  "intended": "On the pirate ship.",
+  "heard": "On the pirate ship.",
+  "duration": 1.66,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "method": "batch"
+ },
+ "sto_5_2": {
+  "intended": "Above the tower.",
+  "heard": "Above the tower.",
+  "duration": 1.55,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "method": "batch"
+ },
+ "zq_0": {
+  "intended": "What is this?",
+  "heard": "What is this?",
+  "duration": 1.43,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "method": "batch"
+ },
+ "zo_0_0": {
+  "intended": "tower",
+  "heard": "Tower.",
+  "duration": 1.3,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "method": "batch"
+ },
+ "zo_0_1": {
+  "intended": "bank",
+  "heard": "Bank.",
+  "duration": 1.34,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "method": "batch"
+ },
+ "zo_0_2": {
+  "intended": "library",
+  "heard": "Library.",
+  "duration": 1.45,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "method": "batch"
+ },
+ "zq_1": {
+  "intended": "Listen and choose the words.",
+  "heard": "Listen and choose the words.",
+  "duration": 2.24,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "method": "batch"
+ },
+ "zo_1_0": {
+  "intended": "bus station",
+  "heard": "Bus station.",
+  "duration": 1.47,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "method": "batch"
+ },
+ "zo_1_1": {
+  "intended": "sports centre",
+  "heard": "Sports center.",
+  "duration": 1.64,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "method": "batch",
+  "adjudicated": "centre/center spelling only"
+ },
+ "zo_1_2": {
+  "intended": "market square",
+  "heard": "Market square.",
+  "duration": 1.51,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "method": "batch"
+ },
+ "zq_2": {
+  "intended": "The bank is blank the park. (face to face)",
+  "heard": "The bank is blank the park, face to face.",
+  "duration": 3.35,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "method": "batch"
+ },
+ "zo_2_0": {
+  "intended": "opposite",
+  "heard": "Opposite.",
+  "duration": 1.3,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "method": "batch"
+ },
+ "zo_2_1": {
+  "intended": "behind",
+  "heard": "Behind.",
+  "duration": 1.43,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "method": "batch"
+ },
+ "zo_2_2": {
+  "intended": "below",
+  "heard": "Below.",
+  "duration": 1.43,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "method": "batch"
+ },
+ "zq_3": {
+  "intended": "The shop is blank the bank and the café.",
+  "heard": "The shop is blank the bank and the cafe.",
+  "duration": 2.81,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "method": "batch",
+  "adjudicated": "café/cafe spelling only"
+ },
+ "zo_3_0": {
+  "intended": "between",
+  "heard": "Between.",
+  "duration": 1.41,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "method": "batch"
+ },
+ "zo_3_1": {
+  "intended": "opposite",
+  "heard": "opposite",
+  "duration": 1.3,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "method": "batch"
+ },
+ "zo_3_2": {
+  "intended": "above",
+  "heard": "above",
+  "duration": 1.41,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "method": "batch"
+ },
+ "zq_4": {
+  "intended": "I'm going to the library blank a book.",
+  "heard": "I'm going to the library blank a book",
+  "duration": 2.56,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "method": "batch"
+ },
+ "zo_4_0": {
+  "intended": "to read",
+  "heard": "to read",
+  "duration": 1.36,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "method": "batch"
+ },
+ "zo_4_1": {
+  "intended": "reading",
+  "heard": "reading",
+  "duration": 1.36,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "method": "batch"
+ },
+ "zo_4_2": {
+  "intended": "reads",
+  "heard": "reads",
+  "duration": 1.36,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "method": "batch"
+ },
+ "zq_5": {
+  "intended": "She's going to the sports centre blank.",
+  "heard": "She's going to the Sports Center blank",
+  "duration": 2.54,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "method": "batch",
+  "adjudicated": "centre/center spelling only"
+ },
+ "zo_5_0": {
+  "intended": "to swim",
+  "heard": "to swim",
+  "duration": 1.38,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "method": "batch"
+ },
+ "zo_5_1": {
+  "intended": "swimming",
+  "heard": "swimming",
+  "duration": 1.36,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "method": "batch"
+ },
+ "zo_5_2": {
+  "intended": "swims",
+  "heard": "swims",
+  "duration": 1.38,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "method": "batch"
+ },
+ "zq_6": {
+  "intended": "We're going blank the cinema to watch a film.",
+  "heard": "We're going blank the cinema to watch a film.",
+  "duration": 2.98,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "method": "batch"
+ },
+ "zo_6_0": {
+  "intended": "to",
+  "heard": "To,",
+  "duration": 1.11,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "method": "batch"
+ },
+ "zo_6_1": {
+  "intended": "at",
+  "heard": "at,",
+  "duration": 0.91,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "method": "batch"
+ },
+ "zo_6_2": {
+  "intended": "in",
+  "heard": "in.",
+  "duration": 1.09,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "method": "batch"
+ },
+ "zq_7": {
+  "intended": "Which word has the A R sound?",
+  "heard": "Which word has the R sound?",
+  "duration": 2.3,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "method": "batch",
+  "displayed": "Which word has ar /aː/?",
+  "adjudicated": "spoken \"A R\" heard as \"R\"; display shows ar /aː/; ear-check candidate"
+ },
+ "zo_7_0": {
+  "intended": "garden",
+  "heard": "Garden,",
+  "duration": 1.3,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "method": "batch"
+ },
+ "zo_7_1": {
+  "intended": "robot",
+  "heard": "robot,",
+  "duration": 1.32,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "method": "batch"
+ },
+ "zo_7_2": {
+  "intended": "river",
+  "heard": "river.",
+  "duration": 1.13,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "method": "batch"
+ },
+ "zq_8": {
+  "intended": "Listen and choose the word.",
+  "heard": "Listen and choose the word.",
+  "duration": 2.17,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "method": "batch"
+ },
+ "zo_8_0": {
+  "intended": "robot",
+  "heard": "Robot.",
+  "duration": 1.32,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "method": "batch"
+ },
+ "zo_8_1": {
+  "intended": "garden",
+  "heard": "Garden",
+  "duration": 1.3,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "method": "batch"
+ },
+ "zo_8_2": {
+  "intended": "market",
+  "heard": "Market",
+  "duration": 1.13,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "method": "batch"
+ },
+ "zq_9": {
+  "intended": "What is higher than the tower?",
+  "heard": "What is higher than the tower?",
+  "duration": 2.02,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "method": "batch"
+ },
+ "zo_9_0": {
+  "intended": "The pirate ship.",
+  "heard": "The pirate ship",
+  "duration": 1.53,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "method": "batch"
+ },
+ "zo_9_1": {
+  "intended": "The bank.",
+  "heard": "The bank",
+  "duration": 1.26,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "method": "batch"
+ },
+ "_summary": {
+  "total": 244,
+  "pass": 223,
+  "fail": 21,
+  "fails": [
+   "w_bank",
+   "w_sportscentre",
+   "x_sportscentre",
+   "x_map",
+   "w_cafe",
+   "x_cafe",
+   "L_G",
+   "L_Q",
+   "av_2",
+   "t_shes",
+   "t_caf",
+   "t_centre",
+   "t_front",
+   "t_museum",
+   "t_near",
+   "t_read",
+   "t_reads",
+   "zo_1_1",
+   "zq_3",
+   "zq_5",
+   "zq_7"
+  ],
+  "adjudicated": []
+ },
+ "zo_9_2": {
+  "intended": "The bus station.",
+  "heard": "The bus station.",
+  "duration": 1.58,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "method": "batch"
+ },
+ "zq_10": {
+  "intended": "The museum is blank the tower. (lower)",
+  "heard": "The museum is blank the tower. Lower.",
+  "duration": 3.26,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "method": "batch"
+ },
+ "zo_10_0": {
+  "intended": "below",
+  "heard": "Below.",
+  "duration": 1.43,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "method": "batch"
+ },
+ "zo_10_1": {
+  "intended": "above",
+  "heard": "Above.",
+  "duration": 1.41,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "method": "batch"
+ },
+ "zo_10_2": {
+  "intended": "opposite",
+  "heard": "Opposite.",
+  "duration": 1.3,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "method": "batch"
+ },
+ "zq_11": {
+  "intended": "What letter do Ben and Lucy find?",
+  "heard": "What letter do Ben and Lucy find?",
+  "duration": 2.41,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "method": "batch"
+ },
+ "zo_11_0": {
+  "intended": "The letter R.",
+  "heard": "The letter R.",
+  "duration": 1.45,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "method": "batch"
+ },
+ "zo_11_1": {
+  "intended": "The letter F.",
+  "heard": "The letter F.",
+  "duration": 1.41,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "method": "batch"
+ },
+ "zo_11_2": {
+  "intended": "The letter S.",
+  "heard": "The letter S.",
+  "duration": 1.45,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "method": "batch"
+ }
+}

@@ -1,0 +1,246 @@
+{
+ "loads": 20,
+ "reshuffle_on_replay": {
+  "quiz_replay_sequence_differs_in_loads": 20,
+  "of_loads": 20
+ },
+ "method": "Playwright fresh load x20, click through every mode; correct-answer display position per round, aggregated by type. Fisher-Yates shuffle at every render, judged by option identity.",
+ "types": {
+  "vocab_check": {
+   "n_options": 4,
+   "positions": {
+    "0": 29,
+    "1": 29,
+    "2": 31,
+    "3": 31
+   },
+   "samples": 120,
+   "expected_per_position": 30.0,
+   "max_deviation_ratio": 0.033,
+   "chi2": 0.13,
+   "df": 3
+  },
+  "workshop_builder_first_tile_of_9": {
+   "n_options": 9,
+   "positions": {
+    "4": 1,
+    "7": 4,
+    "8": 7,
+    "5": 2,
+    "0": 7,
+    "2": 4,
+    "6": 2,
+    "3": 3,
+    "1": 2
+   },
+   "samples": 32,
+   "expected_per_position": 3.6,
+   "max_deviation_ratio": 0.969,
+   "chi2": 10.75,
+   "df": 8
+  },
+  "workshop_spelling": {
+   "n_options": 3,
+   "positions": {
+    "2": 45,
+    "0": 26,
+    "1": 29
+   },
+   "samples": 100,
+   "expected_per_position": 33.3,
+   "max_deviation_ratio": 0.35,
+   "chi2": 6.26,
+   "df": 2
+  },
+  "workshop_builder_first_tile_of_10": {
+   "n_options": 10,
+   "positions": {
+    "4": 10,
+    "9": 2,
+    "5": 4,
+    "6": 9,
+    "8": 4,
+    "3": 5,
+    "1": 7,
+    "0": 1,
+    "7": 4
+   },
+   "samples": 46,
+   "expected_per_position": 4.6,
+   "max_deviation_ratio": 1.174,
+   "chi2": 20.96,
+   "df": 9
+  },
+  "workshop_builder_first_tile_of_11": {
+   "n_options": 11,
+   "positions": {
+    "2": 8,
+    "8": 7,
+    "9": 9,
+    "6": 7,
+    "10": 4,
+    "0": 5,
+    "1": 7,
+    "3": 2,
+    "5": 5,
+    "4": 7,
+    "7": 6
+   },
+   "samples": 67,
+   "expected_per_position": 6.1,
+   "max_deviation_ratio": 0.672,
+   "chi2": 6.39,
+   "df": 10
+  },
+  "workshop_builder_first_tile_of_8": {
+   "n_options": 8,
+   "positions": {
+    "6": 7,
+    "0": 7,
+    "2": 2,
+    "1": 5,
+    "5": 2,
+    "3": 3,
+    "4": 4,
+    "7": 5
+   },
+   "samples": 35,
+   "expected_per_position": 4.4,
+   "max_deviation_ratio": 0.6,
+   "chi2": 6.37,
+   "df": 7
+  },
+  "story": {
+   "n_options": 3,
+   "positions": {
+    "0": 33,
+    "2": 45,
+    "1": 42
+   },
+   "samples": 120,
+   "expected_per_position": 40.0,
+   "max_deviation_ratio": 0.175,
+   "chi2": 1.95,
+   "df": 2
+  },
+  "scramble_first_letter_of_4": {
+   "n_options": 4,
+   "positions": {
+    "0": 7,
+    "3": 5,
+    "2": 6,
+    "1": 2
+   },
+   "samples": 20,
+   "expected_per_position": 5.0,
+   "max_deviation_ratio": 0.6,
+   "chi2": 2.8,
+   "df": 3
+  },
+  "scramble_first_letter_of_3": {
+   "n_options": 3,
+   "positions": {
+    "1": 9,
+    "0": 5,
+    "2": 6
+   },
+   "samples": 20,
+   "expected_per_position": 6.7,
+   "max_deviation_ratio": 0.35,
+   "chi2": 1.3,
+   "df": 2
+  },
+  "scramble_first_letter_of_5": {
+   "n_options": 5,
+   "positions": {
+    "4": 12,
+    "0": 17,
+    "1": 13,
+    "2": 9,
+    "3": 9
+   },
+   "samples": 60,
+   "expected_per_position": 12.0,
+   "max_deviation_ratio": 0.417,
+   "chi2": 3.67,
+   "df": 4
+  },
+  "scramble_first_letter_of_6": {
+   "n_options": 6,
+   "positions": {
+    "3": 6,
+    "2": 2,
+    "4": 6,
+    "1": 2,
+    "5": 2,
+    "0": 2
+   },
+   "samples": 20,
+   "expected_per_position": 3.3,
+   "max_deviation_ratio": 0.8,
+   "chi2": 6.4,
+   "df": 5
+  },
+  "memory_bank_word_card": {
+   "n_options": 12,
+   "positions": {
+    "1": 2,
+    "4": 2,
+    "0": 3,
+    "7": 1,
+    "10": 2,
+    "3": 1,
+    "2": 2,
+    "8": 2,
+    "11": 2,
+    "6": 2,
+    "5": 1
+   },
+   "samples": 20,
+   "expected_per_position": 1.7,
+   "max_deviation_ratio": 1.0,
+   "chi2": 4.0,
+   "df": 11
+  },
+  "games_listen": {
+   "n_options": 4,
+   "positions": {
+    "3": 35,
+    "1": 27,
+    "2": 24,
+    "0": 34
+   },
+   "samples": 120,
+   "expected_per_position": 30.0,
+   "max_deviation_ratio": 0.2,
+   "chi2": 2.87,
+   "df": 3
+  },
+  "quiz": {
+   "n_options": 3,
+   "positions": {
+    "1": 81,
+    "0": 78,
+    "2": 81
+   },
+   "samples": 240,
+   "expected_per_position": 80.0,
+   "max_deviation_ratio": 0.025,
+   "chi2": 0.08,
+   "df": 2
+  },
+  "quiz_replay": {
+   "n_options": 3,
+   "positions": {
+    "0": 76,
+    "2": 89,
+    "1": 75
+   },
+   "samples": 240,
+   "expected_per_position": 80.0,
+   "max_deviation_ratio": 0.113,
+   "chi2": 1.52,
+   "df": 2
+  }
+ }
+}

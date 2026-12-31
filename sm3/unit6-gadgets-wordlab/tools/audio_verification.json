@@ -1,0 +1,1958 @@
+{
+ "title": {
+  "intended": "Super Minds 3, Unit 6. Gadgets. Which gadget is the most interesting?",
+  "heard": "Supermines 3, Unit 6, Gadgets, which gadget is the most interesting?",
+  "duration": 5.44,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "adjudicated": "Whisper hears 'Supermines' for 'Super Minds' (near-homophone); rest exact. Same artifact as SM3 Unit 5 title."
+ },
+ "mode_vocab": {
+  "intended": "Word Explorer. Tap a card and listen!",
+  "heard": "Word Explorer. Tap a card and listen.",
+  "duration": 2.77,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "mode_workshop": {
+  "intended": "Sentence Workshop. Build and spell!",
+  "heard": "Sentence Workshop, Build and Spell.",
+  "duration": 2.71,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "mode_story": {
+  "intended": "Story Time. The gadget shop.",
+  "heard": "Storytime the Gadget Shop",
+  "duration": 2.39,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "mode_games": {
+  "intended": "Game Zone. Play and win stars!",
+  "heard": "GameZone, play and win stars.",
+  "duration": 2.45,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "mode_quiz": {
+  "intended": "Challenge Quiz. Show what you know!",
+  "heard": "Challenge Quiz, show what you know.",
+  "duration": 2.28,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "g_scramble": {
+  "intended": "Word Scramble. Tap the letters in order!",
+  "heard": "Word Scramble, tap the letters in order.",
+  "duration": 2.86,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "g_memory": {
+  "intended": "Memory Match. Find the pairs!",
+  "heard": "Memory Match Find the pairs.",
+  "duration": 2.47,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "g_listen": {
+  "intended": "Listen and Tap. Listen and tap the right one!",
+  "heard": "Listen and tap. Listen and tap the right one.",
+  "duration": 3.24,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "fb_yes": {
+  "intended": "Yes! That's right!",
+  "heard": "Yes, that's right.",
+  "duration": 1.6,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "fb_try": {
+  "intended": "Try again!",
+  "heard": "Try again.",
+  "duration": 1.38,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "fb_done": {
+  "intended": "Great job! You did it!",
+  "heard": "Great job, you did it!",
+  "duration": 1.88,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "fb_perfect": {
+  "intended": "Perfect! Well done!",
+  "heard": "Perfect, well done.",
+  "duration": 1.77,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "q_big": {
+  "intended": "Which gadget is the most interesting?",
+  "heard": "Which gadget is the most interesting?",
+  "duration": 2.47,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "w_lift": {
+  "intended": "lift",
+  "heard": "Lift.",
+  "duration": 1.17,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "x_lift": {
+  "intended": "The lift goes up and down.",
+  "heard": "The lift goes up and down.",
+  "duration": 1.9,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "w_walkietalkie": {
+  "intended": "walkie-talkie",
+  "heard": "Walkie Talkie",
+  "duration": 1.41,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "x_walkietalkie": {
+  "intended": "I can talk on the walkie-talkie.",
+  "heard": "I can talk on the walkie-talkie.",
+  "duration": 2.2,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "t_torch": {
+  "intended": "torch",
+  "heard": "Torch",
+  "duration": 1.17,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "x_torch": {
+  "intended": "The torch is small and bright.",
+  "heard": "The torch is small and bright.",
+  "duration": 2.11,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "w_cdplayer": {
+  "intended": "CD player",
+  "heard": "CD player.",
+  "duration": 1.51,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "x_cdplayer": {
+  "intended": "The CD player is bigger than the mp3 player.",
+  "heard": "The CD player is bigger than the MP3 player.",
+  "duration": 3.43,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "w_mp3player": {
+  "intended": "mp3 player",
+  "heard": "MP3 player.",
+  "duration": 1.66,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "x_mp3player": {
+  "intended": "The mp3 player is smaller than the CD player.",
+  "heard": "The MP3 player is smaller than the CD player.",
+  "duration": 3.6,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "w_mobilephone": {
+  "intended": "mobile phone",
+  "heard": "Mobile phone.",
+  "duration": 1.49,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "x_mobilephone": {
+  "intended": "My mobile phone is newer than yours.",
+  "heard": "My mobile phone is newer than yours.",
+  "duration": 2.75,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "w_electricfan": {
+  "intended": "electric fan",
+  "heard": "Electric Fan",
+  "duration": 1.53,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "x_electricfan": {
+  "intended": "The electric fan is bigger than the torch.",
+  "heard": "The electric fan is bigger than the torch.",
+  "duration": 2.75,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "t_laptop": {
+  "intended": "laptop",
+  "heard": "laptop",
+  "duration": 1.26,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "x_laptop": {
+  "intended": "This laptop is more expensive than the mobile phone.",
+  "heard": "This laptop is more expensive than the mobile phone.",
+  "duration": 3.56,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "w_electrictoothbrush": {
+  "intended": "electric toothbrush",
+  "heard": "Electric toothbrush.",
+  "duration": 1.7,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "x_electrictoothbrush": {
+  "intended": "The electric toothbrush is smaller than the laptop.",
+  "heard": "The electric toothbrush is smaller than the laptop.",
+  "duration": 3.28,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "w_gamesconsole": {
+  "intended": "games console",
+  "heard": "Games console.",
+  "duration": 1.43,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "t_bigger": {
+  "intended": "bigger",
+  "heard": "bigger",
+  "duration": 1.13,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "x_bigger": {
+  "intended": "A laptop is bigger than a mobile phone.",
+  "heard": "A laptop is bigger than a mobile phone.",
+  "duration": 2.73,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "t_smaller": {
+  "intended": "smaller",
+  "heard": "Smaller.",
+  "duration": 1.19,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "x_smaller": {
+  "intended": "A torch is smaller than an electric fan.",
+  "heard": "A torch is smaller than an electric fan.",
+  "duration": 2.84,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "t_cheaper": {
+  "intended": "cheaper",
+  "heard": "Cheaper",
+  "duration": 1.19,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "x_cheaper": {
+  "intended": "This torch is cheaper than that torch.",
+  "heard": "This torch is cheaper than that torch.",
+  "duration": 2.41,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "w_moreexpensive": {
+  "intended": "more expensive",
+  "heard": "More expensive.",
+  "duration": 1.49,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "x_moreexpensive": {
+  "intended": "A laptop is more expensive than a torch.",
+  "heard": "A laptop is more expensive than a torch.",
+  "duration": 2.84,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "w_thebiggest": {
+  "intended": "the biggest",
+  "heard": "The biggest.",
+  "duration": 1.32,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "x_thebiggest": {
+  "intended": "This is the biggest electric fan in the shop.",
+  "heard": "This is the biggest electric fan in the shop.",
+  "duration": 2.9,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "w_themostexpensive": {
+  "intended": "the most expensive",
+  "heard": "The most expensive.",
+  "duration": 1.62,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "av_1": {
+  "intended": "The laptop is the most expensive gadget here.",
+  "heard": "The laptop is the most expensive gadget here.",
+  "duration": 3.16,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "w_camera": {
+  "intended": "camera",
+  "heard": "Camera.",
+  "duration": 1.13,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "x_camera": {
+  "intended": "The camera is smaller than the laptop.",
+  "heard": "The camera is smaller than the laptop.",
+  "duration": 2.47,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "w_tablet": {
+  "intended": "tablet",
+  "heard": "Tablet",
+  "duration": 1.24,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "x_tablet": {
+  "intended": "The tablet is bigger than the mobile phone.",
+  "heard": "The tablet is bigger than the mobile phone.",
+  "duration": 2.71,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "w_headphones": {
+  "intended": "headphones",
+  "heard": "headphones",
+  "duration": 1.34,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "w_charger": {
+  "intended": "charger",
+  "heard": "Charger",
+  "duration": 1.26,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "x_charger": {
+  "intended": "The charger is smaller than the mobile phone.",
+  "heard": "The charger is smaller than the mobile phone.",
+  "duration": 2.9,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "w_price": {
+  "intended": "price",
+  "heard": "Price",
+  "duration": 1.26,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "x_price": {
+  "intended": "Look at the price of the laptop.",
+  "heard": "Look at the price of the laptop.",
+  "duration": 2.02,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "w_size": {
+  "intended": "size",
+  "heard": "Size",
+  "duration": 1.21,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "x_size": {
+  "intended": "The size of the torch is small.",
+  "heard": "The size of the torch is small.",
+  "duration": 2.09,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "w_train": {
+  "intended": "train",
+  "heard": "Train",
+  "duration": 1.19,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "x_train": {
+  "intended": "The train is faster than the bike.",
+  "heard": "The train is faster than the bike.",
+  "duration": 2.2,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "w_rain": {
+  "intended": "rain",
+  "heard": "Rain.",
+  "duration": 1.11,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "x_rain": {
+  "intended": "I can hear the rain.",
+  "heard": "I can hear the rain.",
+  "duration": 1.66,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "w_tree": {
+  "intended": "tree",
+  "heard": "Tree",
+  "duration": 1.19,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "x_tree": {
+  "intended": "This tree is taller than that tree.",
+  "heard": "This tree is taller than that tree.",
+  "duration": 2.17,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "x_bee": {
+  "intended": "The bee is smaller than the bird.",
+  "heard": "The bee is smaller than the bird.",
+  "duration": 2.07,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "w_boat": {
+  "intended": "boat",
+  "heard": "boat",
+  "duration": 1.13,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "x_boat": {
+  "intended": "The boat is slower than the train.",
+  "heard": "The boat is slower than the train.",
+  "duration": 2.17,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "w_coat": {
+  "intended": "coat",
+  "heard": "Coat.",
+  "duration": 1.11,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "x_coat": {
+  "intended": "My coat is warmer than yours.",
+  "heard": "My coat is warmer than yours.",
+  "duration": 2.28,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "w_moon": {
+  "intended": "moon",
+  "heard": "Moon.",
+  "duration": 1.13,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "x_moon": {
+  "intended": "The moon is brighter than the star.",
+  "heard": "The moon is brighter than the star.",
+  "duration": 2.15,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "w_zoo": {
+  "intended": "zoo",
+  "heard": "Zoo",
+  "duration": 1.04,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "x_zoo": {
+  "intended": "The zoo is bigger than the park.",
+  "heard": "The zoo is bigger than the park.",
+  "duration": 2.07,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "L_A": {
+  "intended": "The letter A.",
+  "heard": "The letter A.",
+  "duration": 1.38,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "L_B": {
+  "intended": "The letter B.",
+  "heard": "The letter B.",
+  "duration": 1.36,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "L_C": {
+  "intended": "The letter C.",
+  "heard": "The letter C.",
+  "duration": 1.34,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "L_D": {
+  "intended": "The letter D.",
+  "heard": "The letter D.",
+  "duration": 1.34,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "L_E": {
+  "intended": "The letter E.",
+  "heard": "The letter E.",
+  "duration": 1.41,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "L_F": {
+  "intended": "The letter F.",
+  "heard": "The letter F.",
+  "duration": 1.41,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "L_G": {
+  "intended": "The letter G.",
+  "heard": "The letter G.",
+  "duration": 1.41,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "L_H": {
+  "intended": "The letter H.",
+  "heard": "the letter H.",
+  "duration": 1.45,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "L_I": {
+  "intended": "The letter I.",
+  "heard": "The letter I.",
+  "duration": 1.41,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "L_J": {
+  "intended": "The letter J.",
+  "heard": "The letter J.",
+  "duration": 1.43,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "L_K": {
+  "intended": "The letter K.",
+  "heard": "the letter K",
+  "duration": 1.38,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "L_L": {
+  "intended": "The letter L.",
+  "heard": "The letter L.",
+  "duration": 1.36,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "L_M": {
+  "intended": "The letter M.",
+  "heard": "The letter M.",
+  "duration": 1.41,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "L_N": {
+  "intended": "The letter N.",
+  "heard": "The letter N.",
+  "duration": 1.43,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "L_O": {
+  "intended": "The letter O.",
+  "heard": "The letter O.",
+  "duration": 1.38,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "L_P": {
+  "intended": "The letter P.",
+  "heard": "The letter P.",
+  "duration": 1.36,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "L_Q": {
+  "intended": "The letter Q.",
+  "heard": "The letter Q.",
+  "duration": 1.41,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "L_R": {
+  "intended": "The letter R.",
+  "heard": "The letter R.",
+  "duration": 1.36,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "L_S": {
+  "intended": "The letter S.",
+  "heard": "the letter S.",
+  "duration": 1.43,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "L_T": {
+  "intended": "The letter T.",
+  "heard": "The letter T.",
+  "duration": 1.36,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "L_U": {
+  "intended": "The letter U.",
+  "heard": "The letter U.",
+  "duration": 1.36,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "L_V": {
+  "intended": "The letter V.",
+  "heard": "The Letter V",
+  "duration": 1.36,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "L_W": {
+  "intended": "The letter W.",
+  "heard": "The letter W.",
+  "duration": 1.6,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "L_X": {
+  "intended": "The letter X.",
+  "heard": "the letter X.",
+  "duration": 1.43,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "L_Y": {
+  "intended": "The letter Y.",
+  "heard": "The letter Y.",
+  "duration": 1.41,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "L_Z": {
+  "intended": "The letter Z.",
+  "heard": "The letter Z.",
+  "duration": 1.36,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "tm_0": {
+  "intended": "The laptop is bigger than the mobile phone.",
+  "heard": "The laptop is bigger than the mobile phone.",
+  "duration": 2.73,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "tm_1": {
+  "intended": "The torch is smaller than the electric fan.",
+  "heard": "The torch is smaller than the electric fan.",
+  "duration": 2.81,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "tm_2": {
+  "intended": "This mobile phone is cheaper than that laptop.",
+  "heard": "This mobile phone is cheaper than that laptop.",
+  "duration": 3.01,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "tm_4": {
+  "intended": "The electric fan is bigger than the electric toothbrush.",
+  "heard": "The electric fan is bigger than the electric toothbrush.",
+  "duration": 3.6,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "tm_5": {
+  "intended": "A laptop is more interesting than a CD player.",
+  "heard": "A laptop is more interesting than a CD player.",
+  "duration": 3.43,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "av_0": {
+  "intended": "This is the smallest torch in the shop.",
+  "heard": "This is the smallest torch in the shop.",
+  "duration": 2.45,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "av_2": {
+  "intended": "This electric fan is the biggest fan in the room.",
+  "heard": "This electric fan is the biggest fan in the room.",
+  "duration": 3.26,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "av_3": {
+  "intended": "It is the cheapest mobile phone in the shop.",
+  "heard": "It is the cheapest mobile phone in the shop.",
+  "duration": 2.69,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "t_a": {
+  "intended": "a",
+  "heard": "A.",
+  "duration": 1.04,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "t_this": {
+  "intended": "This",
+  "heard": "This",
+  "duration": 1.11,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "t_biggest": {
+  "intended": "biggest",
+  "heard": "Biggest",
+  "duration": 1.21,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "t_console": {
+  "intended": "console",
+  "heard": "Console.",
+  "duration": 1.24,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "t_electric": {
+  "intended": "electric",
+  "heard": "Electric.",
+  "duration": 1.34,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "t_expensive": {
+  "intended": "expensive",
+  "heard": "Expensive",
+  "duration": 1.45,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "t_fan": {
+  "intended": "fan",
+  "heard": "Fan.",
+  "duration": 1.11,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "t_gadget": {
+  "intended": "gadget",
+  "heard": "Gadget",
+  "duration": 1.24,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "t_games": {
+  "intended": "games",
+  "heard": "Games.",
+  "duration": 1.19,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "t_here": {
+  "intended": "here",
+  "heard": "Here.",
+  "duration": 1.06,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "t_in": {
+  "intended": "in",
+  "heard": "In.",
+  "duration": 1.09,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "t_interesting": {
+  "intended": "interesting",
+  "heard": "Interesting.",
+  "duration": 1.36,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "t_is": {
+  "intended": "is",
+  "heard": "is",
+  "duration": 1.02,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "t_mobile": {
+  "intended": "mobile",
+  "heard": "Mobile.",
+  "duration": 1.17,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "t_more": {
+  "intended": "more",
+  "heard": "More.",
+  "duration": 1.06,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "t_most": {
+  "intended": "most",
+  "heard": "most",
+  "duration": 1.13,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "t_of": {
+  "intended": "of",
+  "heard": "of",
+  "duration": 0.98,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "t_phone": {
+  "intended": "phone",
+  "heard": "phone",
+  "duration": 1.13,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "t_player": {
+  "intended": "player",
+  "heard": "Player",
+  "duration": 1.15,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "t_room": {
+  "intended": "room",
+  "heard": "Room.",
+  "duration": 1.09,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "t_shop": {
+  "intended": "shop",
+  "heard": "Shop",
+  "duration": 1.15,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "t_that": {
+  "intended": "that",
+  "heard": "that",
+  "duration": 1.04,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "t_toothbrush": {
+  "intended": "toothbrush",
+  "heard": "Toothbrush",
+  "duration": 1.3,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "st_0_0": {
+  "intended": "Ben and Lucy are in a gadget shop.",
+  "heard": "Ben and Lucy are in a gadget shop.",
+  "duration": 2.52,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "st_0_1": {
+  "intended": "\"Look at all the gadgets!\" says Lucy.",
+  "heard": "Look at all the gadgets, says Lucy.",
+  "duration": 2.69,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "st_0_2": {
+  "intended": "\"Which one is the most interesting?\" asks Ben.",
+  "heard": "Which one is the most interesting? asks Ben.",
+  "duration": 3.01,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "sto_0_0": {
+  "intended": "In a gadget shop.",
+  "heard": "in a gadget shop.",
+  "duration": 1.58,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "sto_0_1": {
+  "intended": "At school.",
+  "heard": "at school.",
+  "duration": 1.24,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "sto_0_2": {
+  "intended": "In a park.",
+  "heard": "in a park.",
+  "duration": 1.32,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "st_1_0": {
+  "intended": "Lucy sees two torches.",
+  "heard": "Lucy sees two torches.",
+  "duration": 2.0,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "st_1_1": {
+  "intended": "\"The red torch is smaller than the blue torch,\" she says.",
+  "heard": "The red torch is smaller than the blue torch, she says.",
+  "duration": 3.62,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "st_1_2": {
+  "intended": "\"And it is cheaper too!\" says Ben.",
+  "heard": "And it is cheaper too, says Ben.",
+  "duration": 2.45,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "stq_1": {
+  "intended": "Which torch is smaller?",
+  "heard": "Which torch is smaller?",
+  "duration": 1.73,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "sto_1_0": {
+  "intended": "The red torch.",
+  "heard": "The Red Torch",
+  "duration": 1.47,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "sto_1_1": {
+  "intended": "The blue torch.",
+  "heard": "The Blue Torch",
+  "duration": 1.47,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "sto_1_2": {
+  "intended": "The big torch.",
+  "heard": "The Big Torch",
+  "duration": 1.45,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "st_2_0": {
+  "intended": "\"This laptop is bigger than that tablet,\" says Ben.",
+  "heard": "This laptop is bigger than that tablet, says Ben.",
+  "duration": 3.41,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "st_2_1": {
+  "intended": "\"It is the most expensive gadget in the shop,\" says Lucy.",
+  "heard": "It is the most expensive gadget in the shop, says Lucy.",
+  "duration": 3.84,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "st_2_2": {
+  "intended": "Ben looks at the price.",
+  "heard": "Ben looks at the price.",
+  "duration": 1.73,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "stq_2": {
+  "intended": "What is the most expensive gadget in the shop?",
+  "heard": "What is the most expensive gadget in the shop?",
+  "duration": 2.86,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "sto_2_0": {
+  "intended": "The laptop.",
+  "heard": "The laptop.",
+  "duration": 1.36,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "sto_2_1": {
+  "intended": "The tablet.",
+  "heard": "the tablet.",
+  "duration": 1.34,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "sto_2_2": {
+  "intended": "The torch.",
+  "heard": "The torch.",
+  "duration": 1.32,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "st_3_0": {
+  "intended": "\"It is hot in here,\" says Lucy.",
+  "heard": "It is hot in here, says Lucy.",
+  "duration": 2.34,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "st_3_1": {
+  "intended": "\"The electric fan is bigger than the one at home,\" says Ben.",
+  "heard": "The electric fan is bigger than the one at home,\" says Ben.",
+  "duration": 3.82,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "st_3_2": {
+  "intended": "The fan makes the shop cooler.",
+  "heard": "The fan makes the shop cooler.",
+  "duration": 2.11,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "stq_3": {
+  "intended": "Why is the fan good in the shop?",
+  "heard": "Why is the fan good in the shop?",
+  "duration": 2.17,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "sto_3_0": {
+  "intended": "It makes the shop cooler.",
+  "heard": "It makes the shop cooler.",
+  "duration": 1.85,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "sto_3_1": {
+  "intended": "It makes music.",
+  "heard": "It makes music.",
+  "duration": 1.51,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "sto_3_2": {
+  "intended": "It takes photos.",
+  "heard": "It takes photos.",
+  "duration": 1.6,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "st_4_1": {
+  "intended": "\"But the mp3 player is smaller,\" says Lucy.",
+  "heard": "But the MP3 player is smaller, says Lucy.",
+  "duration": 3.45,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "st_4_2": {
+  "intended": "\"I can take it everywhere!\"",
+  "heard": "I can take it everywhere.",
+  "duration": 1.98,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "stq_4": {
+  "intended": "What can Lucy take everywhere?",
+  "heard": "What can Lucy take everywhere?",
+  "duration": 2.11,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "sto_4_0": {
+  "intended": "The mp3 player.",
+  "heard": "The MP3 player.",
+  "duration": 1.83,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "sto_4_1": {
+  "intended": "The games console.",
+  "heard": "The Games Console",
+  "duration": 1.6,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "sto_4_2": {
+  "intended": "The electric fan.",
+  "heard": "The Electric Fan",
+  "duration": 1.58,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "st_5_0": {
+  "intended": "\"The torch is the cheapest gadget of all,\" says Lucy.",
+  "heard": "The torch is the cheapest gadget of all,\" says Lucy.",
+  "duration": 3.67,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "st_5_1": {
+  "intended": "\"And the walkie-talkie is the most fun!\" says Ben.",
+  "heard": "And the walkie-talkie is the most fun, says Ben.",
+  "duration": 3.18,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "st_5_2": {
+  "intended": "\"Gadgets are great!\" they say.",
+  "heard": "Gadgets are great, they say.",
+  "duration": 2.22,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "stq_5": {
+  "intended": "Which gadget is the cheapest of all?",
+  "heard": "Which gadget is the cheapest of all?",
+  "duration": 2.37,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "sto_5_1": {
+  "intended": "The walkie-talkie.",
+  "heard": "The Walkie Talkie",
+  "duration": 1.53,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "zq_0": {
+  "intended": "What is this?",
+  "heard": "What is this?",
+  "duration": 1.36,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "zq_1": {
+  "intended": "Listen and choose the word.",
+  "heard": "Listen and choose the word.",
+  "duration": 1.98,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "zq_2": {
+  "intended": "A laptop is blank than a mobile phone.",
+  "heard": "A laptop is blank than a mobile phone.",
+  "duration": 2.71,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "zo_2_2": {
+  "intended": "big",
+  "heard": "Big",
+  "duration": 1.13,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "zq_3": {
+  "intended": "A torch is blank than an electric fan.",
+  "heard": "A torch is blank than an electric fan.",
+  "duration": 2.77,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "zo_3_2": {
+  "intended": "small",
+  "heard": "Small.",
+  "duration": 1.13,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "zq_4": {
+  "intended": "This laptop is blank than that tablet.",
+  "heard": "This laptop is blank than that tablet.",
+  "duration": 2.64,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "zo_4_1": {
+  "intended": "most expensive",
+  "heard": "Most expensive.",
+  "duration": 1.56,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "zq_5": {
+  "intended": "This is the blank torch in the shop.",
+  "heard": "This is the blank torch in the shop.",
+  "duration": 2.26,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "zq_6": {
+  "intended": "The laptop is the blank gadget here.",
+  "heard": "The laptop is the blank gadget here.",
+  "duration": 2.56,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "zq_7": {
+  "intended": "This mobile phone is blank than that one.",
+  "heard": "This mobile phone is blank than that one.",
+  "duration": 2.88,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "zq_8": {
+  "intended": "It is the blank mobile phone in the shop.",
+  "heard": "It is the blank mobile phone in the shop.",
+  "duration": 2.58,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "zq_9": {
+  "intended": "Which word has the letters A I?",
+  "heard": "Which word has the letters a I?",
+  "duration": 2.15,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "displayed": "Which word has ai?"
+ },
+ "zq_11": {
+  "intended": "Which gadget is the cheapest of all in the story?",
+  "heard": "Which gadget is the cheapest of all in the story?",
+  "duration": 3.07,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "zo_1_0": {
+  "intended": "walkie-talkie",
+  "heard": "Walkie Talkie",
+  "duration": 1.41,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "same_file_as": "w_walkietalkie"
+ },
+ "w_torch": {
+  "intended": "torch",
+  "heard": "Torch",
+  "duration": 1.17,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "same_file_as": "t_torch"
+ },
+ "zo_1_1": {
+  "intended": "mobile phone",
+  "heard": "Mobile phone.",
+  "duration": 1.49,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "same_file_as": "w_mobilephone"
+ },
+ "zo_0_2": {
+  "intended": "electric fan",
+  "heard": "Electric Fan",
+  "duration": 1.53,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "same_file_as": "w_electricfan"
+ },
+ "zo_10_0": {
+  "intended": "electric fan",
+  "heard": "Electric Fan",
+  "duration": 1.53,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "same_file_as": "w_electricfan"
+ },
+ "w_laptop": {
+  "intended": "laptop",
+  "heard": "laptop",
+  "duration": 1.26,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "same_file_as": "t_laptop"
+ },
+ "zo_0_1": {
+  "intended": "laptop",
+  "heard": "laptop",
+  "duration": 1.26,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "same_file_as": "t_laptop"
+ },
+ "zo_1_2": {
+  "intended": "electric toothbrush",
+  "heard": "Electric toothbrush.",
+  "duration": 1.7,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "same_file_as": "w_electrictoothbrush"
+ },
+ "zo_10_1": {
+  "intended": "electric toothbrush",
+  "heard": "Electric toothbrush.",
+  "duration": 1.7,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "same_file_as": "w_electrictoothbrush"
+ },
+ "zo_0_0": {
+  "intended": "games console",
+  "heard": "Games console.",
+  "duration": 1.43,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "same_file_as": "w_gamesconsole"
+ },
+ "zo_10_2": {
+  "intended": "games console",
+  "heard": "Games console.",
+  "duration": 1.43,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "same_file_as": "w_gamesconsole"
+ },
+ "w_bigger": {
+  "intended": "bigger",
+  "heard": "bigger",
+  "duration": 1.13,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "same_file_as": "t_bigger"
+ },
+ "zo_2_0": {
+  "intended": "bigger",
+  "heard": "bigger",
+  "duration": 1.13,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "same_file_as": "t_bigger"
+ },
+ "w_smaller": {
+  "intended": "smaller",
+  "heard": "Smaller.",
+  "duration": 1.19,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "same_file_as": "t_smaller"
+ },
+ "zo_3_0": {
+  "intended": "smaller",
+  "heard": "Smaller.",
+  "duration": 1.19,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "same_file_as": "t_smaller"
+ },
+ "zo_5_1": {
+  "intended": "smaller",
+  "heard": "Smaller.",
+  "duration": 1.19,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "same_file_as": "t_smaller"
+ },
+ "w_cheaper": {
+  "intended": "cheaper",
+  "heard": "Cheaper",
+  "duration": 1.19,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "same_file_as": "t_cheaper"
+ },
+ "zo_7_0": {
+  "intended": "cheaper",
+  "heard": "Cheaper",
+  "duration": 1.19,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "same_file_as": "t_cheaper"
+ },
+ "zo_8_1": {
+  "intended": "cheaper",
+  "heard": "Cheaper",
+  "duration": 1.19,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "same_file_as": "t_cheaper"
+ },
+ "zo_4_0": {
+  "intended": "more expensive",
+  "heard": "More expensive.",
+  "duration": 1.49,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "same_file_as": "w_moreexpensive"
+ },
+ "zo_6_1": {
+  "intended": "more expensive",
+  "heard": "More expensive.",
+  "duration": 1.49,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "same_file_as": "w_moreexpensive"
+ },
+ "x_themostexpensive": {
+  "intended": "The laptop is the most expensive gadget here.",
+  "heard": "The laptop is the most expensive gadget here.",
+  "duration": 3.16,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "same_file_as": "av_1"
+ },
+ "zo_9_0": {
+  "intended": "train",
+  "heard": "Train",
+  "duration": 1.19,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "same_file_as": "w_train"
+ },
+ "zo_9_1": {
+  "intended": "tree",
+  "heard": "Tree",
+  "duration": 1.19,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "same_file_as": "w_tree"
+ },
+ "zo_9_2": {
+  "intended": "boat",
+  "heard": "boat",
+  "duration": 1.13,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "same_file_as": "w_boat"
+ },
+ "zo_2_1": {
+  "intended": "biggest",
+  "heard": "Biggest",
+  "duration": 1.21,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "same_file_as": "t_biggest"
+ },
+ "zo_6_2": {
+  "intended": "expensive",
+  "heard": "Expensive",
+  "duration": 1.45,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "same_file_as": "t_expensive"
+ },
+ "sto_5_2": {
+  "intended": "The laptop.",
+  "heard": "The laptop.",
+  "duration": 1.36,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "same_file_as": "sto_2_0"
+ },
+ "zo_11_1": {
+  "intended": "The laptop.",
+  "heard": "The laptop.",
+  "duration": 1.36,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "same_file_as": "sto_2_0"
+ },
+ "sto_5_0": {
+  "intended": "The torch.",
+  "heard": "The torch.",
+  "duration": 1.32,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "same_file_as": "sto_2_2"
+ },
+ "zo_11_0": {
+  "intended": "The torch.",
+  "heard": "The torch.",
+  "duration": 1.32,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "same_file_as": "sto_2_2"
+ },
+ "zo_11_2": {
+  "intended": "The walkie-talkie.",
+  "heard": "The Walkie Talkie",
+  "duration": 1.53,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "same_file_as": "sto_5_1"
+ },
+ "zq_10": {
+  "intended": "Listen and choose the word.",
+  "heard": "Listen and choose the word.",
+  "duration": 1.98,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "same_file_as": "zq_1"
+ },
+ "zo_5_2": {
+  "intended": "small",
+  "heard": "Small.",
+  "duration": 1.13,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "same_file_as": "zo_3_2"
+ },
+ "zo_6_0": {
+  "intended": "most expensive",
+  "heard": "Most expensive.",
+  "duration": 1.56,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "same_file_as": "zo_4_1"
+ },
+ "x_gamesconsole": {
+  "intended": "The games console is more interesting than the CD player.",
+  "heard": "The game's console is more interesting than the CD player.",
+  "duration": 3.92,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "x_headphones": {
+  "intended": "These headphones are cheaper than the games console.",
+  "heard": "These headphones are cheaper than the game's console.",
+  "duration": 3.16,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "w_bee": {
+  "intended": "bee",
+  "heard": "B",
+  "duration": 1.13,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "adjudicated": "'B' is the same sound as 'bee' (homophone)."
+ },
+ "tm_3": {
+  "intended": "The games console is more expensive than the torch.",
+  "heard": "The game's console is more expensive than the torch.",
+  "duration": 3.5,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "av_4": {
+  "intended": "The games console is the most interesting gadget of all.",
+  "heard": "The game's console is the most interesting gadget of all.",
+  "duration": 3.75,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "t_cd": {
+  "intended": "CD",
+  "heard": "CD",
+  "duration": 1.3,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "t_it": {
+  "intended": "It is a gadget.",
+  "heard": "It is a gadget.",
+  "duration": 1.53,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "displayed": "It"
+ },
+ "t_the": {
+  "intended": "the",
+  "heard": "There.",
+  "duration": 0.94,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "adjudicated": "Whisper hears 'There' for isolated 'the'; function-word artifact, same as SM3 Unit 5 t_the."
+ },
+ "t_all": {
+  "intended": "All of them.",
+  "heard": "All of them.",
+  "duration": 1.26,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "displayed": "all"
+ },
+ "t_smallest": {
+  "intended": "the smallest.",
+  "heard": "The smallest.",
+  "duration": 1.38,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "displayed": "smallest"
+ },
+ "t_than": {
+  "intended": "More than.",
+  "heard": "More than.",
+  "duration": 1.19,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "displayed": "than"
+ },
+ "stq_0": {
+  "intended": "Where are Ben and Lucy?",
+  "heard": "Where are Ben and Lucy?",
+  "duration": 1.92,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "st_4_0": {
+  "intended": "\"The games console is more interesting than the CD player,\" says Ben.",
+  "heard": "The game's console is more interesting than the CD player, says Ben.",
+  "duration": 4.54,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "zo_7_2": {
+  "intended": "It is cheap.",
+  "heard": "It is cheap.",
+  "duration": 1.41,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "displayed": "cheap"
+ },
+ "zo_3_1": {
+  "intended": "the smallest.",
+  "heard": "The smallest.",
+  "duration": 1.38,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "displayed": "smallest",
+  "same_file_as": "t_smallest"
+ },
+ "zo_5_0": {
+  "intended": "the smallest.",
+  "heard": "The smallest.",
+  "duration": 1.38,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "displayed": "smallest",
+  "same_file_as": "t_smallest"
+ },
+ "zo_8_2": {
+  "intended": "It is cheap.",
+  "heard": "It is cheap.",
+  "duration": 1.41,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "displayed": "cheap",
+  "same_file_as": "zo_7_2"
+ },
+ "t_cheapest": {
+  "intended": "the cheapest.",
+  "heard": "The cheapest.",
+  "duration": 1.36,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "displayed": "cheapest"
+ },
+ "zo_4_2": {
+  "intended": "expensiver",
+  "heard": "Expensive-er.",
+  "duration": 1.47,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "zo_7_1": {
+  "intended": "the cheapest.",
+  "heard": "The cheapest.",
+  "duration": 1.36,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "displayed": "cheapest",
+  "same_file_as": "t_cheapest"
+ },
+ "zo_8_0": {
+  "intended": "the cheapest.",
+  "heard": "The cheapest.",
+  "duration": 1.36,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "displayed": "cheapest",
+  "same_file_as": "t_cheapest"
+ },
+ "_summary": {
+  "total": 236,
+  "pass": 236,
+  "fail": 0,
+  "fails": [],
+  "adjudicated": [
+   "t_the",
+   "title",
+   "w_bee"
+  ],
+  "method": "faster-whisper small, BatchedInferencePipeline, clips concatenated with 1s silence + clip_timestamps (one segment per clip); byte-identical duplicates share transcription",
+  "unique_files_transcribed": 196
+ }
+}

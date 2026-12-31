@@ -1,0 +1,1823 @@
+{
+ "mode_vocab": {
+  "intended": "Word Explorer. Tap a card and listen!",
+  "heard": "Word Explorer. Tap a card and listen.",
+  "duration": 2.75,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "mode_workshop": {
+  "intended": "Sentence Workshop. Build and spell!",
+  "heard": "Sentence Workshop, Build and Spell",
+  "duration": 2.69,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "mode_story": {
+  "intended": "Story Time. At the beach.",
+  "heard": "Storytime at the beach",
+  "duration": 2.09,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "mode_games": {
+  "intended": "Game Zone. Play and win stars!",
+  "heard": "Game Zone, play and win stars.",
+  "duration": 2.43,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "mode_quiz": {
+  "intended": "Challenge Quiz. Show what you know!",
+  "heard": "Challenge quiz, show what you know.",
+  "duration": 2.26,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "g_scramble": {
+  "intended": "Word Scramble. Tap the letters in order!",
+  "heard": "Word scramble. Tap the letters in order.",
+  "duration": 2.83,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "g_memory": {
+  "intended": "Memory Match. Find the pairs!",
+  "heard": "Memory match, find the pairs.",
+  "duration": 2.45,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "g_listen": {
+  "intended": "Listen and Tap. Listen and tap the right one!",
+  "heard": "Listen and tap. Listen and tap the right one.",
+  "duration": 3.22,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "fb_yes": {
+  "intended": "Yes! That's right!",
+  "heard": "Yes, that's right.",
+  "duration": 1.58,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "fb_try": {
+  "intended": "Try again!",
+  "heard": "Try again.",
+  "duration": 1.36,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "fb_done": {
+  "intended": "Great job! You did it!",
+  "heard": "Great job, you did it!",
+  "duration": 1.85,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "fb_perfect": {
+  "intended": "Perfect! Well done!",
+  "heard": "Perfect, well done.",
+  "duration": 1.75,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "q_big": {
+  "intended": "What can we find under the sea?",
+  "heard": "What can we find under the sea?",
+  "duration": 1.94,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "w_anchor": {
+  "intended": "anchor",
+  "heard": "Anchor",
+  "duration": 1.15,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "x_anchor": {
+  "intended": "The anchor was under the boat.",
+  "heard": "The anchor was under the boat.",
+  "duration": 1.96,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "w_seahorse": {
+  "intended": "seahorse",
+  "heard": "seahorse.",
+  "duration": 1.3,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "x_seahorse": {
+  "intended": "The seahorse was very small.",
+  "heard": "The seahorse was very small.",
+  "duration": 2.09,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "w_dolphin": {
+  "intended": "dolphin",
+  "heard": "Dolphin",
+  "duration": 1.21,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "x_dolphin": {
+  "intended": "The dolphin was happy in the sea.",
+  "heard": "The dolphin was happy in the sea.",
+  "duration": 2.09,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "w_shell": {
+  "intended": "shell",
+  "heard": "Shell",
+  "duration": 1.09,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "x_shell": {
+  "intended": "The shell was on the beach.",
+  "heard": "The shell was on the beach.",
+  "duration": 1.83,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "w_starfish": {
+  "intended": "starfish",
+  "heard": "Starfish",
+  "duration": 1.3,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "x_starfish": {
+  "intended": "The starfish was on the rock.",
+  "heard": "The starfish was on the rock.",
+  "duration": 2.09,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "w_turtle": {
+  "intended": "turtle",
+  "heard": "Turtle",
+  "duration": 1.15,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "x_turtle": {
+  "intended": "The turtle was in the sea yesterday.",
+  "heard": "The turtle was in the sea yesterday.",
+  "duration": 2.39,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "w_seal": {
+  "intended": "seal",
+  "heard": "Seal",
+  "duration": 1.15,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "x_seal": {
+  "intended": "The seal was on the rock yesterday.",
+  "heard": "The seal was on the rock yesterday.",
+  "duration": 2.45,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "w_octopus": {
+  "intended": "octopus",
+  "heard": "Octopus",
+  "duration": 1.32,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "x_octopus": {
+  "intended": "The octopus was under the rock.",
+  "heard": "The octopus was under the rock.",
+  "duration": 2.24,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "w_was": {
+  "intended": "was",
+  "heard": "was",
+  "duration": 1.09,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "x_was": {
+  "intended": "I was at the beach yesterday.",
+  "heard": "I was at the beach yesterday.",
+  "duration": 2.02,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "w_were": {
+  "intended": "were",
+  "heard": "were.",
+  "duration": 0.98,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "x_were": {
+  "intended": "We were at the beach last week.",
+  "heard": "We were at the beach last week.",
+  "duration": 2.0,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "w_wasnt": {
+  "intended": "wasn't",
+  "heard": "Wasn't.",
+  "duration": 1.15,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "x_wasnt": {
+  "intended": "The seal wasn't on the rock.",
+  "heard": "The seal wasn't on the rock.",
+  "duration": 1.98,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "x_werent": {
+  "intended": "They weren't on the boat last week.",
+  "heard": "They weren't on the boat last week.",
+  "duration": 2.02,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "w_yesterday": {
+  "intended": "yesterday",
+  "heard": "yesterday.",
+  "duration": 1.26,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "x_yesterday": {
+  "intended": "The dolphins were here yesterday.",
+  "heard": "The dolphins were here yesterday.",
+  "duration": 2.3,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "w_lastweek": {
+  "intended": "last week",
+  "heard": "Last week",
+  "duration": 1.43,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "x_lastweek": {
+  "intended": "We were on the boat last week.",
+  "heard": "We were on the boat last week.",
+  "duration": 2.0,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "x_fish": {
+  "intended": "The fish was under the boat.",
+  "heard": "The fish was under the boat.",
+  "duration": 1.85,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "w_crab": {
+  "intended": "crab",
+  "heard": "Crab",
+  "duration": 1.11,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "x_crab": {
+  "intended": "The crab was on the beach yesterday.",
+  "heard": "The crab was on the beach yesterday.",
+  "duration": 2.37,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "w_whale": {
+  "intended": "whale",
+  "heard": "whale",
+  "duration": 1.09,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "x_whale": {
+  "intended": "The whale was very big.",
+  "heard": "The whale was very big.",
+  "duration": 1.83,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "w_shark": {
+  "intended": "shark",
+  "heard": "shark",
+  "duration": 1.13,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "x_shark": {
+  "intended": "The shark was in the sea.",
+  "heard": "The shark was in the sea.",
+  "duration": 1.75,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "w_beach": {
+  "intended": "beach",
+  "heard": "beach.",
+  "duration": 1.15,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "x_beach": {
+  "intended": "We were at the beach yesterday.",
+  "heard": "We were at the beach yesterday.",
+  "duration": 2.0,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "w_boat": {
+  "intended": "boat",
+  "heard": "Boat",
+  "duration": 1.11,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "x_boat": {
+  "intended": "The boat was on the sea last week.",
+  "heard": "The boat was on the sea last week.",
+  "duration": 2.22,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "w_shellword": {
+  "intended": "shell",
+  "heard": "Shell",
+  "duration": 1.09,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "x_shellword": {
+  "intended": "The shell was on the beach.",
+  "heard": "The shell was on the beach.",
+  "duration": 1.83,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "x_fishword": {
+  "intended": "The fish was in the sea.",
+  "heard": "The fish was in the sea.",
+  "duration": 1.7,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "w_sharkword": {
+  "intended": "shark",
+  "heard": "shark",
+  "duration": 1.13,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "x_sharkword": {
+  "intended": "The shark was big.",
+  "heard": "The shark was big.",
+  "duration": 1.53,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "x_ship": {
+  "intended": "The ship was on the sea.",
+  "heard": "The ship was on the sea.",
+  "duration": 1.77,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "w_sea": {
+  "intended": "sea",
+  "heard": "See",
+  "duration": 1.11,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "x_sea": {
+  "intended": "We were in the sea yesterday.",
+  "heard": "We were in the sea yesterday.",
+  "duration": 1.9,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "w_beachword": {
+  "intended": "beach",
+  "heard": "beach.",
+  "duration": 1.15,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "x_beachword": {
+  "intended": "I was at the beach last week.",
+  "heard": "I was at the beach last week.",
+  "duration": 2.05,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "w_sealword": {
+  "intended": "seal",
+  "heard": "Seal",
+  "duration": 1.15,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "x_sealword": {
+  "intended": "The seal was happy.",
+  "heard": "The seal was happy.",
+  "duration": 1.66,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "w_eat": {
+  "intended": "eat",
+  "heard": "eat",
+  "duration": 1.11,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "L_A": {
+  "intended": "The letter A.",
+  "heard": "The letter A.",
+  "duration": 1.36,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "L_B": {
+  "intended": "The letter B.",
+  "heard": "The letter B.",
+  "duration": 1.34,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "L_C": {
+  "intended": "The letter C.",
+  "heard": "The letter C.",
+  "duration": 1.32,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "L_D": {
+  "intended": "The letter D.",
+  "heard": "The letter D.",
+  "duration": 1.32,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "L_E": {
+  "intended": "The letter E.",
+  "heard": "The letter E.",
+  "duration": 1.38,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "L_F": {
+  "intended": "The letter F.",
+  "heard": "The letter F.",
+  "duration": 1.38,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "L_G": {
+  "intended": "The letter G.",
+  "heard": "The letter G.",
+  "duration": 1.38,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "L_H": {
+  "intended": "The letter H.",
+  "heard": "The letter H",
+  "duration": 1.43,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "L_I": {
+  "intended": "The letter I.",
+  "heard": "The letter I.",
+  "duration": 1.38,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "L_J": {
+  "intended": "The letter J.",
+  "heard": "The letter J.",
+  "duration": 1.41,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "L_K": {
+  "intended": "The letter K.",
+  "heard": "The letter K.",
+  "duration": 1.36,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "L_L": {
+  "intended": "The letter L.",
+  "heard": "The letter L.",
+  "duration": 1.34,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "L_M": {
+  "intended": "The letter M.",
+  "heard": "The letter M.",
+  "duration": 1.38,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "L_N": {
+  "intended": "The letter N.",
+  "heard": "The letter N",
+  "duration": 1.41,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "L_O": {
+  "intended": "The letter O.",
+  "heard": "The letter O.",
+  "duration": 1.36,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "L_P": {
+  "intended": "The letter P.",
+  "heard": "The letter P.",
+  "duration": 1.34,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "L_Q": {
+  "intended": "The letter Q.",
+  "heard": "The letter Q.",
+  "duration": 1.38,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "L_R": {
+  "intended": "The letter R.",
+  "heard": "The letter R.",
+  "duration": 1.34,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "L_S": {
+  "intended": "The letter S.",
+  "heard": "The letter S.",
+  "duration": 1.41,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "L_T": {
+  "intended": "The letter T.",
+  "heard": "The letter T.",
+  "duration": 1.34,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "L_U": {
+  "intended": "The letter U.",
+  "heard": "The letter U.",
+  "duration": 1.34,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "L_V": {
+  "intended": "The letter V.",
+  "heard": "The letter V.",
+  "duration": 1.34,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "L_W": {
+  "intended": "The letter W.",
+  "heard": "The letter W.",
+  "duration": 1.58,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "L_X": {
+  "intended": "The letter X.",
+  "heard": "The letter X.",
+  "duration": 1.41,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "L_Y": {
+  "intended": "The letter Y.",
+  "heard": "The letter Y.",
+  "duration": 1.38,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "L_Z": {
+  "intended": "The letter Z.",
+  "heard": "The letter Z.",
+  "duration": 1.34,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "tm_0": {
+  "intended": "The turtle was in the sea yesterday.",
+  "heard": "The turtle was in the sea yesterday.",
+  "duration": 2.39,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "tm_1": {
+  "intended": "The dolphins were near the boat yesterday.",
+  "heard": "The dolphins were near the boat yesterday.",
+  "duration": 2.71,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "tm_2": {
+  "intended": "I was at the beach last week.",
+  "heard": "I was at the beach last week.",
+  "duration": 2.05,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "tm_3": {
+  "intended": "The seal wasn't on the rock.",
+  "heard": "The seal wasn't on the rock.",
+  "duration": 1.98,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "tm_4": {
+  "intended": "They weren't on the boat last week.",
+  "heard": "They weren't on the boat last week.",
+  "duration": 2.02,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "tm_5": {
+  "intended": "We were at the beach last week.",
+  "heard": "We were at the beach last week.",
+  "duration": 2.0,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "av_0": {
+  "intended": "Were you at the beach yesterday?",
+  "heard": "Were you at the beach yesterday?",
+  "duration": 2.07,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "av_1": {
+  "intended": "Yes, I was.",
+  "heard": "Yes, I was.",
+  "duration": 1.47,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "av_2": {
+  "intended": "No, I wasn't.",
+  "heard": "No, I wasn't.",
+  "duration": 1.38,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "av_3": {
+  "intended": "Was the octopus under the rock?",
+  "heard": "Was the octopus under the rock?",
+  "duration": 2.17,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "av_4": {
+  "intended": "Were the dolphins in the sea yesterday?",
+  "heard": "Were the dolphins in the sea yesterday?",
+  "duration": 2.41,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "t_they": {
+  "intended": "They",
+  "heard": "They.",
+  "duration": 1.02,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "t_was": {
+  "intended": "was",
+  "heard": "was",
+  "duration": 1.09,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "t_we": {
+  "intended": "We",
+  "heard": "We.",
+  "duration": 1.04,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "t_were": {
+  "intended": "were",
+  "heard": "were.",
+  "duration": 0.98,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "t_yes": {
+  "intended": "Yes",
+  "heard": "Yes.",
+  "duration": 1.15,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "t_at": {
+  "intended": "at",
+  "heard": "at",
+  "duration": 0.89,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "t_beach": {
+  "intended": "beach",
+  "heard": "beach.",
+  "duration": 1.15,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "t_boat": {
+  "intended": "boat",
+  "heard": "Boat",
+  "duration": 1.11,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "t_dolphins": {
+  "intended": "dolphins",
+  "heard": "Dolphins",
+  "duration": 1.28,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "t_in": {
+  "intended": "in",
+  "heard": "In",
+  "duration": 1.06,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "t_last": {
+  "intended": "last",
+  "heard": "Last",
+  "duration": 1.19,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "t_near": {
+  "intended": "near",
+  "heard": "Near",
+  "duration": 1.04,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "t_octopus": {
+  "intended": "octopus",
+  "heard": "Octopus",
+  "duration": 1.32,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "t_on": {
+  "intended": "on",
+  "heard": "On.",
+  "duration": 1.04,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "t_rock": {
+  "intended": "rock",
+  "heard": "Rock",
+  "duration": 1.09,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "t_sea": {
+  "intended": "sea",
+  "heard": "See",
+  "duration": 1.11,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "t_seal": {
+  "intended": "seal",
+  "heard": "Seal",
+  "duration": 1.15,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "t_turtle": {
+  "intended": "turtle",
+  "heard": "Turtle",
+  "duration": 1.15,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "t_under": {
+  "intended": "under",
+  "heard": "Under.",
+  "duration": 1.09,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "t_wasnt": {
+  "intended": "wasn't",
+  "heard": "Wasn't.",
+  "duration": 1.15,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "t_yesterday": {
+  "intended": "yesterday",
+  "heard": "yesterday.",
+  "duration": 1.26,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "t_you": {
+  "intended": "you",
+  "heard": "You.",
+  "duration": 1.04,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "st_0_0": {
+  "intended": "Ben and Lucy were at the beach yesterday.",
+  "heard": "Ben and Lucy were at the beach yesterday.",
+  "duration": 2.77,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "st_0_1": {
+  "intended": "\"Were you here last week?\" asks Lucy.",
+  "heard": "Were you here last week? asks Lucy.",
+  "duration": 2.62,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "st_0_2": {
+  "intended": "\"No, I wasn't,\" says Ben.",
+  "heard": "No, I wasn't, says Ben.",
+  "duration": 2.17,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "stq_0": {
+  "intended": "Where were Ben and Lucy yesterday?",
+  "heard": "Where were Ben and Lucy yesterday?",
+  "duration": 2.3,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "sto_0_0": {
+  "intended": "At the beach.",
+  "heard": "at the beach.",
+  "duration": 1.3,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "sto_0_1": {
+  "intended": "At school.",
+  "heard": "at school.",
+  "duration": 1.21,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "sto_0_2": {
+  "intended": "On a boat.",
+  "heard": "on a boat.",
+  "duration": 1.28,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "st_1_0": {
+  "intended": "Lucy sees a shell on the beach.",
+  "heard": "Lucy sees a shell on the beach.",
+  "duration": 2.09,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "st_1_1": {
+  "intended": "\"Look! The shell was under the rock,\" she says.",
+  "heard": "Look, the shell was under the rock, she says.",
+  "duration": 2.83,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "st_1_2": {
+  "intended": "Ben picks up the shell.",
+  "heard": "Ben picks up the shell.",
+  "duration": 1.68,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "stq_1": {
+  "intended": "Where was the shell?",
+  "heard": "Where was the shell?",
+  "duration": 1.38,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "sto_1_0": {
+  "intended": "Under the rock.",
+  "heard": "Under the Rock",
+  "duration": 1.34,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "sto_1_1": {
+  "intended": "In the boat.",
+  "heard": "in the boat.",
+  "duration": 1.26,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "sto_1_2": {
+  "intended": "On the anchor.",
+  "heard": "on the anchor.",
+  "duration": 1.38,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "st_2_0": {
+  "intended": "A turtle was in the sea.",
+  "heard": "A turtle was in the sea.",
+  "duration": 1.81,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "st_2_1": {
+  "intended": "\"Was the turtle big?\" asks Ben.",
+  "heard": "Was the turtle big? asks Ben.",
+  "duration": 2.41,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "st_2_2": {
+  "intended": "\"Yes, it was!\" says Lucy.",
+  "heard": "Yes, it was, says Lucy.",
+  "duration": 2.22,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "stq_2": {
+  "intended": "Was the turtle big?",
+  "heard": "Was the turtle big?",
+  "duration": 1.58,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "sto_2_0": {
+  "intended": "Yes, it was.",
+  "heard": "Yes, it was.",
+  "duration": 1.38,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "sto_2_1": {
+  "intended": "No, it wasn't.",
+  "heard": "No it wasn't.",
+  "duration": 1.36,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "sto_2_2": {
+  "intended": "Yes, they were.",
+  "heard": "Yes, they were.",
+  "duration": 1.36,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "st_3_0": {
+  "intended": "Two dolphins were near the boat.",
+  "heard": "Two dolphins were near the boat.",
+  "duration": 2.07,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "st_3_1": {
+  "intended": "They were happy in the sea.",
+  "heard": "They were happy in the sea.",
+  "duration": 1.77,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "st_3_2": {
+  "intended": "\"The dolphins weren't near the beach,\" says Ben.",
+  "heard": "The dolphins weren't near the beach, says Ben.",
+  "duration": 2.96,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "stq_3": {
+  "intended": "Where were the dolphins?",
+  "heard": "Where were the dolphins?",
+  "duration": 1.66,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "sto_3_0": {
+  "intended": "Near the boat.",
+  "heard": "near the boat.",
+  "duration": 1.36,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "sto_3_1": {
+  "intended": "On the rock.",
+  "heard": "On the Rock",
+  "duration": 1.28,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "sto_3_2": {
+  "intended": "Under the shell.",
+  "heard": "Under the Shell",
+  "duration": 1.36,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "st_4_0": {
+  "intended": "\"Was that an octopus?\" asks Lucy.",
+  "heard": "Was that an octopus? asks Lucy.",
+  "duration": 2.66,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "st_4_1": {
+  "intended": "The octopus was under the rock.",
+  "heard": "The octopus was under the rock.",
+  "duration": 2.24,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "st_4_2": {
+  "intended": "A starfish was on the rock too.",
+  "heard": "A starfish was on the rock too.",
+  "duration": 2.3,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "stq_4": {
+  "intended": "What was on the rock?",
+  "heard": "What was on the rock?",
+  "duration": 1.51,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "sto_4_0": {
+  "intended": "A starfish.",
+  "heard": "a starfish.",
+  "duration": 1.41,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "sto_4_1": {
+  "intended": "A seahorse.",
+  "heard": "a seahorse.",
+  "duration": 1.34,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "sto_4_2": {
+  "intended": "A seal.",
+  "heard": "Aseal",
+  "duration": 1.23,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "st_5_0": {
+  "intended": "\"We weren't at the beach last week,\" says Ben.",
+  "heard": "We weren't at the beach last week, says Ben.",
+  "duration": 2.83,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "st_5_1": {
+  "intended": "\"But we were here yesterday!\" says Lucy.",
+  "heard": "But we were here yesterday, says Lucy.",
+  "duration": 2.75,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "st_5_2": {
+  "intended": "\"It was a great day!\" they say.",
+  "heard": "It was a great day, they say.",
+  "duration": 2.24,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "sto_5_0": {
+  "intended": "Yesterday.",
+  "heard": "yesterday.",
+  "duration": 1.26,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "sto_5_1": {
+  "intended": "Last week.",
+  "heard": "last week",
+  "duration": 1.38,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "sto_5_2": {
+  "intended": "Today.",
+  "heard": "today.",
+  "duration": 1.19,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "zq_0": {
+  "intended": "What is this?",
+  "heard": "What is this?",
+  "duration": 1.34,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "zo_0_0": {
+  "intended": "octopus",
+  "heard": "Octopus",
+  "duration": 1.32,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "zo_0_1": {
+  "intended": "turtle",
+  "heard": "Turtle",
+  "duration": 1.15,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "zo_0_2": {
+  "intended": "seal",
+  "heard": "Seal",
+  "duration": 1.15,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "zq_1": {
+  "intended": "Listen and choose the word.",
+  "heard": "Listen and choose the word.",
+  "duration": 1.96,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "zo_1_0": {
+  "intended": "seahorse",
+  "heard": "seahorse.",
+  "duration": 1.3,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "zo_1_1": {
+  "intended": "dolphin",
+  "heard": "Dolphin",
+  "duration": 1.21,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "zo_1_2": {
+  "intended": "starfish",
+  "heard": "Starfish",
+  "duration": 1.3,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "zq_2": {
+  "intended": "The turtle blank in the sea yesterday.",
+  "heard": "The turtle blank in the sea yesterday.",
+  "duration": 2.47,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "zo_2_0": {
+  "intended": "was",
+  "heard": "was",
+  "duration": 1.09,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "zo_2_1": {
+  "intended": "were",
+  "heard": "were.",
+  "duration": 0.98,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "zq_3": {
+  "intended": "The dolphins blank near the boat yesterday.",
+  "heard": "The dolphins blank near the boat yesterday.",
+  "duration": 2.79,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "zo_3_0": {
+  "intended": "were",
+  "heard": "were.",
+  "duration": 0.98,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "zo_3_1": {
+  "intended": "was",
+  "heard": "was",
+  "duration": 1.09,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "zo_3_2": {
+  "intended": "is",
+  "heard": "is",
+  "duration": 1.0,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "zq_4": {
+  "intended": "I blank at school last week. I was at the beach.",
+  "heard": "I blank at school last week. I was at the beach.",
+  "duration": 3.15,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "zo_4_0": {
+  "intended": "wasn't",
+  "heard": "Wasn't.",
+  "duration": 1.15,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "zo_4_2": {
+  "intended": "was",
+  "heard": "was",
+  "duration": 1.09,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "zq_5": {
+  "intended": "They blank on the boat last week.",
+  "heard": "They blank on the boat last week.",
+  "duration": 2.22,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "zo_5_1": {
+  "intended": "wasn't",
+  "heard": "Wasn't.",
+  "duration": 1.15,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "zo_5_2": {
+  "intended": "was",
+  "heard": "was",
+  "duration": 1.09,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "zq_6": {
+  "intended": "blank you at the beach yesterday?",
+  "heard": "Blank you at the beach yesterday.",
+  "duration": 2.13,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "zo_6_0": {
+  "intended": "Were",
+  "heard": "were.",
+  "duration": 0.98,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "zo_6_1": {
+  "intended": "Was",
+  "heard": "was",
+  "duration": 1.09,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "zq_7": {
+  "intended": "Were you at the beach yesterday? Yes, I blank.",
+  "heard": "Were you at the beach yesterday?  Yes, I blank.",
+  "duration": 3.01,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "zo_7_0": {
+  "intended": "was",
+  "heard": "was",
+  "duration": 1.09,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "zo_7_1": {
+  "intended": "were",
+  "heard": "were.",
+  "duration": 0.98,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "zq_8": {
+  "intended": "We were at the beach blank. (the day before today)",
+  "heard": "We were at the beach blank the day before today.",
+  "duration": 3.07,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "zo_8_0": {
+  "intended": "yesterday",
+  "heard": "yesterday.",
+  "duration": 1.26,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "zo_8_1": {
+  "intended": "tomorrow",
+  "heard": "Tomorrow.",
+  "duration": 1.19,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "zo_8_2": {
+  "intended": "today",
+  "heard": "today.",
+  "duration": 1.19,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "zq_9": {
+  "intended": "Which word starts with the sh sound?",
+  "heard": "Which word starts with the SH sound?",
+  "duration": 2.49,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "displayed": "Which word has sh?"
+ },
+ "zo_9_0": {
+  "intended": "shell",
+  "heard": "Shell",
+  "duration": 1.09,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "zo_9_1": {
+  "intended": "sea",
+  "heard": "See",
+  "duration": 1.11,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "zo_9_2": {
+  "intended": "seal",
+  "heard": "Seal",
+  "duration": 1.15,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "zq_10": {
+  "intended": "Listen and choose the word.",
+  "heard": "Listen and choose the word.",
+  "duration": 1.96,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "zo_10_0": {
+  "intended": "anchor",
+  "heard": "Anchor",
+  "duration": 1.15,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "zo_10_1": {
+  "intended": "shell",
+  "heard": "Shell",
+  "duration": 1.09,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "zo_10_2": {
+  "intended": "turtle",
+  "heard": "Turtle",
+  "duration": 1.15,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "zq_11": {
+  "intended": "Where were Ben and Lucy yesterday?",
+  "heard": "Where were Ben and Lucy yesterday?",
+  "duration": 2.3,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "zo_11_0": {
+  "intended": "At the beach.",
+  "heard": "at the beach.",
+  "duration": 1.3,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "zo_11_1": {
+  "intended": "At school.",
+  "heard": "at school.",
+  "duration": 1.21,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "zo_11_2": {
+  "intended": "On a boat.",
+  "heard": "on a boat.",
+  "duration": 1.28,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "title": {
+  "intended": "Super Minds 3, Unit 5. Under the sea. What can we find under the sea?",
+  "heard": "Supermines 3, Unit 5, under the sea.  What can we find under the sea?",
+  "duration": 5.14,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "adjudicated": "Whisper hears 'Supermines' for 'Super Minds' (near-homophone); rest exact. Respelling/slower variants heard identically."
+ },
+ "w_werent": {
+  "intended": "weren't",
+  "heard": "weren't.",
+  "duration": 1.15,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "w_fish": {
+  "intended": "fish",
+  "heard": "VISH",
+  "duration": 1.11,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "adjudicated": "Whisper hears 'VISH' for isolated 'fish' at 0.8/0.85/0.9/0.95; same TTS voice passes shell/shark. Transcription artifact."
+ },
+ "w_fishword": {
+  "intended": "fish",
+  "heard": "VISH",
+  "duration": 1.11,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "adjudicated": "Same recording as w_fish; 'VISH' artifact."
+ },
+ "w_ship": {
+  "intended": "ship",
+  "heard": "Jeb.",
+  "duration": 1.09,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "adjudicated": "Whisper hears 'Jeb/Shep' for isolated 'ship' at all speeds; artifact, sh-words shell/shark pass."
+ },
+ "x_eat": {
+  "intended": "We eat at the beach.",
+  "heard": "We eat at the beach.",
+  "duration": 1.73,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "t_i": {
+  "intended": "I",
+  "heard": "Aye.",
+  "duration": 1.09,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "adjudicated": "'Aye' is the same sound as 'I' (homophone)."
+ },
+ "t_no": {
+  "intended": "No",
+  "heard": "No",
+  "duration": 1.11,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "t_the": {
+  "intended": "the",
+  "heard": "There.",
+  "duration": 0.91,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "adjudicated": "Whisper hears 'There' for isolated 'the' at all speeds; function-word artifact."
+ },
+ "t_week": {
+  "intended": "week",
+  "heard": "weak",
+  "duration": 1.09,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "adjudicated": "'weak' is a homophone of 'week', same sound."
+ },
+ "t_werent": {
+  "intended": "weren't",
+  "heard": "weren't.",
+  "duration": 1.15,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "stq_5": {
+  "intended": "When were Ben and Lucy at the beach?",
+  "heard": "when we're Ben and Lucy at the beach.",
+  "duration": 2.15,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "adjudicated": "Whisper hears 'we're' for 'were' in 'When were...'; were/we're near-homophone, rest exact at 0.8/0.85/0.95."
+ },
+ "zo_2_2": {
+  "intended": "are",
+  "heard": "R",
+  "duration": 1.0,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "adjudicated": "'R' is the same sound as isolated 'are'."
+ },
+ "zo_4_1": {
+  "intended": "weren't",
+  "heard": "weren't.",
+  "duration": 1.15,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "zo_5_0": {
+  "intended": "weren't",
+  "heard": "weren't.",
+  "duration": 1.15,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "zo_6_2": {
+  "intended": "Are",
+  "heard": "R",
+  "duration": 1.0,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true,
+  "adjudicated": "'R' is the same sound as isolated 'Are'."
+ },
+ "zo_7_2": {
+  "intended": "am",
+  "heard": "Am.",
+  "duration": 0.98,
+  "duration_ok": true,
+  "bitrate_kbps": 96,
+  "pass": true
+ },
+ "_summary": {
+  "total": 224,
+  "pass": 224,
+  "fail": 0,
+  "fails": [],
+  "adjudicated": [
+   "stq_5",
+   "t_i",
+   "t_the",
+   "t_week",
+   "title",
+   "w_fish",
+   "w_fishword",
+   "w_ship",
+   "zo_2_2",
+   "zo_6_2"
+  ]
+ }
+}

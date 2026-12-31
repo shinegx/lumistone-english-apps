@@ -1,0 +1,1682 @@
+{
+ "total": 335,
+ "pass": 335,
+ "fail": 0,
+ "results": [
+  {
+   "check": "tasks core 8 places",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "time 6 prepositions",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "more-places 6 expansion",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "tasks ids unique",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "tasks example contains word/phrase: bank",
+   "pass": true,
+   "detail": "The bank is near the park."
+  },
+  {
+   "check": "tasks icon key present: bank",
+   "pass": true,
+   "detail": "pl_bank"
+  },
+  {
+   "check": "tasks example contains word/phrase: tower",
+   "pass": true,
+   "detail": "The tower is very high."
+  },
+  {
+   "check": "tasks icon key present: tower",
+   "pass": true,
+   "detail": "pl_tower"
+  },
+  {
+   "check": "tasks example contains word/phrase: library",
+   "pass": true,
+   "detail": "I read books in the library."
+  },
+  {
+   "check": "tasks icon key present: library",
+   "pass": true,
+   "detail": "pl_library"
+  },
+  {
+   "check": "tasks example contains word/phrase: market square",
+   "pass": true,
+   "detail": "The market square is busy."
+  },
+  {
+   "check": "tasks icon key present: market square",
+   "pass": true,
+   "detail": "pl_marketsquare"
+  },
+  {
+   "check": "tasks example contains word/phrase: supermarket",
+   "pass": true,
+   "detail": "We buy food in the supermarket."
+  },
+  {
+   "check": "tasks icon key present: supermarket",
+   "pass": true,
+   "detail": "pl_supermarket"
+  },
+  {
+   "check": "tasks example contains word/phrase: bus station",
+   "pass": true,
+   "detail": "The bus station is opposite the bank."
+  },
+  {
+   "check": "tasks icon key present: bus station",
+   "pass": true,
+   "detail": "pl_busstation"
+  },
+  {
+   "check": "tasks example contains word/phrase: sports centre",
+   "pass": true,
+   "detail": "I swim at the sports centre."
+  },
+  {
+   "check": "tasks icon key present: sports centre",
+   "pass": true,
+   "detail": "pl_sportscentre"
+  },
+  {
+   "check": "tasks example contains word/phrase: map",
+   "pass": true,
+   "detail": "Look at the map."
+  },
+  {
+   "check": "tasks icon key present: map",
+   "pass": true,
+   "detail": "pl_map"
+  },
+  {
+   "check": "time ids unique",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "time example contains word/phrase: opposite",
+   "pass": true,
+   "detail": "The bank is opposite the park."
+  },
+  {
+   "check": "time icon key present: opposite",
+   "pass": true,
+   "detail": "pp_opposite"
+  },
+  {
+   "check": "time example contains word/phrase: near",
+   "pass": true,
+   "detail": "The library is near my school."
+  },
+  {
+   "check": "time icon key present: near",
+   "pass": true,
+   "detail": "pp_near"
+  },
+  {
+   "check": "time example contains word/phrase: between",
+   "pass": true,
+   "detail": "The shop is between the bank and the café."
+  },
+  {
+   "check": "time icon key present: between",
+   "pass": true,
+   "detail": "pp_between"
+  },
+  {
+   "check": "time example contains word/phrase: next to",
+   "pass": true,
+   "detail": "The cinema is next to the tower."
+  },
+  {
+   "check": "time icon key present: next to",
+   "pass": true,
+   "detail": "pp_nextto"
+  },
+  {
+   "check": "time example contains word/phrase: behind",
+   "pass": true,
+   "detail": "The car park is behind the museum."
+  },
+  {
+   "check": "time icon key present: behind",
+   "pass": true,
+   "detail": "pp_behind"
+  },
+  {
+   "check": "time example contains word/phrase: in front of",
+   "pass": true,
+   "detail": "The bus is in front of the school."
+  },
+  {
+   "check": "time icon key present: in front of",
+   "pass": true,
+   "detail": "pp_infrontof"
+  },
+  {
+   "check": "actions ids unique",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "actions example contains word/phrase: cinema",
+   "pass": true,
+   "detail": "We watch films at the cinema."
+  },
+  {
+   "check": "actions icon key present: cinema",
+   "pass": true,
+   "detail": "pl_cinema"
+  },
+  {
+   "check": "actions example contains word/phrase: café",
+   "pass": true,
+   "detail": "Mum drinks coffee at the café."
+  },
+  {
+   "check": "actions icon key present: café",
+   "pass": true,
+   "detail": "pl_cafe"
+  },
+  {
+   "check": "actions example contains word/phrase: park",
+   "pass": true,
+   "detail": "We play in the park."
+  },
+  {
+   "check": "actions icon key present: park",
+   "pass": true,
+   "detail": "pl_park"
+  },
+  {
+   "check": "actions example contains word/phrase: shop",
+   "pass": true,
+   "detail": "I buy bread at the shop."
+  },
+  {
+   "check": "actions icon key present: shop",
+   "pass": true,
+   "detail": "pl_shop"
+  },
+  {
+   "check": "actions example contains word/phrase: museum",
+   "pass": true,
+   "detail": "The museum is below the tower."
+  },
+  {
+   "check": "actions icon key present: museum",
+   "pass": true,
+   "detail": "pl_museum"
+  },
+  {
+   "check": "actions example contains word/phrase: post office",
+   "pass": true,
+   "detail": "The post office is near the bank."
+  },
+  {
+   "check": "actions icon key present: post office",
+   "pass": true,
+   "detail": "pl_postoffice"
+  },
+  {
+   "check": "phonics ids unique",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "phonics example contains word/phrase: car",
+   "pass": true,
+   "detail": "The car is red."
+  },
+  {
+   "check": "phonics icon key present: car",
+   "pass": true,
+   "detail": "ph_car"
+  },
+  {
+   "check": "phonics example contains word/phrase: park",
+   "pass": true,
+   "detail": "The park is near the tower."
+  },
+  {
+   "check": "phonics icon key present: park",
+   "pass": true,
+   "detail": "pl_park"
+  },
+  {
+   "check": "phonics example contains word/phrase: garden",
+   "pass": true,
+   "detail": "The garden is behind the house."
+  },
+  {
+   "check": "phonics icon key present: garden",
+   "pass": true,
+   "detail": "ph_garden"
+  },
+  {
+   "check": "phonics example contains word/phrase: market",
+   "pass": true,
+   "detail": "The market is in the square."
+  },
+  {
+   "check": "phonics icon key present: market",
+   "pass": true,
+   "detail": "ph_market"
+  },
+  {
+   "check": "phonics example contains word/phrase: robot",
+   "pass": true,
+   "detail": "The robot is in the supermarket."
+  },
+  {
+   "check": "phonics icon key present: robot",
+   "pass": true,
+   "detail": "ph_robot"
+  },
+  {
+   "check": "phonics example contains word/phrase: river",
+   "pass": true,
+   "detail": "The river is below the bridge."
+  },
+  {
+   "check": "phonics icon key present: river",
+   "pass": true,
+   "detail": "ph_river"
+  },
+  {
+   "check": "phonics example contains word/phrase: red",
+   "pass": true,
+   "detail": "The bus is red."
+  },
+  {
+   "check": "phonics icon key present: red",
+   "pass": true,
+   "detail": "ph_red"
+  },
+  {
+   "check": "phonics example contains word/phrase: run",
+   "pass": true,
+   "detail": "I run in the park."
+  },
+  {
+   "check": "phonics icon key present: run",
+   "pass": true,
+   "detail": "ph_run"
+  },
+  {
+   "check": "phonics 8 words = 4 ar + 4 r",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "phonics car pattern ar /aː/",
+   "pass": true,
+   "detail": "ar /aː/"
+  },
+  {
+   "check": "phonics car contains letter ar",
+   "pass": true,
+   "detail": "car"
+  },
+  {
+   "check": "phonics park pattern ar /aː/",
+   "pass": true,
+   "detail": "ar /aː/"
+  },
+  {
+   "check": "phonics park contains letter ar",
+   "pass": true,
+   "detail": "park"
+  },
+  {
+   "check": "phonics garden pattern ar /aː/",
+   "pass": true,
+   "detail": "ar /aː/"
+  },
+  {
+   "check": "phonics garden contains letter ar",
+   "pass": true,
+   "detail": "garden"
+  },
+  {
+   "check": "phonics market pattern ar /aː/",
+   "pass": true,
+   "detail": "ar /aː/"
+  },
+  {
+   "check": "phonics market contains letter ar",
+   "pass": true,
+   "detail": "market"
+  },
+  {
+   "check": "phonics robot pattern r /r/",
+   "pass": true,
+   "detail": "r /r/"
+  },
+  {
+   "check": "phonics robot contains letter r",
+   "pass": true,
+   "detail": "robot"
+  },
+  {
+   "check": "phonics river pattern r /r/",
+   "pass": true,
+   "detail": "r /r/"
+  },
+  {
+   "check": "phonics river contains letter r",
+   "pass": true,
+   "detail": "river"
+  },
+  {
+   "check": "phonics red pattern r /r/",
+   "pass": true,
+   "detail": "r /r/"
+  },
+  {
+   "check": "phonics red contains letter r",
+   "pass": true,
+   "detail": "red"
+  },
+  {
+   "check": "phonics run pattern r /r/",
+   "pass": true,
+   "detail": "r /r/"
+  },
+  {
+   "check": "phonics run contains letter r",
+   "pass": true,
+   "detail": "run"
+  },
+  {
+   "check": "spelling car answer in options once",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "spelling car options distinct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "spelling car pattern label correct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "spelling car rule names the answer word",
+   "pass": true,
+   "detail": "car — ar /aː/, like park and garden."
+  },
+  {
+   "check": "spelling distractor 'cer' not same-sound/inappropriate",
+   "pass": true,
+   "detail": "cer"
+  },
+  {
+   "check": "spelling distractor 'carr' not same-sound/inappropriate",
+   "pass": true,
+   "detail": "carr"
+  },
+  {
+   "check": "spelling park answer in options once",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "spelling park options distinct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "spelling park pattern label correct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "spelling park rule names the answer word",
+   "pass": true,
+   "detail": "park — ar /aː/, like car and market."
+  },
+  {
+   "check": "spelling distractor 'perk' not same-sound/inappropriate",
+   "pass": true,
+   "detail": "perk"
+  },
+  {
+   "check": "spelling distractor 'parc' not same-sound/inappropriate",
+   "pass": true,
+   "detail": "parc"
+  },
+  {
+   "check": "spelling garden answer in options once",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "spelling garden options distinct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "spelling garden pattern label correct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "spelling garden rule names the answer word",
+   "pass": true,
+   "detail": "garden — ar /aː/, like car and park."
+  },
+  {
+   "check": "spelling distractor 'gorden' not same-sound/inappropriate",
+   "pass": true,
+   "detail": "gorden"
+  },
+  {
+   "check": "spelling distractor 'gardin' not same-sound/inappropriate",
+   "pass": true,
+   "detail": "gardin"
+  },
+  {
+   "check": "spelling market answer in options once",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "spelling market options distinct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "spelling market pattern label correct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "spelling market rule names the answer word",
+   "pass": true,
+   "detail": "market — ar /aː/, like garden."
+  },
+  {
+   "check": "spelling distractor 'merket' not same-sound/inappropriate",
+   "pass": true,
+   "detail": "merket"
+  },
+  {
+   "check": "spelling distractor 'markit' not same-sound/inappropriate",
+   "pass": true,
+   "detail": "markit"
+  },
+  {
+   "check": "spelling robot answer in options once",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "spelling robot options distinct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "spelling robot pattern label correct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "spelling robot rule names the answer word",
+   "pass": true,
+   "detail": "robot — r /r/, like river and red."
+  },
+  {
+   "check": "spelling distractor 'wobot' not same-sound/inappropriate",
+   "pass": true,
+   "detail": "wobot"
+  },
+  {
+   "check": "spelling distractor 'robit' not same-sound/inappropriate",
+   "pass": true,
+   "detail": "robit"
+  },
+  {
+   "check": "spelling river answer in options once",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "spelling river options distinct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "spelling river pattern label correct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "spelling river rule names the answer word",
+   "pass": true,
+   "detail": "river — r /r/, like robot and run."
+  },
+  {
+   "check": "spelling distractor 'wiver' not same-sound/inappropriate",
+   "pass": true,
+   "detail": "wiver"
+  },
+  {
+   "check": "spelling distractor 'rivver' not same-sound/inappropriate",
+   "pass": true,
+   "detail": "rivver"
+  },
+  {
+   "check": "spelling red answer in options once",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "spelling red options distinct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "spelling red pattern label correct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "spelling red rule names the answer word",
+   "pass": true,
+   "detail": "red — r /r/, like robot."
+  },
+  {
+   "check": "spelling distractor 'wed' not same-sound/inappropriate",
+   "pass": true,
+   "detail": "wed"
+  },
+  {
+   "check": "spelling distractor 'rid' not same-sound/inappropriate",
+   "pass": true,
+   "detail": "rid"
+  },
+  {
+   "check": "spelling run answer in options once",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "spelling run options distinct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "spelling run pattern label correct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "spelling run rule names the answer word",
+   "pass": true,
+   "detail": "run — r /r/, like red and river."
+  },
+  {
+   "check": "spelling distractor 'wun' not same-sound/inappropriate",
+   "pass": true,
+   "detail": "wun"
+  },
+  {
+   "check": "spelling distractor 'ren' not same-sound/inappropriate",
+   "pass": true,
+   "detail": "ren"
+  },
+  {
+   "check": "prep builder reconstructs: 'The bank is opposite the park.'",
+   "pass": true,
+   "detail": "The bank is opposite the park."
+  },
+  {
+   "check": "prep builder pic matches preposition: 'The bank is opposite the park.'",
+   "pass": true,
+   "detail": "pp_opposite"
+  },
+  {
+   "check": "prep builder distractor not in sentence: 'The bank is opposite the park.'",
+   "pass": true,
+   "detail": "behind"
+  },
+  {
+   "check": "prep builder reconstructs: 'The library is near the school.'",
+   "pass": true,
+   "detail": "The library is near the school."
+  },
+  {
+   "check": "prep builder pic matches preposition: 'The library is near the school.'",
+   "pass": true,
+   "detail": "pp_near"
+  },
+  {
+   "check": "prep builder distractor not in sentence: 'The library is near the school.'",
+   "pass": true,
+   "detail": "below"
+  },
+  {
+   "check": "prep builder reconstructs: 'The shop is between the bank and the café.'",
+   "pass": true,
+   "detail": "The shop is between the bank and the café."
+  },
+  {
+   "check": "prep builder pic matches preposition: 'The shop is between the bank and the café.'",
+   "pass": true,
+   "detail": "pp_between"
+  },
+  {
+   "check": "prep builder distractor not in sentence: 'The shop is between the bank and the café.'",
+   "pass": true,
+   "detail": "opposite"
+  },
+  {
+   "check": "prep builder reconstructs: 'The cinema is next to the tower.'",
+   "pass": true,
+   "detail": "The cinema is next to the tower."
+  },
+  {
+   "check": "prep builder pic matches preposition: 'The cinema is next to the tower.'",
+   "pass": true,
+   "detail": "pp_nextto"
+  },
+  {
+   "check": "prep builder distractor not in sentence: 'The cinema is next to the tower.'",
+   "pass": true,
+   "detail": "behind"
+  },
+  {
+   "check": "prep builder reconstructs: 'The car park is behind the museum.'",
+   "pass": true,
+   "detail": "The car park is behind the museum."
+  },
+  {
+   "check": "prep builder pic matches preposition: 'The car park is behind the museum.'",
+   "pass": true,
+   "detail": "pp_behind"
+  },
+  {
+   "check": "prep builder distractor not in sentence: 'The car park is behind the museum.'",
+   "pass": true,
+   "detail": "near"
+  },
+  {
+   "check": "prep builder reconstructs: 'The bus is in front of the school.'",
+   "pass": true,
+   "detail": "The bus is in front of the school."
+  },
+  {
+   "check": "prep builder pic matches preposition: 'The bus is in front of the school.'",
+   "pass": true,
+   "detail": "pp_infrontof"
+  },
+  {
+   "check": "prep builder distractor not in sentence: 'The bus is in front of the school.'",
+   "pass": true,
+   "detail": "between"
+  },
+  {
+   "check": "goingto builder reconstructs: 'I'm going to the shop to buy bread.'",
+   "pass": true,
+   "detail": "I'm going to the shop to buy bread."
+  },
+  {
+   "check": "goingto builder has 'going to' + purpose 'to': 'I'm going to the shop to buy bread.'",
+   "pass": true,
+   "detail": "[\"i'm\", 'going', 'to', 'the', 'shop', 'to', 'buy', 'bread', '.']"
+  },
+  {
+   "check": "goingto builder distractor not in sentence: 'I'm going to the shop to buy bread.'",
+   "pass": true,
+   "detail": "buying"
+  },
+  {
+   "check": "goingto builder pic matches place: 'I'm going to the shop to buy bread.'",
+   "pass": true,
+   "detail": "pl_shop"
+  },
+  {
+   "check": "goingto builder reconstructs: 'She's going to the library to read a book.'",
+   "pass": true,
+   "detail": "She's going to the library to read a book."
+  },
+  {
+   "check": "goingto builder has 'going to' + purpose 'to': 'She's going to the library to read a book.'",
+   "pass": true,
+   "detail": "[\"she's\", 'going', 'to', 'the', 'library', 'to', 'read', 'a', 'book', '.']"
+  },
+  {
+   "check": "goingto builder distractor not in sentence: 'She's going to the library to read a book.'",
+   "pass": true,
+   "detail": "reads"
+  },
+  {
+   "check": "goingto builder pic matches place: 'She's going to the library to read a book.'",
+   "pass": true,
+   "detail": "pl_library"
+  },
+  {
+   "check": "goingto builder reconstructs: 'We're going to the sports centre to swim.'",
+   "pass": true,
+   "detail": "We're going to the sports centre to swim."
+  },
+  {
+   "check": "goingto builder has 'going to' + purpose 'to': 'We're going to the sports centre to swim.'",
+   "pass": true,
+   "detail": "[\"we're\", 'going', 'to', 'the', 'sports', 'centre', 'to', 'swim', '.']"
+  },
+  {
+   "check": "goingto builder distractor not in sentence: 'We're going to the sports centre to swim.'",
+   "pass": true,
+   "detail": "swimming"
+  },
+  {
+   "check": "goingto builder pic matches place: 'We're going to the sports centre to swim.'",
+   "pass": true,
+   "detail": "pl_sportscentre"
+  },
+  {
+   "check": "goingto builder reconstructs: 'He's going to the cinema to watch a film.'",
+   "pass": true,
+   "detail": "He's going to the cinema to watch a film."
+  },
+  {
+   "check": "goingto builder has 'going to' + purpose 'to': 'He's going to the cinema to watch a film.'",
+   "pass": true,
+   "detail": "[\"he's\", 'going', 'to', 'the', 'cinema', 'to', 'watch', 'a', 'film', '.']"
+  },
+  {
+   "check": "goingto builder distractor not in sentence: 'He's going to the cinema to watch a film.'",
+   "pass": true,
+   "detail": "watches"
+  },
+  {
+   "check": "goingto builder pic matches place: 'He's going to the cinema to watch a film.'",
+   "pass": true,
+   "detail": "pl_cinema"
+  },
+  {
+   "check": "goingto builder reconstructs: 'Dad is going to the bank to get money.'",
+   "pass": true,
+   "detail": "Dad is going to the bank to get money."
+  },
+  {
+   "check": "goingto builder has 'going to' + purpose 'to': 'Dad is going to the bank to get money.'",
+   "pass": true,
+   "detail": "['dad', 'is', 'going', 'to', 'the', 'bank', 'to', 'get', 'money', '.']"
+  },
+  {
+   "check": "goingto builder distractor not in sentence: 'Dad is going to the bank to get money.'",
+   "pass": true,
+   "detail": "getting"
+  },
+  {
+   "check": "goingto builder pic matches place: 'Dad is going to the bank to get money.'",
+   "pass": true,
+   "detail": "pl_bank"
+  },
+  {
+   "check": "story scenes 6",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "story p1 answer in options once",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "story p1 options distinct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "story p1 answer_word in answer",
+   "pass": true,
+   "detail": "up high"
+  },
+  {
+   "check": "story p1 answer_word supported by page text",
+   "pass": true,
+   "detail": "up high"
+  },
+  {
+   "check": "story p1 3 lines + question present",
+   "pass": true,
+   "detail": "What does the clue say?"
+  },
+  {
+   "check": "story p2 answer in options once",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "story p2 options distinct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "story p2 answer_word in answer",
+   "pass": true,
+   "detail": "tower"
+  },
+  {
+   "check": "story p2 answer_word supported by page text",
+   "pass": true,
+   "detail": "tower"
+  },
+  {
+   "check": "story p2 3 lines + question present",
+   "pass": true,
+   "detail": "Where is the letter?"
+  },
+  {
+   "check": "story p3 answer in options once",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "story p3 options distinct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "story p3 answer_word in answer",
+   "pass": true,
+   "detail": "pirate ship"
+  },
+  {
+   "check": "story p3 answer_word supported by page text",
+   "pass": true,
+   "detail": "pirate ship"
+  },
+  {
+   "check": "story p3 3 lines + question present",
+   "pass": true,
+   "detail": "What is higher than the tower?"
+  },
+  {
+   "check": "story p4 answer in options once",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "story p4 options distinct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "story p4 answer_word in answer",
+   "pass": true,
+   "detail": "above"
+  },
+  {
+   "check": "story p4 answer_word supported by page text",
+   "pass": true,
+   "detail": "above"
+  },
+  {
+   "check": "story p4 3 lines + question present",
+   "pass": true,
+   "detail": "Where are Ben and Lucy now?"
+  },
+  {
+   "check": "story p5 answer in options once",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "story p5 options distinct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "story p5 answer_word in answer",
+   "pass": true,
+   "detail": "letter R"
+  },
+  {
+   "check": "story p5 answer_word supported by page text",
+   "pass": true,
+   "detail": "letter R"
+  },
+  {
+   "check": "story p5 3 lines + question present",
+   "pass": true,
+   "detail": "What letter do they find?"
+  },
+  {
+   "check": "story p6 answer in options once",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "story p6 options distinct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "story p6 answer_word in answer",
+   "pass": true,
+   "detail": "wrong place"
+  },
+  {
+   "check": "story p6 answer_word supported by page text",
+   "pass": true,
+   "detail": "wrong place"
+  },
+  {
+   "check": "story p6 3 lines + question present",
+   "pass": true,
+   "detail": "Where are Horax and Zelda?"
+  },
+  {
+   "check": "story verified element present: go up high in the town",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "story verified element present: on top of the tower",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "story verified element present: pirate ship is higher",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "story verified element present: above the tower",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "story verified element present: letter r",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "story verified element present: wrong place",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "vocabcheck target in options once: tower",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "vocabcheck options all from tasks category: tower",
+   "pass": true,
+   "detail": "['tower', 'bank', 'library', 'map']"
+  },
+  {
+   "check": "vocabcheck audio speaks target word: tower",
+   "pass": true,
+   "detail": "tower"
+  },
+  {
+   "check": "vocabcheck target in options once: busstation",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "vocabcheck options all from tasks category: busstation",
+   "pass": true,
+   "detail": "['busstation', 'supermarket', 'sportscentre', 'marketsquare']"
+  },
+  {
+   "check": "vocabcheck audio speaks target word: busstation",
+   "pass": true,
+   "detail": "bus station"
+  },
+  {
+   "check": "vocabcheck target in options once: opposite",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "vocabcheck options all from time category: opposite",
+   "pass": true,
+   "detail": "['opposite', 'near', 'behind', 'between']"
+  },
+  {
+   "check": "vocabcheck audio speaks target word: opposite",
+   "pass": true,
+   "detail": "opposite"
+  },
+  {
+   "check": "vocabcheck target in options once: library",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "vocabcheck options all from tasks category: library",
+   "pass": true,
+   "detail": "['library', 'bank', 'tower', 'supermarket']"
+  },
+  {
+   "check": "vocabcheck audio speaks target word: library",
+   "pass": true,
+   "detail": "library"
+  },
+  {
+   "check": "vocabcheck target in options once: car",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "vocabcheck options all from phonics category: car",
+   "pass": true,
+   "detail": "['car', 'robot', 'garden', 'river']"
+  },
+  {
+   "check": "vocabcheck audio speaks target word: car",
+   "pass": true,
+   "detail": "car"
+  },
+  {
+   "check": "vocabcheck target in options once: between",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "vocabcheck options all from time category: between",
+   "pass": true,
+   "detail": "['between', 'nextto', 'infrontof', 'near']"
+  },
+  {
+   "check": "vocabcheck audio speaks target word: between",
+   "pass": true,
+   "detail": "between"
+  },
+  {
+   "check": "listen target in options once: bank",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "listen options all from tasks category: bank",
+   "pass": true,
+   "detail": "['bank', 'library', 'tower', 'map']"
+  },
+  {
+   "check": "listen audio speaks target word: bank",
+   "pass": true,
+   "detail": "bank"
+  },
+  {
+   "check": "listen target in options once: supermarket",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "listen options all from tasks category: supermarket",
+   "pass": true,
+   "detail": "['supermarket', 'marketsquare', 'sportscentre', 'busstation']"
+  },
+  {
+   "check": "listen audio speaks target word: supermarket",
+   "pass": true,
+   "detail": "supermarket"
+  },
+  {
+   "check": "listen target in options once: near",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "listen options all from time category: near",
+   "pass": true,
+   "detail": "['near', 'opposite', 'behind', 'infrontof']"
+  },
+  {
+   "check": "listen audio speaks target word: near",
+   "pass": true,
+   "detail": "near"
+  },
+  {
+   "check": "listen target in options once: robot",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "listen options all from phonics category: robot",
+   "pass": true,
+   "detail": "['robot', 'car', 'red', 'garden']"
+  },
+  {
+   "check": "listen audio speaks target word: robot",
+   "pass": true,
+   "detail": "robot"
+  },
+  {
+   "check": "listen target in options once: sportscentre",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "listen options all from tasks category: sportscentre",
+   "pass": true,
+   "detail": "['sportscentre', 'busstation', 'library', 'bank']"
+  },
+  {
+   "check": "listen audio speaks target word: sportscentre",
+   "pass": true,
+   "detail": "sports centre"
+  },
+  {
+   "check": "listen target in options once: map",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "listen options all from tasks category: map",
+   "pass": true,
+   "detail": "['map', 'tower', 'bank', 'library']"
+  },
+  {
+   "check": "listen audio speaks target word: map",
+   "pass": true,
+   "detail": "map"
+  },
+  {
+   "check": "scramble tower word length>=3, letters only",
+   "pass": true,
+   "detail": "tower"
+  },
+  {
+   "check": "scramble bank word length>=3, letters only",
+   "pass": true,
+   "detail": "bank"
+  },
+  {
+   "check": "scramble map word length>=3, letters only",
+   "pass": true,
+   "detail": "map"
+  },
+  {
+   "check": "scramble river word length>=3, letters only",
+   "pass": true,
+   "detail": "river"
+  },
+  {
+   "check": "scramble garden word length>=3, letters only",
+   "pass": true,
+   "detail": "garden"
+  },
+  {
+   "check": "scramble robot word length>=3, letters only",
+   "pass": true,
+   "detail": "robot"
+  },
+  {
+   "check": "memory set is 6 task phrases",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "quiz q1 answer in options once",
+   "pass": true,
+   "detail": "tower"
+  },
+  {
+   "check": "quiz q1 answer_word in answer",
+   "pass": true,
+   "detail": "tower"
+  },
+  {
+   "check": "quiz q1 options distinct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "quiz q2 answer in options once",
+   "pass": true,
+   "detail": "bus station"
+  },
+  {
+   "check": "quiz q2 answer_word in answer",
+   "pass": true,
+   "detail": "bus station"
+  },
+  {
+   "check": "quiz q2 options distinct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "quiz q3 answer in options once",
+   "pass": true,
+   "detail": "opposite"
+  },
+  {
+   "check": "quiz q3 answer_word in answer",
+   "pass": true,
+   "detail": "opposite"
+  },
+  {
+   "check": "quiz q3 options distinct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "quiz q4 answer in options once",
+   "pass": true,
+   "detail": "between"
+  },
+  {
+   "check": "quiz q4 answer_word in answer",
+   "pass": true,
+   "detail": "between"
+  },
+  {
+   "check": "quiz q4 options distinct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "quiz q5 answer in options once",
+   "pass": true,
+   "detail": "to read"
+  },
+  {
+   "check": "quiz q5 answer_word in answer",
+   "pass": true,
+   "detail": "to read"
+  },
+  {
+   "check": "quiz q5 options distinct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "quiz q6 answer in options once",
+   "pass": true,
+   "detail": "to swim"
+  },
+  {
+   "check": "quiz q6 answer_word in answer",
+   "pass": true,
+   "detail": "to swim"
+  },
+  {
+   "check": "quiz q6 options distinct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "quiz q7 answer in options once",
+   "pass": true,
+   "detail": "to"
+  },
+  {
+   "check": "quiz q7 answer_word in answer",
+   "pass": true,
+   "detail": "to"
+  },
+  {
+   "check": "quiz q7 options distinct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "quiz q8 answer in options once",
+   "pass": true,
+   "detail": "garden"
+  },
+  {
+   "check": "quiz q8 answer_word in answer",
+   "pass": true,
+   "detail": "garden"
+  },
+  {
+   "check": "quiz q8 options distinct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "quiz q9 answer in options once",
+   "pass": true,
+   "detail": "robot"
+  },
+  {
+   "check": "quiz q9 answer_word in answer",
+   "pass": true,
+   "detail": "robot"
+  },
+  {
+   "check": "quiz q9 options distinct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "quiz q10 answer in options once",
+   "pass": true,
+   "detail": "The pirate ship."
+  },
+  {
+   "check": "quiz q10 answer_word in answer",
+   "pass": true,
+   "detail": "pirate ship"
+  },
+  {
+   "check": "quiz q10 options distinct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "quiz q11 answer in options once",
+   "pass": true,
+   "detail": "below"
+  },
+  {
+   "check": "quiz q11 answer_word in answer",
+   "pass": true,
+   "detail": "below"
+  },
+  {
+   "check": "quiz q11 options distinct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "quiz q12 answer in options once",
+   "pass": true,
+   "detail": "The letter R."
+  },
+  {
+   "check": "quiz q12 answer_word in answer",
+   "pass": true,
+   "detail": "letter R"
+  },
+  {
+   "check": "quiz q12 options distinct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "quiz q1 pic is tower, answer tower",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "quiz q2 audio bus station, answer bus station",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "quiz q3 face to face -> opposite only",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "quiz q4 between the bank and the café",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "quiz q5 going to the library to read (infinitive only)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "quiz q6 going to the sports centre to swim",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "quiz q7 going to the cinema (to, not at/in)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "quiz q8 only garden has ar /aː/",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "quiz q9 audio robot, answer robot",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "quiz q10 pirate ship higher (story)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "quiz q11 museum below the tower (lower)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "quiz q12 letter R (story)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "mode star totals 6+14+6+15+12=53",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "workshop rounds 5 time + 4 adverb + 5 spelling = 14",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "builder pools >= play counts",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "vocab check 6, story 6, scramble 6, listen 6, quiz 12",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "games stars scramble6+memory3+listen6=15",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "build_clips = 244",
+   "pass": true,
+   "detail": "244"
+  },
+  {
+   "check": "manifest keys == clip keys",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "manifest texts == clip texts",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "every clip mp3 exists on disk",
+   "pass": true,
+   "detail": "[]"
+  },
+  {
+   "check": "clip exists x_tower",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists x_busstation",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists x_opposite",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists x_library",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists x_car",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists x_between",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists x_bank",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists x_supermarket",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists x_near",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists x_robot",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists x_sportscentre",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists x_map",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists w_tower",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists w_bank",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists w_map",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists w_river",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists w_garden",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists w_robot",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists w_bank",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists w_tower",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists w_library",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists w_supermarket",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists w_busstation",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists w_map",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists w_car",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists w_park",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists w_garden",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists w_market",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists w_robot",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists w_river",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists w_red",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "clip exists w_run",
+   "pass": true,
+   "detail": ""
+  }
+ ]
+}

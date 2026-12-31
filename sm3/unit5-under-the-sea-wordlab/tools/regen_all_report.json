@@ -1,0 +1,1346 @@
+{
+ "title": {
+  "text": "Super Minds 3, Unit 5. Under the sea. What can we find under the sea?",
+  "tts_text": "Super Minds 3, Unit 5. Under the sea. What can we find under the sea?",
+  "speed": 0.95,
+  "resumed": true
+ },
+ "mode_vocab": {
+  "text": "Word Explorer. Tap a card and listen!",
+  "tts_text": "Word Explorer. Tap a card and listen!",
+  "speed": 0.95,
+  "resumed": true
+ },
+ "mode_workshop": {
+  "text": "Sentence Workshop. Build and spell!",
+  "tts_text": "Sentence Workshop. Build and spell!",
+  "speed": 0.95,
+  "resumed": true
+ },
+ "mode_story": {
+  "text": "Story Time. At the beach.",
+  "tts_text": "Story Time. At the beach.",
+  "speed": 0.95,
+  "resumed": true
+ },
+ "mode_games": {
+  "text": "Game Zone. Play and win stars!",
+  "tts_text": "Game Zone. Play and win stars!",
+  "speed": 0.95,
+  "resumed": true
+ },
+ "mode_quiz": {
+  "text": "Challenge Quiz. Show what you know!",
+  "tts_text": "Challenge Quiz. Show what you know!",
+  "speed": 0.95,
+  "resumed": true
+ },
+ "g_scramble": {
+  "text": "Word Scramble. Tap the letters in order!",
+  "tts_text": "Word Scramble. Tap the letters in order!",
+  "speed": 0.95,
+  "resumed": true
+ },
+ "g_memory": {
+  "text": "Memory Match. Find the pairs!",
+  "tts_text": "Memory Match. Find the pairs!",
+  "speed": 0.95,
+  "resumed": true
+ },
+ "g_listen": {
+  "text": "Listen and Tap. Listen and tap the right one!",
+  "tts_text": "Listen and Tap. Listen and tap the right one!",
+  "speed": 0.95,
+  "resumed": true
+ },
+ "fb_yes": {
+  "text": "Yes! That's right!",
+  "tts_text": "Yes! That's right!",
+  "speed": 0.95,
+  "resumed": true
+ },
+ "fb_try": {
+  "text": "Try again!",
+  "tts_text": "Try again!",
+  "speed": 0.95,
+  "resumed": true
+ },
+ "fb_done": {
+  "text": "Great job! You did it!",
+  "tts_text": "Great job! You did it!",
+  "speed": 0.95,
+  "resumed": true
+ },
+ "fb_perfect": {
+  "text": "Perfect! Well done!",
+  "tts_text": "Perfect! Well done!",
+  "speed": 0.95,
+  "resumed": true
+ },
+ "q_big": {
+  "text": "What can we find under the sea?",
+  "tts_text": "What can we find under the sea?",
+  "speed": 0.95,
+  "resumed": true
+ },
+ "w_anchor": {
+  "text": "anchor",
+  "tts_text": "Anchor.",
+  "speed": 0.95,
+  "resumed": true
+ },
+ "x_anchor": {
+  "text": "The anchor was under the boat.",
+  "tts_text": "The anchor was under the boat.",
+  "speed": 0.95,
+  "resumed": true
+ },
+ "w_seahorse": {
+  "text": "seahorse",
+  "tts_text": "Seahorse.",
+  "speed": 0.95,
+  "resumed": true
+ },
+ "x_seahorse": {
+  "text": "The seahorse was very small.",
+  "tts_text": "The seahorse was very small.",
+  "speed": 0.95,
+  "resumed": true
+ },
+ "w_dolphin": {
+  "text": "dolphin",
+  "tts_text": "Dolphin.",
+  "speed": 0.95,
+  "resumed": true
+ },
+ "x_dolphin": {
+  "text": "The dolphin was happy in the sea.",
+  "tts_text": "The dolphin was happy in the sea.",
+  "speed": 0.95,
+  "resumed": true
+ },
+ "w_shell": {
+  "text": "shell",
+  "tts_text": "Shell.",
+  "speed": 0.95,
+  "resumed": true
+ },
+ "x_shell": {
+  "text": "The shell was on the beach.",
+  "tts_text": "The shell was on the beach.",
+  "speed": 0.95,
+  "resumed": true
+ },
+ "w_starfish": {
+  "text": "starfish",
+  "tts_text": "Starfish.",
+  "speed": 0.95,
+  "resumed": true
+ },
+ "x_starfish": {
+  "text": "The starfish was on the rock.",
+  "tts_text": "The starfish was on the rock.",
+  "speed": 0.95,
+  "resumed": true
+ },
+ "w_turtle": {
+  "text": "turtle",
+  "tts_text": "Turtle.",
+  "speed": 0.95,
+  "resumed": true
+ },
+ "x_turtle": {
+  "text": "The turtle was in the sea yesterday.",
+  "tts_text": "The turtle was in the sea yesterday.",
+  "speed": 0.95,
+  "resumed": true
+ },
+ "w_seal": {
+  "text": "seal",
+  "tts_text": "Seal.",
+  "speed": 0.95,
+  "resumed": true
+ },
+ "x_seal": {
+  "text": "The seal was on the rock yesterday.",
+  "tts_text": "The seal was on the rock yesterday.",
+  "speed": 0.95,
+  "resumed": true
+ },
+ "w_octopus": {
+  "text": "octopus",
+  "tts_text": "Octopus.",
+  "speed": 0.95,
+  "resumed": true
+ },
+ "x_octopus": {
+  "text": "The octopus was under the rock.",
+  "tts_text": "The octopus was under the rock.",
+  "speed": 0.95,
+  "resumed": true
+ },
+ "w_was": {
+  "text": "was",
+  "tts_text": "Was.",
+  "speed": 0.95,
+  "resumed": true
+ },
+ "x_was": {
+  "text": "I was at the beach yesterday.",
+  "tts_text": "I was at the beach yesterday.",
+  "speed": 0.95,
+  "resumed": true
+ },
+ "w_were": {
+  "text": "were",
+  "tts_text": "Were.",
+  "speed": 0.95,
+  "resumed": true
+ },
+ "x_were": {
+  "text": "We were at the beach last week.",
+  "tts_text": "We were at the beach last week.",
+  "speed": 0.95,
+  "resumed": true
+ },
+ "w_wasnt": {
+  "text": "wasn't",
+  "tts_text": "Wasn't.",
+  "speed": 0.95,
+  "resumed": true
+ },
+ "x_wasnt": {
+  "text": "The seal wasn't on the rock.",
+  "tts_text": "The seal wasn't on the rock.",
+  "speed": 0.95,
+  "resumed": true
+ },
+ "w_werent": {
+  "text": "weren't",
+  "tts_text": "Weren't.",
+  "speed": 0.95,
+  "resumed": true
+ },
+ "x_werent": {
+  "text": "They weren't on the boat last week.",
+  "tts_text": "They weren't on the boat last week.",
+  "speed": 0.95,
+  "resumed": true
+ },
+ "w_yesterday": {
+  "text": "yesterday",
+  "tts_text": "Yesterday.",
+  "speed": 0.95,
+  "gain_db": -0.85
+ },
+ "x_yesterday": {
+  "text": "The dolphins were here yesterday.",
+  "tts_text": "The dolphins were here yesterday.",
+  "speed": 0.95,
+  "gain_db": 0.72
+ },
+ "w_lastweek": {
+  "text": "last week",
+  "tts_text": "last week",
+  "speed": 0.95,
+  "gain_db": -0.98
+ },
+ "x_lastweek": {
+  "text": "We were on the boat last week.",
+  "tts_text": "We were on the boat last week.",
+  "speed": 0.95,
+  "gain_db": 0.56
+ },
+ "w_fish": {
+  "text": "fish",
+  "tts_text": "Fish.",
+  "speed": 0.95,
+  "gain_db": -0.99
+ },
+ "x_fish": {
+  "text": "The fish was under the boat.",
+  "tts_text": "The fish was under the boat.",
+  "speed": 0.95,
+  "gain_db": 1.27
+ },
+ "w_crab": {
+  "text": "crab",
+  "tts_text": "Crab.",
+  "speed": 0.95,
+  "gain_db": -0.34
+ },
+ "x_crab": {
+  "text": "The crab was on the beach yesterday.",
+  "tts_text": "The crab was on the beach yesterday.",
+  "speed": 0.95,
+  "gain_db": 1.5
+ },
+ "w_whale": {
+  "text": "whale",
+  "tts_text": "Whale.",
+  "speed": 0.95,
+  "gain_db": -1.16
+ },
+ "x_whale": {
+  "text": "The whale was very big.",
+  "tts_text": "The whale was very big.",
+  "speed": 0.95,
+  "gain_db": 0.91
+ },
+ "w_shark": {
+  "text": "shark",
+  "tts_text": "Shark.",
+  "speed": 0.95,
+  "gain_db": -1.73
+ },
+ "x_shark": {
+  "text": "The shark was in the sea.",
+  "tts_text": "The shark was in the sea.",
+  "speed": 0.95,
+  "gain_db": 0.51
+ },
+ "w_beach": {
+  "text": "beach",
+  "tts_text": "Beach.",
+  "speed": 0.95,
+  "gain_db": -0.88
+ },
+ "x_beach": {
+  "text": "We were at the beach yesterday.",
+  "tts_text": "We were at the beach yesterday.",
+  "speed": 0.95,
+  "gain_db": 0.31
+ },
+ "w_boat": {
+  "text": "boat",
+  "tts_text": "Boat.",
+  "speed": 0.95,
+  "gain_db": -1.91
+ },
+ "x_boat": {
+  "text": "The boat was on the sea last week.",
+  "tts_text": "The boat was on the sea last week.",
+  "speed": 0.95,
+  "gain_db": 0.64
+ },
+ "w_shellword": {
+  "text": "shell",
+  "tts_text": "Shell.",
+  "speed": 0.95,
+  "copied_from": "w_shell.mp3"
+ },
+ "x_shellword": {
+  "text": "The shell was on the beach.",
+  "tts_text": "The shell was on the beach.",
+  "speed": 0.95,
+  "copied_from": "x_shell.mp3"
+ },
+ "w_fishword": {
+  "text": "fish",
+  "tts_text": "Fish.",
+  "speed": 0.95,
+  "copied_from": "w_fish.mp3"
+ },
+ "x_fishword": {
+  "text": "The fish was in the sea.",
+  "tts_text": "The fish was in the sea.",
+  "speed": 0.95,
+  "gain_db": 0.88
+ },
+ "w_sharkword": {
+  "text": "shark",
+  "tts_text": "Shark.",
+  "speed": 0.95,
+  "copied_from": "w_shark.mp3"
+ },
+ "x_sharkword": {
+  "text": "The shark was big.",
+  "tts_text": "The shark was big.",
+  "speed": 0.95,
+  "gain_db": -0.27
+ },
+ "w_ship": {
+  "text": "ship",
+  "tts_text": "Ship.",
+  "speed": 0.95,
+  "gain_db": -1.12
+ },
+ "x_ship": {
+  "text": "The ship was on the sea.",
+  "tts_text": "The ship was on the sea.",
+  "speed": 0.95,
+  "gain_db": 0.63
+ },
+ "w_sea": {
+  "text": "sea",
+  "tts_text": "Sea.",
+  "speed": 0.95,
+  "gain_db": -0.38
+ },
+ "x_sea": {
+  "text": "We were in the sea yesterday.",
+  "tts_text": "We were in the sea yesterday.",
+  "speed": 0.95,
+  "gain_db": 0.63
+ },
+ "w_beachword": {
+  "text": "beach",
+  "tts_text": "Beach.",
+  "speed": 0.95,
+  "copied_from": "w_beach.mp3"
+ },
+ "x_beachword": {
+  "text": "I was at the beach last week.",
+  "tts_text": "I was at the beach last week.",
+  "speed": 0.95,
+  "gain_db": 0.3
+ },
+ "w_sealword": {
+  "text": "seal",
+  "tts_text": "Seal.",
+  "speed": 0.95,
+  "copied_from": "w_seal.mp3"
+ },
+ "x_sealword": {
+  "text": "The seal was happy.",
+  "tts_text": "The seal was happy.",
+  "speed": 0.95,
+  "gain_db": 0.24
+ },
+ "w_eat": {
+  "text": "eat",
+  "tts_text": "Eat.",
+  "speed": 0.95,
+  "gain_db": -1.15
+ },
+ "x_eat": {
+  "text": "We eat at the beach.",
+  "tts_text": "We eat at the beach.",
+  "speed": 0.95,
+  "gain_db": 0.11
+ },
+ "L_A": {
+  "text": "The letter A.",
+  "tts_text": "The letter A.",
+  "speed": 0.95,
+  "gain_db": -0.2
+ },
+ "L_B": {
+  "text": "The letter B.",
+  "tts_text": "The letter B.",
+  "speed": 0.95,
+  "gain_db": -0.45
+ },
+ "L_C": {
+  "text": "The letter C.",
+  "tts_text": "The letter C.",
+  "speed": 0.95,
+  "gain_db": -0.92
+ },
+ "L_D": {
+  "text": "The letter D.",
+  "tts_text": "The letter D.",
+  "speed": 0.95,
+  "gain_db": -0.55
+ },
+ "L_E": {
+  "text": "The letter E.",
+  "tts_text": "The letter E.",
+  "speed": 0.95,
+  "gain_db": -0.65
+ },
+ "L_F": {
+  "text": "The letter F.",
+  "tts_text": "The letter F.",
+  "speed": 0.95,
+  "gain_db": 0.07
+ },
+ "L_G": {
+  "text": "The letter G.",
+  "tts_text": "The letter G.",
+  "speed": 0.95,
+  "gain_db": -0.56
+ },
+ "L_H": {
+  "text": "The letter H.",
+  "tts_text": "The letter H.",
+  "speed": 0.95,
+  "gain_db": -0.26
+ },
+ "L_I": {
+  "text": "The letter I.",
+  "tts_text": "The letter I.",
+  "speed": 0.95,
+  "gain_db": 0.21
+ },
+ "L_J": {
+  "text": "The letter J.",
+  "tts_text": "The letter J.",
+  "speed": 0.95,
+  "gain_db": -0.32
+ },
+ "L_K": {
+  "text": "The letter K.",
+  "tts_text": "The letter K.",
+  "speed": 0.95,
+  "gain_db": -0.56
+ },
+ "L_L": {
+  "text": "The letter L.",
+  "tts_text": "The letter L.",
+  "speed": 0.95,
+  "gain_db": 0.0
+ },
+ "L_M": {
+  "text": "The letter M.",
+  "tts_text": "The letter M.",
+  "speed": 0.95,
+  "gain_db": 0.19
+ },
+ "L_N": {
+  "text": "The letter N.",
+  "tts_text": "The letter N.",
+  "speed": 0.95,
+  "gain_db": 0.01
+ },
+ "L_O": {
+  "text": "The letter O.",
+  "tts_text": "The letter O.",
+  "speed": 0.95,
+  "gain_db": 0.17
+ },
+ "L_P": {
+  "text": "The letter P.",
+  "tts_text": "The letter P.",
+  "speed": 0.95,
+  "gain_db": -0.71
+ },
+ "L_Q": {
+  "text": "The letter Q.",
+  "tts_text": "The letter Q.",
+  "speed": 0.95,
+  "gain_db": -0.49
+ },
+ "L_R": {
+  "text": "The letter R.",
+  "tts_text": "The letter R.",
+  "speed": 0.95,
+  "gain_db": 0.13
+ },
+ "L_S": {
+  "text": "The letter S.",
+  "tts_text": "The letter S.",
+  "speed": 0.95,
+  "gain_db": -0.13
+ },
+ "L_T": {
+  "text": "The letter T.",
+  "tts_text": "The letter T.",
+  "speed": 0.95,
+  "gain_db": -0.95
+ },
+ "L_U": {
+  "text": "The letter U.",
+  "tts_text": "The letter U.",
+  "speed": 0.95,
+  "gain_db": -0.05
+ },
+ "L_V": {
+  "text": "The letter V.",
+  "tts_text": "The letter V.",
+  "speed": 0.95,
+  "gain_db": -0.38
+ },
+ "L_W": {
+  "text": "The letter W.",
+  "tts_text": "The letter W.",
+  "speed": 0.95,
+  "gain_db": 0.44
+ },
+ "L_X": {
+  "text": "The letter X.",
+  "tts_text": "The letter X.",
+  "speed": 0.95,
+  "gain_db": -0.27
+ },
+ "L_Y": {
+  "text": "The letter Y.",
+  "tts_text": "The letter Y.",
+  "speed": 0.95,
+  "gain_db": 0.13
+ },
+ "L_Z": {
+  "text": "The letter Z.",
+  "tts_text": "The letter Z.",
+  "speed": 0.95,
+  "gain_db": -0.64
+ },
+ "tm_0": {
+  "text": "The turtle was in the sea yesterday.",
+  "tts_text": "The turtle was in the sea yesterday.",
+  "speed": 0.95,
+  "copied_from": "x_turtle.mp3"
+ },
+ "tm_1": {
+  "text": "The dolphins were near the boat yesterday.",
+  "tts_text": "The dolphins were near the boat yesterday.",
+  "speed": 0.95,
+  "gain_db": 0.58
+ },
+ "tm_2": {
+  "text": "I was at the beach last week.",
+  "tts_text": "I was at the beach last week.",
+  "speed": 0.95,
+  "copied_from": "x_beachword.mp3"
+ },
+ "tm_3": {
+  "text": "The seal wasn't on the rock.",
+  "tts_text": "The seal wasn't on the rock.",
+  "speed": 0.95,
+  "copied_from": "x_wasnt.mp3"
+ },
+ "tm_4": {
+  "text": "They weren't on the boat last week.",
+  "tts_text": "They weren't on the boat last week.",
+  "speed": 0.95,
+  "copied_from": "x_werent.mp3"
+ },
+ "tm_5": {
+  "text": "We were at the beach last week.",
+  "tts_text": "We were at the beach last week.",
+  "speed": 0.95,
+  "copied_from": "x_were.mp3"
+ },
+ "av_0": {
+  "text": "Were you at the beach yesterday?",
+  "tts_text": "Were you at the beach yesterday?",
+  "speed": 0.95,
+  "gain_db": 0.87
+ },
+ "av_1": {
+  "text": "Yes, I was.",
+  "tts_text": "Yes, I was.",
+  "speed": 0.95,
+  "gain_db": 0.3
+ },
+ "av_2": {
+  "text": "No, I wasn't.",
+  "tts_text": "No, I wasn't.",
+  "speed": 0.95,
+  "gain_db": -0.46
+ },
+ "av_3": {
+  "text": "Was the octopus under the rock?",
+  "tts_text": "Was the octopus under the rock?",
+  "speed": 0.95,
+  "gain_db": 0.53
+ },
+ "av_4": {
+  "text": "Were the dolphins in the sea yesterday?",
+  "tts_text": "Were the dolphins in the sea yesterday?",
+  "speed": 0.95,
+  "gain_db": 0.67
+ },
+ "t_i": {
+  "text": "I",
+  "tts_text": "I.",
+  "speed": 0.95,
+  "gain_db": -0.46
+ },
+ "t_no": {
+  "text": "No",
+  "tts_text": "No.",
+  "speed": 0.95,
+  "gain_db": -1.5
+ },
+ "t_the": {
+  "text": "the",
+  "tts_text": "The.",
+  "speed": 0.95,
+  "gain_db": -0.83
+ },
+ "t_they": {
+  "text": "They",
+  "tts_text": "They.",
+  "speed": 0.95,
+  "gain_db": -1.2
+ },
+ "t_was": {
+  "text": "was",
+  "tts_text": "Was.",
+  "speed": 0.95,
+  "copied_from": "w_was.mp3"
+ },
+ "t_we": {
+  "text": "We",
+  "tts_text": "We.",
+  "speed": 0.95,
+  "gain_db": -0.6
+ },
+ "t_were": {
+  "text": "were",
+  "tts_text": "Were.",
+  "speed": 0.95,
+  "copied_from": "w_were.mp3"
+ },
+ "t_yes": {
+  "text": "Yes",
+  "tts_text": "Yes.",
+  "speed": 0.95,
+  "gain_db": -1.32
+ },
+ "t_at": {
+  "text": "at",
+  "tts_text": "At.",
+  "speed": 0.95,
+  "gain_db": -0.14
+ },
+ "t_beach": {
+  "text": "beach",
+  "tts_text": "Beach.",
+  "speed": 0.95,
+  "copied_from": "w_beach.mp3"
+ },
+ "t_boat": {
+  "text": "boat",
+  "tts_text": "Boat.",
+  "speed": 0.95,
+  "copied_from": "w_boat.mp3"
+ },
+ "t_dolphins": {
+  "text": "dolphins",
+  "tts_text": "Dolphins.",
+  "speed": 0.95,
+  "gain_db": -0.72
+ },
+ "t_in": {
+  "text": "in",
+  "tts_text": "In.",
+  "speed": 0.95,
+  "gain_db": -0.76
+ },
+ "t_last": {
+  "text": "last",
+  "tts_text": "Last.",
+  "speed": 0.95,
+  "gain_db": -0.72
+ },
+ "t_near": {
+  "text": "near",
+  "tts_text": "Near.",
+  "speed": 0.95,
+  "gain_db": -1.82
+ },
+ "t_octopus": {
+  "text": "octopus",
+  "tts_text": "Octopus.",
+  "speed": 0.95,
+  "copied_from": "w_octopus.mp3"
+ },
+ "t_on": {
+  "text": "on",
+  "tts_text": "On.",
+  "speed": 0.95,
+  "gain_db": -1.0
+ },
+ "t_rock": {
+  "text": "rock",
+  "tts_text": "Rock.",
+  "speed": 0.95,
+  "gain_db": -1.6
+ },
+ "t_sea": {
+  "text": "sea",
+  "tts_text": "Sea.",
+  "speed": 0.95,
+  "copied_from": "w_sea.mp3"
+ },
+ "t_seal": {
+  "text": "seal",
+  "tts_text": "Seal.",
+  "speed": 0.95,
+  "copied_from": "w_seal.mp3"
+ },
+ "t_turtle": {
+  "text": "turtle",
+  "tts_text": "Turtle.",
+  "speed": 0.95,
+  "copied_from": "w_turtle.mp3"
+ },
+ "t_under": {
+  "text": "under",
+  "tts_text": "Under.",
+  "speed": 0.95,
+  "gain_db": -1.74
+ },
+ "t_wasnt": {
+  "text": "wasn't",
+  "tts_text": "Wasn't.",
+  "speed": 0.95,
+  "copied_from": "w_wasnt.mp3"
+ },
+ "t_week": {
+  "text": "week",
+  "tts_text": "Week.",
+  "speed": 0.95,
+  "gain_db": -1.43
+ },
+ "t_werent": {
+  "text": "weren't",
+  "tts_text": "Weren't.",
+  "speed": 0.95,
+  "copied_from": "w_werent.mp3"
+ },
+ "t_yesterday": {
+  "text": "yesterday",
+  "tts_text": "Yesterday.",
+  "speed": 0.95,
+  "copied_from": "w_yesterday.mp3"
+ },
+ "t_you": {
+  "text": "you",
+  "tts_text": "You.",
+  "speed": 0.95,
+  "gain_db": -0.79
+ },
+ "st_0_0": {
+  "text": "Ben and Lucy were at the beach yesterday.",
+  "tts_text": "Ben and Lucy were at the beach yesterday.",
+  "speed": 0.95,
+  "gain_db": 0.59
+ },
+ "st_0_1": {
+  "text": "\"Were you here last week?\" asks Lucy.",
+  "tts_text": "\"Were you here last week?\" asks Lucy.",
+  "speed": 0.95,
+  "gain_db": 0.37
+ },
+ "st_0_2": {
+  "text": "\"No, I wasn't,\" says Ben.",
+  "tts_text": "\"No, I wasn't,\" says Ben.",
+  "speed": 0.95,
+  "gain_db": -0.22
+ },
+ "stq_0": {
+  "text": "Where were Ben and Lucy yesterday?",
+  "tts_text": "Where were Ben and Lucy yesterday?",
+  "speed": 0.95,
+  "gain_db": 1.0
+ },
+ "sto_0_0": {
+  "text": "At the beach.",
+  "tts_text": "At the beach.",
+  "speed": 0.95,
+  "gain_db": -0.92
+ },
+ "sto_0_1": {
+  "text": "At school.",
+  "tts_text": "At school.",
+  "speed": 0.95,
+  "gain_db": -1.14
+ },
+ "sto_0_2": {
+  "text": "On a boat.",
+  "tts_text": "On a boat.",
+  "speed": 0.95,
+  "gain_db": -1.04
+ },
+ "st_1_0": {
+  "text": "Lucy sees a shell on the beach.",
+  "tts_text": "Lucy sees a shell on the beach.",
+  "speed": 0.95,
+  "gain_db": 1.19
+ },
+ "st_1_1": {
+  "text": "\"Look! The shell was under the rock,\" she says.",
+  "tts_text": "\"Look! The shell was under the rock,\" she says.",
+  "speed": 0.95,
+  "gain_db": 0.54
+ },
+ "st_1_2": {
+  "text": "Ben picks up the shell.",
+  "tts_text": "Ben picks up the shell.",
+  "speed": 0.95,
+  "gain_db": 0.62
+ },
+ "stq_1": {
+  "text": "Where was the shell?",
+  "tts_text": "Where was the shell?",
+  "speed": 0.95,
+  "gain_db": -0.32
+ },
+ "sto_1_0": {
+  "text": "Under the rock.",
+  "tts_text": "Under the rock.",
+  "speed": 0.95,
+  "gain_db": -0.99
+ },
+ "sto_1_1": {
+  "text": "In the boat.",
+  "tts_text": "In the boat.",
+  "speed": 0.95,
+  "gain_db": -1.58
+ },
+ "sto_1_2": {
+  "text": "On the anchor.",
+  "tts_text": "On the anchor.",
+  "speed": 0.95,
+  "gain_db": -0.94
+ },
+ "st_2_0": {
+  "text": "A turtle was in the sea.",
+  "tts_text": "A turtle was in the sea.",
+  "speed": 0.95,
+  "gain_db": 0.86
+ },
+ "st_2_1": {
+  "text": "\"Was the turtle big?\" asks Ben.",
+  "tts_text": "\"Was the turtle big?\" asks Ben.",
+  "speed": 0.95,
+  "gain_db": 0.76
+ },
+ "st_2_2": {
+  "text": "\"Yes, it was!\" says Lucy.",
+  "tts_text": "\"Yes, it was!\" says Lucy.",
+  "speed": 0.95,
+  "gain_db": 0.86
+ },
+ "stq_2": {
+  "text": "Was the turtle big?",
+  "tts_text": "Was the turtle big?",
+  "speed": 0.95,
+  "gain_db": 0.33
+ },
+ "sto_2_0": {
+  "text": "Yes, it was.",
+  "tts_text": "Yes, it was.",
+  "speed": 0.95,
+  "gain_db": -0.17
+ },
+ "sto_2_1": {
+  "text": "No, it wasn't.",
+  "tts_text": "No, it wasn't.",
+  "speed": 0.95,
+  "gain_db": -0.68
+ },
+ "sto_2_2": {
+  "text": "Yes, they were.",
+  "tts_text": "Yes, they were.",
+  "speed": 0.95,
+  "gain_db": -0.7
+ },
+ "st_3_0": {
+  "text": "Two dolphins were near the boat.",
+  "tts_text": "Two dolphins were near the boat.",
+  "speed": 0.95,
+  "gain_db": 0.75
+ },
+ "st_3_1": {
+  "text": "They were happy in the sea.",
+  "tts_text": "They were happy in the sea.",
+  "speed": 0.95,
+  "gain_db": 0.72
+ },
+ "st_3_2": {
+  "text": "\"The dolphins weren't near the beach,\" says Ben.",
+  "tts_text": "\"The dolphins weren't near the beach,\" says Ben.",
+  "speed": 0.95,
+  "gain_db": 0.35
+ },
+ "stq_3": {
+  "text": "Where were the dolphins?",
+  "tts_text": "Where were the dolphins?",
+  "speed": 0.95,
+  "gain_db": 0.64
+ },
+ "sto_3_0": {
+  "text": "Near the boat.",
+  "tts_text": "Near the boat.",
+  "speed": 0.95,
+  "gain_db": -1.02
+ },
+ "sto_3_1": {
+  "text": "On the rock.",
+  "tts_text": "On the rock.",
+  "speed": 0.95,
+  "gain_db": -1.48
+ },
+ "sto_3_2": {
+  "text": "Under the shell.",
+  "tts_text": "Under the shell.",
+  "speed": 0.95,
+  "gain_db": -0.6
+ },
+ "st_4_0": {
+  "text": "\"Was that an octopus?\" asks Lucy.",
+  "tts_text": "\"Was that an octopus?\" asks Lucy.",
+  "speed": 0.95,
+  "gain_db": 0.47
+ },
+ "st_4_1": {
+  "text": "The octopus was under the rock.",
+  "tts_text": "The octopus was under the rock.",
+  "speed": 0.95,
+  "copied_from": "x_octopus.mp3"
+ },
+ "st_4_2": {
+  "text": "A starfish was on the rock too.",
+  "tts_text": "A starfish was on the rock too.",
+  "speed": 0.95,
+  "gain_db": 1.35
+ },
+ "stq_4": {
+  "text": "What was on the rock?",
+  "tts_text": "What was on the rock?",
+  "speed": 0.95,
+  "gain_db": 0.08
+ },
+ "sto_4_0": {
+  "text": "A starfish.",
+  "tts_text": "A starfish.",
+  "speed": 0.95,
+  "gain_db": -0.42
+ },
+ "sto_4_1": {
+  "text": "A seahorse.",
+  "tts_text": "A seahorse.",
+  "speed": 0.95,
+  "gain_db": -0.2
+ },
+ "sto_4_2": {
+  "text": "A seal.",
+  "tts_text": "A seal.",
+  "speed": 0.95,
+  "gain_db": -0.8
+ },
+ "st_5_0": {
+  "text": "\"We weren't at the beach last week,\" says Ben.",
+  "tts_text": "\"We weren't at the beach last week,\" says Ben.",
+  "speed": 0.95,
+  "gain_db": 0.35
+ },
+ "st_5_1": {
+  "text": "\"But we were here yesterday!\" says Lucy.",
+  "tts_text": "\"But we were here yesterday!\" says Lucy.",
+  "speed": 0.95,
+  "gain_db": 0.8
+ },
+ "st_5_2": {
+  "text": "\"It was a great day!\" they say.",
+  "tts_text": "\"It was a great day!\" they say.",
+  "speed": 0.95,
+  "gain_db": 0.48
+ },
+ "stq_5": {
+  "text": "When were Ben and Lucy at the beach?",
+  "tts_text": "When were Ben and Lucy at the beach?",
+  "speed": 0.95,
+  "gain_db": 0.54
+ },
+ "sto_5_0": {
+  "text": "Yesterday.",
+  "tts_text": "Yesterday.",
+  "speed": 0.95,
+  "copied_from": "w_yesterday.mp3"
+ },
+ "sto_5_1": {
+  "text": "Last week.",
+  "tts_text": "Last week.",
+  "speed": 0.95,
+  "gain_db": -0.84
+ },
+ "sto_5_2": {
+  "text": "Today.",
+  "tts_text": "Today.",
+  "speed": 0.95,
+  "gain_db": -0.94
+ },
+ "zq_0": {
+  "text": "What is this?",
+  "tts_text": "What is this?",
+  "speed": 0.95,
+  "gain_db": -0.97
+ },
+ "zo_0_0": {
+  "text": "octopus",
+  "tts_text": "Octopus.",
+  "speed": 0.95,
+  "copied_from": "w_octopus.mp3"
+ },
+ "zo_0_1": {
+  "text": "turtle",
+  "tts_text": "Turtle.",
+  "speed": 0.95,
+  "copied_from": "w_turtle.mp3"
+ },
+ "zo_0_2": {
+  "text": "seal",
+  "tts_text": "Seal.",
+  "speed": 0.95,
+  "copied_from": "w_seal.mp3"
+ },
+ "zq_1": {
+  "text": "Listen and choose the word.",
+  "tts_text": "Listen and choose the word.",
+  "speed": 0.95,
+  "gain_db": 0.74
+ },
+ "zo_1_0": {
+  "text": "seahorse",
+  "tts_text": "Seahorse.",
+  "speed": 0.95,
+  "copied_from": "w_seahorse.mp3"
+ },
+ "zo_1_1": {
+  "text": "dolphin",
+  "tts_text": "Dolphin.",
+  "speed": 0.95,
+  "copied_from": "w_dolphin.mp3"
+ },
+ "zo_1_2": {
+  "text": "starfish",
+  "tts_text": "Starfish.",
+  "speed": 0.95,
+  "copied_from": "w_starfish.mp3"
+ },
+ "zq_2": {
+  "text": "The turtle blank in the sea yesterday.",
+  "tts_text": "The turtle blank in the sea yesterday.",
+  "speed": 0.95,
+  "gain_db": 1.4
+ },
+ "zo_2_0": {
+  "text": "was",
+  "tts_text": "Was.",
+  "speed": 0.95,
+  "copied_from": "w_was.mp3"
+ },
+ "zo_2_1": {
+  "text": "were",
+  "tts_text": "Were.",
+  "speed": 0.95,
+  "copied_from": "w_were.mp3"
+ },
+ "zo_2_2": {
+  "text": "are",
+  "tts_text": "Are.",
+  "speed": 0.95,
+  "gain_db": -1.36
+ },
+ "zq_3": {
+  "text": "The dolphins blank near the boat yesterday.",
+  "tts_text": "The dolphins blank near the boat yesterday.",
+  "speed": 0.95,
+  "gain_db": 0.94
+ },
+ "zo_3_0": {
+  "text": "were",
+  "tts_text": "Were.",
+  "speed": 0.95,
+  "copied_from": "w_were.mp3"
+ },
+ "zo_3_1": {
+  "text": "was",
+  "tts_text": "Was.",
+  "speed": 0.95,
+  "copied_from": "w_was.mp3"
+ },
+ "zo_3_2": {
+  "text": "is",
+  "tts_text": "Is.",
+  "speed": 0.95,
+  "gain_db": -0.72
+ },
+ "zq_4": {
+  "text": "I blank at school last week. I was at the beach.",
+  "tts_text": "I blank at school last week. I was at the beach.",
+  "speed": 0.95,
+  "gain_db": 0.45
+ },
+ "zo_4_0": {
+  "text": "wasn't",
+  "tts_text": "Wasn't.",
+  "speed": 0.95,
+  "copied_from": "w_wasnt.mp3"
+ },
+ "zo_4_1": {
+  "text": "weren't",
+  "tts_text": "Weren't.",
+  "speed": 0.95,
+  "copied_from": "w_werent.mp3"
+ },
+ "zo_4_2": {
+  "text": "was",
+  "tts_text": "Was.",
+  "speed": 0.95,
+  "copied_from": "w_was.mp3"
+ },
+ "zq_5": {
+  "text": "They blank on the boat last week.",
+  "tts_text": "They blank on the boat last week.",
+  "speed": 0.95,
+  "gain_db": 1.01
+ },
+ "zo_5_0": {
+  "text": "weren't",
+  "tts_text": "Weren't.",
+  "speed": 0.95,
+  "copied_from": "w_werent.mp3"
+ },
+ "zo_5_1": {
+  "text": "wasn't",
+  "tts_text": "Wasn't.",
+  "speed": 0.95,
+  "copied_from": "w_wasnt.mp3"
+ },
+ "zo_5_2": {
+  "text": "was",
+  "tts_text": "Was.",
+  "speed": 0.95,
+  "copied_from": "w_was.mp3"
+ },
+ "zq_6": {
+  "text": "blank you at the beach yesterday?",
+  "tts_text": "blank you at the beach yesterday?",
+  "speed": 0.95,
+  "gain_db": 0.63
+ },
+ "zo_6_0": {
+  "text": "Were",
+  "tts_text": "Were.",
+  "speed": 0.95,
+  "copied_from": "w_were.mp3"
+ },
+ "zo_6_1": {
+  "text": "Was",
+  "tts_text": "Was.",
+  "speed": 0.95,
+  "copied_from": "w_was.mp3"
+ },
+ "zo_6_2": {
+  "text": "Are",
+  "tts_text": "Are.",
+  "speed": 0.95,
+  "copied_from": "zo_2_2.mp3"
+ },
+ "zq_7": {
+  "text": "Were you at the beach yesterday? Yes, I blank.",
+  "tts_text": "Were you at the beach yesterday? Yes, I blank.",
+  "speed": 0.95,
+  "gain_db": 0.61
+ },
+ "zo_7_0": {
+  "text": "was",
+  "tts_text": "Was.",
+  "speed": 0.95,
+  "copied_from": "w_was.mp3"
+ },
+ "zo_7_1": {
+  "text": "were",
+  "tts_text": "Were.",
+  "speed": 0.95,
+  "copied_from": "w_were.mp3"
+ },
+ "zo_7_2": {
+  "text": "am",
+  "tts_text": "Am.",
+  "speed": 0.95,
+  "gain_db": -1.21
+ },
+ "zq_8": {
+  "text": "We were at the beach blank. (the day before today)",
+  "tts_text": "We were at the beach blank. (the day before today)",
+  "speed": 0.95,
+  "gain_db": 0.4
+ },
+ "zo_8_0": {
+  "text": "yesterday",
+  "tts_text": "Yesterday.",
+  "speed": 0.95,
+  "copied_from": "w_yesterday.mp3"
+ },
+ "zo_8_1": {
+  "text": "tomorrow",
+  "tts_text": "Tomorrow.",
+  "speed": 0.95,
+  "gain_db": -1.58
+ },
+ "zo_8_2": {
+  "text": "today",
+  "tts_text": "Today.",
+  "speed": 0.95,
+  "copied_from": "sto_5_2.mp3"
+ },
+ "zq_9": {
+  "text": "Which word has sh?",
+  "tts_text": "Which word starts with the sh sound?",
+  "speed": 0.95,
+  "gain_db": 0.63
+ },
+ "zo_9_0": {
+  "text": "shell",
+  "tts_text": "Shell.",
+  "speed": 0.95,
+  "copied_from": "w_shell.mp3"
+ },
+ "zo_9_1": {
+  "text": "sea",
+  "tts_text": "Sea.",
+  "speed": 0.95,
+  "copied_from": "w_sea.mp3"
+ },
+ "zo_9_2": {
+  "text": "seal",
+  "tts_text": "Seal.",
+  "speed": 0.95,
+  "copied_from": "w_seal.mp3"
+ },
+ "zq_10": {
+  "text": "Listen and choose the word.",
+  "tts_text": "Listen and choose the word.",
+  "speed": 0.95,
+  "copied_from": "zq_1.mp3"
+ },
+ "zo_10_0": {
+  "text": "anchor",
+  "tts_text": "Anchor.",
+  "speed": 0.95,
+  "copied_from": "w_anchor.mp3"
+ },
+ "zo_10_1": {
+  "text": "shell",
+  "tts_text": "Shell.",
+  "speed": 0.95,
+  "copied_from": "w_shell.mp3"
+ },
+ "zo_10_2": {
+  "text": "turtle",
+  "tts_text": "Turtle.",
+  "speed": 0.95,
+  "copied_from": "w_turtle.mp3"
+ },
+ "zq_11": {
+  "text": "Where were Ben and Lucy yesterday?",
+  "tts_text": "Where were Ben and Lucy yesterday?",
+  "speed": 0.95,
+  "copied_from": "stq_0.mp3"
+ },
+ "zo_11_0": {
+  "text": "At the beach.",
+  "tts_text": "At the beach.",
+  "speed": 0.95,
+  "copied_from": "sto_0_0.mp3"
+ },
+ "zo_11_1": {
+  "text": "At school.",
+  "tts_text": "At school.",
+  "speed": 0.95,
+  "copied_from": "sto_0_1.mp3"
+ },
+ "zo_11_2": {
+  "text": "On a boat.",
+  "tts_text": "On a boat.",
+  "speed": 0.95,
+  "copied_from": "sto_0_2.mp3"
+ }
+}

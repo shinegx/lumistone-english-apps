@@ -1,0 +1,674 @@
+[
+ {
+  "id": "syl_lift_0",
+  "word_id": "lift",
+  "word": "lift",
+  "chunk": "l",
+  "ipa": "l",
+  "file": "assets/audio/syl_lift_0.mp3"
+ },
+ {
+  "id": "syl_lift_1",
+  "word_id": "lift",
+  "word": "lift",
+  "chunk": "ift",
+  "ipa": "ɪft",
+  "file": "assets/audio/syl_lift_1.mp3"
+ },
+ {
+  "id": "syl_walkietalkie_0",
+  "word_id": "walkietalkie",
+  "word": "walkie-talkie",
+  "chunk": "walk",
+  "ipa": "wɔk",
+  "file": "assets/audio/syl_walkietalkie_0.mp3"
+ },
+ {
+  "id": "syl_walkietalkie_1",
+  "word_id": "walkietalkie",
+  "word": "walkie-talkie",
+  "chunk": "ie-",
+  "ipa": "i",
+  "file": "assets/audio/syl_walkietalkie_1.mp3"
+ },
+ {
+  "id": "syl_walkietalkie_2",
+  "word_id": "walkietalkie",
+  "word": "walkie-talkie",
+  "chunk": "talk",
+  "ipa": "tɔk",
+  "file": "assets/audio/syl_walkietalkie_2.mp3"
+ },
+ {
+  "id": "syl_walkietalkie_3",
+  "word_id": "walkietalkie",
+  "word": "walkie-talkie",
+  "chunk": "ie",
+  "ipa": "i",
+  "file": "assets/audio/syl_walkietalkie_3.mp3"
+ },
+ {
+  "id": "syl_torch_0",
+  "word_id": "torch",
+  "word": "torch",
+  "chunk": "t",
+  "ipa": "t",
+  "file": "assets/audio/syl_torch_0.mp3"
+ },
+ {
+  "id": "syl_torch_1",
+  "word_id": "torch",
+  "word": "torch",
+  "chunk": "orch",
+  "ipa": "ɔɹtʃ",
+  "file": "assets/audio/syl_torch_1.mp3"
+ },
+ {
+  "id": "syl_cdplayer_0",
+  "word_id": "cdplayer",
+  "word": "CD player",
+  "chunk": "C",
+  "ipa": "si",
+  "file": "assets/audio/syl_cdplayer_0.mp3"
+ },
+ {
+  "id": "syl_cdplayer_1",
+  "word_id": "cdplayer",
+  "word": "CD player",
+  "chunk": "D ",
+  "ipa": "di",
+  "file": "assets/audio/syl_cdplayer_1.mp3"
+ },
+ {
+  "id": "syl_cdplayer_2",
+  "word_id": "cdplayer",
+  "word": "CD player",
+  "chunk": "play",
+  "ipa": "pleɪ",
+  "file": "assets/audio/syl_cdplayer_2.mp3"
+ },
+ {
+  "id": "syl_cdplayer_3",
+  "word_id": "cdplayer",
+  "word": "CD player",
+  "chunk": "er",
+  "ipa": "ɚ",
+  "file": "assets/audio/syl_cdplayer_3.mp3"
+ },
+ {
+  "id": "syl_mp3player_0",
+  "word_id": "mp3player",
+  "word": "mp3 player",
+  "chunk": "m",
+  "ipa": "ɛm",
+  "file": "assets/audio/syl_mp3player_0.mp3"
+ },
+ {
+  "id": "syl_mp3player_1",
+  "word_id": "mp3player",
+  "word": "mp3 player",
+  "chunk": "p",
+  "ipa": "pi",
+  "file": "assets/audio/syl_mp3player_1.mp3"
+ },
+ {
+  "id": "syl_mp3player_2",
+  "word_id": "mp3player",
+  "word": "mp3 player",
+  "chunk": "3 ",
+  "ipa": "θɹi",
+  "file": "assets/audio/syl_mp3player_2.mp3"
+ },
+ {
+  "id": "syl_mp3player_3",
+  "word_id": "mp3player",
+  "word": "mp3 player",
+  "chunk": "play",
+  "ipa": "pleɪ",
+  "file": "assets/audio/syl_mp3player_3.mp3"
+ },
+ {
+  "id": "syl_mp3player_4",
+  "word_id": "mp3player",
+  "word": "mp3 player",
+  "chunk": "er",
+  "ipa": "ɚ",
+  "file": "assets/audio/syl_mp3player_4.mp3"
+ },
+ {
+  "id": "syl_mobilephone_0",
+  "word_id": "mobilephone",
+  "word": "mobile phone",
+  "chunk": "mo",
+  "ipa": "moʊ",
+  "file": "assets/audio/syl_mobilephone_0.mp3"
+ },
+ {
+  "id": "syl_mobilephone_1",
+  "word_id": "mobilephone",
+  "word": "mobile phone",
+  "chunk": "bile ",
+  "ipa": "bəl",
+  "file": "assets/audio/syl_mobilephone_1.mp3"
+ },
+ {
+  "id": "syl_mobilephone_2",
+  "word_id": "mobilephone",
+  "word": "mobile phone",
+  "chunk": "ph",
+  "ipa": "f",
+  "file": "assets/audio/syl_mobilephone_2.mp3"
+ },
+ {
+  "id": "syl_mobilephone_3",
+  "word_id": "mobilephone",
+  "word": "mobile phone",
+  "chunk": "one",
+  "ipa": "oʊn",
+  "file": "assets/audio/syl_mobilephone_3.mp3"
+ },
+ {
+  "id": "syl_electricfan_0",
+  "word_id": "electricfan",
+  "word": "electric fan",
+  "chunk": "e",
+  "ipa": "ɪ",
+  "file": "assets/audio/syl_electricfan_0.mp3"
+ },
+ {
+  "id": "syl_electricfan_1",
+  "word_id": "electricfan",
+  "word": "electric fan",
+  "chunk": "lec",
+  "ipa": "lɛk",
+  "file": "assets/audio/syl_electricfan_1.mp3"
+ },
+ {
+  "id": "syl_electricfan_2",
+  "word_id": "electricfan",
+  "word": "electric fan",
+  "chunk": "tric ",
+  "ipa": "tɹɪk",
+  "file": "assets/audio/syl_electricfan_2.mp3"
+ },
+ {
+  "id": "syl_electricfan_3",
+  "word_id": "electricfan",
+  "word": "electric fan",
+  "chunk": "f",
+  "ipa": "f",
+  "file": "assets/audio/syl_electricfan_3.mp3"
+ },
+ {
+  "id": "syl_electricfan_4",
+  "word_id": "electricfan",
+  "word": "electric fan",
+  "chunk": "an",
+  "ipa": "æn",
+  "file": "assets/audio/syl_electricfan_4.mp3"
+ },
+ {
+  "id": "syl_laptop_0",
+  "word_id": "laptop",
+  "word": "laptop",
+  "chunk": "lap",
+  "ipa": "læp",
+  "file": "assets/audio/syl_laptop_0.mp3"
+ },
+ {
+  "id": "syl_laptop_1",
+  "word_id": "laptop",
+  "word": "laptop",
+  "chunk": "top",
+  "ipa": "tɑp",
+  "file": "assets/audio/syl_laptop_1.mp3"
+ },
+ {
+  "id": "syl_electrictoothbrush_0",
+  "word_id": "electrictoothbrush",
+  "word": "electric toothbrush",
+  "chunk": "e",
+  "ipa": "ɪ",
+  "file": "assets/audio/syl_electrictoothbrush_0.mp3"
+ },
+ {
+  "id": "syl_electrictoothbrush_1",
+  "word_id": "electrictoothbrush",
+  "word": "electric toothbrush",
+  "chunk": "lec",
+  "ipa": "lɛk",
+  "file": "assets/audio/syl_electrictoothbrush_1.mp3"
+ },
+ {
+  "id": "syl_electrictoothbrush_2",
+  "word_id": "electrictoothbrush",
+  "word": "electric toothbrush",
+  "chunk": "tric ",
+  "ipa": "tɹɪk",
+  "file": "assets/audio/syl_electrictoothbrush_2.mp3"
+ },
+ {
+  "id": "syl_electrictoothbrush_3",
+  "word_id": "electrictoothbrush",
+  "word": "electric toothbrush",
+  "chunk": "tooth",
+  "ipa": "tuθ",
+  "file": "assets/audio/syl_electrictoothbrush_3.mp3"
+ },
+ {
+  "id": "syl_electrictoothbrush_4",
+  "word_id": "electrictoothbrush",
+  "word": "electric toothbrush",
+  "chunk": "brush",
+  "ipa": "bɹʌʃ",
+  "file": "assets/audio/syl_electrictoothbrush_4.mp3"
+ },
+ {
+  "id": "syl_gamesconsole_0",
+  "word_id": "gamesconsole",
+  "word": "games console",
+  "chunk": "g",
+  "ipa": "ɡ",
+  "file": "assets/audio/syl_gamesconsole_0.mp3"
+ },
+ {
+  "id": "syl_gamesconsole_1",
+  "word_id": "gamesconsole",
+  "word": "games console",
+  "chunk": "ames ",
+  "ipa": "eɪmz",
+  "file": "assets/audio/syl_gamesconsole_1.mp3"
+ },
+ {
+  "id": "syl_gamesconsole_2",
+  "word_id": "gamesconsole",
+  "word": "games console",
+  "chunk": "con",
+  "ipa": "kɑn",
+  "file": "assets/audio/syl_gamesconsole_2.mp3"
+ },
+ {
+  "id": "syl_gamesconsole_3",
+  "word_id": "gamesconsole",
+  "word": "games console",
+  "chunk": "sole",
+  "ipa": "soʊl",
+  "file": "assets/audio/syl_gamesconsole_3.mp3"
+ },
+ {
+  "id": "syl_bigger_0",
+  "word_id": "bigger",
+  "word": "bigger",
+  "chunk": "big",
+  "ipa": "bɪɡ",
+  "file": "assets/audio/syl_bigger_0.mp3"
+ },
+ {
+  "id": "syl_bigger_1",
+  "word_id": "bigger",
+  "word": "bigger",
+  "chunk": "ger",
+  "ipa": "ɡɚ",
+  "file": "assets/audio/syl_bigger_1.mp3"
+ },
+ {
+  "id": "syl_smaller_0",
+  "word_id": "smaller",
+  "word": "smaller",
+  "chunk": "small",
+  "ipa": "smɔl",
+  "file": "assets/audio/syl_smaller_0.mp3"
+ },
+ {
+  "id": "syl_smaller_1",
+  "word_id": "smaller",
+  "word": "smaller",
+  "chunk": "er",
+  "ipa": "ɚ",
+  "file": "assets/audio/syl_smaller_1.mp3"
+ },
+ {
+  "id": "syl_cheaper_0",
+  "word_id": "cheaper",
+  "word": "cheaper",
+  "chunk": "cheap",
+  "ipa": "tʃip",
+  "file": "assets/audio/syl_cheaper_0.mp3"
+ },
+ {
+  "id": "syl_cheaper_1",
+  "word_id": "cheaper",
+  "word": "cheaper",
+  "chunk": "er",
+  "ipa": "ɚ",
+  "file": "assets/audio/syl_cheaper_1.mp3"
+ },
+ {
+  "id": "syl_moreexpensive_0",
+  "word_id": "moreexpensive",
+  "word": "more expensive",
+  "chunk": "more ",
+  "ipa": "mɔɹ",
+  "file": "assets/audio/syl_moreexpensive_0.mp3"
+ },
+ {
+  "id": "syl_moreexpensive_1",
+  "word_id": "moreexpensive",
+  "word": "more expensive",
+  "chunk": "ex",
+  "ipa": "ɪk",
+  "file": "assets/audio/syl_moreexpensive_1.mp3"
+ },
+ {
+  "id": "syl_moreexpensive_2",
+  "word_id": "moreexpensive",
+  "word": "more expensive",
+  "chunk": "pen",
+  "ipa": "spɛn",
+  "file": "assets/audio/syl_moreexpensive_2.mp3"
+ },
+ {
+  "id": "syl_moreexpensive_3",
+  "word_id": "moreexpensive",
+  "word": "more expensive",
+  "chunk": "sive",
+  "ipa": "sɪv",
+  "file": "assets/audio/syl_moreexpensive_3.mp3"
+ },
+ {
+  "id": "syl_thebiggest_0",
+  "word_id": "thebiggest",
+  "word": "the biggest",
+  "chunk": "the ",
+  "ipa": "ðə",
+  "file": "assets/audio/syl_thebiggest_0.mp3"
+ },
+ {
+  "id": "syl_thebiggest_1",
+  "word_id": "thebiggest",
+  "word": "the biggest",
+  "chunk": "big",
+  "ipa": "bɪɡ",
+  "file": "assets/audio/syl_thebiggest_1.mp3"
+ },
+ {
+  "id": "syl_thebiggest_2",
+  "word_id": "thebiggest",
+  "word": "the biggest",
+  "chunk": "gest",
+  "ipa": "ɡəst",
+  "file": "assets/audio/syl_thebiggest_2.mp3"
+ },
+ {
+  "id": "syl_themostexpensive_0",
+  "word_id": "themostexpensive",
+  "word": "the most expensive",
+  "chunk": "the ",
+  "ipa": "ðə",
+  "file": "assets/audio/syl_themostexpensive_0.mp3"
+ },
+ {
+  "id": "syl_themostexpensive_1",
+  "word_id": "themostexpensive",
+  "word": "the most expensive",
+  "chunk": "most ",
+  "ipa": "moʊst",
+  "file": "assets/audio/syl_themostexpensive_1.mp3"
+ },
+ {
+  "id": "syl_themostexpensive_2",
+  "word_id": "themostexpensive",
+  "word": "the most expensive",
+  "chunk": "ex",
+  "ipa": "ɪk",
+  "file": "assets/audio/syl_themostexpensive_2.mp3"
+ },
+ {
+  "id": "syl_themostexpensive_3",
+  "word_id": "themostexpensive",
+  "word": "the most expensive",
+  "chunk": "pen",
+  "ipa": "spɛn",
+  "file": "assets/audio/syl_themostexpensive_3.mp3"
+ },
+ {
+  "id": "syl_themostexpensive_4",
+  "word_id": "themostexpensive",
+  "word": "the most expensive",
+  "chunk": "sive",
+  "ipa": "sɪv",
+  "file": "assets/audio/syl_themostexpensive_4.mp3"
+ },
+ {
+  "id": "syl_camera_0",
+  "word_id": "camera",
+  "word": "camera",
+  "chunk": "cam",
+  "ipa": "kæm",
+  "file": "assets/audio/syl_camera_0.mp3"
+ },
+ {
+  "id": "syl_camera_1",
+  "word_id": "camera",
+  "word": "camera",
+  "chunk": "er",
+  "ipa": "ɚ",
+  "file": "assets/audio/syl_camera_1.mp3"
+ },
+ {
+  "id": "syl_camera_2",
+  "word_id": "camera",
+  "word": "camera",
+  "chunk": "a",
+  "ipa": "ə",
+  "file": "assets/audio/syl_camera_2.mp3"
+ },
+ {
+  "id": "syl_tablet_0",
+  "word_id": "tablet",
+  "word": "tablet",
+  "chunk": "tab",
+  "ipa": "tæb",
+  "file": "assets/audio/syl_tablet_0.mp3"
+ },
+ {
+  "id": "syl_tablet_1",
+  "word_id": "tablet",
+  "word": "tablet",
+  "chunk": "let",
+  "ipa": "lət",
+  "file": "assets/audio/syl_tablet_1.mp3"
+ },
+ {
+  "id": "syl_headphones_0",
+  "word_id": "headphones",
+  "word": "headphones",
+  "chunk": "head",
+  "ipa": "hɛd",
+  "file": "assets/audio/syl_headphones_0.mp3"
+ },
+ {
+  "id": "syl_headphones_1",
+  "word_id": "headphones",
+  "word": "headphones",
+  "chunk": "phones",
+  "ipa": "foʊnz",
+  "file": "assets/audio/syl_headphones_1.mp3"
+ },
+ {
+  "id": "syl_charger_0",
+  "word_id": "charger",
+  "word": "charger",
+  "chunk": "charg",
+  "ipa": "tʃɑɹdʒ",
+  "file": "assets/audio/syl_charger_0.mp3"
+ },
+ {
+  "id": "syl_charger_1",
+  "word_id": "charger",
+  "word": "charger",
+  "chunk": "er",
+  "ipa": "ɚ",
+  "file": "assets/audio/syl_charger_1.mp3"
+ },
+ {
+  "id": "syl_price_0",
+  "word_id": "price",
+  "word": "price",
+  "chunk": "pr",
+  "ipa": "pɹ",
+  "file": "assets/audio/syl_price_0.mp3"
+ },
+ {
+  "id": "syl_price_1",
+  "word_id": "price",
+  "word": "price",
+  "chunk": "ice",
+  "ipa": "aɪs",
+  "file": "assets/audio/syl_price_1.mp3"
+ },
+ {
+  "id": "syl_size_0",
+  "word_id": "size",
+  "word": "size",
+  "chunk": "s",
+  "ipa": "s",
+  "file": "assets/audio/syl_size_0.mp3"
+ },
+ {
+  "id": "syl_size_1",
+  "word_id": "size",
+  "word": "size",
+  "chunk": "ize",
+  "ipa": "aɪz",
+  "file": "assets/audio/syl_size_1.mp3"
+ },
+ {
+  "id": "syl_train_0",
+  "word_id": "train",
+  "word": "train",
+  "chunk": "tr",
+  "ipa": "tɹ",
+  "file": "assets/audio/syl_train_0.mp3"
+ },
+ {
+  "id": "syl_train_1",
+  "word_id": "train",
+  "word": "train",
+  "chunk": "ain",
+  "ipa": "eɪn",
+  "file": "assets/audio/syl_train_1.mp3"
+ },
+ {
+  "id": "syl_rain_0",
+  "word_id": "rain",
+  "word": "rain",
+  "chunk": "r",
+  "ipa": "ɹ",
+  "file": "assets/audio/syl_rain_0.mp3"
+ },
+ {
+  "id": "syl_rain_1",
+  "word_id": "rain",
+  "word": "rain",
+  "chunk": "ain",
+  "ipa": "eɪn",
+  "file": "assets/audio/syl_rain_1.mp3"
+ },
+ {
+  "id": "syl_tree_0",
+  "word_id": "tree",
+  "word": "tree",
+  "chunk": "tr",
+  "ipa": "tɹ",
+  "file": "assets/audio/syl_tree_0.mp3"
+ },
+ {
+  "id": "syl_tree_1",
+  "word_id": "tree",
+  "word": "tree",
+  "chunk": "ee",
+  "ipa": "i",
+  "file": "assets/audio/syl_tree_1.mp3"
+ },
+ {
+  "id": "syl_bee_0",
+  "word_id": "bee",
+  "word": "bee",
+  "chunk": "b",
+  "ipa": "b",
+  "file": "assets/audio/syl_bee_0.mp3"
+ },
+ {
+  "id": "syl_bee_1",
+  "word_id": "bee",
+  "word": "bee",
+  "chunk": "ee",
+  "ipa": "i",
+  "file": "assets/audio/syl_bee_1.mp3"
+ },
+ {
+  "id": "syl_boat_0",
+  "word_id": "boat",
+  "word": "boat",
+  "chunk": "b",
+  "ipa": "b",
+  "file": "assets/audio/syl_boat_0.mp3"
+ },
+ {
+  "id": "syl_boat_1",
+  "word_id": "boat",
+  "word": "boat",
+  "chunk": "oat",
+  "ipa": "oʊt",
+  "file": "assets/audio/syl_boat_1.mp3"
+ },
+ {
+  "id": "syl_coat_0",
+  "word_id": "coat",
+  "word": "coat",
+  "chunk": "c",
+  "ipa": "k",
+  "file": "assets/audio/syl_coat_0.mp3"
+ },
+ {
+  "id": "syl_coat_1",
+  "word_id": "coat",
+  "word": "coat",
+  "chunk": "oat",
+  "ipa": "oʊt",
+  "file": "assets/audio/syl_coat_1.mp3"
+ },
+ {
+  "id": "syl_moon_0",
+  "word_id": "moon",
+  "word": "moon",
+  "chunk": "m",
+  "ipa": "m",
+  "file": "assets/audio/syl_moon_0.mp3"
+ },
+ {
+  "id": "syl_moon_1",
+  "word_id": "moon",
+  "word": "moon",
+  "chunk": "oon",
+  "ipa": "un",
+  "file": "assets/audio/syl_moon_1.mp3"
+ },
+ {
+  "id": "syl_zoo_0",
+  "word_id": "zoo",
+  "word": "zoo",
+  "chunk": "z",
+  "ipa": "z",
+  "file": "assets/audio/syl_zoo_0.mp3"
+ },
+ {
+  "id": "syl_zoo_1",
+  "word_id": "zoo",
+  "word": "zoo",
+  "chunk": "oo",
+  "ipa": "u",
+  "file": "assets/audio/syl_zoo_1.mp3"
+ }
+]
